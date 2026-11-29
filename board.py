@@ -59,20 +59,34 @@ def _rules(profile, section):
             for r in profile.get(section) or []]
 
 
-def score(title, region, locations, profile, rules):
-    skill, adj, why, warn = 0, 0, [], []
+def score(title, region, locations, profile, rules, focus=False):
+    """Core skills (capped at core_cap) + general skills (capped at general_cap) + focus
+    boost + seniority / off-profile adjustments + location bonus, clamped to 0-100.
+    Profiles without general_skills fall back to one cap (skill_cap)."""
+    core, general, adj, why, warn = 0, 0, 0, [], []
     for section, items in rules.items():
         for label, w, rx in items:
             if not rx.search(title):
                 continue
             if section == "skills":
-                skill += w
+                core += w
+                why.append(label)
+            elif section == "general_skills":
+                general += w
                 why.append(label)
             else:
                 adj += w
                 if w < 0:
                     warn.append(label)
-    pts = min(skill, int(profile.get("skill_cap", 100))) + adj
+    if "general_skills" in rules:
+        pts = min(core, int(profile.get("core_cap", 55))) + min(general, int(profile.get("general_cap", 30)))
+    else:
+        pts = min(core, int(profile.get("skill_cap", 100)))
+    # Engineering / science roles at companies in the profile's field.
+    if focus and (core or general) and not any(w in warn for w in ("Non-eng / support", "Hardware")):
+        pts += int(profile.get("focus_boost", 0))
+        why.append("Company in your field")
+    pts += adj
     bonus = profile.get("location_bonus") or {}
     pts += int(bonus.get(region, 0))
     if region == "india" and any(BLR_RE.search(l) for l in locations):
@@ -110,7 +124,10 @@ def funded_rows(profile, path=None):
 def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
     with open(PROFILE) as f:
         profile = yaml.safe_load(f)
-    rules = {s: _rules(profile, s) for s in ("skills", "seniority", "off_profile")}
+    rules = {s: _rules(profile, s) for s in ("skills", "general_skills", "seniority", "off_profile")
+             if profile.get(s)}
+    focus = {c.lower() for c in profile.get("focus_companies") or []}
+    focus |= {c.lower() for c, st in scrape.load_stages().items() if st == "research"}
     stages = scrape.load_stages()
     academic = set(scrape.load_academic())
 
@@ -144,7 +161,7 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
     for key, g in groups.items():
         g["first_seen"] = known.setdefault(key, today)
         g["score"], g["why"], g["warn"] = score(g["title"], g["region"], g["locations"],
-                                                profile, rules)
+                                                profile, rules, g["company"].lower() in focus)
     with open(seen_path, "w") as f:
         json.dump({"_first_build": first_build, "jobs": {k: known[k] for k in groups}}, f)
 

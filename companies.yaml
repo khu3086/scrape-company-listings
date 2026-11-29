@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 593  |  Unresolved: 302
+# Resolved: 594  |  Unresolved: 302
 
 companies:
   1Password:
@@ -684,6 +684,9 @@ companies:
   Ema:
     ats: ashby
     slug: ema
+  Embo:
+    ats: ashby
+    slug: embo   # robot world models / robot brains (SF)
   Emergent:
     ats: greenhouse
     slug: emergentlabsinc
@@ -2935,6 +2938,7 @@ lab_watch:
 # Companies not listed here are grouped under other.
 stages:
   research:
+  - Embo
   - Epochal
   - Harmonic
   - VMax
