@@ -9,6 +9,7 @@ Outlier is not covered: its listings need an account.
 """
 from __future__ import annotations
 
+import datetime as dt
 import html
 import re
 import sys
@@ -88,20 +89,38 @@ def _rate(lo, hi):
     return ""
 
 
-def _job(company, id_, title, url, location="", pay=""):
+def _job(company, id_, title, url, location="", pay="", posted=""):
     return {"company": company, "id": str(id_), "title": (title or "").strip(), "url": url,
-            "location": location, "remote": True, "pay": pay}
+            "location": location, "remote": True, "pay": pay, "posted": posted}
+
+
+# Mercor keeps some listings "active" for over a year (e.g. standing "Talent Network"
+# posts with no recent applicants). Skip listings posted longer ago than this.
+MERCOR_MAX_AGE_DAYS = 90
+
+
+def _iso_utc(v):
+    """'2026-11-28T02:25:59' (UTC, no zone) -> '2026-11-28T02:25:59Z', or ''."""
+    v = (v or "").strip()
+    if not v:
+        return ""
+    return v if v.endswith("Z") or "+" in v[10:] else v[:19] + "Z"
 
 
 def mercor():
     out = []
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=MERCOR_MAX_AGE_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
     for x in _get("https://aws.api.mercor.com/work/listings-explore-page").json()["listings"]:
         if x.get("status") != "active" or x.get("isPrivate"):
+            continue
+        posted = _iso_utc(x.get("postedAt") or x.get("createdAt"))
+        if posted and posted < cutoff:
             continue
         locs = x.get("eligibleLocation") or []
         where = ", ".join(locs[:5]) + (f" +{len(locs) - 5} more" if len(locs) > 5 else "")
         out.append(_job("Mercor", x["listingId"], x["title"], f"https://work.mercor.com/jobs/{x['listingId']}",
-                        where or x.get("location") or "Remote", _rate(x.get("rateMin"), x.get("rateMax"))))
+                        where or x.get("location") or "Remote", _rate(x.get("rateMin"), x.get("rateMax")),
+                        posted))
     return out
 
 
