@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 594  |  Unresolved: 302
+# Resolved: 603  |  Unresolved: 304
 
 companies:
   1Password:
@@ -153,6 +153,9 @@ companies:
   Anthropic:
     ats: greenhouse
     slug: anthropic
+  Anyscale:
+    ats: ashby
+    slug: anyscale
   Anysphere:
     ats: ashby
     slug: cursor
@@ -178,6 +181,9 @@ companies:
   AQR:
     ats: greenhouse
     slug: aqr
+  Arcfront:
+    ats: ashby
+    slug: arcfront
   Archestra AI:
     ats: page
     url: https://archestra.ai/careers
@@ -621,6 +627,9 @@ companies:
   DevRev:
     ats: greenhouse
     slug: devrev
+  Diode Computers:
+    ats: ashby
+    slug: diode
   Dirac:
     ats: greenhouse
     slug: diracinc
@@ -648,6 +657,10 @@ companies:
   DrDroid:
     ats: yc
     slug: drdroid
+  Dream:
+    ats: ashby
+    slug: dreamhq
+    # Dream: co-founded by ex-Palantir Arjun Mathur / Andy Elder ($17M, a16z); board matched by name
   Dreeze:
     ats: feed
     url: https://careers.dreeze.com/jobs.rss
@@ -708,6 +721,9 @@ companies:
     location: city.0.name
     default_location: India
     link: https://careers.epam.com/en/vacancy/{uid}_en
+  Epic Games:
+    ats: greenhouse
+    slug: epicgames
   Epochal:
     ats: ashby
     slug: epochal
@@ -744,6 +760,9 @@ companies:
   Factory AI:
     ats: ashby
     slug: factory
+  Faire:
+    ats: greenhouse
+    slug: faire
   fal.ai:
     ats: ashby
     slug: fal-ai
@@ -1152,6 +1171,9 @@ companies:
     location: Location
     link: ApplyUrl
     default_location: Bengaluru, India
+  Kindo:
+    ats: ashby
+    slug: kindo
   Klarity:
     ats: ashby
     slug: within.ai   # Klarity's careers page now links to this board
@@ -1370,6 +1392,9 @@ companies:
   Monarch Money:
     ats: ashby
     slug: monarchmoney
+  Monzo:
+    ats: greenhouse
+    slug: monzo
   Morgan Stanley:
     ats: workday
     tenant: ms
@@ -1727,6 +1752,9 @@ companies:
     tenant: redhat
     dc: wd5
     site: jobs
+  Reddit:
+    ats: greenhouse
+    slug: reddit
   Reface:
     ats: breezy
     slug: reface
@@ -2430,6 +2458,8 @@ companies:
     ats: yc
     slug: zymbly
 unresolved:
+- Revolut
+- Particle
 - Pronto
 - ecofy
 - BigEndian Semiconductors
@@ -2991,6 +3021,7 @@ stages:
   - MIT CSAIL
   - Mirendil
   public:
+  - Reddit
   - Canonical
   - Booz Allen Hamilton
   - HashiCorp
@@ -3127,6 +3158,10 @@ stages:
   - Arista Networks
   - Texas Instruments
   late:
+  - Anyscale
+  - Epic Games
+  - Faire
+  - Monzo
   - Skyroot Aerospace
   - Turing
   - Handshake AI
@@ -3416,6 +3451,8 @@ stages:
   - Garage
   - Luminoah
   series_a:
+  - Diode Computers
+  - Kindo
   - Baba
   - Brellium
   - Healthleap
@@ -3527,6 +3564,8 @@ stages:
   - General Translation
   - Luminal
   seed:
+  - Arcfront
+  - Dream
   - Jurisphere
   - Sail Research
   - AfterQuery
