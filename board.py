@@ -170,17 +170,21 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
             seen = json.load(f)
     first_build = seen.get("_first_build") or today
     known = seen.get("jobs", {})
-    by_stable = {}
+    by_stable = dict(seen.get("stable", {}))  # earliest date per pay-stripped title, kept across renames
     for k, v in known.items():
         sk = _stable_key(k)
         by_stable[sk] = min(v, by_stable.get(sk, v))
     for key, g in groups.items():
-        g["first_seen"] = known.get(key) or by_stable.get(_stable_key(key)) or today
+        g["first_seen"] = min(d for d in (known.get(key), by_stable.get(_stable_key(key)), today) if d)
         known[key] = g["first_seen"]
         g["score"], g["why"], g["warn"] = score(g["title"], g["region"], g["locations"],
                                                 profile, rules, g["company"].lower() in focus)
     with open(seen_path, "w") as f:
-        json.dump({"_first_build": first_build, "jobs": {k: known[k] for k in groups}}, f)
+        stable = {}
+        for k in groups:
+            sk = _stable_key(k)
+            stable[sk] = min(known[k], by_stable.get(sk, known[k]))
+        json.dump({"_first_build": first_build, "jobs": {k: known[k] for k in groups}, "stable": stable}, f)
 
     rows = sorted(groups.values(), key=lambda g: (-g["score"], g["company"].lower()))
     meta = {"name": profile.get("name", ""), "summary": profile.get("summary", ""),
