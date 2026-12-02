@@ -167,10 +167,10 @@ companies:
     ats: greenhouse
     slug: apolloio
   Apple:
-    ats: page
-    url: https://jobs.apple.com/en-in/search?location=india-INDC&page={page}
-    pages: 15
-    link: /en-in/details/[0-9-]+/[^/?]+\?team=
+    ats: apple   # reads the search page's embedded JSON, which carries posting dates
+    locale: en-in
+    location: india-INDC
+    pages: 20
     default_location: India
   Applied Compute:
     ats: ashby

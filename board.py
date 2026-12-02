@@ -367,6 +367,7 @@ input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);
   <label>Min match <input type="range" id="min" min="0" max="90" step="5" value="0"> <b id="minv">0</b></label>
   <label>Posted <select id="age"><option value="">Any time</option><option value="1">Past 24 hours</option><option value="3">Past 3 days</option><option value="7">Past week</option></select></label>
   <label><input type="checkbox" id="newonly"> New since last build</label>
+  <label title="Hides roles flagged Senior, Too senior (Staff / Principal / Manager / Director), Lead, Architect, support / test, hardware, intern or another-language"><input type="checkbox" id="hidesenior" checked> Hide senior &amp; off-profile roles</label>
   <span class="count" id="count"></span>
 </div>
 <div class="row2" id="fundbar" hidden>
@@ -391,6 +392,8 @@ const TABS = [["review","To review"],["saved","Saved"],["applied","Applied"],["h
 const ROUND = {"pre-seed":"Pre-seed", seed:"Seed", "series a":"Series A", "series b":"Series B", "series c":"Series C"};
 DATA.funded = DATA.funded || [];
 const PAGE = 60;
+const SENIOR_WARN = new Set(["Senior (often 5+ yrs)", "Too senior", "Lead role", "Architect (often senior)",
+  "Non-eng / support", "Hardware", "Intern", "Needs another language", "Security ops"]);
 let apps = {}, server = false, tab = "review", region = "", kind = "", shown = PAGE;
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -433,13 +436,14 @@ function ago(posted) {
 const isNew = j => j.first_seen > DATA.meta.first_build && j.first_seen === DATA.meta.today;
 
 function filtered(ignoreRegion, ignoreKind) {
-  const q = $("q").value.trim().toLowerCase(), stage = $("stage").value, min = +$("min").value, nw = $("newonly").checked, age = +$("age").value;
+  const q = $("q").value.trim().toLowerCase(), stage = $("stage").value, min = +$("min").value, nw = $("newonly").checked, age = +$("age").value, hs = $("hidesenior").checked;
   return DATA.jobs.filter(j => inTab(j, tab)
     && (ignoreRegion || !region || j.region === region)
     && (ignoreKind || !kind || j.kind === kind)
     && (!stage || j.stage === stage)
     && (tab !== "review" || j.score >= min)
     && (!nw || isNew(j))
+    && (!hs || !j.warn.some(w => SENIOR_WARN.has(w)))
     && (!age || when(j) >= Date.now() - age * DAY)
     && (!q || (j.title + " " + j.company + " " + j.locations.join(" ")).toLowerCase().includes(q)));
 }
@@ -570,7 +574,7 @@ $("list").addEventListener("change", e => {
 });
 $("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; render(); } });
 $("regions").addEventListener("click", e => { const b = e.target.closest("[data-region]"); if (b) { region = b.dataset.region; render(); } });
-["q","stage","sort","newonly","age","ffit","fsort","fround","findia","fage","fstat"].forEach(id => $(id).addEventListener("input", () => render()));
+["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat"].forEach(id => $(id).addEventListener("input", () => render()));
 $("min").addEventListener("input", () => { $("minv").textContent = $("min").value; render(); });
 $("kinds").addEventListener("click", e => { const b = e.target.closest("[data-kind]"); if (b) { kind = b.dataset.kind; render(); } });
 $("export").addEventListener("click", e => { e.preventDefault();

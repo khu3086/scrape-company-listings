@@ -50,7 +50,7 @@ general_skills:
 seniority:
   # Target: roles for 1 to 3.5 years of experience.
   - {label: 1-3.5 yrs level, weight: 15, re: '\b(ii|iii|2|3)\b|sde ?(2|ii)|\bmid\b|associate product|\bapm\b|\bassociate\b|early.career'}
-  - {label: Entry level, weight: 5, re: '\bjunior\b|\bjr\.?\b|entry.level|\b(i|1)\b'}
+  - {label: Junior / early career, weight: 15, re: '\bjunior\b|\bjr\.?\b|entry.level|early.career|\b(i|1)\b'}
   - {label: Senior (often 5+ yrs), weight: -12, re: '\bsenior\b|\bsr\.?\b|\b(iv|v|4|5)\b'}
   - {label: Too senior, weight: -55, re: '(?<!technical )(?<!member of )\bstaff\b|principal|distinguished|director|head of|\bvp\b|vice president|\bfellow\b|(?<!product )(?<!program )manager|group product'}
   - {label: Architect (often senior), weight: -30, re: 'architect'}

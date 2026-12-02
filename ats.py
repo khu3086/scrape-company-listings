@@ -1137,7 +1137,58 @@ def wellfound_board(pages=WELLFOUND_PAGES, pause=1.5, max_pages=WELLFOUND_MAX_PA
     return list(jobs.values()), complete
 
 
-CFG_ADAPTERS = {"eightfold_pcsx": eightfold_pcsx, "ibm": ibm, "goldman": goldman}
+def apple(cfg):
+    """jobs.apple.com search pages. The page embeds its results as JSON
+    (window.__staticRouterHydrationData), including each role's posting date.
+    cfg: locale (e.g. "en-in"), location (e.g. "india-INDC"), pages (default 20)."""
+    locale, location = cfg.get("locale", "en-in"), cfg.get("location", "")
+    out, ids = [], set()
+
+    def walk(o):
+        if isinstance(o, dict):
+            if "postingTitle" in o and "positionId" in o:
+                yield o
+            for v in o.values():
+                yield from walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                yield from walk(v)
+
+    for n in range(1, int(cfg.get("pages", 20)) + 1):
+        try:
+            r = requests.get(f"https://jobs.apple.com/{locale}/search", params={"location": location, "page": n},
+                             headers={**HEADERS, "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                                      "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"},
+                             timeout=TIMEOUT)
+            m = re.search(r'window\.__staticRouterHydrationData\s*=\s*JSON\.parse\("(.*?)"\);', r.text, re.S)
+            data = json.loads(json.loads('"' + m.group(1) + '"')) if m else None
+        except (requests.RequestException, ValueError):
+            data = None
+        rows = [x for x in walk(data)] if data else []
+        batch = 0
+        for x in rows:
+            pid = _s(x.get("positionId") or x.get("id"))
+            if not pid or pid in ids:
+                continue
+            ids.add(pid)
+            batch += 1
+            loc = ", ".join(_s(l.get("name")) for l in x.get("locations") or [] if l.get("name"))
+            team = (x.get("team") or {}).get("teamCode", "")
+            out.append({
+                "id": pid,
+                "title": _s(x.get("postingTitle")),
+                "location": loc or cfg.get("default_location", ""),
+                "remote": bool(x.get("homeOffice")),
+                "url": f"https://jobs.apple.com/{locale}/details/{pid}/{_s(x.get('transformedPostingTitle'))}"
+                       + (f"?team={team}" if team else ""),
+                "posted": _posted(x.get("postDateInGMT")),
+            })
+        if not batch:
+            break
+    return out
+
+
+CFG_ADAPTERS = {"eightfold_pcsx": eightfold_pcsx, "ibm": ibm, "goldman": goldman, "apple": apple}
 
 
 def fetch(cfg):
