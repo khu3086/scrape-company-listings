@@ -173,7 +173,8 @@ def micro1_api():
         for x in data["data"]:
             r = x.get("ideal_hourly_rate") or {}
             out.append(_job("micro1", x["job_id"], x["job_name"], f"https://jobs.micro1.ai/post/{x['job_id']}",
-                            "Remote", _rate(r.get("min"), r.get("max"))))
+                            "Remote", _rate(r.get("min"), r.get("max")),
+                            _iso_utc((x.get("date_posted") or "").replace(" ", "T"))))
         if not data["data"] or len(out) >= data.get("total", 0):
             break
         page += 1

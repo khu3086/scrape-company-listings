@@ -121,6 +121,18 @@ def funded_rows(profile, path=None):
     return sorted(out, key=lambda r: (r["date"], r["first_seen"]), reverse=True)
 
 
+# Contract platforms rewrite pay text in titles ("... ($80/hr)" -> "... ($80/hr, top
+# experts earn $1,600+/week)"), which made a renamed listing look new. First-seen
+# dates are also looked up under the title with pay text and the Ethos prefix removed.
+_PAY_RE = re.compile(r"\s*\([^)]*(\$|/hr|/week|per hour)[^)]*\)", re.I)
+
+
+def _stable_key(key):
+    k = _PAY_RE.sub("", key)
+    k = re.sub(r"\|expert opportunity\s*-\s*", "|", k)
+    return re.sub(r"\s+", " ", k).strip()
+
+
 def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
     with open(PROFILE) as f:
         profile = yaml.safe_load(f)
@@ -158,8 +170,13 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
             seen = json.load(f)
     first_build = seen.get("_first_build") or today
     known = seen.get("jobs", {})
+    by_stable = {}
+    for k, v in known.items():
+        sk = _stable_key(k)
+        by_stable[sk] = min(v, by_stable.get(sk, v))
     for key, g in groups.items():
-        g["first_seen"] = known.setdefault(key, today)
+        g["first_seen"] = known.get(key) or by_stable.get(_stable_key(key)) or today
+        known[key] = g["first_seen"]
         g["score"], g["why"], g["warn"] = score(g["title"], g["region"], g["locations"],
                                                 profile, rules, g["company"].lower() in focus)
     with open(seen_path, "w") as f:
