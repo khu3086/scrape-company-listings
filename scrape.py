@@ -297,7 +297,9 @@ def load_contract_seeded(path):
 
 def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contract_seeded=None,
                role_seeded=ROLE_TYPES, company_seeded=None):
-    data = {"seen": sorted(seen), "us_seeded": sorted(us_seeded),
+    # last_run: the workflow's hourly gate reads it to keep real scrapes ~3 hours apart.
+    data = {"last_run": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "seen": sorted(seen), "us_seeded": sorted(us_seeded),
             "us_seed_version": US_SEED_VERSION, "role_seeded": sorted(role_seeded)}
     if hub_seeded is not None:
         data["hub_seeded"] = sorted(hub_seeded)

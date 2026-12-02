@@ -203,6 +203,12 @@ repo so dedup memory survives between runs:
 3. The workflow runs on schedule; trigger a first run manually from the
    **Actions** tab (use it once for the initial seed).
 
+> Timing: GitHub delays scheduled runs and drops many of them. A plain "every 3
+> hours" cron fired only about 3 times a day. So the workflow wakes every hour at
+> :23, and a small `gate` job runs the scrape only if the last one (`last_run` in
+> `state.json`) was at least 160 minutes ago. Otherwise the run shows "Skipping" and
+> ends in seconds. Manual runs from the Actions tab always scrape.
+
 > State persistence note: because each cloud run starts fresh, `state.json`
 > *must* be committed back (the workflow does this). If you instead run on your
 > Mac via `cron`/`launchd`, `state.json` just lives on disk.
