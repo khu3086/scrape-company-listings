@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:26+00:00",
+ "updated": "2026-12-06T19:37+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -5366,7 +5366,8 @@
    "round_guessed": false,
    "founders": [],
    "sources": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTI3VVZ0bGhlOW5xVDNLTDAzVktrSDBtTzBYdm9UWFlkdk54OUk4aXRmdlZrazJqVVVJcXNnZkczYk1TWGI5NVQtTzNDZnNhYzFvOFAzdHF2LXQzMXhJOThuNHVfdWxtajJjU0dGaU1ScldvcXhDMGdNcFBnZFNEVHp2RklQRm9BWUFnQXQ1dVFtb011QjBpTmJ3bERNZzA?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTI3VVZ0bGhlOW5xVDNLTDAzVktrSDBtTzBYdm9UWFlkdk54OUk4aXRmdlZrazJqVVVJcXNnZkczYk1TWGI5NVQtTzNDZnNhYzFvOFAzdHF2LXQzMXhJOThuNHVfdWxtajJjU0dGaU1ScldvcXhDMGdNcFBnZFNEVHp2RklQRm9BWUFnQXQ1dVFtb011QjBpTmJ3bERNZzA?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50djZRYW9vbnpvTEUzVmtvWGp1MWYwNkVFTDBQUFU2OXcwUnY0VndEUC1WZXdYOGx6Z3l1VFBTR2hueDJNa2pURnZYVGEtMzVLMWF6VUcwOC1RaWow0gFcQVVfeXFMTnR2NlFhb29uem9MRTNWa29YanUxZjA2RUVMMFBQVTY5dzBSdjRWd0RQLVZld1g4bHpneXVUUFNHaG54Mk1ralRGdlhUYS0zNUsxYXpVRzA4LVFpajA?oc=5"
    ],
    "source": "Dealroom",
    "first_seen": "2026-12-06",
@@ -5376,6 +5377,50 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Batera%20founder",
     "x": "https://x.com/search?q=Batera%20founder&f=user",
     "web": "https://www.google.com/search?q=Batera%20startup"
+   }
+  },
+  "brazilianfintecharo": {
+   "company": "Brazilian fintech Aro",
+   "round": "pre-seed",
+   "amount_m": 2.5,
+   "date": "2026-12-03",
+   "headline": "Brazilian fintech Aro raises $2.5mn in pre-seed round for AI credit platform",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc21PdEV5bFgxaFRENjhTZUh2QThGamlrSnB5RlVEMlFlX2E4bDRLczgtbkdfeGpKektSUDZVWjJIOHlOTm5DV2JDZF9KQXNSTFdNbEZkVGJuMmxsNWl0SnFjM2pvQ0VXc1BPYTB3R0JvblNIVVgxeE9BUzdleTJfc2ZQRHpySWltZkVxYnYwMXZ4NEVaSTdscHkzeXI2cU5EdndJVDNTb1ByWW1oNEphYw?oc=5"
+   ],
+   "source": "Intellinews",
+   "first_seen": "2026-12-06",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Brazilian%20fintech%20Aro%20founder",
+    "x": "https://x.com/search?q=Brazilian%20fintech%20Aro%20founder&f=user",
+    "web": "https://www.google.com/search?q=Brazilian%20fintech%20Aro%20startup"
+   }
+  },
+  "wejust": {
+   "company": "We just",
+   "round": "series a",
+   "amount_m": 17.0,
+   "date": "2026-12-02",
+   "headline": "We just raised our $17 million Series A",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JRjRhN25rcmkzVUxJTWkwS0xyLWZxV2NuMmY4OEVOaDJPeGh3LWlsNS1tUlp1RlczSTNkYnU1ZDc3NEtiZ3RiTDhMM3p6eG1nUkRSZTZoeG1kbFE2U3E4eXYyZktVWVFZMTRBRkFJbkR0aFFM?oc=5"
+   ],
+   "source": "Aikido Security",
+   "first_seen": "2026-12-06",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=We%20just%20founder",
+    "x": "https://x.com/search?q=We%20just%20founder&f=user",
+    "web": "https://www.google.com/search?q=We%20just%20startup"
    }
   }
  },
@@ -5692,7 +5737,9 @@
   "ainativehealthinsurerantidotehealth": null,
   "tooniq": null,
   "mind": null,
-  "batera": null
+  "batera": null,
+  "brazilianfintecharo": null,
+  "wejust": null
  },
  "sec_seen": []
 }
