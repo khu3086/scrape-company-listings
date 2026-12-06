@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:34+00:00",
+ "updated": "2026-12-06T09:02+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -5331,6 +5331,28 @@
     "x": "https://x.com/search?q=TOONIQ%20founder&f=user",
     "web": "https://www.google.com/search?q=TOONIQ%20startup"
    }
+  },
+  "mind": {
+   "company": "MIND",
+   "round": "series b",
+   "amount_m": 72.0,
+   "date": "2026-12-05",
+   "headline": "MIND Raises $72M Series B Funding to Bring Complete DLP to the AI Era",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdGsxMW4wdk9ub0lqMTVEVVJlc3F4QjFTdWxaWDAyOS1zYmlPS3laeEtDLU9EajlNWndIUHNkdXFIdFNiMzk2NWNBWk00elFIa0FuVVZxREI4dF9ubzFWbFJNaWxHRzZFTDBEajczMU5semNmVUNFcXpjOWNQM3lpRzNJbDZULWpmSDh2c0ZIUzU4RnVGUGZvM2FUMWpTZ3NKVkljZE5YcHJfUTE0elpsWjNYTlliNzBJR1E?oc=5"
+   ],
+   "source": "HPCwire",
+   "first_seen": "2026-12-06",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MIND%20founder",
+    "x": "https://x.com/search?q=MIND%20founder&f=user",
+    "web": "https://www.google.com/search?q=MIND%20startup"
+   }
   }
  },
  "probes": {
@@ -5644,7 +5666,8 @@
   "hangzhouliangan": null,
   "3ccodingschool": null,
   "ainativehealthinsurerantidotehealth": null,
-  "tooniq": null
+  "tooniq": null,
+  "mind": null
  },
  "sec_seen": []
 }
