@@ -1041,6 +1041,7 @@ companies:
   HubSpot:
     ats: greenhouse
     slug: hubspotjobs
+    careers_url: https://careers.hubspot.com/en/jobs/{id}/job/   # Greenhouse's link (/en/jobs/<id>) 404s without a name segment
   hud:
     ats: ashby
     slug: hud
@@ -1078,6 +1079,7 @@ companies:
   Inception Labs:
     ats: gem
     slug: inception
+    careers_url: https://www.inceptionlabs.ai/careers   # hosted Gem pages are switched off
   Ineffable Intelligence:
     ats: ashby
     slug: ineffable
@@ -1956,6 +1958,7 @@ companies:
   Saronic:
     ats: ashby
     slug: saronic
+    careers_url: https://www.saronic.com/careers?ashby_jid={id}   # hosted Ashby pages are switched off
   Sarvam AI:
     ats: ashby
     slug: sarvam

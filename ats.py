@@ -1193,11 +1193,12 @@ CFG_ADAPTERS = {"eightfold_pcsx": eightfold_pcsx, "ibm": ibm, "goldman": goldman
 
 def fetch(cfg):
     """Fetch normalized jobs for one company config dict. With `careers_url`, every
-    job links there instead (for boards whose hosted job pages are switched off)."""
+    job links there instead (for boards whose hosted job pages are switched off);
+    an "{id}" in it is replaced by the job's id, e.g. https://x.com/careers?ashby_jid={id}."""
     jobs = _fetch(cfg)
     if cfg.get("careers_url"):
         for j in jobs:
-            j["url"] = cfg["careers_url"]
+            j["url"] = cfg["careers_url"].replace("{id}", str(j.get("id", "")))
     return jobs
 
 
