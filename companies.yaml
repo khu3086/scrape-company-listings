@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 603  |  Unresolved: 304
+# Resolved: 629  |  Unresolved: 304
 
 companies:
   1Password:
@@ -144,6 +144,9 @@ companies:
   ancep:
     ats: ashby
     slug: ancep
+  Andela:
+    ats: ashby
+    slug: andela
   Anduril Industries:
     ats: greenhouse
     slug: andurilindustries
@@ -285,6 +288,9 @@ companies:
   BharatX:
     ats: workable
     slug: bharatx
+  Bitwarden:
+    ats: greenhouse
+    slug: bitwarden
   Black Forest Labs:
     ats: ashby
     slug: black-forest-labs
@@ -328,6 +334,9 @@ companies:
   Braintrust:
     ats: ashby
     slug: braintrust
+  Brave:
+    ats: greenhouse
+    slug: brave
   Bree:
     ats: ashby
     slug: bree
@@ -443,6 +452,9 @@ companies:
   Chroma:
     ats: ashby
     slug: trychroma
+  CircleCI:
+    ats: greenhouse
+    slug: circleci
   Citi:
     ats: eightfold_pcsx
     host: citi.eightfold.ai
@@ -467,6 +479,9 @@ companies:
   ClickHouse:
     ats: ashby
     slug: clickhouse
+  ClickUp:
+    ats: ashby
+    slug: clickup
   Clinikally:
     ats: yc
     slug: clinikally
@@ -491,6 +506,9 @@ companies:
   CoinTracker:
     ats: ashby
     slug: cointracker
+  Collabora:
+    ats: lever
+    slug: collabora
   CoLoop:
     ats: yc
     slug: coloop
@@ -573,6 +591,9 @@ companies:
   CuspAI:
     ats: ashby
     slug: cuspai
+  Dashlane:
+    ats: greenhouse
+    slug: dashlane
   Databricks:
     ats: greenhouse
     slug: databricks
@@ -772,12 +793,18 @@ companies:
   farmtheory:
     ats: yc
     slug: farmtheory
+  Fastly:
+    ats: greenhouse
+    slug: fastly
   Figma:
     ats: greenhouse
     slug: figma
   Figure AI:
     ats: greenhouse
     slug: figureai
+  Fingerprint:
+    ats: greenhouse
+    slug: fingerprint
   Firecrawl:
     ats: ashby
     slug: firecrawl
@@ -984,6 +1011,9 @@ companies:
   Hebbia:
     ats: ashby
     slug: hebbia-ai
+  Help Scout:
+    ats: ashby
+    slug: helpscout
   Helsing:
     ats: greenhouse
     slug: helsing
@@ -1159,9 +1189,15 @@ companies:
   Kalshi:
     ats: ashby
     slug: kalshi
+  Karat:
+    ats: greenhouse
+    slug: karat
   Karbon Card:
     ats: yc
     slug: karbon-card
+  Khan Academy:
+    ats: greenhouse
+    slug: khanacademy
   Khatabook:
     ats: json
     url: https://khatabook.com/hiring/recruiter/list?category=Technology
@@ -1174,6 +1210,9 @@ companies:
   Kindo:
     ats: ashby
     slug: kindo
+  Kinsta:
+    ats: lever
+    slug: kinsta
   Klarity:
     ats: ashby
     slug: within.ai   # Klarity's careers page now links to this board
@@ -1192,6 +1231,9 @@ companies:
   Kraken:
     ats: ashby
     slug: kraken.com
+  Labelbox:
+    ats: greenhouse
+    slug: labelbox
   Lambda Labs:
     ats: ashby
     slug: lambda
@@ -1285,6 +1327,9 @@ companies:
   MarqVision:
     ats: greenhouse
     slug: marqvision
+  Mattermost:
+    ats: greenhouse
+    slug: mattermost
   Matters.AI:
     ats: page
     url: https://www.matters.ai/careers
@@ -1392,6 +1437,9 @@ companies:
   Monarch Money:
     ats: ashby
     slug: monarchmoney
+  MongoDB:
+    ats: greenhouse
+    slug: mongodb
   Monzo:
     ats: greenhouse
     slug: monzo
@@ -1436,6 +1484,9 @@ companies:
     ats: eightfold
     host: explore.jobs.netflix.net
     domain: netflix.com
+  Netlify:
+    ats: greenhouse
+    slug: netlify
   Neuralink:
     ats: greenhouse
     slug: neuralink
@@ -1548,6 +1599,9 @@ companies:
     ats: feed
     url: https://oxide.computer/careers/feed
     location: Remote
+  Oyster HR:
+    ats: ashby
+    slug: oyster
   Palantir Technologies:
     ats: lever
     slug: palantir
@@ -1597,6 +1651,9 @@ companies:
   PDT Partners:
     ats: greenhouse
     slug: pdtpartners
+  Percona:
+    ats: ashby
+    slug: percona
   Periodic Labs:
     ats: ashby
     slug: periodic-labs
@@ -1719,6 +1776,9 @@ companies:
   Quince:
     ats: greenhouse
     slug: quince
+  Quora:
+    ats: ashby
+    slug: quora
   Qure.ai:
     ats: page
     url: https://career.qure.ai/jobs/Careers
@@ -1799,6 +1859,12 @@ companies:
   Retell AI:
     ats: ashby
     slug: retell-ai
+  Retool:
+    ats: yc
+    slug: retool
+  RevenueCat:
+    ats: ashby
+    slug: revenuecat
   REVL:
     ats: yc
     slug: revl
@@ -1899,6 +1965,9 @@ companies:
   Scale AI:
     ats: greenhouse
     slug: scaleai
+  Scandit:
+    ats: greenhouse
+    slug: scandit
   SCIKIQ:
     ats: page
     url: https://scikiqdata.greythr.com/hire/jobs/
@@ -2014,6 +2083,9 @@ companies:
     url: https://soket.ai/careers/jobs
     link: soket.ai/careers/jobs/[a-z0-9_]+$
     default_location: Gurugram, India
+  Sonatype:
+    ats: lever
+    slug: sonatype
   Sourcegraph:
     ats: greenhouse
     slug: sourcegraph91
@@ -2217,6 +2289,9 @@ companies:
   Uber India:
     ats: smartrecruiters
     slug: uber
+  Udacity:
+    ats: greenhouse
+    slug: udacity
   UiPath:
     ats: ashby
     slug: uipath
@@ -2432,6 +2507,9 @@ companies:
     wait_ms: 4000
     block: class="title-section"[^>]*>(.*?)View and Apply
     default_location: Mumbai, India
+  Zapier:
+    ats: ashby
+    slug: zapier
   Zed Industries:
     ats: ashby
     slug: zed
