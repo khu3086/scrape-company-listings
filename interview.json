@@ -612,6 +612,76 @@
    "who": "YC interview",
    "link": "https://x.com/sohmehta/status/2118465341554835825",
    "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Online assessment (HackerRank, 60 min): one implementation-heavy problem in 3 parts; each part unlocks the next.",
+   "who": "Stripe SWE Intern",
+   "link": "https://medium.com/@diyaag2020/my-stripe-interview-experience-2025-2026-a-journey-to-the-final-round-19990fa6876a",
+   "note": "Not DP or graphs. Write modular code from the start so later parts extend it instead of forcing a rewrite."
+  },
+  {
+   "c": "dsa",
+   "q": "Technical screen: 2–3 medium LeetCode-style problems on arrays, maps and strings (45 min coding).",
+   "who": "Stripe SWE Intern",
+   "link": "https://medium.com/@diyaag2020/my-stripe-interview-experience-2025-2026-a-journey-to-the-final-round-19990fa6876a",
+   "note": "Interviewer said upfront: focus on readable, clean, maintainable code, not just optimization. Candidate solved 2 and discussed the 3rd."
+  },
+  {
+   "c": "be",
+   "q": "Programming exercise: parse raw input, preprocess it, and return a structured output.",
+   "who": "Stripe SWE Intern",
+   "link": "https://medium.com/@diyaag2020/my-stripe-interview-experience-2025-2026-a-journey-to-the-final-round-19990fa6876a",
+   "note": "Collaborative; judged on how well you use data structures, not on a specific algorithm. Set up your environment fast."
+  },
+  {
+   "c": "be",
+   "q": "Integration round, part A: in a private GitHub repo with API docs, do file operations and data extraction using a library you pick up from the docs.",
+   "who": "Stripe SWE Intern",
+   "link": "https://medium.com/@diyaag2020/my-stripe-interview-experience-2025-2026-a-journey-to-the-final-round-19990fa6876a",
+   "note": "Full internet access allowed. They watch how quickly you read docs and handle unfamiliar tools."
+  },
+  {
+   "c": "be",
+   "q": "Integration round, part B: call an external API, process the responses and keep updating the output, debugging as you go.",
+   "who": "Stripe SWE Intern",
+   "link": "https://medium.com/@diyaag2020/my-stripe-interview-experience-2025-2026-a-journey-to-the-final-round-19990fa6876a",
+   "note": "Brush up on file I/O and HTTP requests in your interview language."
+  },
+  {
+   "c": "beh",
+   "q": "Managerial round: past internship, handling deadlines, breaking down tasks, working with teammates when requirements are unclear or change, ownership, and what you do when something goes wrong.",
+   "who": "Stripe SWE Intern",
+   "link": "https://medium.com/@diyaag2020/my-stripe-interview-experience-2025-2026-a-journey-to-the-final-round-19990fa6876a",
+   "note": "Short and direct; answers must be crisp. Candidate was rejected here, partly due to call/connection issues. Keep a backup hotspot."
+  },
+  {
+   "c": "dsa",
+   "q": "Phone screen: one multi-part problem, 4 parts in 45 minutes, then 15 minutes on Stripe and your questions.",
+   "who": "Stripe SWE New Grad",
+   "link": "https://leetcode.com/discuss/post/7566910/stripe-new-grad-interview-experience-202-cpn4/",
+   "note": "Parts build on each other, so keep the code extensible."
+  },
+  {
+   "c": "dsa",
+   "q": "Onsite: advanced programming, a multi-part problem with follow-up questions on edge cases (45 min).",
+   "who": "Stripe SWE New Grad",
+   "link": "https://leetcode.com/discuss/post/7566910/stripe-new-grad-interview-experience-202-cpn4/",
+   "note": "Candidate solved two parts. Any language allowed."
+  },
+  {
+   "c": "be",
+   "q": "Bug Squash: given a large, complex codebase, find and fix the bugs.",
+   "who": "Stripe SWE New Grad",
+   "link": "https://leetcode.com/discuss/post/7566910/stripe-new-grad-interview-experience-202-cpn4/",
+   "note": "Hardest round per the candidate, who needed the interviewer's guidance. Practice reading unfamiliar code, using a debugger, and the advanced features of your language."
+  },
+  {
+   "c": "beh",
+   "q": "Managerial round: teamwork, past work, ownership, and how you approach problems.",
+   "who": "Stripe SWE New Grad",
+   "link": "https://leetcode.com/discuss/post/7566910/stripe-new-grad-interview-experience-202-cpn4/",
+   "note": null
   }
  ],
  "loops": [
@@ -745,6 +815,32 @@
     "Practical: fix a broken agent"
    ],
    "out": "Hired for debugging from the trace, not for framework trivia."
+  },
+  {
+   "co": "Stripe: SWE Intern (Bengaluru)",
+   "meta": "Reached final round, no offer · Sep–Oct 2025",
+   "link": "https://medium.com/@diyaag2020/my-stripe-interview-experience-2025-2026-a-journey-to-the-final-round-19990fa6876a",
+   "rounds": [
+    "Online assessment: HackerRank, 1 problem in 3 unlockable parts (60 min)",
+    "Technical screen: medium array/map/string problems, clean code over optimization",
+    "Onsite 1: programming exercise, parse and structure raw data",
+    "Onsite 2: integration round, repo + API docs, file I/O then external API calls",
+    "Managerial: how you work, deadlines, ambiguity, ownership"
+   ],
+   "out": "Stripe weighs readability heavily (no x/temp names, use helper functions) and resourcefulness with docs over memorized syntax."
+  },
+  {
+   "co": "Stripe: SWE New Grad",
+   "meta": "Rejected after onsite · Feb 2026",
+   "link": "https://leetcode.com/discuss/post/7566910/stripe-new-grad-interview-experience-202-cpn4/",
+   "rounds": [
+    "Online assessment: one coding question",
+    "Phone screen: multi-part problem (4 parts in 45 min) + 15 min Q&A",
+    "Onsite 1: advanced programming, multi-part with edge-case follow-ups",
+    "Onsite 2: Bug Squash, debug a large unfamiliar codebase",
+    "Managerial: teamwork, ownership, problem approach"
+   ],
+   "out": "Bug Squash was the deciding gap: deep debugging and advanced language knowledge."
   }
  ],
  "prep": [
@@ -851,6 +947,7 @@
   "L4 grading expects production-ready code: clean names, every corner case handled, a dry run.",
   "Know your own projects cold. Sarvam, Ringg and the AI-agent startup round all went deep on why you made each decision and what you'd change.",
   "If you use AI tools in an interview, be ready to defend every choice with the laptop closed.",
-  "Prepare 4 STAR stories for Googlyness/behavioral rounds, and ask interviewers specific, personal questions at the end."
+  "Prepare 4 STAR stories for Googlyness/behavioral rounds, and ask interviewers specific, personal questions at the end.",
+  "Stripe: readable, production-style code beats clever optimization. Descriptive names, helper functions, and practice file I/O and HTTP calls for the integration round."
  ]
 }
