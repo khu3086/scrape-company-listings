@@ -958,7 +958,11 @@ YC_BOARD_PAGES = [f"/jobs/role/{r}/{l}" for r in ("software-engineer", "science"
                   for l in ("india", "remote", "san-francisco", "new-york")] + \
                  ["/jobs/role/software-engineer", "/jobs/role/science", "/jobs/role/product-manager",
                   "/jobs/location/india", "/jobs/location/remote", "/jobs/location/san-francisco",
-                  "/jobs/location/new-york", "/jobs"]
+                  "/jobs/location/new-york", "/jobs"] + \
+                 [f"/jobs/location/{c}" for c in ("bengaluru", "new-delhi", "hyderabad", "mumbai", "london",
+                                                    "los-angeles", "palo-alto")]
+# Each page shows at most ~50 postings, so city pages surface roles the role pages miss.
+# (Role sub-pages like /software-engineer/backend just repeat the parent list.)
 
 
 def yc_board(pages=YC_BOARD_PAGES, pause=1.5):
