@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 657  |  Unresolved: 343
+# Resolved: 668  |  Unresolved: 350
 
 companies:
   1Password:
@@ -305,6 +305,9 @@ companies:
   BharatX:
     ats: workable
     slug: bharatx
+  BioRender:
+    ats: yc
+    slug: biorender
   Bitwarden:
     ats: greenhouse
     slug: bitwarden
@@ -481,6 +484,9 @@ companies:
   Chroma:
     ats: ashby
     slug: trychroma
+  Circleback:
+    ats: ashby
+    slug: circleback
   CircleCI:
     ats: greenhouse
     slug: circleci
@@ -691,6 +697,9 @@ companies:
   DevRev:
     ats: greenhouse
     slug: devrev
+  DigitalOcean:
+    ats: greenhouse
+    slug: digitalocean98
   Diode Computers:
     ats: ashby
     slug: diode
@@ -877,6 +886,9 @@ companies:
   Fluidstack:
     ats: ashby
     slug: fluidstack
+  Fly.io:
+    ats: lever
+    slug: fly
   Fondeadora:
     ats: yc
     slug: fondeadora
@@ -1307,6 +1319,9 @@ companies:
   Lambda Labs:
     ats: ashby
     slug: lambda
+  LanceDB:
+    ats: ashby
+    slug: lancedb
   LangChain:
     ats: ashby
     slug: langchain
@@ -1334,6 +1349,9 @@ companies:
   Listen Labs:
     ats: ashby
     slug: listenlabs
+  LiteLLM:
+    ats: ashby
+    slug: litellm
   LlamaIndex:
     ats: ashby
     slug: llamaindex
@@ -1590,6 +1608,9 @@ companies:
   Nourish:
     ats: greenhouse
     slug: usenourish
+  Nowadays:
+    ats: ashby
+    slug: nowadays
   Nscale:
     ats: greenhouse
     slug: nscaleoperationsukltd
@@ -2089,6 +2110,9 @@ companies:
   Sierra AI:
     ats: ashby
     slug: sierra
+  Sieve:
+    ats: ashby
+    slug: sieve
   Simile:
     ats: ashby
     slug: simile
@@ -2383,6 +2407,9 @@ companies:
     tenant: uniphore
     dc: wd503
     site: Uniphore
+  Unravel Carbon:
+    ats: yc
+    slug: unravel-carbon
   Unsiloed AI:
     ats: gem
     slug: unsiloed-ai
@@ -2402,6 +2429,9 @@ companies:
     url: https://www.valvesoftware.com/en/jobs
     link: jobs\?job_id=\d+$
     default_location: Bellevue, WA
+  Vanta:
+    ats: ashby
+    slug: vanta
   Vapi:
     ats: ashby
     slug: vapi
@@ -2631,6 +2661,9 @@ companies:
   zeroheight:
     ats: yc
     slug: zeroheight
+  Zip:
+    ats: ashby
+    slug: zip   # ziphq.com procurement (YC S20)
   ZOKO:
     ats: yc
     slug: zoko
@@ -2898,6 +2931,13 @@ unresolved:
 - ExponTech
 - Aranya
 - Frontier Computing
+- Wanderlog
+- Increase
+- Grep AI
+- Airtrain AI
+- Shepherd Robotics
+- Almond
+- Toma
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
