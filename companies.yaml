@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 640  |  Unresolved: 322
+# Resolved: 642  |  Unresolved: 323
 
 companies:
   1Password:
@@ -46,6 +46,9 @@ companies:
     location: location_display
     default_location: Remote, India
     link: https://www.careers-page.com/adalat/job/{hash}
+  Adaptive Security:
+    ats: ashby
+    slug: adaptivesecurity   # adaptivesecurity.com (OpenAI-backed); ashby 'adaptive' is a different company
   Adobe:
     ats: workday
     tenant: adobe
@@ -508,6 +511,9 @@ companies:
   Codingal:
     ats: yc
     slug: codingal
+  Cogent Security:
+    ats: ashby
+    slug: cogent-security
   Cognition AI:
     ats: ashby
     slug: cognition
@@ -2811,6 +2817,7 @@ unresolved:
 - VibeSec
 - WhiteMatter
 - ZeroPath
+- Hacktron
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
