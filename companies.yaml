@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 652  |  Unresolved: 343
+# Resolved: 657  |  Unresolved: 343
 
 companies:
   1Password:
@@ -228,6 +228,9 @@ companies:
   Arrowhead:
     ats: greenhouse
     slug: arrowheadpharmacareers
+  Artemis:
+    ats: ashby
+    slug: artemis   # artemissecurity.com (Claude case study)
   Artificial Analysis:
     ats: ashby
     slug: artificialanalysis
@@ -623,6 +626,14 @@ companies:
   CuspAI:
     ats: ashby
     slug: cuspai
+  Cyera:
+    ats: json   # Comeet API
+    url: https://www.comeet.co/careers-api/2.0/company/17.008/positions?token=7182A90154871823783FD838C031A802378
+    items: ''
+    id: uid
+    title: name
+    location: location.name
+    link: url_comeet_hosted_page
   Dashlane:
     ats: greenhouse
     slug: dashlane
@@ -1164,6 +1175,9 @@ companies:
   Innovaccer:
     ats: workable
     slug: innovaccer-analytics
+  Insane Cyber:
+    ats: bamboohr
+    slug: insanecyber
   Instacart:
     ats: greenhouse
     slug: instacart
@@ -1233,6 +1247,9 @@ companies:
   K2 Space:
     ats: greenhouse
     slug: k2spacecorporation
+  Kai:
+    ats: greenhouse
+    slug: kaicyberinc   # kai.security
   Kailash Labs:
     ats: yc
     slug: kailash-labs
@@ -2404,6 +2421,14 @@ companies:
   VectorShift:
     ats: ashby
     slug: vector
+  Vega:   # vega.io security analytics; ashby "vega" is a London AI startup
+    ats: json   # Comeet API
+    url: https://www.comeet.co/careers-api/2.0/company/C9.009/positions?token=9C9447F139227241392272430ED30ED04E48
+    items: ''
+    id: uid
+    title: name
+    location: location.name
+    link: url_comeet_hosted_page
   Velvet:
     ats: yc
     slug: velvet

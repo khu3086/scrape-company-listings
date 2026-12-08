@@ -20,6 +20,7 @@ import os
 import re
 import sys
 import threading
+import urllib.parse
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -34,7 +35,8 @@ JOBS_CACHE = f"{HERE}/board_jobs.json"
 SEEN = f"{HERE}/board_seen.json"
 APPS = f"{HERE}/applications.json"
 OUT = f"{HERE}/board.html"
-INTERVIEW = f"{HERE}/interview.json"   # interview question bank shown in the "Interview prep" tab
+INTERVIEW = f"{HERE}/interview.json"
+WATCH = f"{HERE}/watchlist.json"   # hand-picked startups (LinkedIn page + total raised) shown in the Recently funded tab   # interview question bank shown in the "Interview prep" tab
 PORT = 8765
 BLR_RE = re.compile(r"bengaluru|bangalore", re.I)
 
@@ -119,7 +121,31 @@ def funded_rows(profile, path=None):
         text = f"{r['company']} {r.get('headline', '')}"
         fit = [label for label, rx in areas if rx.search(text)]
         out.append({**r, "key": "fund|" + key, "fit": fit})
-    return sorted(out, key=lambda r: (r["date"], r["first_seen"]), reverse=True)
+    out.sort(key=lambda r: (r["date"], r["first_seen"]), reverse=True)
+    # Hand-picked startups the funding news feed never picked up (watchlist.json).
+    try:
+        with open(WATCH) as f:
+            watch = json.load(f).get("companies", [])
+    except (OSError, ValueError):
+        watch = []
+    have = {re.sub(r"[^a-z0-9]", "", r["company"].lower()) for r in out}
+    for w in watch:
+        k = re.sub(r"[^a-z0-9]", "", w["company"].lower())
+        if k in have:
+            continue
+        q = urllib.parse.quote(w["company"])
+        text = f"{w['company']} {w.get('focus', '')}"
+        out.append({"company": w["company"], "key": "watch|" + k, "watch": True, "round": "watch",
+                    "category": w.get("category", ""), "amount_m": w.get("total_m"),
+                    "total_text": w.get("total_text", ""), "latest": w.get("latest", ""),
+                    "headline": w.get("focus", ""), "date": "", "first_seen": "", "india": bool(w.get("india")),
+                    "founders": [], "sources": [w["source"]] if w.get("source") else [],
+                    "links": {"company_linkedin": w.get("linkedin") or "",
+                              "linkedin": f"https://www.linkedin.com/search/results/people/?keywords={q}%20founder",
+                              "x": f"https://x.com/search?q={q}%20founder&f=user",
+                              "web": w.get("website") or f"https://www.google.com/search?q={q}"},
+                    "fit": [label for label, rx in areas if rx.search(text)]})
+    return out
 
 
 # Contract platforms rewrite pay text in titles ("... ($80/hr)" -> "... ($80/hr, top
@@ -393,7 +419,7 @@ mark{background:var(--good-bg);color:inherit;border-radius:3px}
 <div class="row2" id="fundbar" hidden>
   <label>Experience fit <select id="ffit"><option value="">Any startup</option><option value="*">Fits any of my areas</option></select></label>
   <label>Sort <select id="fsort"><option value="new">Newest first</option><option value="fit">Best fit</option><option value="amount">Biggest round</option></select></label>
-  <label>Round <select id="fround"><option value="">All rounds</option><option value="pre-seed">Pre-seed</option><option value="seed">Seed</option><option value="series a">Series A</option><option value="series b">Series B</option><option value="series c">Series C</option></select></label>
+  <label>Round <select id="fround"><option value="">All rounds</option><option value="pre-seed">Pre-seed</option><option value="seed">Seed</option><option value="series a">Series A</option><option value="series b">Series B</option><option value="series c">Series C</option><option value="watch">Watch list (hand-added)</option></select></label>
   <label><input type="checkbox" id="findia"> India only</label>
   <label>Announced <select id="fage"><option value="">Any time</option><option value="1">Past 24 hours</option><option value="3">Past 3 days</option><option value="7">Past week</option><option value="30">Past month</option></select></label>
   <label>Show <select id="fstat"><option value="">To contact</option><option value="messaged">Messaged</option><option value="replied">Replied</option><option value="hidden">Hidden</option><option value="all">All</option></select></label>
@@ -414,7 +440,7 @@ const STAGES = {research:"Research lab", public:"Public / big co", late:"Late st
 const STATUS = {saved:"Saved", applied:"Applied", interview:"Interviewing", offer:"Offer", rejected:"Rejected", hidden:"Hidden"};
 const KINDS = {engineering:"Engineering", fde:"Forward deployed", science:"Scientist", security:"Security", product:"Product management"};
 const TABS = [["review","To review"],["saved","Saved"],["applied","Applied"],["hidden","Hidden"],["funded","Recently funded"],["interview","Interview prep"]];
-const ROUND = {"pre-seed":"Pre-seed", seed:"Seed", "series a":"Series A", "series b":"Series B", "series c":"Series C"};
+const ROUND = {"pre-seed":"Pre-seed", seed:"Seed", "series a":"Series A", "series b":"Series B", "series c":"Series C", watch:"Watch list"};
 DATA.funded = DATA.funded || [];
 const IQ = Object.assign({cats: [], questions: [], loops: [], prep: [], tips: []}, DATA.interview || {});
 const PAGE = 60;
@@ -515,9 +541,10 @@ function fundedRows() {
   return DATA.funded.filter(f => (show === "all" || (show ? fst(f) === show : fopen(f)))
     && (!fit || (fit === "*" ? f.fit.length > 0 : f.fit.includes(fit))) && (!rnd || f.round === rnd) && (!india || f.india)
     && (!fage || Date.parse(f.date + "T00:00:00") >= Date.now() - fage * DAY)
-    && (!q || (f.company + " " + f.headline + " " + (f.founders||[]).join(" ")).toLowerCase().includes(q)));
+    && (!q || (f.company + " " + f.headline + " " + (f.category||"") + " " + (f.founders||[]).join(" ")).toLowerCase().includes(q)));
 }
 function fcard(f) {
+  if (f.watch) return wcard(f);
   const s = fst(f), a = apps[f.key] || {}, L = f.links || {};
   const amt = f.amount_m ? `$${f.amount_m >= 1 ? f.amount_m : f.amount_m.toFixed(2)}M` : "";
   const chips = [`<span class="chip">${esc(ROUND[f.round] || f.round)}${f.round_guessed ? " (est.)" : ""}</span>`,
@@ -541,7 +568,26 @@ function fcard(f) {
       <button class="btn${s==="hidden"?" on":""}" data-act="hidden" title="Not interested">Hide</button></div>
     </div></article>`;
 }
-const fobj = f => ({key: f.key, company: f.company, title: `${ROUND[f.round] || f.round} round`, url: (f.sources||[])[0] || ""});
+function wcard(f) {
+  const s = fst(f), a = apps[f.key] || {}, L = f.links || {};
+  const chips = ['<span class="chip">Watch list</span>', f.category ? `<span class="chip">${esc(f.category)}</span>` : "",
+    f.india ? '<span class="chip new">India</span>' : "", ...f.fit.map(w => `<span class="chip g">${esc(w)}</span>`)].join("");
+  return `<article class="card" data-fkey="${esc(f.key)}">
+    <div class="score" style="color:${f.fit.length >= 2 ? "var(--hi)" : f.fit.length ? "var(--mid)" : "var(--lo)"}" title="Areas of your experience it fits">${f.fit.length}</div>
+    <div><div class="t"><a href="${esc(L.web)}" target="_blank" rel="noopener">${esc(f.company)}</a></div>
+      <div class="sub">${esc(f.headline)}</div>
+      <div class="sub found"><b>Total raised ${esc(f.total_text || "unknown")}</b>${f.latest ? " · latest " + esc(f.latest) : ""}${(f.sources||[])[0] ? ` · <a href="${esc(f.sources[0])}" target="_blank" rel="noopener">source ↗</a>` : ""}</div>
+      <div class="chips">${chips}</div>
+      <div class="sub">${L.company_linkedin ? `<a href="${esc(L.company_linkedin)}" target="_blank" rel="noopener">Company LinkedIn ↗</a> · ` : ""}<a href="${esc(L.linkedin)}" target="_blank" rel="noopener">Founders on LinkedIn ↗</a> · <a href="${esc(L.x)}" target="_blank" rel="noopener">X ↗</a> · <a href="${esc(L.web)}" target="_blank" rel="noopener">Website ↗</a></div>
+      ${s && s !== "hidden" || a.note ? `<input class="note" data-act="note" placeholder="Notes (who you messaged, when, reply…)" value="${esc(a.note||"")}">` : ""}
+    </div>
+    <div class="acts"><div class="btn-row">
+      <button class="btn${s==="messaged"?" on":""}" data-act="messaged">Messaged</button>
+      <button class="btn${s==="replied"?" on":""}" data-act="replied">Replied</button>
+      <button class="btn${s==="hidden"?" on":""}" data-act="hidden" title="Not interested">Hide</button></div>
+    </div></article>`;
+}
+const fobj = f => ({key: f.key, company: f.company, title: f.watch ? "Watch list" : `${ROUND[f.round] || f.round} round`, url: (f.sources||[])[0] || (f.links||{}).web || ""});
 
 function render(keep) {
   if (!keep) shown = PAGE;
