@@ -209,6 +209,29 @@ repo so dedup memory survives between runs:
 > `state.json`) was at least 160 minutes ago. Otherwise the run shows "Skipping" and
 > ends in seconds. Manual runs from the Actions tab always scrape.
 
+### External trigger (cron-job.org)
+
+Even hourly, GitHub fired only about 2 scheduled runs a day, so cron-job.org starts
+the workflow every hour through GitHub's API with `gated=true`. The gate still
+keeps real scrapes about 3 hours apart.
+
+1. GitHub → Settings → Developer settings → **Fine-grained tokens** → Generate:
+   repository access *Only select repositories* → this repo; permissions
+   **Actions: Read and write** (nothing else). Set an expiry and note it.
+2. cron-job.org → Create cronjob:
+   - URL: `https://api.github.com/repos/khu3086/scrape-company-listings/actions/workflows/scrape.yml/dispatches`
+   - Schedule: every hour, at minute 41 (away from GitHub's own :23 tick)
+   - Advanced → Request method **POST**, headers
+     `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`,
+     `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`
+   - Request body: `{"ref":"main","inputs":{"gated":"true"}}`
+   - Treat HTTP **204** as success (that's what GitHub returns).
+3. Test run in cron-job.org. A new run appears in the Actions tab; its `gate` job
+   says "Scraping" or "Skipping: last scrape N min ago".
+
+When the token expires, the pings start failing (cron-job.org emails you). Create a
+new token and paste it into the same header.
+
 > State persistence note: because each cloud run starts fresh, `state.json`
 > *must* be committed back (the workflow does this). If you instead run on your
 > Mac via `cron`/`launchd`, `state.json` just lives on disk.

@@ -8,9 +8,15 @@ on:
     # drops many (most "0 */3" runs never fired), so instead of a 3-hourly cron this
     # wakes hourly at an off-peak minute and the `gate` job skips the scrape unless the
     # last one (state.json last_run) was at least GAP_MINUTES ago.
+    # Even hourly, GitHub fired only ~2 runs a day, so cron-job.org also starts this
+    # workflow hourly through the API with gated=true (README: "External trigger").
     - cron: "23 * * * *"
   workflow_dispatch:          # allow manual "Run workflow" from the Actions tab
     inputs:
+      gated:
+        description: "Skip unless the last scrape was 160+ minutes ago (set by the external hourly trigger)"
+        type: boolean
+        default: false
       email_first_run:
         description: "Email the full current snapshot on this run (use once, for the first run)"
         type: boolean
@@ -37,11 +43,12 @@ jobs:
         env:
           GAP_MINUTES: "160"   # a bit under 3h, so an hourly tick that lands early still runs
           EVENT: ${{ github.event_name }}
+          GATED: ${{ inputs.gated }}
         run: |
           python3 - <<'EOF'
           import datetime as dt, json, os
-          run, why = True, "manual run"
-          if os.environ["EVENT"] == "schedule":
+          run, why = True, "manual run (not gated)"
+          if os.environ["EVENT"] == "schedule" or os.environ.get("GATED") == "true":
               try:
                   last = json.load(open("state.json")).get("last_run", "")
               except (OSError, ValueError):
