@@ -8,13 +8,13 @@ on:
     # drops many (most "0 */3" runs never fired), so instead of a 3-hourly cron this
     # wakes hourly at an off-peak minute and the `gate` job skips the scrape unless the
     # last one (state.json last_run) was at least GAP_MINUTES ago.
-    # Even hourly, GitHub fired only ~2 runs a day, so cron-job.org also starts this
-    # workflow hourly through the API with gated=true (README: "External trigger").
+    # Even hourly, GitHub fired only ~2 runs a day, so each run also schedules the
+    # next one itself (the `next` job). This cron just restarts that chain if it breaks.
     - cron: "23 * * * *"
   workflow_dispatch:          # allow manual "Run workflow" from the Actions tab
     inputs:
       gated:
-        description: "Skip unless the last scrape was 160+ minutes ago (set by the external hourly trigger)"
+        description: "Skip unless the last scrape was 160+ minutes ago (set by the self-scheduling chain)"
         type: boolean
         default: false
       email_first_run:
@@ -24,10 +24,6 @@ on:
 
 permissions:
   contents: write             # needed to commit updated state.json
-
-concurrency:
-  group: job-watcher
-  cancel-in-progress: false
 
 jobs:
   gate:
@@ -69,6 +65,11 @@ jobs:
     needs: gate
     if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
+    # Only the scrape is serialized (not the whole run), so a run waiting in `next`
+    # doesn't hold up a manual "Run workflow".
+    concurrency:
+      group: job-watcher
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
 
@@ -146,3 +147,52 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # Self-scheduling: GitHub drops most scheduled runs, so every run ends by waiting
+  # until the next scrape is due and then starting the next run (gated=true) itself.
+  # workflow_dispatch is the one event the built-in token may trigger. If several runs
+  # are waiting at once (a scheduled run started a second chain), only the newest one
+  # dispatches, so there is always a single chain.
+  next:
+    needs: [gate, scrape]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    permissions:
+      actions: write
+      contents: read
+    steps:
+      - name: Wait until the next scrape is due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          last=$(gh api "repos/${{ github.repository }}/contents/state.json?ref=main" \
+                   -H "Accept: application/vnd.github.raw" | python3 -c \
+                 'import json,sys; print(json.load(sys.stdin).get("last_run",""))' || true)
+          wait=$(python3 - "$last" <<'EOF'
+          import datetime as dt, sys
+          due = 170  # minutes after the last scrape (the gate lets it through at 160)
+          try:
+              t = dt.datetime.strptime(sys.argv[1], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+              left = due - (dt.datetime.now(dt.timezone.utc) - t).total_seconds() / 60
+          except ValueError:
+              left = 0
+          print(int(min(max(left, 30), 175)))  # at least 30 min, so a failing scrape can't loop fast
+          EOF
+          )
+          echo "::notice::Last scrape $last; starting the next run in $wait minutes"
+          sleep $((wait * 60))
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          newer=$(gh run list --workflow scrape.yml --limit 30 --json databaseId,status \
+                    --jq "[.[] | select(.databaseId > ${{ github.run_id }} and .status != \"completed\")] | length")
+          if [[ "$newer" != "0" ]]; then
+            echo "::notice::A newer run is already active; leaving the chain to it."
+            exit 0
+          fi
+          gh workflow run scrape.yml --repo "${{ github.repository }}" --ref main -f gated=true
+          echo "::notice::Started the next run."
