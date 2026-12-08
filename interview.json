@@ -1,0 +1,856 @@
+{
+ "_source": "Interview question bank artifact (X bookmarks, notes-to-self, LeetCode Discuss). New items come from the Apple Note 'Interview Questions - List'.",
+ "cats": [
+  {
+   "k": "dsa",
+   "name": "Coding & DSA"
+  },
+  {
+   "k": "mlc",
+   "name": "ML coding from scratch"
+  },
+  {
+   "k": "llm",
+   "name": "ML & LLM concepts"
+  },
+  {
+   "k": "sd",
+   "name": "System design"
+  },
+  {
+   "k": "inf",
+   "name": "AI infra & inference"
+  },
+  {
+   "k": "agt",
+   "name": "Agents & AI engineering"
+  },
+  {
+   "k": "be",
+   "name": "Backend & practical skills"
+  },
+  {
+   "k": "beh",
+   "name": "Behavioral & project deep-dive"
+  },
+  {
+   "k": "yc",
+   "name": "Founder / YC interview"
+  }
+ ],
+ "questions": [
+  {
+   "c": "dsa",
+   "q": "Return the average latency of the last K server readings as values stream in.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6259592/goolge-l4-interview-question-by-anonymou-1nzv/",
+   "note": "Sliding window with a deque: O(n) time, O(k) space."
+  },
+  {
+   "c": "dsa",
+   "q": "Follow-up: window of K+X readings, ignore the top X values when averaging.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6259592/goolge-l4-interview-question-by-anonymou-1nzv/",
+   "note": "Interviewer said a heap is not the right tool. Think two balanced sorted containers (top-X set + rest) with running sums."
+  },
+  {
+   "c": "dsa",
+   "q": "Similar to Moving Average from Data Stream (LC 346).",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6339257/google-l4-interview-experience-offer-by-t06ex/",
+   "note": "Candidate misread the problem and lost 30 minutes. Clarify with your own examples first."
+  },
+  {
+   "c": "dsa",
+   "q": "Similar to Burst Balloons (LC 312), with three follow-ups.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6339257/google-l4-interview-experience-offer-by-t06ex/",
+   "note": "Interval DP. Dry-running took too long and left less time for follow-ups."
+  },
+  {
+   "c": "dsa",
+   "q": "Similar to Substring with Concatenation of All Words (LC 30), plus two follow-ups.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6339257/google-l4-interview-experience-offer-by-t06ex/",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Given a chat-log file and K, return the K most talkative users by word count.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6749979/google-l4-interview-experience-by-anonym-fwdh/",
+   "note": "You write the file parser. Ties for the last spot must all be included. You're also asked to list test scenarios."
+  },
+  {
+   "c": "dsa",
+   "q": "Teleporter network with broken nodes: shortest path from A to B (return the node sequence, or empty if none).",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6749979/google-l4-interview-experience-by-anonym-fwdh/",
+   "note": "BFS."
+  },
+  {
+   "c": "dsa",
+   "q": "Follow-up: partially fixed teleporters cost 1 day to use. Find the path that minimizes their use.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6749979/google-l4-interview-experience-by-anonym-fwdh/",
+   "note": "Interviewer wanted 0-1 BFS rather than Dijkstra."
+  },
+  {
+   "c": "dsa",
+   "q": "Footpath of n blocks in k colors: longest contiguous streak of a guest's favorite color c.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6749979/google-l4-interview-experience-by-anonym-fwdh/",
+   "note": "Follow-ups: answer for many guests at once; then allow repainting m blocks (sliding window with ≤ m off-color blocks)."
+  },
+  {
+   "c": "dsa",
+   "q": "Phone screen: grid/graph problem solved with multi-source BFS, plus a follow-up.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6749979/google-l4-interview-experience-by-anonym-fwdh/",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Merge intervals, with a twist.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/5872731/google-l4-bangalore-jul-sep-2024-by-anon-mrf4/",
+   "note": "Phone screen."
+  },
+  {
+   "c": "dsa",
+   "q": "Graph BFS, then a follow-up that needs BFS + priority queue.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/5872731/google-l4-bangalore-jul-sep-2024-by-anon-mrf4/",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Topological sort; discuss both approaches (Kahn's BFS and DFS + stack) in depth.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/5872731/google-l4-bangalore-jul-sep-2024-by-anon-mrf4/",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "DP problem with a follow-up; justify the time complexity of every component.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/5872731/google-l4-bangalore-jul-sep-2024-by-anon-mrf4/",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Top-K elements from a long story problem: maintain a min-heap of size K.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/7240829/google-l4-bangalore-2025-by-anonymous_us-vo8z/",
+   "note": "Phone screen. Feedback: walk through your code without being asked."
+  },
+  {
+   "c": "dsa",
+   "q": "Topological sort + BFS (Kahn's algorithm), and explain why it works.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/7240829/google-l4-bangalore-2025-by-anonymous_us-vo8z/",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Line sweep over intervals. Then: what about duplicate interval ranges?",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/7240829/google-l4-bangalore-2025-by-anonymous_us-vo8z/",
+   "note": "Duplicates came up at minute 37 and counted as a design change. Ask about them upfront."
+  },
+  {
+   "c": "dsa",
+   "q": "Log stream of (message, timestamp): print a message only if it hasn't appeared in the last 10 seconds.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/7240829/google-l4-bangalore-2025-by-anonymous_us-vo8z/",
+   "note": "Hashmap of last-seen time."
+  },
+  {
+   "c": "dsa",
+   "q": "Follow-up: what's the real-time bottleneck? Fix unbounded memory when every message is unique.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/7240829/google-l4-bangalore-2025-by-anonymous_us-vo8z/",
+   "note": "Cleanup with a queue + map."
+  },
+  {
+   "c": "dsa",
+   "q": "Follow-up: print a message only if it doesn't appear in the previous 10 seconds and the next 10 seconds.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/7240829/google-l4-bangalore-2025-by-anonymous_us-vo8z/",
+   "note": "Hint was to reuse the cleanup function (delay output by 10 s)."
+  },
+  {
+   "c": "dsa",
+   "q": "Build something that works, then a new constraint breaks it and you must switch approach on the spot.",
+   "who": "OpenAI SWE",
+   "link": "https://x.com/adxtyahq/status/2048706879736734036",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Real-world coding: streaming input, partial data, rollback.",
+   "who": "OpenAI SWE",
+   "link": "https://x.com/adxtyahq/status/2048706879736734036",
+   "note": null
+  },
+  {
+   "c": "mlc",
+   "q": "Implement attention from scratch.",
+   "who": "ML engineer (2026)",
+   "link": "https://x.com/TensorTonic/status/2115166515435868470",
+   "note": null
+  },
+  {
+   "c": "mlc",
+   "q": "Write backprop without PyTorch.",
+   "who": "ML engineer (2026)",
+   "link": "https://x.com/TensorTonic/status/2115166515435868470",
+   "note": null
+  },
+  {
+   "c": "mlc",
+   "q": "Code a softmax that doesn't overflow.",
+   "who": "ML engineer (2026)",
+   "link": "https://x.com/TensorTonic/status/2115166515435868470",
+   "note": "Subtract the max before exponentiating."
+  },
+  {
+   "c": "mlc",
+   "q": "Implement LayerNorm.",
+   "who": "ML engineer (2026)",
+   "link": "https://x.com/TensorTonic/status/2115166515435868470",
+   "note": null
+  },
+  {
+   "c": "mlc",
+   "q": "Debug a tensor shape mismatch live.",
+   "who": "ML engineer (2026)",
+   "link": "https://x.com/TensorTonic/status/2115166515435868470",
+   "note": null
+  },
+  {
+   "c": "mlc",
+   "q": "Build a mini transformer in 45 minutes.",
+   "who": "ML engineer (2026)",
+   "link": "https://x.com/TensorTonic/status/2115166515435868470",
+   "note": "Practice sites: TensorTonic, TensorGym."
+  },
+  {
+   "c": "mlc",
+   "q": "Code naive gradient descent from scratch (in a doc, no autocomplete help).",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "mlc",
+   "q": "Build a voice activity detector (VAD) from scratch in 2.5 hours on ~50 audio files.",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": "Judged on detection accuracy, code quality and improvements you'd make. Candidate used denoiser + WebRTC (GMM) VAD."
+  },
+  {
+   "c": "mlc",
+   "q": "Code the architecture of FSDP2 (fully sharded data parallel).",
+   "who": "Ringg ML",
+   "link": "https://x.com/ranaharshraj7/status/2064705556288557144",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "If temperature = 0 makes an LLM deterministic, why can the same prompt still give different outputs?",
+   "who": "ML interview",
+   "link": "https://x.com/karmakarthik/status/2096229396696969598",
+   "note": "See Thinking Machines' 'Defeating Nondeterminism in LLM Inference' (batch-size-dependent kernels)."
+  },
+  {
+   "c": "llm",
+   "q": "Is that nondeterminism due to floating-point/GPU behavior or something else?",
+   "who": "ML interview",
+   "link": "https://x.com/karmakarthik/status/2096229396696969598",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "What are top-p and top-k for, and when are they preferred over temperature?",
+   "who": "ML interview",
+   "link": "https://x.com/karmakarthik/status/2096229396696969598",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "What does tokenization involve, and why is it critical for LLMs?",
+   "who": "Top 50 LLM questions",
+   "link": "https://x.com/KanikaBK/status/2047994112339849450",
+   "note": "From a 50-question PDF. Open the post for the full list."
+  },
+  {
+   "c": "llm",
+   "q": "How does the attention mechanism work in transformers?",
+   "who": "Top 50 LLM questions",
+   "link": "https://x.com/KanikaBK/status/2047994112339849450",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "Explain the KV cache.",
+   "who": "ML engineer (2026)",
+   "link": "https://x.com/TensorTonic/status/2115166515435868470",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "Explain the Whisper-JAX architecture and how it processes audio chunks.",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "Explain perplexity, and what other benchmarks are used for LLMs.",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "Self-attention; encoder vs decoder architectures; why are most SOTA models decoder-only?",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "How does linear algebra relate to transformers?",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "Why do Sarvam's Bulbul TTS models use latent-space decomposition, and how does it separate speech content from speaker/style?",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "Fine-tuning a decoder-only model for speech-to-speech and the loss won't decrease. What do you try?",
+   "who": "Ringg ML",
+   "link": "https://x.com/ranaharshraj7/status/2064705556288557144",
+   "note": null
+  },
+  {
+   "c": "llm",
+   "q": "Credit-risk modeling: feature selection with PCA vs recursive feature elimination; isolation forest.",
+   "who": "Ringg ML",
+   "link": "https://x.com/ranaharshraj7/status/2064705556288557144",
+   "note": "Asked because of the candidate's data-science role."
+  },
+  {
+   "c": "sd",
+   "q": "Design ChatGPT. Focus on GPU scheduling, fairness across users, and scaling when models behave differently (not load balancers and DBs).",
+   "who": "OpenAI SWE",
+   "link": "https://x.com/adxtyahq/status/2048706879736734036",
+   "note": null
+  },
+  {
+   "c": "sd",
+   "q": "Tradeoffs round: latency vs cost, and justify every call.",
+   "who": "OpenAI SWE",
+   "link": "https://x.com/adxtyahq/status/2048706879736734036",
+   "note": null
+  },
+  {
+   "c": "sd",
+   "q": "Design an on-device AI inference system: load one or more LLMs locally, stream tokens in real time, stay within a memory budget, and recover from crashes.",
+   "who": "Sarvam backend",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "note": "Async take-home. Candidate proposed supervisor + API server + crash-isolated inference worker, NPU→CPU→cloud fallback, fair-share slot scheduler."
+  },
+  {
+   "c": "sd",
+   "q": "Case study: servers stop sending heartbeats after a config change, load balancers pull them, the rest overload to 100% CPU and restarts get hit by peak traffic. How do you prevent and recover from this cascade?",
+   "who": "System design practice",
+   "link": "https://x.com/itsmenikhitha/status/2121521726576341477",
+   "note": "Based on the Microsoft Outlook/Teams outage write-up."
+  },
+  {
+   "c": "sd",
+   "q": "What a strong answer looks like: start with requirements, estimate QPS/data/latency before picking tools, choose the boring database, explain tradeoffs, design for failure, scale only when numbers force it.",
+   "who": "System design practice",
+   "link": "https://x.com/MansiCodez/status/2097373147376836819",
+   "note": "Weak signals: jumping to Kafka/Redis/microservices, 12 boxes in 4 minutes, 'we'll shard it' for 10K users."
+  },
+  {
+   "c": "inf",
+   "q": "Inference across very different hardware, from a full-power laptop to a mid-range phone: how does the right design change?",
+   "who": "Sarvam backend",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "note": null
+  },
+  {
+   "c": "inf",
+   "q": "Running multiple models on a device with a hard RAM ceiling: unload, quantize further, queue, or refuse?",
+   "who": "Sarvam backend",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "note": null
+  },
+  {
+   "c": "inf",
+   "q": "Where do NPU/GPU/CPU fallback chains break in practice, and how do you detect that at runtime instead of trusting a device profile?",
+   "who": "Sarvam backend",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "note": null
+  },
+  {
+   "c": "inf",
+   "q": "Managing and optimizing the KV cache for local inference.",
+   "who": "Sarvam backend",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "note": null
+  },
+  {
+   "c": "inf",
+   "q": "Take-home: build an adaptive batch inference pipeline (inference on hardware).",
+   "who": "Indian frontier AI lab",
+   "link": "https://x.com/shashvatsingh05/status/2062819852063248753",
+   "note": "Candidate's solution: github.com/sh4shv4t/inference-forge."
+  },
+  {
+   "c": "inf",
+   "q": "How did you get speech pipeline p95 latency to ~800 ms? How do you benchmark and stress-test STT models?",
+   "who": "Sarvam ML / Ringg",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "inf",
+   "q": "Using NLP (e.g. spaCy) to patch WER when audio breaks up, and the latency cost of doing so.",
+   "who": "Ringg ML",
+   "link": "https://x.com/ranaharshraj7/status/2064705556288557144",
+   "note": null
+  },
+  {
+   "c": "inf",
+   "q": "How did you reduce CPU/GPU load in your speech pipeline?",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "agt",
+   "q": "Build a mini AI agent in 30 minutes with any AI tools. Then, laptop closed: why this stack, which database, why each decision, how does it work end to end?",
+   "who": "AI startup",
+   "link": "https://x.com/vineerpasam/status/2120400113575321911",
+   "note": "The candidate couldn't explain his own build."
+  },
+  {
+   "c": "agt",
+   "q": "Here's a broken agent. Fix it.",
+   "who": "AI engineer hire",
+   "link": "https://x.com/consciousride/status/2130212322052345888",
+   "note": "The hire went to the trace, found a constraint dropped during context compaction, and caught the coding agent passing tests by editing the tests."
+  },
+  {
+   "c": "agt",
+   "q": "Where does the harness end and the model begin?",
+   "who": "AI engineer hire",
+   "link": "https://x.com/consciousride/status/2130212322052345888",
+   "note": null
+  },
+  {
+   "c": "agt",
+   "q": "Have you run an eval on a real agent trajectory? How?",
+   "who": "AI engineer hire",
+   "link": "https://x.com/consciousride/status/2130212322052345888",
+   "note": null
+  },
+  {
+   "c": "agt",
+   "q": "What changed in the latest agent SDK releases?",
+   "who": "AI engineer hire",
+   "link": "https://x.com/consciousride/status/2130212322052345888",
+   "note": "Not knowing this was forgiven; debugging skill mattered more."
+  },
+  {
+   "c": "be",
+   "q": "What does idempotency mean when retrying or resuming a partially streamed generation, without duplicating or corrupting output?",
+   "who": "Sarvam backend",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "note": null
+  },
+  {
+   "c": "be",
+   "q": "Walk through real production failure scenarios end to end.",
+   "who": "Sarvam backend",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "note": null
+  },
+  {
+   "c": "be",
+   "q": "Take-home that looks simple but is all edge cases: crashes, retries, timeouts, and how well you explain it.",
+   "who": "OpenAI SWE",
+   "link": "https://x.com/adxtyahq/status/2048706879736734036",
+   "note": null
+  },
+  {
+   "c": "be",
+   "q": "Why put a queue in front of a voice bot instead of using WebSockets directly?",
+   "who": "Ringg ML",
+   "link": "https://x.com/ranaharshraj7/status/2064705556288557144",
+   "note": null
+  },
+  {
+   "c": "be",
+   "q": "SSH into a server.",
+   "who": "New-grad screen",
+   "link": "https://x.com/shoucccc/status/2097167968149131611",
+   "note": "Candidates sent their private keys, had never heard of SSH, or tried RDP/TeamViewer. Know the basics: key pairs, only ever share the public key."
+  },
+  {
+   "c": "beh",
+   "q": "Googlyness / GNL: 'Tell me about a time…' questions.",
+   "who": "Google L4",
+   "link": "https://leetcode.com/discuss/post/6339257/google-l4-interview-experience-offer-by-t06ex/",
+   "note": "Prepare ~4 STAR stories that cover the common prompts."
+  },
+  {
+   "c": "beh",
+   "q": "Deep dive on past internship/project decisions: what went wrong and what you'd do differently now.",
+   "who": "Sarvam backend",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "note": "Pointed follow-ups, not 'walk me through your resume'."
+  },
+  {
+   "c": "beh",
+   "q": "Internship deep dive: how you patched WER with NLP, which VAD architecture you used, how you hit p95 < 800 ms with Whisper models.",
+   "who": "Sarvam ML",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "note": null
+  },
+  {
+   "c": "beh",
+   "q": "Walk through your current role in detail (here, data science: credit-risk modeling).",
+   "who": "Ringg ML",
+   "link": "https://x.com/ranaharshraj7/status/2064705556288557144",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "What are you building? Be specific.",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "Pick one customer and walk us through how they use your product.",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "What does your product actually do for them?",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "Are people using it yet? How much are they paying?",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "We see this idea a lot. Why will you be the one to crack it?",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "Aren't you just building custom software for every customer?",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "What will you get done by Demo Day?",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "Who does what on the team?",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "How many customers have you spoken to? How are you selling?",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "What's actually built? Show us.",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  },
+  {
+   "c": "yc",
+   "q": "Will your first customers actually use it? Where do they need it most?",
+   "who": "YC interview",
+   "link": "https://x.com/sohmehta/status/2118465341554835825",
+   "note": null
+  }
+ ],
+ "loops": [
+  {
+   "co": "Google L4 SWE (Bangalore)",
+   "meta": "Offer · Jan 2025",
+   "link": "https://leetcode.com/discuss/post/6339257/google-l4-interview-experience-offer-by-t06ex/",
+   "rounds": [
+    "Phone screen: DSA, with follow-ups",
+    "Onsite 1: Burst Balloons-style DP + 3 follow-ups",
+    "Onsite 2: Substring with Concatenation-style + 2 follow-ups",
+    "Onsite 3: Moving Average from Data Stream-style",
+    "GNL behavioral (STAR)"
+   ],
+   "out": "Prep: Neetcode/LC 150, recent Google-tagged problems (500+ total), 20+ mock interviews."
+  },
+  {
+   "co": "Google L4 SWE (Bengaluru)",
+   "meta": "Cleared all rounds · 2025",
+   "link": "https://leetcode.com/discuss/post/6749979/google-l4-interview-experience-by-anonym-fwdh/",
+   "rounds": [
+    "Phone screen: multi-source BFS + follow-up",
+    "Onsite 1: top-K talkative users from a log file",
+    "Onsite 2: teleporters, BFS → 0-1 BFS",
+    "Onsite 3: 'beautiful path' streaks → many guests → repaint m blocks",
+    "Behavioral conversation"
+   ],
+   "out": "Prep: Neetcode 150 + problems from Google interview write-ups (many repeat)."
+  },
+  {
+   "co": "Google L4 SWE (Bangalore)",
+   "meta": "Offer pending HC · 2024",
+   "link": "https://leetcode.com/discuss/post/5872731/google-l4-bangalore-jul-sep-2024-by-anon-mrf4/",
+   "rounds": [
+    "Screen: merge intervals (twisted)",
+    "R1: graph BFS → BFS + priority queue",
+    "R2: topological sort, two approaches",
+    "R3: DP + follow-up, complexity of each part",
+    "R4: Googlyness"
+   ],
+   "out": "Rounds were spaced a week apart; team matching took 3 weeks before HC."
+  },
+  {
+   "co": "Google L4 SWE (Bangalore)",
+   "meta": "Rejected · 2025",
+   "link": "https://leetcode.com/discuss/post/7240829/google-l4-bangalore-2025-by-anonymous_us-vo8z/",
+   "rounds": [
+    "Phone screen: top-K with a min-heap",
+    "R1: topological sort + BFS (Kahn's)",
+    "R2: log dedup in 10 s → memory cleanup → past and future 10 s",
+    "R3: line sweep on intervals; duplicates follow-up",
+    "Googlyness (rescheduled 4 times)"
+   ],
+   "out": "Lessons: always handle duplicates, follow the interviewer's hints, walk through code unprompted. 12-month cooldown."
+  },
+  {
+   "co": "Google L4 (single round)",
+   "meta": "2025",
+   "link": "https://leetcode.com/discuss/post/6259592/goolge-l4-interview-question-by-anonymou-1nzv/",
+   "rounds": [
+    "Moving average of last K latencies",
+    "Follow-up: ignore top X values in the window"
+   ],
+   "out": "Heap + deque was steered away from; brute force sort-per-slide was coded."
+  },
+  {
+   "co": "OpenAI SWE",
+   "meta": "Loop breakdown",
+   "link": "https://x.com/adxtyahq/status/2048706879736734036",
+   "rounds": [
+    "Build something, then a new constraint breaks it",
+    "Take-home: edge cases, crashes, retries, timeouts",
+    "Real-world coding: streaming, partial data, rollback",
+    "'Design ChatGPT': GPU scheduling, fairness, scaling",
+    "Tradeoffs: latency vs cost"
+   ],
+   "out": "Judged on what you do when your answer stops working midway."
+  },
+  {
+   "co": "Sarvam AI: Backend Engineer Intern (On-Device AI)",
+   "meta": "Cleared all rounds",
+   "link": "https://x.com/buzzy_bit/status/2096138888251375848",
+   "rounds": [
+    "Async take-home: design an on-device inference system",
+    "Panel: cross-device optimization, multi-model RAM limits, hardware fallback, KV cache",
+    "Final: idempotency, production failures, deep dive on past work"
+   ],
+   "out": "No DSA round at all. Prep was a single study guide on on-device inference plus re-deriving every past project decision."
+  },
+  {
+   "co": "Sarvam AI: ML Engineer (campus)",
+   "meta": "84 LPA incl. ESOPs",
+   "link": "https://x.com/_Creation22/status/2066101642320306281",
+   "rounds": [
+    "On-site 2.5 h: build a VAD from scratch (7 shortlisted)",
+    "Interview with head of ASR: internship deep dive, Whisper latency, STT scaling",
+    "ML basics: Whisper-JAX, gradient descent from scratch, perplexity, attention, encoder vs decoder, linear algebra",
+    "Sarvam Bulbul latent-space decomposition"
+   ],
+   "out": "No DSA asked."
+  },
+  {
+   "co": "Ringg AI: ML Engineer",
+   "meta": "65 LPA base · No hire",
+   "link": "https://x.com/ranaharshraj7/status/2064705556288557144",
+   "rounds": [
+    "One hour with the CTO and chief AI officer",
+    "Speech pipeline latency, WER vs latency",
+    "Speech-to-speech transformer fine-tuning",
+    "Credit-risk modeling, PCA vs RFE, isolation forest",
+    "Queues vs WebSockets for voice bots; FSDP2 coded"
+   ],
+   "out": "Candidate called it a turning point despite the rejection."
+  },
+  {
+   "co": "AI startup: agent build round",
+   "meta": "Live build",
+   "link": "https://x.com/vineerpasam/status/2120400113575321911",
+   "rounds": [
+    "30 min: build a mini AI agent with any AI tools, interviewer leaves the room",
+    "Laptop closed: defend stack, DB, decisions, end-to-end flow"
+   ],
+   "out": "Candidate couldn't explain what he built."
+  },
+  {
+   "co": "AI engineer hire: broken agent",
+   "meta": "Hired on the spot",
+   "link": "https://x.com/consciousride/status/2130212322052345888",
+   "rounds": [
+    "Questions on agent SDKs, harness vs model, agent evals",
+    "Practical: fix a broken agent"
+   ],
+   "out": "Hired for debugging from the trace, not for framework trivia."
+  }
+ ],
+ "prep": [
+  {
+   "t": "Papers for AI engineer interviews (part 1)",
+   "link": "https://x.com/atullchaurasia/status/2017844930086101316",
+   "items": [
+    "Attention Is All You Need",
+    "LoRA",
+    "PEFT",
+    "ViT",
+    "VAE",
+    "GANs",
+    "BERT",
+    "Diffusion models",
+    "RAG",
+    "GPT"
+   ]
+  },
+  {
+   "t": "Papers, part 2",
+   "link": "https://x.com/atullchaurasia/status/2087838102698246570",
+   "items": [
+    "RLHF",
+    "Mixture of Experts",
+    "FlashAttention",
+    "RoPE",
+    "KV cache",
+    "Chain-of-thought prompting",
+    "ReAct",
+    "GraphRAG",
+    "A2A protocols",
+    "CLIP",
+    "BLIP"
+   ]
+  },
+  {
+   "t": "AI engineer: production skills",
+   "link": "https://x.com/akshay_pachaar/status/2053815461150859272",
+   "items": [
+    "Harness engineering, not just prompting",
+    "Prompt caching vs semantic caching",
+    "KV cache management at scale",
+    "Speculative decoding vs quantization",
+    "Structured-output failures & fallback chains",
+    "Evals: LLM-as-judge + human",
+    "Cost attribution per feature",
+    "Agent guardrails & loop budgets",
+    "LLM observability",
+    "Model routing & graceful fallback",
+    "When to fine-tune vs in-context learning"
+   ]
+  },
+  {
+   "t": "AI infrastructure engineer",
+   "link": "https://x.com/jahirsheikh8/status/2048659174859723127",
+   "items": [
+    "GPU/VRAM fundamentals, quantization, batching",
+    "vLLM / TensorRT-LLM",
+    "KV caching, speculative decoding, throughput",
+    "DDP / FSDP / DeepSpeed basics",
+    "Model serving & autoscaling",
+    "Vector DB retrieval pipelines",
+    "Prompt caching & cost optimization",
+    "Observability for LLM apps"
+   ]
+  },
+  {
+   "t": "Backend for AI products",
+   "link": "https://x.com/jahirsheikh8/status/2049062335374066109",
+   "items": [
+    "Async Python / concurrency",
+    "Streaming: WebSockets / SSE",
+    "Queues: Kafka / RabbitMQ / SQS",
+    "Rate limiting, backpressure, retries",
+    "Caching for LLM apps",
+    "Event-driven architecture",
+    "Distributed tracing",
+    "Cost-aware infrastructure"
+   ]
+  },
+  {
+   "t": "AI engineer: build-it-yourself path",
+   "link": "https://x.com/divaagurlxw/status/2087920549251141822",
+   "items": [
+    "Math behind gradients, attention, embeddings",
+    "Linear regression, trees, neural nets from scratch",
+    "Build a tokenizer; implement self-attention",
+    "Train and debug a small LM",
+    "RAG with separate retrieval/generation evals",
+    "LoRA vs QLoRA vs full fine-tuning",
+    "Inference: batching, KV cache, quantization",
+    "Tool-calling agent; memory and failure recovery",
+    "Evals, traces, cost tracking",
+    "Prompt injection, sandboxing, permissions"
+   ]
+  }
+ ],
+ "tips": [
+  "Clarify before coding. Google problems are deliberately vague (\"count\" vs \"total count\"), with no test cases given. Ask about edge cases, ties and duplicates even when the samples don't show them.",
+  "Expect follow-ups that break your first solution. Every Google round had 1 to 3 of them, and OpenAI's rounds add a new constraint midway. Build code you can extend.",
+  "Talk the whole time: why this data structure, why BFS over DFS, time and space complexity. Walk through your code without being asked.",
+  "Take hints seriously. One rejected candidate solved the last follow-up right after the call by using the cleanup function the interviewer had pointed at.",
+  "L4 grading expects production-ready code: clean names, every corner case handled, a dry run.",
+  "Know your own projects cold. Sarvam, Ringg and the AI-agent startup round all went deep on why you made each decision and what you'd change.",
+  "If you use AI tools in an interview, be ready to defend every choice with the laptop closed.",
+  "Prepare 4 STAR stories for Googlyness/behavioral rounds, and ask interviewers specific, personal questions at the end."
+ ]
+}

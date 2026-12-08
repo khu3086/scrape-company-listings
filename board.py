@@ -34,6 +34,7 @@ JOBS_CACHE = f"{HERE}/board_jobs.json"
 SEEN = f"{HERE}/board_seen.json"
 APPS = f"{HERE}/applications.json"
 OUT = f"{HERE}/board.html"
+INTERVIEW = f"{HERE}/interview.json"   # interview question bank shown in the "Interview prep" tab
 PORT = 8765
 BLR_RE = re.compile(r"bengaluru|bangalore", re.I)
 
@@ -191,7 +192,12 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
             "built": dt.datetime.now().strftime("%d %b %Y, %H:%M"),
             "first_build": first_build, "today": today}
     funded = funded_rows(profile, funding_path)
-    data = json.dumps({"meta": meta, "jobs": rows, "funded": funded}, separators=(",", ":"))
+    try:
+        with open(INTERVIEW) as f:
+            interview = json.load(f)
+    except (OSError, ValueError):
+        interview = {}
+    data = json.dumps({"meta": meta, "jobs": rows, "funded": funded, "interview": interview}, separators=(",", ":"))
     page = TEMPLATE.replace("/*DATA*/null", data.replace("</", "<\\/"))
     page = page.replace("{{NAME}}", html.escape(meta["name"]))
     with open(out, "w") as f:
@@ -342,6 +348,20 @@ input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);
 .mode{font-size:12px;color:var(--muted)}
 .mode a{color:var(--accent)}
 .found{font-size:12px}
+.iq-group h2{font-size:17px;margin:22px 0 8px;display:flex;gap:8px;align-items:baseline}
+.iq-group h2 span,.iq-h span{font-size:12px;color:var(--muted);font-weight:500}
+.iq{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:8px}
+.iq p{margin:0;overflow-wrap:anywhere}.iq .qt{font-weight:500}.iq .qn{color:var(--muted);font-size:13px;margin-top:4px}
+.iq .src{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px;font-size:12px}
+.iq .src a{color:var(--muted)}.iq .src a:hover{color:var(--accent)}
+.iq-h{font-size:19px;margin:30px 0 4px}
+.iq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin-top:10px}
+.iq-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-width:0}
+.iq-card summary{cursor:pointer;font-weight:600}.iq-card summary span{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.iq-card ol,.iq-card ul{margin:8px 0 6px;padding-left:20px;font-size:13px}.iq-card li{margin:3px 0}
+.iq-card .qn{color:var(--muted);font-size:13px;margin:6px 0}.iq-card a{color:var(--accent);font-size:13px}
+.iq-tips{padding-left:20px}.iq-tips li{margin:6px 0}
+mark{background:var(--good-bg);color:inherit;border-radius:3px}
 @media (max-width:640px){.controls{grid-template-columns:1fr 1fr}.controls input{grid-column:1/-1}
 .card{grid-template-columns:40px 1fr}.acts{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;min-width:0}
 .acts>*{flex:1}.score{width:38px;height:38px;font-size:13px}}
@@ -379,6 +399,11 @@ input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);
   <label>Show <select id="fstat"><option value="">To contact</option><option value="messaged">Messaged</option><option value="replied">Replied</option><option value="hidden">Hidden</option><option value="all">All</option></select></label>
   <span class="count" id="fcount"></span>
 </div>
+<div class="row2" id="iqbar" hidden>
+  <label>Topic <select id="iqcat"><option value="">All topics</option></select></label>
+  <label>Company <select id="iqwho"><option value="">All companies</option></select></label>
+  <span class="count" id="iqcount"></span>
+</div>
 <main id="list"></main>
 <button class="btn more" id="more" hidden>Show more</button>
 </div>
@@ -388,9 +413,10 @@ const REGIONS = {contract:"Contract openings", india:"India & Remote", us_h1b:"U
 const STAGES = {research:"Research lab", public:"Public / big co", late:"Late stage", series_c:"Series C", series_b:"Series B", series_a:"Series A", seed:"Seed", pre_seed:"Pre-seed", contract:"Contract platform", other:"Other"};
 const STATUS = {saved:"Saved", applied:"Applied", interview:"Interviewing", offer:"Offer", rejected:"Rejected", hidden:"Hidden"};
 const KINDS = {engineering:"Engineering", fde:"Forward deployed", science:"Scientist", security:"Security", product:"Product management"};
-const TABS = [["review","To review"],["saved","Saved"],["applied","Applied"],["hidden","Hidden"],["funded","Recently funded"]];
+const TABS = [["review","To review"],["saved","Saved"],["applied","Applied"],["hidden","Hidden"],["funded","Recently funded"],["interview","Interview prep"]];
 const ROUND = {"pre-seed":"Pre-seed", seed:"Seed", "series a":"Series A", "series b":"Series B", "series c":"Series C"};
 DATA.funded = DATA.funded || [];
+const IQ = Object.assign({cats: [], questions: [], loops: [], prep: [], tips: []}, DATA.interview || {});
 const PAGE = 60;
 const SENIOR_WARN = new Set(["Senior (often 5+ yrs)", "Too senior", "Lead role", "Architect (often senior)",
   "Non-eng / support", "Hardware", "Intern", "Needs another language", "Security ops"]);
@@ -519,12 +545,15 @@ const fobj = f => ({key: f.key, company: f.company, title: `${ROUND[f.round] || 
 
 function render(keep) {
   if (!keep) shown = PAGE;
-  const funded = tab === "funded";
-  $("tabs").innerHTML = TABS.map(([k,v]) => `<button class="tab${tab===k?" on":""}" data-tab="${k}">${v}<b>${k === "funded" ? DATA.funded.filter(fopen).length : DATA.jobs.filter(j => inTab(j,k)).length}</b></button>`).join("");
-  ["kinds","regions"].forEach(id => $(id).hidden = funded);
-  document.querySelector(".row2:not(#fundbar)").hidden = funded;
+  const funded = tab === "funded", iq = tab === "interview", other = funded || iq;
+  $("tabs").innerHTML = TABS.map(([k,v]) => `<button class="tab${tab===k?" on":""}" data-tab="${k}">${v}<b>${k === "funded" ? DATA.funded.filter(fopen).length : k === "interview" ? IQ.questions.length : DATA.jobs.filter(j => inTab(j,k)).length}</b></button>`).join("");
+  ["kinds","regions"].forEach(id => $(id).hidden = other);
+  document.querySelector(".row2:not(#fundbar):not(#iqbar)").hidden = other;
   $("fundbar").hidden = !funded;
-  ["stage","sort"].forEach(id => $(id).hidden = funded);
+  $("iqbar").hidden = !iq;
+  ["stage","sort"].forEach(id => $(id).hidden = other);
+  $("q").placeholder = iq ? "Search questions, companies, topics…" : funded ? "Search startups…" : "Search title, company, location…";
+  if (iq) { renderIQ(); return; }
   if (funded) {
     const rows = fundedRows(), fs = $("fsort").value;
     if (fs === "fit") rows.sort((a,b) => b.fit.length - a.fit.length || b.date.localeCompare(a.date));
@@ -551,6 +580,38 @@ function render(keep) {
   $("more").hidden = rows.length <= shown;
 }
 
+// --- Interview prep: question bank from interview.json ---
+function renderIQ() {
+  const q = $("q").value.trim().toLowerCase(), c = $("iqcat").value, w = $("iqwho").value;
+  const hl = s => { const t = esc(s); if (!q) return t;
+    return t.replace(new RegExp("(" + esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "gi"), "<mark>$1</mark>"); };
+  const short = u => u.replace(/^https:\/\/(www\.)?/, "").replace(/^leetcode\.com\/discuss\/post\/(\d+).*/, "leetcode discuss #$1").replace(/^x\.com\/([^/]+)\/status\/\d+/, "x.com/$1");
+  const rows = IQ.questions.filter(x => (!c || x.c === c) && (!w || x.who === w) &&
+    (!q || [x.q, x.who, x.note || ""].join(" ").toLowerCase().includes(q)));
+  $("iqcount").textContent = `${rows.length} of ${IQ.questions.length} questions`;
+  let out = IQ.cats.map(cat => { const g = rows.filter(x => x.c === cat.k); if (!g.length) return "";
+    return `<div class="iq-group"><h2>${esc(cat.name)}<span>${g.length}</span></h2>` + g.map(x => `<div class="iq">
+      <p class="qt">${hl(x.q)}</p>${x.note ? `<p class="qn">${hl(x.note)}</p>` : ""}
+      <div class="src"><span class="chip g">${hl(x.who)}</span>${x.link ? `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(short(x.link))} ↗</a>` : ""}</div></div>`).join("") + `</div>`; }).join("");
+  if (!rows.length) out = '<p class="empty">No questions match.</p>';
+  if (!q && !c && !w) {
+    out += `<h2 class="iq-h">Interview loops <span>${IQ.loops.length}</span></h2><div class="iq-grid">` + IQ.loops.map(l => `<details class="iq-card">
+      <summary>${esc(l.co)}<span>${esc(l.meta)} · ${l.rounds.length} rounds</span></summary>
+      <ol>${l.rounds.map(r => `<li>${esc(r)}</li>`).join("")}</ol>${l.out ? `<p class="qn">${esc(l.out)}</p>` : ""}
+      ${l.link ? `<a href="${esc(l.link)}" target="_blank" rel="noopener">Full write-up ↗</a>` : ""}</details>`).join("") + `</div>`;
+    out += `<h2 class="iq-h">Prep checklists <span>${IQ.prep.length}</span></h2><div class="iq-grid">` + IQ.prep.map(p => `<div class="iq-card">
+      <b>${esc(p.t)}</b><ul>${p.items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
+      ${p.link ? `<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(short(p.link))} ↗</a>` : ""}</div>`).join("") + `</div>`;
+    if (IQ.tips.length) out += `<h2 class="iq-h">Tips</h2><ol class="iq-tips">${IQ.tips.map(t => `<li>${esc(t)}</li>`).join("")}</ol>`;
+  }
+  $("list").innerHTML = out;
+  $("more").hidden = true;
+}
+{ const n = k => IQ.questions.filter(x => x.c === k).length;
+  $("iqcat").innerHTML += IQ.cats.map(c => `<option value="${esc(c.k)}">${esc(c.name)} (${n(c.k)})</option>`).join("");
+  const who = [...new Set(IQ.questions.map(x => x.who))].sort();
+  $("iqwho").innerHTML += who.map(w => `<option value="${esc(w)}">${esc(w)} (${IQ.questions.filter(x => x.who === w).length})</option>`).join(""); }
+
 const byKey = new Map(DATA.jobs.map(j => [j.key, j]));
 const byFKey = new Map(DATA.funded.map(f => [f.key, fobj(f)]));
 $("list").addEventListener("click", e => {
@@ -574,7 +635,7 @@ $("list").addEventListener("change", e => {
 });
 $("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; render(); } });
 $("regions").addEventListener("click", e => { const b = e.target.closest("[data-region]"); if (b) { region = b.dataset.region; render(); } });
-["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat"].forEach(id => $(id).addEventListener("input", () => render()));
+["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat","iqcat","iqwho"].forEach(id => $(id).addEventListener("input", () => render()));
 $("min").addEventListener("input", () => { $("minv").textContent = $("min").value; render(); });
 $("kinds").addEventListener("click", e => { const b = e.target.closest("[data-kind]"); if (b) { kind = b.dataset.kind; render(); } });
 $("export").addEventListener("click", e => { e.preventDefault();
