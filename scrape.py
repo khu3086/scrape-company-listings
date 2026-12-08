@@ -33,6 +33,10 @@ import funding
 HERE = __file__.rsplit("/", 1)[0]
 COMPANIES_YAML = f"{HERE}/companies.yaml"
 STATE_JSON = f"{HERE}/state.json"
+# The scraper runs every ~3 hours, but email goes out at most twice a day: new items
+# wait in email_queue.json and are sent as one digest at the first run after each slot.
+EMAIL_SLOTS = os.environ.get("EMAIL_SLOTS", "09:00,18:00")   # local time in EMAIL_TZ
+EMAIL_TZ = os.environ.get("EMAIL_TZ", "Asia/Kolkata")
 
 # --- filters ----------------------------------------------------------------
 ENGINEERING_RE = re.compile(
@@ -725,6 +729,44 @@ def load_dotenv(path=None):
         pass
 
 
+def queue_path(state_path):
+    return os.path.join(os.path.dirname(os.path.abspath(state_path)), "email_queue.json")
+
+
+def load_queue(path):
+    q = {"jobs": {}, "contracts": {}, "labs": {}, "funded": {}, "last_sent": ""}
+    try:
+        with open(path) as f:
+            q.update(json.load(f))
+    except (OSError, ValueError):
+        pass
+    return q
+
+
+def save_queue(q, path):
+    with open(path, "w") as f:
+        json.dump(q, f, indent=0)
+
+
+def last_slot(now):
+    """Most recent email slot at or before `now` (aware datetime), in UTC."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo(EMAIL_TZ)
+    local = now.astimezone(tz)
+    slots = []
+    for day in (local.date() - dt.timedelta(days=1), local.date()):
+        for s in EMAIL_SLOTS.split(","):
+            h, m = (int(x) for x in s.strip().split(":"))
+            slots.append(dt.datetime(day.year, day.month, day.day, h, m, tzinfo=tz))
+    return max(t for t in slots if t <= local).astimezone(dt.timezone.utc)
+
+
+def email_due(q, now):
+    if not q.get("last_sent"):
+        return True
+    return dt.datetime.fromisoformat(q["last_sent"]) < last_slot(now)
+
+
 def send_email(subject, body):
     sender = os.environ.get("SENDER_GMAIL")
     # App passwords never contain spaces; strip them so a pasted "abcd efgh ..."
@@ -758,6 +800,8 @@ def main():
     ap.add_argument("--email-first-run", action="store_true",
                     help="if state is empty, email everything currently matching (not just deltas)")
     ap.add_argument("--workers", type=int, default=12)
+    ap.add_argument("--email-now", action="store_true",
+                    help="send the queued digest now instead of waiting for the next email slot")
     ap.add_argument("--linkedin", action="store_true",
                     help="ALSO scrape LinkedIn for unresolved companies (LOCAL ONLY; against LinkedIn ToS)")
     ap.add_argument("--linkedin-location", default="India",
@@ -918,33 +962,47 @@ def main():
               f"{len(contract_jobs)} contract openings. No email, no state change.", file=sys.stderr)
         return
 
-    # Decide whether to email.
-    should_email = bool(new_jobs or lab_updates or new_contracts or new_funded)
+    # Queue what's new; email the queue as one digest at most twice a day (EMAIL_SLOTS).
+    qpath = queue_path(args.state)
+    queue = load_queue(qpath)
     if fresh_state and not args.email_first_run:
         # First ever run: seed state silently, don't blast every existing listing.
-        should_email = False
         print("First run: seeding state without emailing (use --email-first-run to email current snapshot).", file=sys.stderr)
-
-    if should_email:
-        parts = [f"{len(new_jobs)} new listing(s)"] if new_jobs or not (new_contracts or new_funded) else []
-        if new_contracts:
-            parts.append(f"{len(new_contracts)} contract opening(s)")
-        if lab_updates:
-            parts.append(f"{len(lab_updates)} lab hiring update(s)")
-        if new_funded:
-            parts.append(f"{len(new_funded)} newly funded startup(s)")
+    else:
+        queue["jobs"].update({job_key(j["company"], j): j for j in new_jobs})
+        queue["contracts"].update({contract_key(j): j for j in new_contracts})
+        queue["labs"].update({f"{u['name']}|{u['url']}": u for u in lab_updates})
+        queue["funded"].update({f"{r['company']}|{r.get('round', '')}|{r.get('date', '')}": r for r in new_funded})
+    q_jobs, q_contracts = list(queue["jobs"].values()), list(queue["contracts"].values())
+    q_labs, q_funded = list(queue["labs"].values()), list(queue["funded"].values())
+    now = dt.datetime.now(dt.timezone.utc)
+    email_failed = False
+    if not (q_jobs or q_contracts or q_labs or q_funded):
+        print("No email (nothing new queued).", file=sys.stderr)
+    elif not (args.email_now or args.email_first_run or email_due(queue, now)):
+        print(f"Queued for the next digest ({EMAIL_SLOTS} {EMAIL_TZ}): {len(q_jobs)} listing(s), "
+              f"{len(q_contracts)} contract(s), {len(q_labs)} lab update(s), {len(q_funded)} funded.", file=sys.stderr)
+    else:
+        parts = [f"{len(q_jobs)} new listing(s)"] if q_jobs or not (q_contracts or q_funded) else []
+        if q_contracts:
+            parts.append(f"{len(q_contracts)} contract opening(s)")
+        if q_labs:
+            parts.append(f"{len(q_labs)} lab hiring update(s)")
+        if q_funded:
+            parts.append(f"{len(q_funded)} newly funded startup(s)")
         subject = f"{EMAIL_TITLE}: {', '.join(parts)}"
         try:
-            ok = send_email(subject, render_email(new_jobs, lab_updates, new_contracts, new_funded))
+            ok = send_email(subject, render_email(q_jobs, q_labs, q_contracts, q_funded))
         except Exception as e:  # noqa: BLE001
             print(f"ERROR sending email: {e}", file=sys.stderr)
             ok = False
-        if not ok:
-            # Do NOT update state, so these listings are retried next run.
-            print("Email failed; leaving state unchanged so listings retry next run.", file=sys.stderr)
-            sys.exit(1)
-    else:
-        print("No email sent (no new listings).", file=sys.stderr)
+        if ok:
+            queue = {"jobs": {}, "contracts": {}, "labs": {}, "funded": {}, "last_sent": now.isoformat()}
+        else:
+            # Keep the queue so the digest is retried on the next run.
+            print("Email failed; the digest stays queued for the next run.", file=sys.stderr)
+            email_failed = True
+    save_queue(queue, qpath)
 
     # Update state with everything currently matching.
     for j in matches:
@@ -956,6 +1014,8 @@ def main():
                hub_seeded if not args.no_ats else load_hub_seeded(args.state), contract_seeded,
                company_seeded=company_seeded)
     print(f"State now tracks {len(seen)} job ids.", file=sys.stderr)
+    if email_failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

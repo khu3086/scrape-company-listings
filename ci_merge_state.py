@@ -11,7 +11,7 @@ import json
 import subprocess
 import sys
 
-STATE = {"state.json", "site_seen.json", "funding.json"}
+STATE = {"state.json", "site_seen.json", "funding.json", "email_queue.json"}
 
 
 def show(stage, path):
@@ -37,6 +37,6 @@ for path in conflicted:
     # and stage 3 is the commit being replayed (this run's state).
     merged = merge(show(2, path), show(3, path))
     with open(path, "w") as f:
-        json.dump(merged, f, indent=0 if path == "state.json" else None)
+        json.dump(merged, f, indent=0 if path in ("state.json", "email_queue.json") else None)
     subprocess.run(["git", "add", path], check=True)
     print(f"Merged {path}")

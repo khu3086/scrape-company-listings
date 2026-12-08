@@ -106,12 +106,13 @@ jobs:
 
       - name: Persist state
         run: |
-          if [[ -n "$(git status --porcelain state.json site_seen.json funding.json)" ]]; then
+          if [[ -n "$(git status --porcelain state.json site_seen.json funding.json email_queue.json)" ]]; then
             git config user.name "job-watcher"
             git config user.email "actions@github.com"
             git add state.json
             [[ -f funding.json ]] && git add funding.json
             [[ -f site_seen.json ]] && git add site_seen.json
+            [[ -f email_queue.json ]] && git add email_queue.json
             git commit -m "Update seen-jobs state [skip ci]"
             # Code may have been pushed while the scan ran; rebase the state commit onto it.
             # If another run's state commit landed meanwhile, the state files conflict:
