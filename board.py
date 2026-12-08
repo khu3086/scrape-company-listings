@@ -161,6 +161,19 @@ def _stable_key(key):
     return re.sub(r"\s+", " ", k).strip()
 
 
+_MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+
+
+def _last_event(text):
+    """Latest 'Mon YYYY' (-> 'YYYY-MM') or bare year (-> 'YYYY') in a stage description, else ''."""
+    found = [f"{y}-{_MONTHS.index(m[:3].lower()) + 1:02d}"
+             for m, y in re.findall(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(20\d\d)\b", text or "", re.I)]
+    if found:
+        return max(found)
+    years = re.findall(r"\b(20[0-3]\d)\b", text or "")
+    return max(years) if years else ""
+
+
 def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
     with open(PROFILE) as f:
         profile = yaml.safe_load(f)
@@ -229,6 +242,11 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
             nojob = json.load(f).get("companies", [])
     except (OSError, ValueError):
         nojob = []
+    areas = [(a["label"], re.compile(a["re"], re.I)) for a in profile.get("funding_fit") or []]
+    for c in nojob:
+        text = " ".join(str(c.get(k) or "") for k in ("company", "focus", "category"))
+        c["fit"] = [label for label, rx in areas if rx.search(text)]
+        c["funded"] = _last_event(c.get("stage_detail", ""))
     data = json.dumps({"meta": meta, "jobs": rows, "funded": funded, "interview": interview, "nojob": nojob},
                       separators=(",", ":"))
     page = TEMPLATE.replace("/*DATA*/null", data.replace("</", "<\\/"))
@@ -440,6 +458,9 @@ mark{background:var(--good-bg);color:inherit;border-radius:3px}
 </div>
 <div class="row2" id="njbar" hidden>
   <label>Stage <select id="njstage"><option value="">All stages</option></select></label>
+  <label>Experience fit <select id="njfit"><option value="">Any company</option><option value="*">Fits any of my areas</option></select></label>
+  <label>Last funded <select id="njage"><option value="">Any time</option><option value="3">Past 3 months</option><option value="6">Past 6 months</option><option value="12">Past year</option><option value="24">Past 2 years</option><option value="old">Over 2 years ago</option><option value="none">Date unknown</option></select></label>
+  <label>Sort <select id="njsort"><option value="new">Most recently funded</option><option value="fit">Best fit</option><option value="name">Name A–Z</option></select></label>
   <label><input type="checkbox" id="njli"> Has LinkedIn page</label>
   <span class="count" id="njcount"></span>
 </div>
@@ -647,13 +668,26 @@ function render(keep) {
 
 // --- No job board: companies to reach through LinkedIn, grouped by stage (nojob.json) ---
 function renderNJ() {
-  const q = $("q").value.trim().toLowerCase(), stg = $("njstage").value, li = $("njli").checked;
-  const rows = NJ.filter(c => (!stg || c.stage === stg) && (!li || c.linkedin) &&
-    (!q || [c.company, c.focus, c.stage_detail, c.category || ""].join(" ").toLowerCase().includes(q)));
+  const q = $("q").value.trim().toLowerCase(), stg = $("njstage").value, li = $("njli").checked,
+        fit = $("njfit").value, age = $("njage").value, srt = $("njsort").value;
+  // c.funded is "YYYY-MM" or "YYYY" (year only, treated as mid-year) or "".
+  const months = c => { if (!c.funded) return null; const [y, m] = c.funded.split("-");
+    const now = new Date(); return (now.getFullYear() - +y) * 12 + (now.getMonth() + 1 - (m ? +m : 6)); };
+  const ageOk = c => { if (!age) return true; const a = months(c);
+    if (age === "none") return a === null; if (a === null) return false; return age === "old" ? a > 24 : a <= +age; };
+  const rows = NJ.filter(c => (!stg || c.stage === stg) && (!li || c.linkedin) && ageOk(c)
+    && (!fit || (fit === "*" ? (c.fit || []).length > 0 : (c.fit || []).includes(fit)))
+    && (!q || [c.company, c.focus, c.stage_detail, c.category || ""].join(" ").toLowerCase().includes(q)));
+  rows.sort(srt === "name" ? (a, b) => a.company.localeCompare(b.company)
+    : srt === "fit" ? (a, b) => (b.fit || []).length - (a.fit || []).length || (b.funded || "").localeCompare(a.funded || "")
+    : (a, b) => (b.funded || "").localeCompare(a.funded || "") || a.company.localeCompare(b.company));
+  const fmtF = f => { if (!f) return ""; const [y, m] = f.split("-");
+    return m ? new Date(+y, +m - 1).toLocaleString("en", {month: "short", year: "numeric"}) : y; };
   $("njcount").textContent = `${rows.length} of ${NJ.length} companies`;
   const card = c => { const n = encodeURIComponent(c.company);
     return `<div class="iq"><p class="qt">${c.website ? `<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.company)}</a>` : esc(c.company)}
-      ${c.total_text ? `<span class="chip">${esc(c.total_text)}</span>` : ""}${c.category ? ` <span class="chip">${esc(c.category)}</span>` : ""}</p>
+      ${c.total_text ? `<span class="chip">${esc(c.total_text)}</span>` : ""}${c.category ? ` <span class="chip">${esc(c.category)}</span>` : ""}
+      ${(c.fit || []).map(w => ` <span class="chip g">${esc(w)}</span>`).join("")}${c.funded ? ` <span class="chip">Last round ${esc(fmtF(c.funded))}</span>` : ""}</p>
       <p class="qn">${esc(c.focus || "")}${c.stage_detail ? ` · <b>${esc(c.stage_detail)}</b>` : ""}</p>
       ${c.note ? `<p class="qn">${esc(c.note)}</p>` : ""}
       <div class="src">${c.linkedin ? `<a class="btn primary" href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn page ↗</a>`
@@ -665,6 +699,8 @@ function renderNJ() {
     || '<p class="empty">No companies match.</p>';
   $("more").hidden = true;
 }
+{ const areas = [...new Set(NJ.flatMap(c => c.fit || []))].sort();
+  $("njfit").innerHTML += areas.map(a => `<option value="${esc(a)}">${esc(a)} (${NJ.filter(c => (c.fit || []).includes(a)).length})</option>`).join(""); }
 $("njstage").innerHTML += NJ_STAGES.map(([k, v]) => `<option value="${esc(k)}">${esc(v)} (${NJ.filter(c => c.stage === k).length})</option>`).join("");
 
 // --- Interview prep: question bank from interview.json ---
@@ -722,7 +758,7 @@ $("list").addEventListener("change", e => {
 });
 $("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; render(); } });
 $("regions").addEventListener("click", e => { const b = e.target.closest("[data-region]"); if (b) { region = b.dataset.region; render(); } });
-["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat","iqcat","iqwho","njstage","njli"].forEach(id => $(id).addEventListener("input", () => render()));
+["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat","iqcat","iqwho","njstage","njli","njfit","njage","njsort"].forEach(id => $(id).addEventListener("input", () => render()));
 $("min").addEventListener("input", () => { $("minv").textContent = $("min").value; render(); });
 $("kinds").addEventListener("click", e => { const b = e.target.closest("[data-kind]"); if (b) { kind = b.dataset.kind; render(); } });
 $("export").addEventListener("click", e => { e.preventDefault();
