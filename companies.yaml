@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 629  |  Unresolved: 304
+# Resolved: 640  |  Unresolved: 322
 
 companies:
   1Password:
@@ -73,6 +73,14 @@ companies:
     title: title
     default_location: Chennai, India
     link: link
+  Aikido Security:
+    ats: json   # Recruitee
+    url: https://aikidosecurity.recruitee.com/api/offers/
+    items: offers
+    id: id
+    title: title
+    location: location
+    link: careers_url
   Airbnb:
     ats: greenhouse
     slug: airbnb
@@ -404,6 +412,9 @@ companies:
   Cartesia:
     ats: ashby
     slug: cartesia
+  Casco:
+    ats: ashby
+    slug: casco
   Cekura:
     ats: yc
     slug: vocera
@@ -491,6 +502,9 @@ companies:
   Clueso:
     ats: ashby
     slug: clueso
+  CodeRabbit:
+    ats: ashby
+    slug: coderabbit
   Codingal:
     ats: yc
     slug: codingal
@@ -751,6 +765,9 @@ companies:
   Epsilon3:
     ats: lever
     slug: epsilon3
+  Escape:
+    ats: ashby
+    slug: escape   # escape.tech, AI AppSec
   Essential AI:
     ats: greenhouse
     slug: essential
@@ -967,6 +984,10 @@ companies:
   Hadrian:
     ats: ashby
     slug: hadrian-automation
+  Hadrian Security:
+    ats: page   # Teamtailor; not Hadrian the manufacturer (ashby hadrian-automation)
+    url: https://careers.hadrian.io/jobs
+    link: careers\.hadrian\.io/jobs/\d+-
   Haize Labs:
     ats: greenhouse
     slug: haizelabs
@@ -1020,6 +1041,9 @@ companies:
   HeyGen:
     ats: greenhouse
     slug: heygen
+  HiddenLayer:
+    ats: greenhouse
+    slug: hiddenlayer
   Higgsfield:
     ats: ashby
     slug: higgsfieldai
@@ -1147,6 +1171,9 @@ companies:
   Jane Street:
     ats: greenhouse
     slug: janestreet
+  Jericho Security:
+    ats: breezy
+    slug: jericho-security
   Jerry:
     ats: ashby
     slug: Jerry.ai
@@ -2081,6 +2108,9 @@ companies:
   Snowflake:
     ats: ashby
     slug: snowflake
+  Socket:
+    ats: ashby
+    slug: socket   # socket.dev supply-chain security
   Soket AI Labs:
     ats: page
     url: https://soket.ai/careers/jobs
@@ -2456,6 +2486,9 @@ companies:
   Wispr Flow:
     ats: ashby
     slug: wispr-flow
+  WitnessAI:
+    ats: ashby
+    slug: witnessai
   Wonder Studios:
     ats: greenhouse
     slug: wonderstudios
@@ -2473,6 +2506,9 @@ companies:
   WorldQuant:
     ats: greenhouse
     slug: worldquant
+  Wraithwatch:
+    ats: ashby
+    slug: wraithwatch
   Writer:
     ats: ashby
     slug: writer
@@ -2486,6 +2522,9 @@ companies:
   xAI:
     ats: greenhouse
     slug: xai
+  XBOW:
+    ats: ashby
+    slug: xbowcareers
   xPay:
     ats: page
     url: https://www.xpaycheckout.com/careers
@@ -2754,6 +2793,24 @@ unresolved:
 - Walmart Global Tech
 - Zenithon
 - Zomato
+- AISafe Labs
+- Astelia
+- Corridor
+- Debugg AI
+- Frenos
+- GetReal Security
+- Lakera
+- Lumia Security
+- Manifold Security
+- Prompt Security
+- Raven.io
+- RemoteThreat
+- Resonance Security
+- SplxAI
+- Vero Security
+- VibeSec
+- WhiteMatter
+- ZeroPath
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
