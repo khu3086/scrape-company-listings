@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 642  |  Unresolved: 323
+# Resolved: 652  |  Unresolved: 343
 
 companies:
   1Password:
@@ -19,6 +19,9 @@ companies:
   1X Technologies:
     ats: ashby
     slug: 1x
+  7AI:
+    ats: ashby
+    slug: sevenai   # 7ai.com, autonomous SOC agents
   Aaru:
     ats: ashby
     slug: aaru
@@ -392,6 +395,9 @@ companies:
   Canary Technologies:
     ats: lever
     slug: canarytechnologies
+  Candor:
+    ats: yc
+    slug: candor-security   # agentic DLP / insider risk
   Canonical:
     ats: greenhouse
     slug: canonical
@@ -424,9 +430,15 @@ companies:
   Centaur Labs:
     ats: yc
     slug: centaur-labs
+  Ceramic.ai:
+    ats: greenhouse
+    slug: ceramicai
   Cerebras Systems:
     ats: ashby
     slug: cerebras
+  Cerebrium:
+    ats: yc
+    slug: cerebrium
   CERN:
     ats: smartrecruiters
     slug: CERN
@@ -1020,6 +1032,9 @@ companies:
   Harmonic:
     ats: ashby
     slug: harmonic
+  Harmonic Security:
+    ats: ashby
+    slug: harmonic-security-inc   # not Harmonic the AI math lab (ashby harmonic)
   Harvey AI:
     ats: ashby
     slug: harvey
@@ -1230,6 +1245,9 @@ companies:
   Karbon Card:
     ats: yc
     slug: karbon-card
+  Keycard Labs:
+    ats: ashby
+    slug: keycard-labs
   Khan Academy:
     ats: greenhouse
     slug: khanacademy
@@ -1950,6 +1968,9 @@ companies:
     url: https://runable.com/careers
     link: runable.com/careers/[a-z0-9-]+$
     default_location: Bengaluru, India
+  Runlayer:
+    ats: ashby
+    slug: runlayer   # MCP security
   Runpod:
     ats: ashby
     slug: runpod
@@ -2086,6 +2107,9 @@ companies:
     title: title
     location: jobLocations.0.name
     link: https://skit.keka.com/careers/jobdetails/{id}
+  SkyPilot:
+    ats: ashby
+    slug: skypilot
   Skyroot Aerospace:
     ats: page
     url: https://www.skyroot.in/careers
@@ -2271,6 +2295,9 @@ companies:
     ats: greenhouse
     slug: thoughtworks
     careers_url: https://www.thoughtworks.com/careers/jobs   # per-job links 404
+  Thunder Compute:
+    ats: ashby
+    slug: thundercompute
   Together AI:
     ats: greenhouse
     slug: togetherai
@@ -2561,6 +2588,14 @@ companies:
   Zed Industries:
     ats: ashby
     slug: zed
+  Zenity:
+    ats: json   # Comeet API
+    url: https://www.comeet.co/careers-api/2.0/company/19.000/positions?token=9103660519012202D5024401B3091024403660
+    items: ''
+    id: uid
+    title: name
+    location: location.name
+    link: url_comeet_hosted_page
   Zepto:
     ats: page
     url: https://zepto.darwinbox.in/ms/candidatev2/main/careers/allJobs
@@ -2818,6 +2853,26 @@ unresolved:
 - WhiteMatter
 - ZeroPath
 - Hacktron
+- Kora Security
+- Rival Security
+- NeuralTrust
+- StepSecurity
+- Noma Security
+- Eve Security
+- Capsule Security
+- Evoke Security
+- Golf
+- Zaperon
+- Multifactor
+- Fabraix
+- Mate Security
+- ZML
+- Netris
+- Hosted.ai
+- Photon Bridge
+- ExponTech
+- Aranya
+- Frontier Computing
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig

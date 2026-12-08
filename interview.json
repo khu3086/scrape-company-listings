@@ -682,6 +682,13 @@
    "who": "Stripe SWE New Grad",
    "link": "https://leetcode.com/discuss/post/7566910/stripe-new-grad-interview-experience-202-cpn4/",
    "note": null
+  },
+  {
+   "c": "sd",
+   "q": "Design the performance architecture for a flagship LLM inference endpoint that concurrently serves 200B+ MoE models, dense long-context reasoning models and small quantized draft models (speculative decoding), on a mixed fleet: NVIDIA H200/B300 and AMD MI300X/MI325X/MI350X in 1x and 8x slugs, NVLink/xGMI within a node, ~25 Gbps VPC between nodes. Maximize useful work per TFLOP and per dollar while keeping multi-tenant isolation and a minimum quality bar.",
+   "who": "DigitalOcean",
+   "link": "https://github.com/khu3086/flagship-inference-architecture/tree/master/docs",
+   "note": "Expected pillars: kernels and precision (FP8/INT8/experimental FP4, SRAM vs HBM for long-context attention); distributed inference (TP/DP/PP/EP under the slow inter-node link, disaggregated prefill/decode, KV cache, prefix caching, continuous batching); resiliency and observability (cold starts for 100GB+ models, profiling, KPIs: TTFT, TPOT, ITL, tokens/sec/$). Give tradeoffs and alternatives. Your write-up: TensorRT-LLM on NVIDIA, SGLang/vLLM-ROCm on AMD, model-class-aware routing."
   }
  ],
  "loops": [
