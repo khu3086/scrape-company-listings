@@ -36,7 +36,8 @@ SEEN = f"{HERE}/board_seen.json"
 APPS = f"{HERE}/applications.json"
 OUT = f"{HERE}/board.html"
 INTERVIEW = f"{HERE}/interview.json"
-WATCH = f"{HERE}/watchlist.json"   # hand-picked startups (LinkedIn page + total raised) shown in the Recently funded tab   # interview question bank shown in the "Interview prep" tab
+WATCH = f"{HERE}/watchlist.json"
+NOJOB = f"{HERE}/nojob.json"   # companies with no scrapeable job board: LinkedIn page + stage ("No job board" tab)   # hand-picked startups (LinkedIn page + total raised) shown in the Recently funded tab   # interview question bank shown in the "Interview prep" tab
 PORT = 8765
 BLR_RE = re.compile(r"bengaluru|bangalore", re.I)
 
@@ -223,7 +224,13 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
             interview = json.load(f)
     except (OSError, ValueError):
         interview = {}
-    data = json.dumps({"meta": meta, "jobs": rows, "funded": funded, "interview": interview}, separators=(",", ":"))
+    try:
+        with open(NOJOB) as f:
+            nojob = json.load(f).get("companies", [])
+    except (OSError, ValueError):
+        nojob = []
+    data = json.dumps({"meta": meta, "jobs": rows, "funded": funded, "interview": interview, "nojob": nojob},
+                      separators=(",", ":"))
     page = TEMPLATE.replace("/*DATA*/null", data.replace("</", "<\\/"))
     page = page.replace("{{NAME}}", html.escape(meta["name"]))
     with open(out, "w") as f:
@@ -380,6 +387,7 @@ input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);
 .iq p{margin:0;overflow-wrap:anywhere}.iq .qt{font-weight:500}.iq .qn{color:var(--muted);font-size:13px;margin-top:4px}
 .iq .src{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px;font-size:12px}
 .iq .src a{color:var(--muted)}.iq .src a:hover{color:var(--accent)}
+.iq .src a.btn{color:var(--ink);text-decoration:none}.iq .src a.btn.primary{color:var(--accent-ink)}
 .iq-h{font-size:19px;margin:30px 0 4px}
 .iq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin-top:10px}
 .iq-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-width:0}
@@ -430,6 +438,11 @@ mark{background:var(--good-bg);color:inherit;border-radius:3px}
   <label>Company <select id="iqwho"><option value="">All companies</option></select></label>
   <span class="count" id="iqcount"></span>
 </div>
+<div class="row2" id="njbar" hidden>
+  <label>Stage <select id="njstage"><option value="">All stages</option></select></label>
+  <label><input type="checkbox" id="njli"> Has LinkedIn page</label>
+  <span class="count" id="njcount"></span>
+</div>
 <main id="list"></main>
 <button class="btn more" id="more" hidden>Show more</button>
 </div>
@@ -439,9 +452,13 @@ const REGIONS = {contract:"Contract openings", india:"India & Remote", us_h1b:"U
 const STAGES = {research:"Research lab", public:"Public / big co", late:"Late stage", series_c:"Series C", series_b:"Series B", series_a:"Series A", seed:"Seed", pre_seed:"Pre-seed", contract:"Contract platform", other:"Other"};
 const STATUS = {saved:"Saved", applied:"Applied", interview:"Interviewing", offer:"Offer", rejected:"Rejected", hidden:"Hidden"};
 const KINDS = {engineering:"Engineering", fde:"Forward deployed", science:"Scientist", security:"Security", product:"Product management"};
-const TABS = [["review","To review"],["saved","Saved"],["applied","Applied"],["hidden","Hidden"],["funded","Recently funded"],["interview","Interview prep"]];
+const TABS = [["review","To review"],["saved","Saved"],["applied","Applied"],["hidden","Hidden"],["funded","Recently funded"],["interview","Interview prep"],["nojob","No job board"]];
 const ROUND = {"pre-seed":"Pre-seed", seed:"Seed", "series a":"Series A", "series b":"Series B", "series c":"Series C", watch:"Watch list"};
 DATA.funded = DATA.funded || [];
+const NJ = DATA.nojob || [];
+const NJ_STAGES = [["pre-seed","Pre-seed"],["seed","Seed"],["series a","Series A"],["series b","Series B"],["series c","Series C"],
+  ["series d+","Series D and later"],["public","Public"],["private (no VC / bootstrapped)","Private, no VC (bootstrapped, funds, foundations)"],
+  ["acquired","Acquired"],["shut down","Shut down"],["unknown","Stage unknown"]];
 const IQ = Object.assign({cats: [], questions: [], loops: [], prep: [], tips: []}, DATA.interview || {});
 const PAGE = 60;
 const SENIOR_WARN = new Set(["Senior (often 5+ yrs)", "Too senior", "Lead role", "Architect (often senior)",
@@ -591,15 +608,17 @@ const fobj = f => ({key: f.key, company: f.company, title: f.watch ? "Watch list
 
 function render(keep) {
   if (!keep) shown = PAGE;
-  const funded = tab === "funded", iq = tab === "interview", other = funded || iq;
-  $("tabs").innerHTML = TABS.map(([k,v]) => `<button class="tab${tab===k?" on":""}" data-tab="${k}">${v}<b>${k === "funded" ? DATA.funded.filter(fopen).length : k === "interview" ? IQ.questions.length : DATA.jobs.filter(j => inTab(j,k)).length}</b></button>`).join("");
+  const funded = tab === "funded", iq = tab === "interview", nj = tab === "nojob", other = funded || iq || nj;
+  $("tabs").innerHTML = TABS.map(([k,v]) => `<button class="tab${tab===k?" on":""}" data-tab="${k}">${v}<b>${k === "funded" ? DATA.funded.filter(fopen).length : k === "interview" ? IQ.questions.length : k === "nojob" ? NJ.length : DATA.jobs.filter(j => inTab(j,k)).length}</b></button>`).join("");
   ["kinds","regions"].forEach(id => $(id).hidden = other);
-  document.querySelector(".row2:not(#fundbar):not(#iqbar)").hidden = other;
+  document.querySelector(".row2:not(#fundbar):not(#iqbar):not(#njbar)").hidden = other;
+  $("njbar").hidden = !nj;
   $("fundbar").hidden = !funded;
   $("iqbar").hidden = !iq;
   ["stage","sort"].forEach(id => $(id).hidden = other);
-  $("q").placeholder = iq ? "Search questions, companies, topics…" : funded ? "Search startups…" : "Search title, company, location…";
+  $("q").placeholder = nj ? "Search companies…" : iq ? "Search questions, companies, topics…" : funded ? "Search startups…" : "Search title, company, location…";
   if (iq) { renderIQ(); return; }
+  if (nj) { renderNJ(); return; }
   if (funded) {
     const rows = fundedRows(), fs = $("fsort").value;
     if (fs === "fit") rows.sort((a,b) => b.fit.length - a.fit.length || b.date.localeCompare(a.date));
@@ -625,6 +644,28 @@ function render(keep) {
   $("list").innerHTML = rows.length ? rows.slice(0, shown).map(card).join("") : '<p class="empty">Nothing here with these filters.</p>';
   $("more").hidden = rows.length <= shown;
 }
+
+// --- No job board: companies to reach through LinkedIn, grouped by stage (nojob.json) ---
+function renderNJ() {
+  const q = $("q").value.trim().toLowerCase(), stg = $("njstage").value, li = $("njli").checked;
+  const rows = NJ.filter(c => (!stg || c.stage === stg) && (!li || c.linkedin) &&
+    (!q || [c.company, c.focus, c.stage_detail, c.category || ""].join(" ").toLowerCase().includes(q)));
+  $("njcount").textContent = `${rows.length} of ${NJ.length} companies`;
+  const card = c => { const n = encodeURIComponent(c.company);
+    return `<div class="iq"><p class="qt">${c.website ? `<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.company)}</a>` : esc(c.company)}
+      ${c.total_text ? `<span class="chip">${esc(c.total_text)}</span>` : ""}${c.category ? ` <span class="chip">${esc(c.category)}</span>` : ""}</p>
+      <p class="qn">${esc(c.focus || "")}${c.stage_detail ? ` · <b>${esc(c.stage_detail)}</b>` : ""}</p>
+      ${c.note ? `<p class="qn">${esc(c.note)}</p>` : ""}
+      <div class="src">${c.linkedin ? `<a class="btn primary" href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn page ↗</a>`
+        : `<a class="btn" href="https://www.linkedin.com/search/results/companies/?keywords=${n}" target="_blank" rel="noopener">Find on LinkedIn ↗</a>`}
+        <a href="https://www.linkedin.com/search/results/people/?keywords=${n}%20founder" target="_blank" rel="noopener">Founders ↗</a>
+        <a href="https://x.com/search?q=${n}%20founder&f=user" target="_blank" rel="noopener">X ↗</a></div></div>`; };
+  $("list").innerHTML = NJ_STAGES.map(([k, v]) => { const g = rows.filter(c => c.stage === k); if (!g.length) return "";
+    return `<div class="iq-group"><h2>${esc(v)}<span>${g.length}</span></h2>${g.map(card).join("")}</div>`; }).join("")
+    || '<p class="empty">No companies match.</p>';
+  $("more").hidden = true;
+}
+$("njstage").innerHTML += NJ_STAGES.map(([k, v]) => `<option value="${esc(k)}">${esc(v)} (${NJ.filter(c => c.stage === k).length})</option>`).join("");
 
 // --- Interview prep: question bank from interview.json ---
 function renderIQ() {
@@ -681,7 +722,7 @@ $("list").addEventListener("change", e => {
 });
 $("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; render(); } });
 $("regions").addEventListener("click", e => { const b = e.target.closest("[data-region]"); if (b) { region = b.dataset.region; render(); } });
-["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat","iqcat","iqwho"].forEach(id => $(id).addEventListener("input", () => render()));
+["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat","iqcat","iqwho","njstage","njli"].forEach(id => $(id).addEventListener("input", () => render()));
 $("min").addEventListener("input", () => { $("minv").textContent = $("min").value; render(); });
 $("kinds").addEventListener("click", e => { const b = e.target.closest("[data-kind]"); if (b) { kind = b.dataset.kind; render(); } });
 $("export").addEventListener("click", e => { e.preventDefault();
