@@ -730,7 +730,12 @@ def load_dotenv(path=None):
 
 
 def queue_path(state_path):
-    return os.path.join(os.path.dirname(os.path.abspath(state_path)), "email_queue.json")
+    """email_queue.json beside state.json; other state files get their own queue
+    (state.linkedin.json -> email_queue.linkedin.json), so the local LinkedIn run never
+    touches the queue the CI scraper commits."""
+    base = os.path.basename(state_path)
+    suffix = base[len("state"):] if base.startswith("state") else "." + base
+    return os.path.join(os.path.dirname(os.path.abspath(state_path)), "email_queue" + suffix)
 
 
 def load_queue(path):
@@ -800,6 +805,9 @@ def main():
     ap.add_argument("--email-first-run", action="store_true",
                     help="if state is empty, email everything currently matching (not just deltas)")
     ap.add_argument("--workers", type=int, default=12)
+    ap.add_argument("--contract-platforms", metavar="NAMES",
+                    help="comma-separated contract platforms to fetch even with --no-ats "
+                         "(e.g. micro1, which blocks GitHub's servers and so runs from the Mac)")
     ap.add_argument("--email-now", action="store_true",
                     help="send the queued digest now instead of waiting for the next email slot")
     ap.add_argument("--linkedin", action="store_true",
@@ -921,8 +929,9 @@ def main():
     # Contract platforms (Mercor, micro1, ...): absorb each one's current listings
     # silently the first time it answers, then email only new postings.
     contract_jobs, contract_seeded = [], load_contract_seeded(args.state)
-    if not args.no_ats:
-        contract_jobs, answered, _failed = contracts.gather()
+    only = [p.strip() for p in (args.contract_platforms or "").split(",") if p.strip()]
+    if not args.no_ats or only:
+        contract_jobs, answered, _failed = contracts.gather(only or None)
         new_platforms = set(answered) - contract_seeded
         if new_platforms and not fresh_state:
             backlog = [j for j in contract_jobs if j["company"] in new_platforms]

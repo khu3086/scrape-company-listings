@@ -229,16 +229,24 @@ PLATFORMS = {
     "DataAnnotation": dataannotation,
     "Terac": ashby_contracts("Terac", "terac"),
     "Handshake AI": ashby_contracts("Handshake AI", "handshake"),
-    "Turing": greenhouse_contracts("Turing", "turing"),
     "Patronus AI": greenhouse_contracts("Patronus AI", "patronusaiinc"),
 }
 
 
-def gather():
-    """Return (tech-role jobs, platforms that answered, platforms that failed)."""
+# micro1 blocks GitHub's runner IPs (403 on both its API and sitemap), so CI skips it and
+# the local Mac run (launchd, scrape.py --contract-platforms micro1) fetches it instead.
+LOCAL_ONLY = {"micro1"}
+
+
+def gather(only=None):
+    """Return (tech-role jobs, platforms that answered, platforms that failed).
+    `only`: names of platforms to run; default is every platform except LOCAL_ONLY."""
+    names = [n for n in PLATFORMS if (n in only if only else n not in LOCAL_ONLY)]
     jobs, ok, failed = [], [], []
-    with ThreadPoolExecutor(max_workers=len(PLATFORMS)) as pool:
-        futures = {name: pool.submit(fn) for name, fn in PLATFORMS.items()}
+    if not names:
+        return jobs, ok, failed
+    with ThreadPoolExecutor(max_workers=len(names)) as pool:
+        futures = {name: pool.submit(PLATFORMS[name]) for name in names}
     for name, fut in futures.items():
         try:
             listed = fut.result()
