@@ -18,7 +18,9 @@ import json
 import os
 import re
 import smtplib
+import subprocess
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from email.mime.text import MIMEText
 from email.utils import formatdate
@@ -405,6 +407,72 @@ def gather_linkedin(companies, location="India", ids=None, rotate=False):
     print(f"LinkedIn pass: {len(matches)} matches from {processed}/{len(companies)} unresolved "
           f"companies (started at #{start}).", file=sys.stderr)
     return matches
+
+
+REPO = os.path.dirname(os.path.abspath(__file__))
+LINKEDIN_LOCAL = f"{REPO}/linkedin_jobs.local.json"   # gitignored running cache on the Mac
+LINKEDIN_PUBLISHED = "linkedin_jobs.json"              # repo path the hosted board reads
+LINKEDIN_KEEP_DAYS = 30
+
+
+def publish_linkedin(found):
+    """Push the LinkedIn roles to the repo so the hosted board (built in CI) can show them.
+
+    Each run only reaches part of the company list, so roles accumulate in a local cache
+    and drop out LINKEDIN_KEEP_DAYS after they were last seen. The commit is built with
+    git plumbing on top of origin/main (a temporary index, no checkout), so it never
+    touches the working tree, the local branch, or anyone's uncommitted changes.
+    """
+    today = dt.date.today()
+    try:
+        with open(LINKEDIN_LOCAL) as f:
+            cache = json.load(f)
+    except (OSError, ValueError):
+        cache = {}
+    for j in found:
+        cache[j["url"]] = {**{k: j.get(k) for k in ("id", "company", "title", "location", "remote", "url", "role")},
+                           "last_seen": today.isoformat()}
+    cutoff = (today - dt.timedelta(days=LINKEDIN_KEEP_DAYS)).isoformat()
+    cache = {u: j for u, j in cache.items() if j.get("last_seen", "") >= cutoff}
+    with open(LINKEDIN_LOCAL, "w") as f:
+        json.dump(cache, f, indent=0)
+    body = json.dumps({"jobs": sorted(cache.values(), key=lambda j: (j["company"].lower(), j["title"]))},
+                      indent=0) + "\n"
+
+    def git(*a, **kw):
+        return subprocess.run(["git", "-C", REPO, *a], check=True, capture_output=True, text=True, **kw).stdout.strip()
+
+    idx = f"{REPO}/.git/linkedin-publish.index"
+    try:
+        for attempt in range(3):
+            git("fetch", "-q", "origin", "main")
+            try:
+                current = git("show", f"origin/main:{LINKEDIN_PUBLISHED}")
+            except subprocess.CalledProcessError:
+                current = None
+            if current is not None and current.strip() == body.strip():
+                print("LinkedIn board file unchanged; nothing to push.", file=sys.stderr)
+                return
+            blob = git("hash-object", "-w", "--stdin", input=body)
+            env = {**os.environ, "GIT_INDEX_FILE": idx}
+            subprocess.run(["git", "-C", REPO, "read-tree", "origin/main"], check=True, env=env)
+            subprocess.run(["git", "-C", REPO, "update-index", "--add", "--cacheinfo",
+                            f"100644,{blob},{LINKEDIN_PUBLISHED}"], check=True, env=env)
+            tree = subprocess.run(["git", "-C", REPO, "write-tree"], check=True, env=env,
+                                  capture_output=True, text=True).stdout.strip()
+            commit = git("commit-tree", tree, "-p", "origin/main",
+                         "-m", f"Update LinkedIn roles ({len(cache)}) [skip ci]")
+            if subprocess.run(["git", "-C", REPO, "push", "-q", "origin", f"{commit}:refs/heads/main"],
+                              capture_output=True).returncode == 0:
+                print(f"Pushed {len(cache)} LinkedIn roles to the hosted board.", file=sys.stderr)
+                return
+            time.sleep(5 * (attempt + 1))
+        print("! Could not push LinkedIn roles (will retry next run).", file=sys.stderr)
+    except (subprocess.CalledProcessError, OSError) as e:
+        print(f"! LinkedIn publish failed: {e}", file=sys.stderr)
+    finally:
+        if os.path.exists(idx):
+            os.remove(idx)
 
 
 def fetch_company(company, cfg):
@@ -858,8 +926,11 @@ def main():
         ids = load_linkedin_ids()
         print(f"LinkedIn pass over {len(unresolved)} unresolved companies "
               f"({len(ids)} with pinned company ids, rate-limited)...", file=sys.stderr)
-        matches.extend(gather_linkedin(unresolved, location=args.linkedin_location, ids=ids,
-                                       rotate=not args.dry_run))
+        li_found = gather_linkedin(unresolved, location=args.linkedin_location, ids=ids,
+                                   rotate=not args.dry_run)
+        matches.extend(li_found)
+        if not args.dry_run:
+            publish_linkedin(li_found)
         print(f"Total matched: {len(matches)}.", file=sys.stderr)
 
     seen = load_state(args.state)

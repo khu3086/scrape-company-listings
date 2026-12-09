@@ -37,6 +37,7 @@ APPS = f"{HERE}/applications.json"
 OUT = f"{HERE}/board.html"
 INTERVIEW = f"{HERE}/interview.json"
 WATCH = f"{HERE}/watchlist.json"
+LINKEDIN_JOBS = f"{HERE}/linkedin_jobs.json"  # roles the Mac-only LinkedIn run found (pushed by scrape.py)
 NOJOB = f"{HERE}/nojob.json"   # companies with no scrapeable job board: LinkedIn page + stage ("No job board" tab)   # hand-picked startups (LinkedIn page + total raised) shown in the Recently funded tab   # interview question bank shown in the "Interview prep" tab
 PORT = 8765
 BLR_RE = re.compile(r"bengaluru|bangalore", re.I)
@@ -184,6 +185,16 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
     stages = scrape.load_stages()
     academic = set(scrape.load_academic())
 
+    # LinkedIn is scraped only from the Mac (scrape.py --linkedin), which pushes what it finds to
+    # linkedin_jobs.json; fold those roles in unless the same posting is already here.
+    try:
+        with open(LINKEDIN_JOBS) as f:
+            li = json.load(f).get("jobs", [])
+    except (OSError, ValueError):
+        li = []
+    have = {j.get("url") for j in jobs}
+    jobs = list(jobs) + [{**j, "via": "LinkedIn"} for j in li if j.get("url") not in have]
+
     groups = {}
     for j in jobs:
         c = j["company"]
@@ -195,6 +206,8 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
                                     "region": region,
                                     "stage": "contract" if j.get("contract") else stages.get(c, "other"),
                                     "url": j["url"], "pay": j.get("pay", ""), "locations": [], "ids": []})
+        if j.get("via"):
+            g["via"] = j["via"]
         g.setdefault("kind", kind_of(j))
         # A title posted in several places: keep the most recent posting date.
         if (j.get("posted") or "") > g.get("posted", ""):
@@ -550,6 +563,7 @@ function card(j) {
     j.kind !== "engineering" ? `<span class="chip new">${esc(KINDS[j.kind])}</span>` : "",
     `<span class="chip">${esc(REGIONS[j.region])}</span>`, `<span class="chip">${esc(STAGES[j.stage]||j.stage)}</span>`,
     j.pay ? `<span class="chip">${esc(j.pay)}</span>` : "",
+    j.via ? `<span class="chip">via ${esc(j.via)}</span>` : "",
     ...j.why.map(w => `<span class="chip g">${esc(w)}</span>`), ...j.warn.map(w => `<span class="chip w">${esc(w)}</span>`)].join("");
   const opts = ['<option value="">Status…</option>', ...Object.entries(STATUS).map(([k,v]) => `<option value="${k}"${s===k?" selected":""}>${v}</option>`)].join("");
   return `<article class="card" data-key="${esc(j.key)}">
