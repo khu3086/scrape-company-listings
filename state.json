@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-09T12:17:11Z",
+"last_run": "2026-12-09T13:59:08Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -147,6 +147,7 @@
 "AMD:102297",
 "AMD:102330",
 "AMD:102332",
+"AMD:102464",
 "AMD:102561",
 "AMD:102826",
 "AMD:102891",
@@ -581,6 +582,8 @@
 "Adobe:R171822",
 "Adobe:R171838",
 "Adobe:R171850",
+"Adobe:R171851",
+"Adobe:R171852",
 "Adobe:R171858",
 "Adobe:R171962",
 "Adobe:R172042",
@@ -1228,6 +1231,7 @@
 "American Express:26017264",
 "American Express:26017310",
 "American Express:26017410",
+"American Express:26017720",
 "Amiseq:4897030",
 "Amplitude:119077",
 "Amura:4851921",
@@ -1496,6 +1500,7 @@
 "Anthropic:5390728008",
 "Anthropic:5390746008",
 "Anthropic:5390750008",
+"Anthropic:5390765008",
 "Anthropic:5390811008",
 "Anthropic:5390966008",
 "Anthropic:5391151008",
@@ -4589,6 +4594,7 @@
 "CipherSchools:5156818",
 "CipherSchools:5206259",
 "CipherSchools:5206264",
+"CipherSchools:5232134",
 "CipherSchools:5245303",
 "Cisco:5155890",
 "Cisco:5210960",
@@ -9709,6 +9715,7 @@
 "Google:124960405205197510",
 "Google:124990370118279878",
 "Google:124995998941356742",
+"Google:125007163440407238",
 "Google:125012589057843910",
 "Google:125086141714965190",
 "Google:125088010025738950",
@@ -10055,6 +10062,7 @@
 "Google:136102448019186374",
 "Google:136126282134889158",
 "Google:136128303722308294",
+"Google:136261764462322374",
 "Google:136279689776767686",
 "Google:136283340498969286",
 "Google:136322646697484998",
@@ -10364,6 +10372,7 @@
 "Google:72464907584316102",
 "Google:72472477464175302",
 "Google:72485528796046022",
+"Google:72501085167592134",
 "Google:72521102131110598",
 "Google:72522459340776134",
 "Google:72561084786975430",
@@ -10892,6 +10901,7 @@
 "Google:87298245008466630",
 "Google:87299893202166470",
 "Google:87319996065030854",
+"Google:87320302886757062",
 "Google:87326868012704454",
 "Google:87361329756545734",
 "Google:87379503642223302",
@@ -10991,6 +11001,7 @@
 "Google:90199846798926534",
 "Google:90232909188735686",
 "Google:90237513393676998",
+"Google:90283486723613382",
 "Google:90299530842383046",
 "Google:90333510476145350",
 "Google:90361937522500294",
@@ -14884,6 +14895,7 @@
 "IBM:ffb47c824038d48c076968164e77b2263c2ede49c5c9c420bdae850575f48eb6",
 "IBM:ffee3eb46c22d02ff9eb38ad328d1fad15eaa94d6da6d8d5038db76dc9dc7e13",
 "IDfy - Baldor Technologies:4890545",
+"IDfy - Baldor Technologies:5268165",
 "IEX:5132850",
 "IMC Trading:4567047101",
 "IMC Trading:4903862101",
@@ -14947,6 +14959,7 @@
 "Infi Robotics:4884726",
 "Infi Robotics:4884727",
 "Infi Robotics:5138072",
+"Infinite Analytics:5245421",
 "Infinite Uptime:d882cb98-0cea-429c-97a0-8b05f56768ae",
 "InfinitologyAI:5172504",
 "Infinity:75959",
@@ -16789,6 +16802,7 @@
 "Lambda Labs:11fe10ba-50b3-48ac-b650-041d1c9eda39",
 "Lambda Labs:13c945b8-eaeb-46f5-9a9e-723bf49967bc",
 "Lambda Labs:140ec386-5d50-4cfb-b24c-eeb2b0c08afc",
+"Lambda Labs:1cdab162-9107-4a6a-9b06-4294b7e684cd",
 "Lambda Labs:20599b39-8482-4852-a955-f279bbb5463f",
 "Lambda Labs:2c8671ce-a9d3-453a-9753-5dc6d65c0b92",
 "Lambda Labs:343099e6-adec-4933-83e4-ad57d0510305",
@@ -18019,6 +18033,7 @@
 "MongoDB:8428072",
 "MongoDB:8432647",
 "MongoDB:8432658",
+"MongoDB:8438421",
 "MongoDB:8443331",
 "MongoDB:8445058",
 "MongoDB:8455619",
@@ -18231,6 +18246,7 @@
 "Morgan Stanley:PT-JR046094",
 "Morgan Stanley:PT-JR046386",
 "Morgan Stanley:PT-JR046412",
+"Morgan Stanley:PT-JR046675",
 "Morgan Stanley:PT-JR046727",
 "Morgan Stanley:PT-JR046769",
 "Morgan Stanley:PT-JR046984",
@@ -21080,6 +21096,7 @@
 "Okta:8450541",
 "Okta:8450545",
 "Okta:8450555",
+"Okta:8462090",
 "Oleka Labs:4351354",
 "Oloid:4523234",
 "Olympian Motors:85252",
@@ -21772,6 +21789,7 @@
 "Oracle:335690",
 "Oracle:336144",
 "Oracle:337418",
+"Oracle:337420",
 "Oracle:337422",
 "Oracle:337472",
 "Oracle:337914",
@@ -21779,6 +21797,7 @@
 "Oracle:338136",
 "Oracle:338541",
 "Oracle:338869",
+"Oracle:339906",
 "Oracle:339929",
 "Oracle:340013",
 "Oracle:340054",
@@ -23042,6 +23061,7 @@
 "Parsley Health:5119160",
 "Pathos:fbec38e7-d55b-4bb3-8c74-644d75626c82",
 "Patronus AI:4378289009",
+"Patronus:5256399",
 "PayJoy:4fb8781e-413f-487c-a0a0-23466ed3c834",
 "PayJoy:5aa7492a-b8ce-4214-bca5-5235a60f14fb",
 "PayJoy:606041dc-c1af-42eb-9e9a-93e61feeb100",
@@ -24571,6 +24591,14 @@
 "Revion:123110",
 "Revion:123479",
 "Revize:4875088",
+"Rezifi:5268994",
+"Rezifi:5269001",
+"Rezifi:5269002",
+"Rezifi:5269003",
+"Rezifi:5269004",
+"Rezifi:5269012",
+"Rezifi:5269013",
+"Rezifi:5269014",
 "Rho:5076870",
 "Richpanel:5154559",
 "Riddhi Siddhi Career Point:4903407",
@@ -25811,6 +25839,7 @@
 "Serval:e8634849-5a78-43ae-8ee7-9900c3db2149",
 "Serval:f460585b-a77c-4fe3-b282-a72607893614",
 "Servian:5233180",
+"Servian:5263260",
 "ServiceNow:744000135949979",
 "ServiceNow:744000141848799",
 "ServiceNow:744000143028899",
@@ -26222,6 +26251,7 @@
 "Skan AI:93522",
 "Skan AI:94029",
 "Skan AI:99651",
+"Skan AI:99902",
 "Skedler - Guidanz:4901414",
 "Skedler - Guidanz:4953818",
 "SkildAI:4091494008",
@@ -28033,6 +28063,9 @@
 "Tesla:5199240",
 "Tesla:5205466",
 "Tesla:5241259",
+"Tesla:5243815",
+"Tesla:5244399",
+"Tesla:5244766",
 "Texas Instruments:25000416",
 "Texas Instruments:25002021",
 "Texas Instruments:25002265",
@@ -29365,7 +29398,12 @@
 "Veeva Systems:4982357",
 "Veho:5176070",
 "Veloxio Technologies:4881191",
+"Venturseed:4962671",
+"Venturseed:4962672",
+"Venturseed:4962673",
+"Venturseed:4962674",
 "Venturseed:4995467",
+"Venturseed:5153922",
 "Vera Health:718608f2-e4f0-4acd-9b2a-91b99e538ed2",
 "Vera Health:b5dbf8ee-ddff-483c-aca0-57b62bd90b84",
 "Verbaflo.AI:5206180",
@@ -30901,6 +30939,7 @@
 "eBay:R0077773",
 "eBay:R0077774",
 "edxso:4572801",
+"evaluLabs:5245403",
 "evervault:03f7b763-83b0-4075-a90c-9f70a3940527",
 "evervault:101bdb4d-0dd3-4c42-b904-2253238cae27",
 "evervault:42d4a356-e125-40fe-898c-9dfec198f007",
@@ -30971,6 +31010,7 @@
 "n8n:c24e144d-f675-4ede-aeb8-ca804953a5a6",
 "ohohoh.ai:4860606",
 "ownpath:5137948",
+"ownpath:5257656",
 "people first consutancy:4520790",
 "point.me:5154040",
 "pst.ag:4523636",
@@ -34317,8 +34357,30 @@
 ]
 },
 "alpaca-health-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
+{
+"company": "Alpaca Health",
+"id": "5269015",
+"title": "Senior Product Designer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5269015-senior-product-designer",
+"posted": "2026-12-09T12:57:26Z",
+"pay": "$160k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "4639098",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Sanford",
+"remote": false,
+"url": "https://wellfound.com/jobs/4639098-registered-behavior-technician-rbt",
+"posted": "2026-12-09T01:01:40Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Alpaca Health",
 "id": "5008774",
@@ -34349,17 +34411,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5243702-registered-behavior-technician-rbt",
 "posted": "2026-12-08T00:58:02Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5243701",
-"title": "Business Development Coordinator",
-"location": "Remote (Philippines); Philippines",
-"remote": true,
-"url": "https://wellfound.com/jobs/5243701-business-development-coordinator",
-"posted": "2026-12-08T00:57:52Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -34431,17 +34482,6 @@
 },
 {
 "company": "Alpaca Health",
-"id": "5165089",
-"title": "T\u00e9cnico(a) de Conducta / RBT Biling\u00fce (Espa\u00f1ol)",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5165089-tecnico-a-de-conducta-rbt-bilingue-espanol",
-"posted": "2026-12-03T01:10:30Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
 "id": "5165081",
 "title": "Registered Behavior Technician (RBT) - BCBA Trainee / Student Analyst",
 "location": "Fort Worth",
@@ -34470,17 +34510,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4664694-registered-behavior-technician-rbt",
 "posted": "2026-12-03T01:09:54Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5154758",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Stephenville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5154758-registered-behavior-technician-rbt",
-"posted": "2026-12-02T01:03:18Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -34536,6 +34565,17 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5153872-registered-behavior-technician-rbt",
 "posted": "2026-12-01T13:00:25Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "5153871",
+"title": "Board Certified Behavior Analyst (BCBA)",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5153871-board-certified-behavior-analyst-bcba",
+"posted": "2026-12-01T12:59:57Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -35881,7 +35921,7 @@
 ]
 },
 "artemis-18": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Artemis",
@@ -36596,7 +36636,7 @@
 ]
 },
 "assured-claims": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Assured",
@@ -37331,7 +37371,7 @@
 ]
 },
 "awear-ai": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "azx-2": {
@@ -38944,7 +38984,7 @@
 "jobs": []
 },
 "briidgeone": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Briidge.one",
@@ -40105,15 +40145,15 @@
 ]
 },
 "cipherschools": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "CipherSchools",
 "id": "5245303",
-"title": "Forward Deployed Engineer (FDE) | Mentor & Software Engineer \u2013 CipherSchools",
+"title": "Forward Deployed Engineer (FDE) Mentor(Teaching)  \u2013 CipherSchools",
 "location": "Delhi; Gurgaon; Chandigarh; Noida; Mohali",
 "remote": false,
-"url": "https://wellfound.com/jobs/5245303-ai-ml-mentor-cipherschools-clone",
+"url": "https://wellfound.com/jobs/5245303-forward-deployed-engineer-fde-mentor-teaching-cipherschools",
 "posted": "2026-12-08T09:00:10Z",
 "pay": "\u20b98L \u2013 \u20b912L",
 "no_sponsor": false
@@ -40143,10 +40183,10 @@
 {
 "company": "CipherSchools",
 "id": "5232134",
-"title": "AI/ML Mentor | CipherSchools",
+"title": "AI/ML Mentor + SDE | CipherSchools",
 "location": "Delhi; Gurgaon; Chandigarh; Noida; Mohali",
 "remote": false,
-"url": "https://wellfound.com/jobs/5232134-dsa-mentor-java-c-sde-cipherschools-clone",
+"url": "https://wellfound.com/jobs/5232134-ai-ml-mentor-sde-cipherschools",
 "posted": "2026-12-05T07:44:19Z",
 "pay": "\u20b98L \u2013 \u20b912L",
 "no_sponsor": false
@@ -40176,10 +40216,10 @@
 {
 "company": "CipherSchools",
 "id": "5206259",
-"title": "Cybersecurity Mentor (Teaching) | CipherSchools",
+"title": "CyberSecurity Mentor(Teaching) + SDE | CipherSchools",
 "location": "Bengaluru; Delhi; Gurgaon; Hyderabad; Chandigarh; Noida; Punjab; Mohali; Gurugram",
 "remote": false,
-"url": "https://wellfound.com/jobs/5206259-cybersecurity-mentor-teaching-cipherschools",
+"url": "https://wellfound.com/jobs/5206259-cybersecurity-mentor-teaching-sde-cipherschools",
 "posted": "2026-12-04T10:42:29Z",
 "pay": "\u20b98L \u2013 \u20b912L",
 "no_sponsor": false
@@ -41687,7 +41727,7 @@
 ]
 },
 "code-for-america": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Code for America",
@@ -41751,7 +41791,7 @@
 "jobs": []
 },
 "coder-3": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Coder",
@@ -42960,7 +43000,7 @@
 ]
 },
 "coupang-2": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "courier-health": {
@@ -44880,7 +44920,7 @@
 "jobs": []
 },
 "dealpath": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "dearhiringmanager-io": {
@@ -47276,7 +47316,7 @@
 ]
 },
 "eyesatop-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "faire-wholesale": {
@@ -48361,7 +48401,7 @@
 ]
 },
 "fixd-automotive": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "FIXD",
@@ -49976,8 +50016,41 @@
 ]
 },
 "garner-health": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
+{
+"company": "Garner Health",
+"id": "5245510",
+"title": "Account Executive",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5245510-account-executive",
+"posted": "2026-12-08T21:14:13Z",
+"pay": "$160k \u2013 $175k",
+"no_sponsor": false
+},
+{
+"company": "Garner Health",
+"id": "5245509",
+"title": "Event Operations Manager",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5245509-event-operations-manager",
+"posted": "2026-12-08T21:14:11Z",
+"pay": "$103k \u2013 $120k",
+"no_sponsor": false
+},
+{
+"company": "Garner Health",
+"id": "5245508",
+"title": "Regional Sales Director - Northeast",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5245508-regional-sales-director-northeast",
+"posted": "2026-12-08T21:14:10Z",
+"pay": "$275k \u2013 $300k",
+"no_sponsor": false
+},
 {
 "company": "Garner Health",
 "id": "5243427",
@@ -49998,17 +50071,6 @@
 "url": "https://wellfound.com/jobs/5191710-staff-product-designer",
 "posted": "2026-12-03T21:17:15Z",
 "pay": "$261k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Garner Health",
-"id": "5127314",
-"title": "Director, Partnerships",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/5127314-director-partnerships",
-"posted": "2026-11-20T21:17:11Z",
-"pay": "$193k \u2013 $200k",
 "no_sponsor": false
 },
 {
@@ -50053,17 +50115,6 @@
 "url": "https://wellfound.com/jobs/5086213-senior-staff-site-reliability-engineer",
 "posted": "2026-11-16T21:17:00Z",
 "pay": "$271k \u2013 $301k",
-"no_sponsor": false
-},
-{
-"company": "Garner Health",
-"id": "4574659",
-"title": "Business Development Representative",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4574659-business-development-representative",
-"posted": "2026-11-16T21:16:48Z",
-"pay": "$70k \u2013 $75k",
 "no_sponsor": false
 },
 {
@@ -51593,7 +51644,7 @@
 ]
 },
 "gustohq": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Gusto",
@@ -53210,7 +53261,7 @@
 ]
 },
 "ispot-tv-3": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "iterative-health": {
@@ -55662,7 +55713,7 @@
 ]
 },
 "lawhive": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Lawhive",
@@ -56494,7 +56545,7 @@
 ]
 },
 "liquibase-2": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "livelyhsa": {
@@ -59178,8 +59229,19 @@
 "jobs": []
 },
 "microsoft": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
+{
+"company": "Microsoft",
+"id": "5243787",
+"title": "Senior Customer Experience Program Manager",
+"location": "Redmond",
+"remote": false,
+"url": "https://wellfound.com/jobs/5243787-senior-customer-experience-program-manager",
+"posted": "2026-12-02T16:04:00Z",
+"pay": "$119k \u2013 $234k",
+"no_sponsor": false
+},
 {
 "company": "Microsoft",
 "id": "5243074",
@@ -59385,17 +59447,6 @@
 "location": "Remote (United States); Redmond",
 "remote": true,
 "url": "https://wellfound.com/jobs/5216180-senior-software-engineer-azure-core",
-"posted": "2026-11-21T00:00:00Z",
-"pay": "$119k \u2013 $234k",
-"no_sponsor": false
-},
-{
-"company": "Microsoft",
-"id": "5215926",
-"title": "Senior SoC HW (Functional) Validation Engineer",
-"location": "Remote (Hillsboro, Oregon); Redmond",
-"remote": true,
-"url": "https://wellfound.com/jobs/5215926-senior-soc-hw-functional-validation-engineer",
 "posted": "2026-11-21T00:00:00Z",
 "pay": "$119k \u2013 $234k",
 "no_sponsor": false
@@ -59823,7 +59874,7 @@
 ]
 },
 "modash": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Modash.io",
@@ -59889,17 +59940,6 @@
 "url": "https://wellfound.com/jobs/4903651-vp-of-marketing",
 "posted": "2026-10-29T22:35:29Z",
 "pay": "\u20ac140k \u2013 \u20ac180k",
-"no_sponsor": false
-},
-{
-"company": "Modash.io",
-"id": "4824208",
-"title": "Senior Product Designer/Product Manager",
-"location": "Remote; Vilnius County; Tallinn; Riga",
-"remote": true,
-"url": "https://wellfound.com/jobs/4824208-senior-product-designer-product-manager",
-"posted": "2026-10-09T22:35:00Z",
-"pay": "\u20ac65k \u2013 \u20ac85k",
 "no_sponsor": false
 }
 ]
@@ -60362,7 +60402,7 @@
 ]
 },
 "nash-11": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Nash",
@@ -65237,7 +65277,7 @@
 "jobs": []
 },
 "perchwell": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Perchwell",
@@ -65297,7 +65337,7 @@
 ]
 },
 "perfect-venue": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Perfect Venue",
@@ -66092,7 +66132,7 @@
 ]
 },
 "pomelo-care": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Pomelo Care",
@@ -66113,7 +66153,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4644399-senior-manager-of-revenue-cycle-operations-automation",
 "posted": "2026-12-04T01:23:48Z",
-"pay": "$135k \u2013 $150k",
+"pay": "$150k \u2013 $175k",
 "no_sponsor": false
 },
 {
@@ -66448,7 +66488,7 @@
 ]
 },
 "prime-intellect": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Prime Intellect",
@@ -66875,7 +66915,7 @@
 ]
 },
 "pylon-18": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Pylon",
@@ -67176,7 +67216,7 @@
 ]
 },
 "qumulo": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Qumulo",
@@ -67341,17 +67381,6 @@
 "url": "https://wellfound.com/jobs/4898787-growth-account-manager-hybrid-cloud-storage",
 "posted": "2026-10-28T00:06:09Z",
 "pay": "$180k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Qumulo",
-"id": "4823934",
-"title": "Senior Systems Engineer (Southeast Region) - Hybrid Cloud Storage",
-"location": "Remote (United States); Atlanta",
-"remote": true,
-"url": "https://wellfound.com/jobs/4823934-senior-systems-engineer-southeast-region-hybrid-cloud-storage",
-"posted": "2026-10-09T00:01:06Z",
-"pay": "$235k \u2013 $265k",
 "no_sponsor": false
 }
 ]
@@ -68561,6 +68590,99 @@
 }
 ]
 },
+"rezifi": {
+"fetched": "2026-12-09",
+"jobs": [
+{
+"company": "Rezifi",
+"id": "5269012",
+"title": "Fresher Frontend SDE",
+"location": "Remote (India); Haryana",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269012-fresher-frontend-sde",
+"posted": "2026-12-09T12:56:40Z",
+"pay": "\u20b912L \u2013 \u20b915L",
+"no_sponsor": false
+},
+{
+"company": "Rezifi",
+"id": "5269013",
+"title": "Fresher Gen AI Engineer",
+"location": "Remote (India); Haryana",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269013-fresher-gen-ai-engineer",
+"posted": "2026-12-09T12:56:27Z",
+"pay": "\u20b912L \u2013 \u20b915L",
+"no_sponsor": false
+},
+{
+"company": "Rezifi",
+"id": "5269014",
+"title": "Fresher Backend SDE",
+"location": "Remote (India); Haryana",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269014-fresher-backend-sde",
+"posted": "2026-12-09T12:56:14Z",
+"pay": "\u20b912L \u2013 \u20b915L",
+"no_sponsor": false
+},
+{
+"company": "Rezifi",
+"id": "5269004",
+"title": "Backend Software Engineer",
+"location": "Remote (India); Haryana",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269004-backend-software-engineer",
+"posted": "2026-12-09T12:37:21Z",
+"pay": "\u20b920L \u2013 \u20b930L",
+"no_sponsor": false
+},
+{
+"company": "Rezifi",
+"id": "5269003",
+"title": "AI/ML Engineer",
+"location": "Remote (India); Haryana",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269003-ai-ml-engineer",
+"posted": "2026-12-09T12:37:09Z",
+"pay": "\u20b920L \u2013 \u20b930L",
+"no_sponsor": false
+},
+{
+"company": "Rezifi",
+"id": "5269002",
+"title": "Frontend Software Engineer",
+"location": "Remote (India); Haryana",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269002-frontend-software-engineer",
+"posted": "2026-12-09T12:36:57Z",
+"pay": "\u20b920L \u2013 \u20b930L",
+"no_sponsor": false
+},
+{
+"company": "Rezifi",
+"id": "5269001",
+"title": "Full Stack Web Developer",
+"location": "Remote (India); Haryana",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269001-full-stack-web-developer",
+"posted": "2026-12-09T12:36:45Z",
+"pay": "\u20b920L \u2013 \u20b930L",
+"no_sponsor": false
+},
+{
+"company": "Rezifi",
+"id": "5268994",
+"title": "Fresher Software Engineer",
+"location": "Remote (India); Haryana",
+"remote": true,
+"url": "https://wellfound.com/jobs/5268994-fresher-software-engineer",
+"posted": "2026-12-09T12:35:50Z",
+"pay": "\u20b912L \u2013 \u20b915L",
+"no_sponsor": false
+}
+]
+},
 "rima-6": {
 "fetched": "2026-12-09",
 "jobs": [
@@ -69687,7 +69809,7 @@
 ]
 },
 "sciative-solutions": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Sciative - We Price Right",
@@ -70847,8 +70969,19 @@
 ]
 },
 "sierra-studio-2": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
+{
+"company": "Sierra Studio",
+"id": "5138691",
+"title": "Head of Engineering (TypeScript / React / GCP / AI), Supply Chain Operations",
+"location": "Remote (Brazil); S\u00e3o Paulo",
+"remote": true,
+"url": "https://wellfound.com/jobs/5138691-head-of-engineering-typescript-react-gcp-ai-supply-chain-operations",
+"posted": "2026-12-09T00:50:42Z",
+"pay": "$100k \u2013 $130k",
+"no_sponsor": false
+},
 {
 "company": "Sierra Studio",
 "id": "3428272",
@@ -72445,7 +72578,7 @@
 ]
 },
 "stackguard": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "StackGuard",
@@ -72795,7 +72928,7 @@
 ]
 },
 "steinnlabspvtltd": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Steinn Labs",
@@ -75007,8 +75140,151 @@
 ]
 },
 "tesla-motors": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
+{
+"company": "Tesla",
+"id": "5245287",
+"title": "Quality Engineer, Cell Electrode",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245287-quality-engineer-cell-electrode",
+"posted": "2026-12-04T00:33:19Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5245204",
+"title": "Robotics Manufacturing Engineer, Geartrain Manufacturing Equipment, Optimus",
+"location": "Langley",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245204-robotics-manufacturing-engineer-geartrain-manufacturing-equipment-optimus",
+"posted": "2026-12-05T00:28:22Z",
+"pay": "$120k \u2013 $207k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5245042",
+"title": "Copywriter, Residential Energy",
+"location": "Palo Alto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245042-copywriter-residential-energy",
+"posted": "2026-12-05T00:29:07Z",
+"pay": "$72k \u2013 $144k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5244766",
+"title": "Backend Software Engineer, SI Data Infra",
+"location": "Palo Alto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5244766-backend-software-engineer-si-data-infra",
+"posted": "2026-12-05T00:29:00Z",
+"pay": "$132k \u2013 $288k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5244640",
+"title": "Production Manager, Data Center Manufacturing",
+"location": "Brookshire",
+"remote": false,
+"url": "https://wellfound.com/jobs/5244640-production-manager-data-center-manufacturing",
+"posted": "2026-12-05T00:23:04Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5244502",
+"title": "Associate Manager, Production Line Maintenance, Megapack",
+"location": "Brookshire",
+"remote": false,
+"url": "https://wellfound.com/jobs/5244502-associate-manager-production-line-maintenance-megapack",
+"posted": "2026-12-01T00:32:40Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5244399",
+"title": "Embedded Software Engineer, Optimus",
+"location": "Palo Alto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5244399-embedded-software-engineer-optimus",
+"posted": "2026-12-05T00:28:44Z",
+"pay": "$152k \u2013 $444k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5244157",
+"title": "Associate Production Manager, Data Center Manufacturing",
+"location": "Brookshire",
+"remote": false,
+"url": "https://wellfound.com/jobs/5244157-associate-production-manager-data-center-manufacturing",
+"posted": "2026-12-05T00:22:43Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5244017",
+"title": "Head of Sales, Solar",
+"location": "Palo Alto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5244017-head-of-sales-solar",
+"posted": "2026-12-05T00:29:06Z",
+"pay": "$172k \u2013 $258k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5243956",
+"title": "Field Safety Engineer",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5243956-field-safety-engineer",
+"posted": "2026-12-04T00:25:47Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5243815",
+"title": "Product Support & Diagnostic Engineer, Drive Unit Systems",
+"location": "Palo Alto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5243815-product-support-diagnostic-engineer-drive-unit-systems",
+"posted": "2026-12-02T00:26:58Z",
+"pay": "$113k \u2013 $248k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5243805",
+"title": "Manufacturing Engineer, Battery Cell Assembly",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5243805-manufacturing-engineer-battery-cell-assembly",
+"posted": "2026-12-02T00:26:50Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5243647",
+"title": "Data Engineer, Product Recovery & Battery Recycling",
+"location": "Sparks",
+"remote": false,
+"url": "https://wellfound.com/jobs/5243647-data-engineer-product-recovery-battery-recycling",
+"posted": "2026-12-04T00:38:52Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Tesla",
 "id": "5242444",
@@ -75085,154 +75361,11 @@
 "posted": "2026-12-01T00:32:33Z",
 "pay": "$109k \u2013 $195k",
 "no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5241254",
-"title": "Materials Program Manager, NPI Materials",
-"location": "Fremont",
-"remote": false,
-"url": "https://wellfound.com/jobs/5241254-materials-program-manager-npi-materials",
-"posted": "2026-12-02T00:26:00Z",
-"pay": "$88k \u2013 $132k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5241194",
-"title": "Data Analyst, Supply Chain",
-"location": "Lathrop",
-"remote": false,
-"url": "https://wellfound.com/jobs/5241194-data-analyst-supply-chain",
-"posted": "2026-12-01T00:32:45Z",
-"pay": "$62k \u2013 $113k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5241089",
-"title": "Quality Engineering Manager, Battery",
-"location": "Sparks",
-"remote": false,
-"url": "https://wellfound.com/jobs/5241089-quality-engineering-manager-battery",
-"posted": "2026-12-03T00:27:42Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5241040",
-"title": "Quality Engineer, General Assembly, Megapack",
-"location": "Brookshire",
-"remote": false,
-"url": "https://wellfound.com/jobs/5241040-quality-engineer-general-assembly-megapack",
-"posted": "2026-12-02T00:26:28Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5240284",
-"title": "Sales Supervisor",
-"location": "Toronto",
-"remote": false,
-"url": "https://wellfound.com/jobs/5240284-sales-supervisor",
-"posted": "2026-12-04T00:25:47Z",
-"pay": "$74k \u2013 $112k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5240226",
-"title": "Robotics Technical Project Manager, Actuator, Optimus Manufacturing",
-"location": "Langley",
-"remote": false,
-"url": "https://wellfound.com/jobs/5240226-robotics-technical-project-manager-actuator-optimus-manufacturing",
-"posted": "2026-12-05T00:28:41Z",
-"pay": "$80k \u2013 $191k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5240064",
-"title": "Robotics Mechanical Equipment Design Engineer, Optimus Geartrain Manufacturing",
-"location": "Langley",
-"remote": false,
-"url": "https://wellfound.com/jobs/5240064-robotics-mechanical-equipment-design-engineer-optimus-geartrain-manufacturing",
-"posted": "2026-12-05T00:29:08Z",
-"pay": "$74k \u2013 $171k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5239165",
-"title": "Controls Engineer, Energy",
-"location": "Buffalo",
-"remote": false,
-"url": "https://wellfound.com/jobs/5239165-controls-engineer-energy",
-"posted": "2026-12-04T00:32:55Z",
-"pay": "$75k \u2013 $140k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5238701",
-"title": "Associate Production Manager, Megapack",
-"location": "Brookshire",
-"remote": false,
-"url": "https://wellfound.com/jobs/5238701-associate-production-manager-megapack",
-"posted": "2026-12-04T00:23:54Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5236380",
-"title": "Test Engineer, Powerwall",
-"location": "Sparks",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236380-test-engineer-powerwall",
-"posted": "2026-12-02T00:27:10Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5234737",
-"title": "Associate Manager, Quality Operations, Battery Pack",
-"location": "Sparks",
-"remote": false,
-"url": "https://wellfound.com/jobs/5234737-associate-manager-quality-operations-battery-pack",
-"posted": "2026-12-02T00:23:56Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5234369",
-"title": "Lead Commissioning Engineer",
-"location": "Fremont",
-"remote": false,
-"url": "https://wellfound.com/jobs/5234369-lead-commissioning-engineer",
-"posted": "2026-12-01T00:32:45Z",
-"pay": "$140k \u2013 $240k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5234035",
-"title": "Automated Guided Vehicle Engineer, LFP Electrode",
-"location": "Remote (Sparks, Nevada); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5234035-automated-guided-vehicle-engineer-lfp-electrode",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
 }
 ]
 },
 "the-agency-fund-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "The Agency Fund",
@@ -77020,7 +77153,7 @@
 ]
 },
 "trialspark": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "triumph-arcade": {
@@ -77479,7 +77612,7 @@
 ]
 },
 "trunk-tools": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Trunk Tools",
@@ -78545,11 +78678,11 @@
 ]
 },
 "valthos": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "vannevar-labs": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": []
 },
 "vantage-sh": {
@@ -79184,6 +79317,121 @@
 "url": "https://wellfound.com/jobs/4945632-customer-success-manager-crm-suite",
 "posted": "2026-10-29T00:00:00Z",
 "pay": "$75k \u2013 $115k",
+"no_sponsor": false
+}
+]
+},
+"venturseed": {
+"fetched": "2026-12-09",
+"jobs": [
+{
+"company": "Venturseed",
+"id": "4962674",
+"title": "Founding Mechanical Mechatronics Engineer Equity Only",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4962674-founding-mechanical-mechatronics-engineer-equity-only",
+"posted": "2026-12-08T20:20:37Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "4962673",
+"title": "Founding Applied AI Engineer Engineering Workflows Equity Only",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4962673-founding-applied-ai-engineer-engineering-workflows-equity-only",
+"posted": "2026-12-08T20:20:33Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "4962672",
+"title": "Founding Geometry Kernel Engineer Equity Only",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4962672-founding-geometry-kernel-engineer-equity-only",
+"posted": "2026-12-08T20:20:28Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "4962671",
+"title": "Founding CAD Platform Engineer Equity Only",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4962671-founding-cad-platform-engineer-equity-only",
+"posted": "2026-12-08T20:20:08Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "5153922",
+"title": "Founding Creative Lead \u2014 3D Games, Robotics & Film (NYC; Equity Initially)",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5153922-founding-creative-lead-3d-games-robotics-film-nyc-equity-initially",
+"posted": "2026-12-02T14:35:45Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "4995467",
+"title": "Applied ML Research Engineer Intern \u2014 Game Portability & Runtime Control (Unpaid)",
+"location": "Remote; New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4995467-applied-ml-research-engineer-intern-game-portability-runtime-control-unpaid",
+"posted": "2026-11-07T03:59:09Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "3789665",
+"title": "Founding Growth Lead (0\u21921 SaaS, Equity-Heavy)",
+"location": "Remote; New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/3789665-founding-growth-lead-0-1-saas-equity-heavy",
+"posted": "2026-10-29T17:31:10Z",
+"pay": "$30k \u2013 $60k \u2022 2.0% \u2013 5.0%",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "3496003",
+"title": "IntelliToggle Technical Co-founder \u2014 Robotics, Embedded Systems & Edge AI",
+"location": "Remote; New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/3496003-ai-ml-engineer-intern-advanced-track-summer-fall-2026",
+"posted": "2026-10-23T14:28:20Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "4855285",
+"title": "Co-Founder & CEO \u2014 IntelliToggle (B2B SaaS)",
+"location": "Remote; New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4855285-co-founder-ceo-intellitoggle-b2b-saas",
+"posted": "2026-10-18T15:27:10Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Venturseed",
+"id": "4860590",
+"title": "Founding CEO / Co-Founder \u2014 Portfolio Sales & Marketing Company (Equity Initially)",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4860590-founding-ceo-co-founder-portfolio-sales-marketing-company-equity-initially",
+"posted": "2026-10-18T15:26:45Z",
+"pay": "",
 "no_sponsor": false
 }
 ]
@@ -80089,8 +80337,19 @@
 ]
 },
 "vibe-co-2": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
+{
+"company": "Vibe.co",
+"id": "5245805",
+"title": "Senior Account Executive",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5245805-senior-account-executive",
+"posted": "2026-12-09T01:02:36Z",
+"pay": "$174k \u2013 $236k",
+"no_sponsor": false
+},
 {
 "company": "Vibe.co",
 "id": "5243706",
@@ -80543,7 +80802,7 @@
 ]
 },
 "voicera-io": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-09",
 "jobs": [
 {
 "company": "Voicera.io",
