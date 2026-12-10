@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-10T02:19:17Z",
+"last_run": "2026-12-10T05:24:23Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -3234,6 +3234,7 @@
 "Block:5498131008",
 "Block:5498132008",
 "Block:5499406008",
+"Bloomberg:5265280",
 "BlueVoyant:4840069",
 "BlueVoyant:5130854",
 "BlueVoyant:5131020",
@@ -4829,10 +4830,13 @@
 "Citi:261012602",
 "Citi:261012799",
 "Citi:261012803",
+"Citi:261013889",
 "Citi:261013953",
 "Citi:261014538",
 "Citi:261014862",
 "Citi:261014864",
+"Citi:261014916",
+"Citi:261014924",
 "Citi:261015282",
 "Citi:26970847",
 "Citi:26979800",
@@ -5227,6 +5231,7 @@
 "Composio:01e0e7ad-44a2-44e8-9340-64ca70eff491",
 "Composio:0eae89c6-9f79-42e1-8246-81f336048fa6",
 "Composio:2c05146b-f700-4e08-ab32-82289c09fa21",
+"Composio:3c7358ea-ec67-4493-9f92-78c8d57ed9cc",
 "Composio:45ecceb2-03c3-4b9e-99eb-7c50b3d1c401",
 "Composio:471e584f-f0c5-4648-a215-a267aab7cdab",
 "Composio:58cd02c6-31d4-4f61-9cdf-66f49b3dff0e",
@@ -6791,6 +6796,7 @@
 "Databricks:8910858002",
 "Databricks:8913000002",
 "Databricks:8916552002",
+"Databricks:8918561002",
 "Databricks:8918565002",
 "Databricks:8918882002",
 "Databricks:8920805002",
@@ -15958,6 +15964,7 @@
 "IpserLab:381454",
 "Iris Energy:4900030",
 "Iris Energy:5231830",
+"Iris Energy:5270280",
 "Ironclad:5182960",
 "Isomorph AI:5081931",
 "Isomorph AI:5081933",
@@ -17280,6 +17287,7 @@
 "Listen Labs:06e6a358-e383-4d53-9ec1-7906ea15b0fe",
 "Listen Labs:12f38eb3-51e3-42b5-83a1-d913240dd0d5",
 "Listen Labs:3de6a26e-dfd3-4eca-a243-bc8574af5dc0",
+"Listen Labs:90e5273e-d48e-4775-9e00-20ef7ae268e7",
 "Listen Labs:b511a093-47fe-4af6-a081-916f42ce4b98",
 "LiteLLM:41941f09-c92e-4305-9c2e-afcd660cdedf",
 "LiteLLM:d1adbb67-7b1f-4daf-9863-d1c72069ba47",
@@ -17408,6 +17416,7 @@
 "Mainspring Energy:4866390",
 "Maintouch:123045",
 "Makai Labs:4493319",
+"Makai Labs:4493324",
 "Manthhan Software:4965415",
 "Mantra Softech:3495491",
 "Mantra Softech:5137630",
@@ -17499,6 +17508,7 @@
 "Meesho:cb16706c-296f-4567-a41f-86206a54ee29",
 "Meesho:d2f50690-efbf-45c6-8985-1494901725e6",
 "Meesho:d7924eb1-301e-4098-ab7b-f3a4c92c210a",
+"Meesho:e76198e4-cf6f-44c4-94bc-5cddca50ecf2",
 "Meesho:ee1aa9f3-e5a1-4488-93fb-963127eebe0c",
 "Meesho:f2de8c5f-1636-428d-aaea-af1400142975",
 "Meesho:f4e2e8e1-6863-4fe0-85fb-7840189cad3f",
@@ -22397,9 +22407,12 @@
 "Oracle:351581",
 "Oracle:351606",
 "Oracle:351618",
+"Oracle:351619",
 "Oracle:351620",
 "Oracle:351621",
 "Oracle:351622",
+"Oracle:351623",
+"Oracle:351632",
 "Oracle:351677",
 "Oracle:351678",
 "Oracle:351683",
@@ -23989,6 +24002,11 @@
 "Podium Automation:5044989",
 "Podium Automation:5199096",
 "Podium Automation:5199101",
+"Point72 Asset Management L.P.:4897037",
+"Point72 Asset Management L.P.:4943817",
+"Point72 Asset Management L.P.:4983470",
+"Point72 Asset Management L.P.:5043630",
+"Point72 Asset Management L.P.:5043912",
 "Point72 Asset Management L.P.:5162151",
 "Point72 Asset Management L.P.:5162158",
 "Point72 Asset Management L.P.:5179694",
@@ -24201,6 +24219,7 @@
 "Qualcomm:3095632",
 "Qualcomm:3095637",
 "Qualcomm:3095660",
+"Qualcomm:3095669",
 "Qualcomm:3095710",
 "Qualcomm:3095910",
 "Qualcomm:3095917",
@@ -24282,6 +24301,7 @@
 "Qualcomm:3099133",
 "Qualcomm:3099154",
 "Qualcomm:3099155",
+"Qualcomm:3099158",
 "Qualcomm:3099159",
 "Qualcomm:3099198",
 "Qualcomm:3099210",
@@ -30150,6 +30170,7 @@
 "Waymo:8458879",
 "Waymo:8464008",
 "Waymo:8465430",
+"Waymo:8470516",
 "Wayve:000a7973-cec6-401c-818a-06781f1f6644",
 "Wayve:002821a8-dd53-4737-be19-dc3270f4d39b",
 "Wayve:048d2c93-cd89-4790-b810-ff2c3f7ba514",
@@ -30567,6 +30588,7 @@
 "Zapier:b942f43e-6684-47f5-8caf-36af4cbfa7e8",
 "ZappyHire:4851917",
 "Zeit AI:125414",
+"Zemoso Technologies:5261214",
 "ZenTrades:4437156",
 "ZenTrades:5044777",
 "Zenity:C9.57A",
@@ -33581,7 +33603,7 @@
 ]
 },
 "agencyenterprise": {
-"fetched": "2026-12-07",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "AE Studio",
@@ -33614,17 +33636,6 @@
 "url": "https://wellfound.com/jobs/4970252-office-manager",
 "posted": "2026-11-03T21:15:12Z",
 "pay": "$75k \u2013 $85k",
-"no_sponsor": false
-},
-{
-"company": "AE Studio",
-"id": "4658045",
-"title": "Alignment Scientist/Engineer",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4658045-alignment-scientist-engineer",
-"posted": "2026-10-08T08:14:05Z",
-"pay": "$180k \u2013 $240k",
 "no_sponsor": false
 }
 ]
@@ -35459,7 +35470,7 @@
 ]
 },
 "amplemarket": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Amplemarket",
@@ -39217,7 +39228,7 @@
 "jobs": []
 },
 "brex": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "briidgeone": {
@@ -40071,11 +40082,11 @@
 ]
 },
 "characterai": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "checkhq": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Check",
@@ -41482,7 +41493,7 @@
 ]
 },
 "close-io": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Close",
@@ -41492,17 +41503,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5135432-full-stack-data-analyst-gtm-usa-only-100-remote",
 "posted": "2026-11-23T17:09:46Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Close",
-"id": "5135431",
-"title": "Senior Frontend Engineer \u2013 Marketing (USA Only, 100% Remote)",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5135431-senior-frontend-engineer-marketing-usa-only-100-remote",
-"posted": "2026-11-23T17:09:44Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -43674,17 +43674,17 @@
 ]
 },
 "crosby-3": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Crosby",
-"id": "4881361",
-"title": "Commercial Counsel",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4881361-commercial-counsel",
-"posted": "2026-11-30T00:00:00Z",
-"pay": "$175k \u2013 $220k",
+"id": "5245613",
+"title": "Operations Associate",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245613-operations-associate",
+"posted": "2026-12-09T00:50:49Z",
+"pay": "$100k \u2013 $125k",
 "no_sponsor": false
 },
 {
@@ -43696,6 +43696,17 @@
 "url": "https://wellfound.com/jobs/4869838-commercial-counsel-au",
 "posted": "2026-11-30T00:00:00Z",
 "pay": "$200k \u2013 $250k AUD",
+"no_sponsor": false
+},
+{
+"company": "Crosby",
+"id": "4881361",
+"title": "Commercial Counsel",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/4881361-commercial-counsel",
+"posted": "2026-11-30T00:00:00Z",
+"pay": "$175k \u2013 $220k",
 "no_sponsor": false
 },
 {
@@ -44025,7 +44036,7 @@
 ]
 },
 "crusoe-energy-systems": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Crusoe",
@@ -44447,8 +44458,19 @@
 ]
 },
 "cyberhaven": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "Cyberhaven",
+"id": "4231326",
+"title": "Solutions Engineer (North East)",
+"location": "Austin; Chicago; Columbus",
+"remote": false,
+"url": "https://wellfound.com/jobs/4231326-solutions-engineer-north-east",
+"posted": "2026-12-09T00:22:36Z",
+"pay": "$140k \u2013 $140k",
+"no_sponsor": false
+},
 {
 "company": "Cyberhaven",
 "id": "5101955",
@@ -45675,7 +45697,7 @@
 ]
 },
 "digital-factory-inc": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Digital Factory Inc.",
@@ -46344,7 +46366,7 @@
 ]
 },
 "dorsia_": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "doss-com": {
@@ -47685,7 +47707,7 @@
 ]
 },
 "eveo": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "EveoAI",
@@ -48060,7 +48082,7 @@
 ]
 },
 "farther-finance": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Farther Finance",
@@ -48185,17 +48207,6 @@
 },
 {
 "company": "Farther Finance",
-"id": "4897687",
-"title": "Client Relationship Manager, Wealth Advisory",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4897687-client-relationship-manager-wealth-advisory",
-"posted": "2026-10-27T20:21:36Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Farther Finance",
 "id": "4897686",
 "title": "Advisor Business Development Associate",
 "location": "New York",
@@ -48281,6 +48292,17 @@
 "posted": "2026-10-14T20:21:14Z",
 "pay": "",
 "no_sponsor": false
+},
+{
+"company": "Farther Finance",
+"id": "3523075",
+"title": "Client Transitions Associate",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/3523075-client-transitions-associate",
+"posted": "2026-10-14T20:21:12Z",
+"pay": "",
+"no_sponsor": false
 }
 ]
 },
@@ -48353,8 +48375,52 @@
 "jobs": []
 },
 "fieldguide": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "Fieldguide",
+"id": "5269168",
+"title": "Strategic Account Partner- Audit Transformation",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269168-strategic-account-partner-audit-transformation",
+"posted": "2026-12-10T00:23:32Z",
+"pay": "$200k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Fieldguide",
+"id": "5269000",
+"title": "Solutions Consultant, APAC",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5269000-solutions-consultant-apac",
+"posted": "2026-12-09T12:22:36Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Fieldguide",
+"id": "5245545",
+"title": "Strategic Account Executive, ANZ",
+"location": "Remote; San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5245545-strategic-account-executive-anz",
+"posted": "2026-12-09T00:23:07Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Fieldguide",
+"id": "5245544",
+"title": "Senior Implementation Consultant, EMEA",
+"location": "Remote (Ireland, United Kingdom); United Kingdom",
+"remote": true,
+"url": "https://wellfound.com/jobs/5245544-senior-implementation-consultant-emea",
+"posted": "2026-12-09T00:23:02Z",
+"pay": "\u00a379k \u2013 \u00a398k",
+"no_sponsor": false
+},
 {
 "company": "Fieldguide",
 "id": "5243547",
@@ -48380,10 +48446,10 @@
 {
 "company": "Fieldguide",
 "id": "5243545",
-"title": "Director, Program Management",
+"title": "Services Program Delivery Director",
 "location": "Remote (United States); United States",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243545-director-program-management",
+"url": "https://wellfound.com/jobs/5243545-services-program-delivery-director",
 "posted": "2026-12-08T00:22:53Z",
 "pay": "$201k \u2013 $217k",
 "no_sponsor": false
@@ -48408,17 +48474,6 @@
 "url": "https://wellfound.com/jobs/3628941-smb-account-executive",
 "posted": "2026-12-07T12:22:37Z",
 "pay": "$75k \u2013 $85k",
-"no_sponsor": false
-},
-{
-"company": "Fieldguide",
-"id": "4589652",
-"title": "Program Manager",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4589652-program-manager",
-"posted": "2026-12-05T00:22:59Z",
-"pay": "$189k \u2013 $209k",
 "no_sponsor": false
 },
 {
@@ -48540,39 +48595,6 @@
 "url": "https://wellfound.com/jobs/4607346-enterprise-account-executive-corporate",
 "posted": "2026-11-10T00:00:00Z",
 "pay": "$125k \u2013 $140k",
-"no_sponsor": false
-},
-{
-"company": "Fieldguide",
-"id": "4986222",
-"title": "Lead/Principal/Staff Product Manager, Corporate Internal Audit",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4986222-lead-principal-staff-product-manager-corporate-internal-audit",
-"posted": "2026-11-05T00:23:09Z",
-"pay": "$200k \u2013 $315k",
-"no_sponsor": false
-},
-{
-"company": "Fieldguide",
-"id": "4986221",
-"title": "Lead/Principal Product Manager, Tax Agents",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4986221-lead-principal-product-manager-tax-agents",
-"posted": "2026-11-05T00:23:07Z",
-"pay": "$205k \u2013 $275k",
-"no_sponsor": false
-},
-{
-"company": "Fieldguide",
-"id": "4901641",
-"title": "Senior Engineering Manager, Platform",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4901641-senior-engineering-manager-platform",
-"posted": "2026-10-28T23:23:08Z",
-"pay": "$250k \u2013 $270k",
 "no_sponsor": false
 }
 ]
@@ -49979,7 +50001,7 @@
 ]
 },
 "fluxauto": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Flux Auto",
@@ -50023,28 +50045,6 @@
 "url": "https://wellfound.com/jobs/2735830-2-robotics-engineer-path-planning",
 "posted": "2026-11-14T22:50:04Z",
 "pay": "\u20b93L \u2013 \u20b910L",
-"no_sponsor": false
-},
-{
-"company": "Flux Auto",
-"id": "4824015",
-"title": "Deep Learning Engineer",
-"location": "Bangalore Urban",
-"remote": false,
-"url": "https://wellfound.com/jobs/4824015-deep-learning-engineer",
-"posted": "2026-10-09T08:33:50Z",
-"pay": "\u20b93L \u2013 \u20b98L",
-"no_sponsor": false
-},
-{
-"company": "Flux Auto",
-"id": "2063506",
-"title": "Control System Engineer (On-site)",
-"location": "Bangalore Urban",
-"remote": false,
-"url": "https://wellfound.com/jobs/2063506-control-system-engineer-on-site",
-"posted": "2026-10-09T08:22:58Z",
-"pay": "\u20b93L \u2013 \u20b912L",
 "no_sponsor": false
 }
 ]
@@ -50260,7 +50260,7 @@
 ]
 },
 "fpjs": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "frequency-cx-1": {
@@ -51611,11 +51611,11 @@
 "jobs": []
 },
 "gomotive": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "google": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Google",
@@ -51867,7 +51867,7 @@
 ]
 },
 "gradient-ai-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "gray-swan-ai": {
@@ -52894,7 +52894,7 @@
 ]
 },
 "homelight": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "horizon3-ai-1": {
@@ -53994,7 +53994,7 @@
 ]
 },
 "january-tech": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "January",
@@ -55946,7 +55946,7 @@
 ]
 },
 "lapel": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Lapel",
@@ -57397,7 +57397,7 @@
 ]
 },
 "lunar-systems-inc": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Lunar",
@@ -57483,7 +57483,7 @@
 "jobs": []
 },
 "mactores-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Mactores",
@@ -57581,8 +57581,30 @@
 ]
 },
 "madison-reed": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "Madison Reed",
+"id": "5267954",
+"title": "Hair Color Bar Assistant, Licensed Cosmetologist",
+"location": "Tampa",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267954-hair-color-bar-assistant-licensed-cosmetologist",
+"posted": "2026-12-09T11:14:04Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Madison Reed",
+"id": "5267953",
+"title": "Hair Color Bar Assistant, Licensed Cosmetologist",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267953-hair-color-bar-assistant-licensed-cosmetologist",
+"posted": "2026-12-09T11:14:02Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Madison Reed",
 "id": "5243426",
@@ -57780,28 +57802,6 @@
 "posted": "2026-11-24T21:16:37Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "Madison Reed",
-"id": "5135507",
-"title": "Director of Product, HCB technology",
-"location": "San Francisco; San Francisco Bay Area",
-"remote": false,
-"url": "https://wellfound.com/jobs/5135507-director-of-product-hcb-technology",
-"posted": "2026-11-23T21:15:10Z",
-"pay": "$200k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Madison Reed",
-"id": "5130422",
-"title": "General Manager, Licensed Cosmetologist",
-"location": "Thousand Oaks",
-"remote": false,
-"url": "https://wellfound.com/jobs/5130422-general-manager-licensed-cosmetologist",
-"posted": "2026-11-21T11:13:17Z",
-"pay": "$70k \u2013 $70k",
-"no_sponsor": false
 }
 ]
 },
@@ -57844,7 +57844,7 @@
 ]
 },
 "manufex": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Manufex",
@@ -59403,7 +59403,7 @@
 ]
 },
 "metriport-2": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Metriport",
@@ -60074,19 +60074,8 @@
 "jobs": []
 },
 "mochi-health": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
-{
-"company": "Mochi Health",
-"id": "5245356",
-"title": "Warehouse & Fulfillment Associate",
-"location": "Houston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5245356-warehouse-fulfillment-associate",
-"posted": "2026-12-08T11:17:14Z",
-"pay": "",
-"no_sponsor": false
-},
 {
 "company": "Mochi Health",
 "id": "5245355",
@@ -60095,17 +60084,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5245355-member-experience-representative-messaging",
 "posted": "2026-12-08T11:17:12Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Mochi Health",
-"id": "5137657",
-"title": "Nurse Practitioner - Virtual Primary Care",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/5137657-nurse-practitioner-virtual-primary-care",
-"posted": "2026-11-25T11:20:15Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -60275,8 +60253,19 @@
 "jobs": []
 },
 "mongodb": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "MongoDB",
+"id": "5254500",
+"title": "Senior Project Manager - Professional Services",
+"location": "Remote (Washington DC, District of Columbia); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5254500-senior-project-manager-professional-services",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$118k \u2013 $231k",
+"no_sponsor": false
+},
 {
 "company": "MongoDB",
 "id": "5241751",
@@ -60484,17 +60473,6 @@
 "url": "https://wellfound.com/jobs/5183360-2027-finance-intern-san-francisco",
 "posted": "2026-11-20T10:36:53Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "MongoDB",
-"id": "5183299",
-"title": "Senior Solutions Architect - Application Modernization",
-"location": "California; Los Angeles; San Diego; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5183299-senior-solutions-architect-application-modernization",
-"posted": "2026-11-20T11:07:36Z",
-"pay": "$104k \u2013 $204k",
 "no_sponsor": false
 }
 ]
@@ -64400,7 +64378,7 @@
 ]
 },
 "palantir-technologies": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Palantir Technologies",
@@ -65320,7 +65298,7 @@
 "jobs": []
 },
 "pave-3": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "payhawk": {
@@ -65549,7 +65527,7 @@
 ]
 },
 "peloton": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "perchwell": {
@@ -65655,7 +65633,7 @@
 "jobs": []
 },
 "permitflow": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "PermitFlow",
@@ -66282,7 +66260,7 @@
 ]
 },
 "point72-asset-management-l-p-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Point72 Asset Management L.P.",
@@ -66403,6 +66381,105 @@
 "url": "https://wellfound.com/jobs/5161456-software-engineer-pmra-systems",
 "posted": "2026-11-24T00:00:00Z",
 "pay": "$150k \u2013 $225k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "5043912",
+"title": "Data Security Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5043912-data-security-engineer",
+"posted": "2026-11-11T07:54:00Z",
+"pay": "$180k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "5043630",
+"title": "Endpoint Security Engineer, Technology",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5043630-endpoint-security-engineer-technology",
+"posted": "2026-11-11T07:45:30Z",
+"pay": "$170k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "5043312",
+"title": "Compliance Tech Lead",
+"location": "Remote (United States); Stamford",
+"remote": true,
+"url": "https://wellfound.com/jobs/5043312-compliance-tech-lead",
+"posted": "2026-11-11T11:13:11Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "4983470",
+"title": "Network Engineer, Systematic Trading Infrastructure",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4983470-network-engineer-systematic-trading-infrastructure",
+"posted": "2026-11-03T16:25:27Z",
+"pay": "$200k \u2013 $300k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "4943817",
+"title": "Systems Engineer, Collaboration Technology",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4943817-systems-engineer-collaboration-technology",
+"posted": "2026-10-29T16:35:52Z",
+"pay": "$185k \u2013 $220k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "4897037",
+"title": "IT Operations Engineer, Data Center Technology",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4897037-it-operations-engineer-data-center-technology",
+"posted": "2026-10-26T11:00:53Z",
+"pay": "$150k \u2013 $225k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "4867555",
+"title": "2028 Point72 Academy Investment Analyst Summer Internship Program - US",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/4867555-2028-point72-academy-investment-analyst-summer-internship-program-us",
+"posted": "2026-10-19T12:01:48Z",
+"pay": "$120k \u2013 $140k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "4849305",
+"title": "2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4849305-2027-summer-internship-ms-phd-data-scientist-proprietary-research",
+"posted": "2026-10-14T10:13:20Z",
+"pay": "$130k \u2013 $175k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "4848040",
+"title": "2027 Summer Internship \u2013 Software Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4848040-2027-summer-internship-software-engineer",
+"posted": "2026-10-14T10:20:41Z",
+"pay": "",
 "no_sponsor": false
 }
 ]
@@ -68783,7 +68860,7 @@
 ]
 },
 "rentableapts": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "revolut-12": {
@@ -76156,7 +76233,7 @@
 ]
 },
 "the-walt-disney-company": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Walt Disney",
@@ -82362,7 +82439,7 @@
 ]
 },
 "withglide": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Glide",
@@ -82389,7 +82466,7 @@
 ]
 },
 "withspotme": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "wolters-kluwer": {
@@ -83275,7 +83352,7 @@
 ]
 },
 "xds-5": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "XDS",
@@ -84254,7 +84331,7 @@
 ]
 },
 "zoocad": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Zoo",
