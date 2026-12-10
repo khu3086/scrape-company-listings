@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-09T23:13:12Z",
+"last_run": "2026-12-10T02:19:17Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -1735,6 +1735,7 @@
 "Anthropic:5505956008",
 "Anthropic:5506000008",
 "Anthropic:5506813008",
+"Anthropic:5506994008",
 "Antier Solutions Pvt. Ltd.:5149736",
 "Anyscale:01aef589-e268-4b22-b513-d1f9f076210f",
 "Anyscale:02ed9406-2b43-4009-a80f-2dd94e2f6e96",
@@ -2616,8 +2617,10 @@
 "Armadin:a9a8c8e2-3b1b-43fc-811a-e54a2a5a8c2b",
 "Armadin:ad08ec3f-c29d-4b02-873e-73e06d16aa52",
 "Armadin:afb209b9-94dc-47a5-a71a-108554913aa0",
+"Armadin:c67e3b05-55ee-4c28-b75a-631102bab039",
 "Armadin:c6ec43cc-da88-4196-9407-9fc647321eea",
 "Armadin:f3be2b09-77d6-42c8-b126-f5cfe6aa0811",
+"Armadin:f5b86435-5376-4c3a-9d1a-6fa750daa4c5",
 "Armadin:fa5fee31-cd7d-4213-b934-59623a170443",
 "Armory Medical:5087801",
 "Arq:3f714ba2-e37a-471f-aa20-fe86c22d65d4",
@@ -2954,6 +2957,7 @@
 "Basis:9a6ccd36-3fe4-4e49-b81e-a9f934d9ec01",
 "Basis:b308b8d3-4832-46c0-8b6f-459cd34dbd7e",
 "Basis:d0c983cf-214a-4d03-9ef4-e680ddf5022b",
+"Basis:e83af19e-a5a3-4894-b9dc-2ae87c016c2e",
 "Basis:f0b062a4-951c-45c4-849c-aa327c49d3be",
 "Basis:fd05d141-035d-4c6c-b527-c183f234cab8",
 "Bask Health:4657077",
@@ -3401,6 +3405,10 @@
 "Brex:8971408002",
 "Brex:8971763002",
 "Brex:8972920002",
+"Brex:8978901002",
+"Brex:8980162002",
+"Brex:8980173002",
+"Brex:8980176002",
 "Broccoli AI:100502",
 "BrowserStack:JR103577",
 "BrowserStack:JR103661",
@@ -5435,6 +5443,7 @@
 "CoreWeave:4717371006",
 "CoreWeave:4717610006",
 "CoreWeave:4717711006",
+"CoreWeave:4718129006",
 "CoreWeave:4718155006",
 "CoreWeave:4718789006",
 "CoreWeave:4718797006",
@@ -5978,6 +5987,7 @@
 "Crusoe Energy:234c4f43-1072-48d0-8e3e-abea34f4770f",
 "Crusoe Energy:23b5f7b3-d184-4a43-8cb2-1ff3b0b96903",
 "Crusoe Energy:2601c3ec-318b-42f8-ab43-793bb7c4d2ba",
+"Crusoe Energy:2729de87-1483-4ed3-9cab-4557e57f2aaf",
 "Crusoe Energy:2875f7e1-7cfc-41d4-ba4d-1ed6be4939c8",
 "Crusoe Energy:2b1c55f2-0c03-4d01-8814-f19ead2d4ad6",
 "Crusoe Energy:2b914d2b-1543-44b7-8393-cd9def4f3c6a",
@@ -6004,6 +6014,7 @@
 "Crusoe Energy:7081cd4c-dda9-44d0-a4aa-41d4a5b7ddb9",
 "Crusoe Energy:77fd5b64-e64a-4620-a115-fadf37f25e89",
 "Crusoe Energy:783c32fd-a710-4320-a839-7d81513c2d0e",
+"Crusoe Energy:791ee0bd-6ce8-4cc3-8464-9ce1076233bc",
 "Crusoe Energy:7db491a6-5adc-443c-8513-f4c0743178c7",
 "Crusoe Energy:817b6af3-de5b-4f23-b995-e4aa500bc261",
 "Crusoe Energy:85137d1f-83ac-4685-8631-0922bae2649e",
@@ -6030,11 +6041,13 @@
 "Crusoe Energy:a977aa96-1c7e-48e8-883b-19a1f59e9b2d",
 "Crusoe Energy:ab5a5395-5480-4731-9053-3906b0f92f23",
 "Crusoe Energy:ae617133-d56a-4020-812f-08e071dd2daa",
+"Crusoe Energy:b0a39581-eb77-4a2e-a0d9-d9d273477704",
 "Crusoe Energy:b1b99030-d393-4329-80fe-5bc2e4c93b03",
 "Crusoe Energy:b7c56a8a-2dc0-4614-aa67-b8b3566acdc8",
 "Crusoe Energy:b829a1d0-3a4d-4a77-bda0-5ba8703486aa",
 "Crusoe Energy:b9ca6b48-29ef-4442-aa51-f55ab360d2c7",
 "Crusoe Energy:bbdb053a-e04d-4fac-8c6c-6308a0b69198",
+"Crusoe Energy:bf236466-dee0-482d-bc28-0f8671227aa0",
 "Crusoe Energy:c0733130-91d2-4efc-be0a-0deb87530f16",
 "Crusoe Energy:c08a297f-2be4-467f-85c0-24f9ad0bec8e",
 "Crusoe Energy:c85a1046-36f8-4381-907c-531b12a447e2",
@@ -8607,6 +8620,7 @@
 "GitHub:8889",
 "GitHub:8925",
 "GitHub:8955",
+"GitHub:9153",
 "GitLab:8478405002",
 "GitLab:8615268002",
 "GitLab:8615319002",
@@ -8654,6 +8668,7 @@
 "GitLab:8940982002",
 "GitLab:8943104002",
 "GitLab:8970804002",
+"GitLab:8977518002",
 "Glean:743999708013815",
 "GlobalLogic:5022520",
 "Gnani.ai:AI-Ben-2026-08-07-118",
@@ -9619,6 +9634,7 @@
 "Google:120535930686579398",
 "Google:120555015642194630",
 "Google:120619925482939078",
+"Google:120636467281044166",
 "Google:120664739977011910",
 "Google:120683810973983430",
 "Google:120698901341577926",
@@ -10337,6 +10353,7 @@
 "Google:141571660716090054",
 "Google:141605742086890182",
 "Google:141675067154014918",
+"Google:141676721790165702",
 "Google:141690061958587078",
 "Google:141714374694707910",
 "Google:141754452108288710",
@@ -12001,6 +12018,7 @@
 "Higgsfield:c6ab1b04-6ec6-411e-afe0-6f97040925a9",
 "Higgsfield:e1935e3c-402d-4479-a0dd-d797a9d82d8a",
 "Higgsfield:edbbd417-0020-48dc-a4ce-14e87b729a7d",
+"Hippocratic AI:092b44a8-fd0b-4b18-97a5-541e8cbd825c",
 "Hippocratic AI:16bc4536-04ae-41c7-94f7-53b66b2572a3",
 "Hippocratic AI:184f3142-fbd1-4b1e-a421-c4044e9db375",
 "Hippocratic AI:1f9fdd19-3b9e-4b25-a2e7-d2a8c487880c",
@@ -12156,6 +12174,7 @@
 "Huvo AI:4544645",
 "Hyperbolic:0cd2cbf3-bc38-4e02-84c1-ac7a7c285105",
 "Hyperbolic:38121cf9-aa24-44f6-a500-ebcd2d3ca3ef",
+"Hyperbolic:62aba278-76f3-472d-a37f-aa0c95719492",
 "Hyperbolic:642f1233-6208-4367-a0da-584b42a7e45e",
 "Hyperbolic:668d9b32-b1f5-41a6-9e8e-5e3978ec555c",
 "Hyperbolic:7032b5b6-3ecf-447f-a40c-e522807d807b",
@@ -17451,6 +17470,7 @@
 "Medidata Solutions:4888352",
 "Medidata Solutions:5126260",
 "Medtronic:5076737",
+"Medtronic:5266581",
 "Meesho:040a5a75-28d2-4b56-904b-071c41d4ea90",
 "Meesho:19954b1f-3bbc-44b6-b836-65c0f854953b",
 "Meesho:1c0052a9-6664-4602-9aad-0e250d9c0980",
@@ -22431,6 +22451,7 @@
 "Oracle:351960",
 "Oracle:351961",
 "Oracle:351989",
+"Oracle:351999",
 "Oracle:352053",
 "Oracle:352054",
 "Oracle:352061",
@@ -22445,6 +22466,7 @@
 "Oracle:352146",
 "Oracle:352168",
 "Oracle:352171",
+"Oracle:352214",
 "Oracle:352224",
 "Oracle:352231",
 "Oracle:352242",
@@ -22485,14 +22507,17 @@
 "Oracle:352834",
 "Oracle:352928",
 "Oracle:352945",
+"Oracle:352946",
 "Oracle:352964",
 "Oracle:353000",
 "Oracle:353001",
 "Oracle:353002",
+"Oracle:353004",
 "Oracle:353021",
 "Oracle:353028",
 "Oracle:353034",
 "Oracle:353035",
+"Oracle:353038",
 "Oracle:353105",
 "Oracle:353111",
 "Oracle:353115",
@@ -22502,6 +22527,8 @@
 "Oracle:353253",
 "Oracle:353310",
 "Oracle:353311",
+"Oracle:353384",
+"Oracle:353409",
 "Oracle:353426",
 "Orangewood Labs:85857",
 "Orangewood Labs:98324",
@@ -23174,6 +23201,7 @@
 "Palo Alto Networks:JR-025549",
 "Palo Alto Networks:JR-025550",
 "Palo Alto Networks:JR-025558",
+"Palo Alto Networks:JR-025584",
 "PandaDoc:5153972",
 "Paperless Post:4851971",
 "Parachute Health:5009130",
@@ -24007,6 +24035,7 @@
 "Prachub:5178816",
 "PranaTree:4903412",
 "PreSales Collective:5203700",
+"Priceline:5258350",
 "Prime Intellect:07f6f7bc-5f5b-4565-8897-9876763198dd",
 "Prime Intellect:26c41d54-f823-4aac-8fdf-4e78fc760184",
 "Prime Intellect:297d925e-5a42-40bd-b02f-5c928d226f18",
@@ -24438,6 +24467,7 @@
 "Ramp:b7514711-8a29-4bd2-a97a-967be14e336f",
 "Ramp:baa94095-c976-46d0-8d18-25a951950714",
 "Ramp:be496b52-cfbf-494e-b862-61fb4a188b24",
+"Ramp:be75224c-854c-4a55-9da5-62ca2dcc09df",
 "Ramp:c0a71032-1efb-40dc-b1e8-aa0f30cd5961",
 "Ramp:cf3516f6-4d6b-4872-831f-c8ef4a3078ee",
 "Ramp:d1183b00-6590-4fe4-a585-28d84e578fe3",
@@ -26826,6 +26856,7 @@
 "Snowflake:ac537112-ca39-4f5e-8165-a70e7c782f63",
 "Snowflake:acbe3667-1be2-4880-9d5b-969eb6127b7c",
 "Snowflake:adcd1339-0d66-4d54-8af5-1e0ca6389835",
+"Snowflake:adcfbd9c-cd74-42a8-93ba-f0109d8b08f9",
 "Snowflake:aeb3fed3-b66c-475f-809c-06a456be6fb7",
 "Snowflake:aed3879e-4337-469d-ae9a-97c9fd308f9a",
 "Snowflake:afaaccae-b713-4432-9c04-cc8b1be52d59",
@@ -28904,6 +28935,8 @@
 "TikTok:5240530",
 "TikTok:5241480",
 "TikTok:5244013",
+"TikTok:5250410",
+"TikTok:5253040",
 "TikTok:5255650",
 "TikTok:5258430",
 "TikTok:5262790",
@@ -29666,6 +29699,7 @@
 "Verizon 5G Labs:5236392",
 "Verizon 5G Labs:5236696",
 "Verizon 5G Labs:5236944",
+"Verizon 5G Labs:5256934",
 "Verizon:5148349",
 "Vertex:4901333",
 "Very:3807652",
@@ -30212,6 +30246,7 @@
 "Wayve:ff2f5234-99c2-4eae-b5c6-e8d719da4e4e",
 "WeKnow Group:3721620",
 "Weave:5153877",
+"Weill Cornell Medicine:5264560",
 "Wells Fargo:R-523934",
 "Wells Fargo:R-525803",
 "Wells Fargo:R-535136",
@@ -30507,6 +30542,7 @@
 "YipitData:4901395",
 "YipitData:5127280",
 "YipitData:5137784",
+"YipitData:5269113",
 "Yotta Data Services:https://yotta.darwinbox.in/ms/candidatev2/main/careers/allJobs#application engineer|new delhi, delhi, india",
 "Yotta Data Services:https://yotta.darwinbox.in/ms/candidatev2/main/careers/allJobs#artificial intelligence engineer|mumbai, maharashtra, india",
 "Yotta Data Services:https://yotta.darwinbox.in/ms/candidatev2/main/careers/allJobs#bms shift engineer|noida, uttar pradesh, india",
@@ -30671,6 +30707,7 @@
 "Zoox:7dd45151-9d8a-45a4-bb33-86fb88c1995d",
 "Zoox:7e395094-feb1-49c1-bc74-009a2074d686",
 "Zoox:8102c816-7ce1-49c8-8093-f46c8074652c",
+"Zoox:81acae8d-80ac-42ae-a60b-15a9efadd002",
 "Zoox:82349ccb-1e23-4124-866b-bb235a702513",
 "Zoox:8321d00e-9e2b-4947-a37e-fdbad7dcd637",
 "Zoox:8356bb90-10cf-4c91-ba81-11acff1bdf60",
@@ -32752,7 +32789,7 @@
 "jobs": []
 },
 "abbott-laboratories": {
-"fetched": "2026-12-06",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Abbott Laboratories",
@@ -33752,7 +33789,7 @@
 ]
 },
 "aios-tech": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "AIOS",
@@ -35809,7 +35846,7 @@
 "jobs": []
 },
 "ariveguru-technology-solutions": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Ariveguru Technology Solutions",
@@ -38798,7 +38835,7 @@
 ]
 },
 "botsync": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Botsync",
@@ -38951,8 +38988,162 @@
 ]
 },
 "braze": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "Braze",
+"id": "5269115",
+"title": "Lead System Administrator",
+"location": "Toronto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5269115-lead-system-administrator",
+"posted": "2026-12-09T21:09:06Z",
+"pay": "$104k \u2013 $163k CAD",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5269114",
+"title": "Business Development Representative",
+"location": "S\u00e3o Paulo",
+"remote": false,
+"url": "https://wellfound.com/jobs/5269114-business-development-representative",
+"posted": "2026-12-09T21:09:03Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5267761",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267761-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-09T11:09:30Z",
+"pay": "$154k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5267759",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267759-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-09T11:09:27Z",
+"pay": "$154k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5267754",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Indianapolis",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267754-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-09T11:09:25Z",
+"pay": "$154k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5267749",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Atlanta",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267749-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-09T11:09:23Z",
+"pay": "$154k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5267743",
+"title": "Senior Account Executive, Commercial (SMB)",
+"location": "Sydney",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267743-senior-account-executive-commercial-smb",
+"posted": "2026-12-09T11:09:16Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5245502",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Los Angeles",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245502-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-08T21:08:52Z",
+"pay": "$154k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5245501",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Denver",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245501-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-08T21:08:50Z",
+"pay": "$154k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5245500",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245500-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-08T21:08:47Z",
+"pay": "$154k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5245499",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245499-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-08T21:08:45Z",
+"pay": "$163k \u2013 $232k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5245498",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245498-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-08T21:08:43Z",
+"pay": "$172k \u2013 $232k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5245497",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245497-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-08T21:08:41Z",
+"pay": "$181k \u2013 $232k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5245496",
+"title": "Director of Product Marketing AI, Data, and Orchestration",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245496-director-of-product-marketing-ai-data-and-orchestration",
+"posted": "2026-12-08T21:08:37Z",
+"pay": "$181k \u2013 $232k",
+"no_sponsor": false
+},
 {
 "company": "Braze",
 "id": "5035158",
@@ -39017,160 +39208,6 @@
 "url": "https://wellfound.com/jobs/5236222-technical-architect",
 "posted": "2026-12-05T11:08:51Z",
 "pay": "$76k \u2013 $109k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236221",
-"title": "Technical Architect",
-"location": "Indianapolis",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236221-technical-architect",
-"posted": "2026-12-05T11:08:49Z",
-"pay": "$76k \u2013 $109k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236219",
-"title": "Technical Architect",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236219-technical-architect",
-"posted": "2026-12-05T11:08:47Z",
-"pay": "$76k \u2013 $109k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236218",
-"title": "Technical Architect",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236218-technical-architect",
-"posted": "2026-12-05T11:08:45Z",
-"pay": "$76k \u2013 $109k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236217",
-"title": "Technical Architect",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236217-technical-architect",
-"posted": "2026-12-05T11:08:43Z",
-"pay": "$76k \u2013 $109k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236215",
-"title": "Account Manager, Strategic",
-"location": "Portland",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236215-account-manager-strategic",
-"posted": "2026-12-05T11:08:41Z",
-"pay": "$65k \u2013 $93k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236213",
-"title": "Technical Architect",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236213-technical-architect",
-"posted": "2026-12-05T11:08:39Z",
-"pay": "$90k \u2013 $128k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236212",
-"title": "Technical Architect",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236212-technical-architect",
-"posted": "2026-12-05T11:08:37Z",
-"pay": "$90k \u2013 $128k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236211",
-"title": "Technical Architect",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236211-technical-architect",
-"posted": "2026-12-05T11:08:35Z",
-"pay": "$81k \u2013 $115k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5236210",
-"title": "Technical Architect",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236210-technical-architect",
-"posted": "2026-12-05T11:08:29Z",
-"pay": "$86k \u2013 $122k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5206901",
-"title": "Technical Account Manager",
-"location": "London",
-"remote": false,
-"url": "https://wellfound.com/jobs/5206901-technical-account-manager",
-"posted": "2026-12-04T21:08:47Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5191424",
-"title": "Executive Assistant, Legal",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5191424-executive-assistant-legal",
-"posted": "2026-12-03T21:09:09Z",
-"pay": "$70k \u2013 $110k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5191423",
-"title": "Executive Assistant, Legal",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5191423-executive-assistant-legal",
-"posted": "2026-12-03T21:09:07Z",
-"pay": "$74k \u2013 $116k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5191420",
-"title": "Executive Assistant, Legal",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5191420-executive-assistant-legal",
-"posted": "2026-12-03T21:09:06Z",
-"pay": "$78k \u2013 $122k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5191419",
-"title": "Email Deliverability Consultant",
-"location": "Remote (United States)",
-"remote": true,
-"url": "https://wellfound.com/jobs/5191419-email-deliverability-consultant",
-"posted": "2026-12-03T21:09:04Z",
-"pay": "$68k \u2013 $98k",
 "no_sponsor": false
 }
 ]
@@ -39888,7 +39925,7 @@
 "jobs": []
 },
 "casca-3": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Casca",
@@ -43162,7 +43199,7 @@
 "jobs": []
 },
 "counsel-health": {
-"fetched": "2026-12-05",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Counsel Health",
@@ -43183,17 +43220,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4867251-medical-director",
 "posted": "2026-10-19T23:42:32Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Counsel Health",
-"id": "4817922",
-"title": "Physician AI Engineer",
-"location": "Remote (United States); New York",
-"remote": true,
-"url": "https://wellfound.com/jobs/4817922-physician-ai-engineer",
-"posted": "2026-10-07T23:44:20Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -43423,7 +43449,7 @@
 ]
 },
 "cribl_io": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Cribl",
@@ -45112,7 +45138,7 @@
 ]
 },
 "datadome-2": {
-"fetched": "2026-12-04",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "datagrail": {
@@ -46022,7 +46048,7 @@
 ]
 },
 "domino-data-lab": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Domino Data Lab",
@@ -46836,8 +46862,52 @@
 ]
 },
 "elasticsearch": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "Elastic",
+"id": "5258089",
+"title": "Principal Software Developer (Java) - Security - Elasticsearch",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5258089-principal-software-developer-java-security-elasticsearch",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$159k \u2013 $252k",
+"no_sponsor": false
+},
+{
+"company": "Elastic",
+"id": "5250938",
+"title": "Principal Software Engineer (Java) - Security - Elasticsearch",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5250938-principal-software-engineer-java-security-elasticsearch",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$159k \u2013 $252k",
+"no_sponsor": false
+},
+{
+"company": "Elastic",
+"id": "5250289",
+"title": "GenAI Security - Principal Security Research Engineer",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5250289-genai-security-principal-security-research-engineer",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$159k \u2013 $252k",
+"no_sponsor": false
+},
+{
+"company": "Elastic",
+"id": "5245242",
+"title": "Senior Software Developer - Storage Engine, Database Internals - Elasticsearch",
+"location": "Remote (Canada); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5245242-senior-software-developer-storage-engine-database-internals-elasticsearch",
+"posted": "2026-12-07T07:59:07Z",
+"pay": "$128k \u2013 $203k",
+"no_sponsor": false
+},
 {
 "company": "Elastic",
 "id": "5241133",
@@ -47012,50 +47082,6 @@
 "url": "https://wellfound.com/jobs/5140569-sr-solutions-architect-mid-market-west-presales",
 "posted": "2026-11-24T17:18:46Z",
 "pay": "$107k \u2013 $170k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5140324",
-"title": "Mid Market Account Executive - California",
-"location": "Remote (California, United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5140324-mid-market-account-executive-california",
-"posted": "2026-11-24T10:33:49Z",
-"pay": "$157k \u2013 $248k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5140250",
-"title": "Mid Market Account Executive - Southeast",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5140250-mid-market-account-executive-southeast",
-"posted": "2026-11-24T10:35:48Z",
-"pay": "$78k \u2013 $124k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5140214",
-"title": "Mid Market Account Executive (Expand) - Atlanta",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5140214-mid-market-account-executive-expand-atlanta",
-"posted": "2026-11-24T10:34:56Z",
-"pay": "$78k \u2013 $124k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5133250",
-"title": "Principal Software Developer - Search Infra - Elasticsearch",
-"location": "Remote (Canada); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5133250-principal-software-developer-search-infra-elasticsearch",
-"posted": "2026-11-20T18:38:42Z",
-"pay": "$154k \u2013 $243k",
 "no_sponsor": false
 }
 ]
@@ -49160,7 +49186,7 @@
 ]
 },
 "fleetrover": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Class8",
@@ -49679,7 +49705,7 @@
 ]
 },
 "flox-dev": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Flox",
@@ -50159,7 +50185,7 @@
 ]
 },
 "forward-networks": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "foxo-2": {
@@ -51131,8 +51157,41 @@
 ]
 },
 "github": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "GitHub",
+"id": "5263775",
+"title": "Principal Engineering Manager",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5263775-principal-engineering-manager",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$165k \u2013 $437k",
+"no_sponsor": false
+},
+{
+"company": "GitHub",
+"id": "5262112",
+"title": "Staff Product Manager, Metrics & Insights",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5262112-staff-product-manager-metrics-insights",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$144k \u2013 $383k",
+"no_sponsor": false
+},
+{
+"company": "GitHub",
+"id": "5261692",
+"title": "Staff Software Engineer, Planning and Tracking",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5261692-staff-software-engineer-planning-and-tracking",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$127k \u2013 $339k",
+"no_sponsor": false
+},
 {
 "company": "GitHub",
 "id": "5229427",
@@ -51319,45 +51378,23 @@
 "posted": "2026-11-06T00:00:00Z",
 "pay": "$127k \u2013 $339k",
 "no_sponsor": false
-},
-{
-"company": "GitHub",
-"id": "5018629",
-"title": "Support Engineer III",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5018629-support-engineer-iii",
-"posted": "2026-11-06T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "GitHub",
-"id": "5015855",
-"title": "Senior Software Engineer, Compute Platform",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5015855-senior-software-engineer-compute-platform",
-"posted": "2026-11-06T00:00:00Z",
-"pay": "$127k \u2013 $339k",
-"no_sponsor": false
-},
-{
-"company": "GitHub",
-"id": "5012162",
-"title": "Staff Manager, Product Security Response",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5012162-staff-manager-product-security-response",
-"posted": "2026-11-05T00:00:00Z",
-"pay": "$144k \u2013 $383k",
-"no_sponsor": false
 }
 ]
 },
 "gitlab": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "GitLab",
+"id": "5247687",
+"title": "Staff Security Engineer, IAM",
+"location": "Remote (Canada, United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5247687-staff-security-engineer-iam",
+"posted": "2026-12-07T16:21:02Z",
+"pay": "$168k \u2013 $238k",
+"no_sponsor": false
+},
 {
 "company": "GitLab",
 "id": "5238955",
@@ -51566,22 +51603,11 @@
 "posted": "2026-11-17T10:54:24Z",
 "pay": "$152k \u2013 $220k",
 "no_sponsor": false
-},
-{
-"company": "GitLab",
-"id": "5131294",
-"title": "Professional Services Technical Architect - West",
-"location": "Remote (Canada); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5131294-professional-services-technical-architect-west",
-"posted": "2026-11-20T13:54:40Z",
-"pay": "",
-"no_sponsor": false
 }
 ]
 },
 "glossgenius": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "gomotive": {
@@ -52605,8 +52631,41 @@
 "jobs": []
 },
 "hexmodal-technologies-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "Hexmodal Technologies",
+"id": "5087986",
+"title": "Product Marketing Manager",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5087986-product-marketing-manager",
+"posted": "2026-12-10T01:13:56Z",
+"pay": "$125k \u2013 $135k",
+"no_sponsor": false
+},
+{
+"company": "Hexmodal Technologies",
+"id": "4825010",
+"title": "Sales Development Representative",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4825010-sales-development-representative",
+"posted": "2026-12-10T01:13:56Z",
+"pay": "$100k \u2013 $115k",
+"no_sponsor": false
+},
+{
+"company": "Hexmodal Technologies",
+"id": "4825000",
+"title": "Enterprise Events Associate",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4825000-enterprise-events-associate",
+"posted": "2026-12-10T01:13:54Z",
+"pay": "$72k \u2013 $80k",
+"no_sponsor": false
+},
 {
 "company": "Hexmodal Technologies",
 "id": "4825012",
@@ -52653,28 +52712,6 @@
 },
 {
 "company": "Hexmodal Technologies",
-"id": "4825010",
-"title": "Sales Development Representative",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4825010-sales-development-representative",
-"posted": "2026-11-29T13:04:51Z",
-"pay": "$100k \u2013 $105k",
-"no_sponsor": false
-},
-{
-"company": "Hexmodal Technologies",
-"id": "4825000",
-"title": "Enterprise Events Associate",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4825000-enterprise-events-associate",
-"posted": "2026-11-29T01:07:54Z",
-"pay": "$72k \u2013 $80k",
-"no_sponsor": false
-},
-{
-"company": "Hexmodal Technologies",
 "id": "5137353",
 "title": "Senior Product Manager - IoT",
 "location": "New York City",
@@ -52682,17 +52719,6 @@
 "url": "https://wellfound.com/jobs/5137353-senior-product-manager-iot",
 "posted": "2026-11-24T13:10:10Z",
 "pay": "$165k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "Hexmodal Technologies",
-"id": "5087986",
-"title": "Product Marketing Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5087986-product-marketing-manager",
-"posted": "2026-11-17T01:13:23Z",
-"pay": "$125k \u2013 $135k",
 "no_sponsor": false
 },
 {
@@ -53307,7 +53333,7 @@
 "jobs": []
 },
 "i-wonder-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "i.Wonder",
@@ -53967,10 +53993,6 @@
 }
 ]
 },
-"jampp": {
-"fetched": "2026-12-02",
-"jobs": []
-},
 "january-tech": {
 "fetched": "2026-12-08",
 "jobs": [
@@ -54268,7 +54290,7 @@
 ]
 },
 "jotpsych": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "JotPsych",
@@ -55266,198 +55288,6 @@
 "url": "https://wellfound.com/jobs/5137310-customer-success-manager-at-scale-german-speaking",
 "posted": "2026-11-24T11:14:00Z",
 "pay": "\u20ac52k \u2013 \u20ac78k",
-"no_sponsor": false
-}
-]
-},
-"kombo-2": {
-"fetched": "2026-12-02",
-"jobs": [
-{
-"company": "Kombo (YC S22)",
-"id": "5143563",
-"title": "Talent Acquisition Intern (Contract)",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5143563-talent-acquisition-intern-contract",
-"posted": "2026-11-28T00:50:43Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "5137681",
-"title": "Enterprise Customer Success Manager",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137681-enterprise-customer-success-manager",
-"posted": "2026-11-25T12:52:18Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "3839797",
-"title": "Product Engineer (Full Stack)",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/3839797-product-engineer-full-stack",
-"posted": "2026-11-20T00:51:56Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "5034930",
-"title": "Sales Lead, EMEA",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5034930-sales-lead-emea",
-"posted": "2026-11-11T01:03:19Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4359671",
-"title": "Senior Enterprise BDR (NYC)",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4359671-senior-enterprise-bdr-nyc",
-"posted": "2026-11-07T00:00:00Z",
-"pay": "$100k \u2013 $100k",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4369530",
-"title": "Business Development Representative (NYC)",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4369530-business-development-representative-nyc",
-"posted": "2026-11-07T00:00:00Z",
-"pay": "$80k \u2013 $100k",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4388381",
-"title": "Go-to-Market (Business Development)",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/4388381-go-to-market-business-development",
-"posted": "2026-11-07T00:00:00Z",
-"pay": "\u20ac65k \u2013 \u20ac75k",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4420524",
-"title": "Field Marketer",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4420524-field-marketer",
-"posted": "2026-11-07T00:00:00Z",
-"pay": "$100k \u2013 $140k",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4716708",
-"title": "Senior Pre-Sales Engineer (NYC)",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4716708-senior-pre-sales-engineer-nyc",
-"posted": "2026-11-07T00:00:00Z",
-"pay": "$180k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4965909",
-"title": "Enterprise Account Executive (Berlin)",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4965909-enterprise-account-executive-berlin",
-"posted": "2026-11-03T00:54:16Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "3775312",
-"title": "Enterprise Account Executive (NYC)",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/3775312-enterprise-account-executive-nyc",
-"posted": "2026-11-03T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4692318",
-"title": "Account Executive (Berlin)",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/4692318-account-executive-berlin",
-"posted": "2026-11-03T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4206756",
-"title": "Account Executive (NYC)",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4206756-account-executive-nyc",
-"posted": "2026-11-03T00:00:00Z",
-"pay": "$200k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "3774449",
-"title": "Developer Support Engineer (Berlin)",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/3774449-developer-support-engineer-berlin",
-"posted": "2026-10-26T17:30:57Z",
-"pay": "\u20ac70k \u2013 \u20ac90k",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4867278",
-"title": "Pre-Sales Engineer (Berlin)",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/4867278-pre-sales-engineer-berlin",
-"posted": "2026-10-19T23:59:44Z",
-"pay": "\u20ac80k \u2013 \u20ac120k",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4867277",
-"title": "Customer Success Manager",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/4867277-customer-success-manager",
-"posted": "2026-10-19T23:59:41Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kombo (YC S22)",
-"id": "4803703",
-"title": "Revenue Operations (Berlin)",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/4803703-revenue-operations-berlin",
-"posted": "2026-10-03T11:51:11Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -56588,7 +56418,7 @@
 "jobs": []
 },
 "ledgy": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "lestolabs-com": {
@@ -57702,7 +57532,7 @@
 ]
 },
 "madhive": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Madhive",
@@ -58966,226 +58796,226 @@
 ]
 },
 "medtronic": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Medtronic",
-"id": "5237744",
-"title": "Prin R&D Product Engineer",
-"location": "North Haven",
+"id": "5267876",
+"title": "Software Engineering Program Manager - Cardiac Ablation Solutions",
+"location": "Newton",
 "remote": false,
-"url": "https://wellfound.com/jobs/5237744-prin-r-d-product-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$124k \u2013 $186k",
+"url": "https://wellfound.com/jobs/5267876-software-engineering-program-manager-cardiac-ablation-solutions",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$142k \u2013 $213k",
 "no_sponsor": false
 },
 {
 "company": "Medtronic",
-"id": "5237650",
-"title": "District Sales Manager, Pelvic Health - NY Metro",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5237650-district-sales-manager-pelvic-health-ny-metro",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$155k \u2013 $155k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5237398",
-"title": "Senior Regional Sales Director, Pelvic Health - Central",
-"location": "Minneapolis",
-"remote": false,
-"url": "https://wellfound.com/jobs/5237398-senior-regional-sales-director-pelvic-health-central",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$190k \u2013 $190k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5237147",
-"title": "District Sales Manager, Pelvic Health - Great Lakes",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5237147-district-sales-manager-pelvic-health-great-lakes",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$155k \u2013 $155k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5236586",
-"title": "Senior Regional Sales Director, Pelvic Health - West Coast",
-"location": "Salt Lake City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236586-senior-regional-sales-director-pelvic-health-west-coast",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$190k \u2013 $190k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5236428",
-"title": "Reliability Engineer II",
-"location": "Mounds View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236428-reliability-engineer-ii",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$84k \u2013 $127k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5236399",
-"title": "Product Manager, Sustainability - US Downstream Marketing, Medical Surgical Portfolio",
+"id": "5267361",
+"title": "Engineering Manager: Verification",
 "location": "Lafayette",
 "remote": false,
-"url": "https://wellfound.com/jobs/5236399-product-manager-sustainability-us-downstream-marketing-medical-surgical-portfolio",
-"posted": "2026-11-13T00:00:00Z",
-"pay": "$103k \u2013 $154k",
+"url": "https://wellfound.com/jobs/5267361-engineering-manager-verification",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$142k \u2013 $213k",
 "no_sponsor": false
 },
 {
 "company": "Medtronic",
-"id": "5236379",
-"title": "Senior Reliability Engineer",
-"location": "Mounds View",
+"id": "5266581",
+"title": "Quality Engineer I - Brooklyn Center, MN",
+"location": "Brooklyn Center",
 "remote": false,
-"url": "https://wellfound.com/jobs/5236379-senior-reliability-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$107k \u2013 $160k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5236345",
-"title": "Quality Engineer I",
-"location": "Jacksonville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236345-quality-engineer-i",
-"posted": "2026-11-12T00:00:00Z",
+"url": "https://wellfound.com/jobs/5266581-quality-engineer-i-brooklyn-center-mn",
+"posted": "2026-12-05T00:00:00Z",
 "pay": "$66k \u2013 $99k",
 "no_sponsor": false
 },
 {
 "company": "Medtronic",
-"id": "5234714",
-"title": "Senior Manager, Enterprise Accounts Pricing & Contracts - Minneapolis, MN",
-"location": "Fridley",
+"id": "5266030",
+"title": "Principal Customer Engagement Specialist - Midwest Region (Touch Surgery / Digital, Data, & Ecosystem)",
+"location": "Illinois",
 "remote": false,
-"url": "https://wellfound.com/jobs/5234714-senior-manager-enterprise-accounts-pricing-contracts-minneapolis-mn",
-"posted": "2026-11-14T00:00:00Z",
-"pay": "$150k \u2013 $225k",
+"url": "https://wellfound.com/jobs/5266030-principal-customer-engagement-specialist-midwest-region-touch-surgery-digital-data-ecosystem",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$112k \u2013 $168k",
 "no_sponsor": false
 },
 {
 "company": "Medtronic",
-"id": "5232192",
-"title": "Sales Representative II, Spine - AL/TN",
-"location": "Huntsville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5232192-sales-representative-ii-spine-al-tn",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5231401",
-"title": "Senior Business Product Owner, Financial Products - Remote (USA)",
-"location": "Remote (Minneapolis, Minnesota); Minneapolis",
+"id": "5265700",
+"title": "Senior Sales Representative - Pelvic Health- Voorhees, NJ",
+"location": "Remote (New Brunswick, New Jersey); Minneapolis",
 "remote": true,
-"url": "https://wellfound.com/jobs/5231401-senior-business-product-owner-financial-products-remote-usa",
-"posted": "2026-11-21T00:00:00Z",
-"pay": "$144k \u2013 $217k",
+"url": "https://wellfound.com/jobs/5265700-senior-sales-representative-pelvic-health-voorhees-nj",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$75k \u2013 $75k",
 "no_sponsor": false
 },
 {
 "company": "Medtronic",
-"id": "5230311",
-"title": "Reliability Engineer I",
-"location": "Mounds View",
+"id": "5265649",
+"title": "Sales Representative II, Pain Therapies - Philadelphia, PA",
+"location": "Philadelphia",
 "remote": false,
-"url": "https://wellfound.com/jobs/5230311-reliability-engineer-i",
-"posted": "2026-11-19T00:00:00Z",
-"pay": "$69k \u2013 $104k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5228630",
-"title": "Senior Sales Representative III- Superficial Venous Interventions (SVI) - Richmond, VA",
-"location": "Remote (Richmond, Virginia); Minneapolis",
-"remote": true,
-"url": "https://wellfound.com/jobs/5228630-senior-sales-representative-iii-superficial-venous-interventions-svi-richmond-va",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5227562",
-"title": "Director, Quality Center of Expertise \u2013 Design Quality",
-"location": "Minneapolis",
-"remote": false,
-"url": "https://wellfound.com/jobs/5227562-director-quality-center-of-expertise-design-quality",
-"posted": "2026-11-19T00:00:00Z",
-"pay": "$184k \u2013 $276k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5227532",
-"title": "Principal CardioVascular Sales Rep, ECT/Perfusion",
-"location": "Buffalo",
-"remote": false,
-"url": "https://wellfound.com/jobs/5227532-principal-cardiovascular-sales-rep-ect-perfusion",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5226648",
-"title": "Sales Representative I, Pain Interventions -Pittsburgh/Washington, PA",
-"location": "Pittsburgh",
-"remote": false,
-"url": "https://wellfound.com/jobs/5226648-sales-representative-i-pain-interventions-pittsburgh-washington-pa",
-"posted": "2026-11-20T00:00:00Z",
+"url": "https://wellfound.com/jobs/5265649-sales-representative-ii-pain-therapies-philadelphia-pa",
+"posted": "2026-12-04T00:00:00Z",
 "pay": "$45k \u2013 $45k",
 "no_sponsor": false
 },
 {
 "company": "Medtronic",
-"id": "5226191",
-"title": "Principal Cardiovascular Surgery Sales Rep - Dallas",
-"location": "Dallas",
+"id": "5264694",
+"title": "Senior Manager, Technical Accounting and External Reporting",
+"location": "Fridley",
 "remote": false,
-"url": "https://wellfound.com/jobs/5226191-principal-cardiovascular-surgery-sales-rep-dallas",
-"posted": "2026-11-13T00:00:00Z",
+"url": "https://wellfound.com/jobs/5264694-senior-manager-technical-accounting-and-external-reporting",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$138k \u2013 $207k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5264405",
+"title": "Associate Product Manager - US Marketing - Hernia Repair",
+"location": "Remote (Hartford, Connecticut); Minneapolis",
+"remote": true,
+"url": "https://wellfound.com/jobs/5264405-associate-product-manager-us-marketing-hernia-repair",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$79k \u2013 $118k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5263204",
+"title": "Sr. Principal CardoVascular Surgery Sales Rep - Western OH",
+"location": "Columbus",
+"remote": false,
+"url": "https://wellfound.com/jobs/5263204-sr-principal-cardovascular-surgery-sales-rep-western-oh",
+"posted": "2026-12-04T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Medtronic",
-"id": "5223979",
-"title": "Area Sales Representative, Neurovascular - Louisville, KY",
-"location": "Louisville",
+"id": "5262288",
+"title": "Senior Software Engineer (Python / Embedded C / FPGA)",
+"location": "Mounds View",
 "remote": false,
-"url": "https://wellfound.com/jobs/5223979-area-sales-representative-neurovascular-louisville-ky",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "$125k \u2013 $125k",
+"url": "https://wellfound.com/jobs/5262288-senior-software-engineer-python-embedded-c-fpga",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$124k \u2013 $187k",
 "no_sponsor": false
 },
 {
 "company": "Medtronic",
-"id": "5223589",
-"title": "Quality Engineer I - Design Quality (Surgical)",
-"location": "North Haven",
+"id": "5258655",
+"title": "Principal Upstream Product Manager, Platform Hardware and Robotic Applications (Marketing)",
+"location": "Boston",
 "remote": false,
-"url": "https://wellfound.com/jobs/5223589-quality-engineer-i-design-quality-surgical",
-"posted": "2026-11-19T00:00:00Z",
+"url": "https://wellfound.com/jobs/5258655-principal-upstream-product-manager-platform-hardware-and-robotic-applications-marketing",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$160k \u2013 $241k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5258263",
+"title": "Sales Representative I, Spine - Washington DC",
+"location": "Washington DC",
+"remote": false,
+"url": "https://wellfound.com/jobs/5258263-sales-representative-i-spine-washington-dc",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$60k \u2013 $60k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5257595",
+"title": "Sales Representative I, Pain Interventions - Grand Rapids, MI",
+"location": "Grand Rapids",
+"remote": false,
+"url": "https://wellfound.com/jobs/5257595-sales-representative-i-pain-interventions-grand-rapids-mi",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$45k \u2013 $45k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5255575",
+"title": "AiBLE Strategic Sales Representative III - Kansas City, MO",
+"location": "Remote (Kansas City, Missouri); Minneapolis",
+"remote": true,
+"url": "https://wellfound.com/jobs/5255575-aible-strategic-sales-representative-iii-kansas-city-mo",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$130k \u2013 $130k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5255560",
+"title": "Sr. Principal Clinical Data and Solutions Architect",
+"location": "Remote (Minneapolis, Minnesota); Minneapolis",
+"remote": true,
+"url": "https://wellfound.com/jobs/5255560-sr-principal-clinical-data-and-solutions-architect",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$166k \u2013 $249k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5255373",
+"title": "Principal Financial Analyst",
+"location": "Fridley",
+"remote": false,
+"url": "https://wellfound.com/jobs/5255373-principal-financial-analyst",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$110k \u2013 $165k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5254970",
+"title": "Senior Quality Engineer",
+"location": "Boxborough",
+"remote": false,
+"url": "https://wellfound.com/jobs/5254970-senior-quality-engineer",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$98k \u2013 $147k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5249680",
+"title": "AiBLE Strategic Sales Representative 3 - Washington DC: Virginia Beach/ Chesapeake, VA: Baltimore/ Annapolis MD",
+"location": "Remote (Washington DC, District of Columbia); Minneapolis",
+"remote": true,
+"url": "https://wellfound.com/jobs/5249680-aible-strategic-sales-representative-3-washington-dc-virginia-beach-chesapeake-va-baltimore-annapolis-md",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$130k \u2013 $130k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5249305",
+"title": "Quality Engineer I - CST - Memphis, TN (Onsite)",
+"location": "Memphis",
+"remote": false,
+"url": "https://wellfound.com/jobs/5249305-quality-engineer-i-cst-memphis-tn-onsite",
+"posted": "2026-12-03T00:00:00Z",
 "pay": "$66k \u2013 $99k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5246791",
+"title": "Principal Process Engineer, Additive Manufacturing",
+"location": "Warsaw",
+"remote": false,
+"url": "https://wellfound.com/jobs/5246791-principal-process-engineer-additive-manufacturing",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$131k \u2013 $196k",
 "no_sponsor": false
 }
 ]
@@ -63759,15 +63589,15 @@
 ]
 },
 "optivolt-": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Optivolt",
 "id": "5243773",
-"title": "National Sales Director / Area Sales Manager \u2013 Residential",
+"title": "Area Sales Manager \u2013 Residential",
 "location": "San Francisco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5243773-national-sales-director-area-sales-manager-residential",
+"url": "https://wellfound.com/jobs/5243773-area-sales-manager-residential",
 "posted": "2026-12-08T01:08:05Z",
 "pay": "$160k \u2013 $210k",
 "no_sponsor": false
@@ -65486,7 +65316,7 @@
 ]
 },
 "pantheon": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "pave-3": {
@@ -66802,66 +66632,6 @@
 }
 ]
 },
-"posh-4": {
-"fetched": "2026-12-02",
-"jobs": [
-{
-"company": "Posh",
-"id": "5136141",
-"title": "Junior Affiliate Manager",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5136141-junior-affiliate-manager",
-"posted": "2026-11-24T00:59:36Z",
-"pay": "$109k \u2013 $119k",
-"no_sponsor": false
-},
-{
-"company": "Posh",
-"id": "5136136",
-"title": "Community Events & Growth Associate",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5136136-community-events-growth-associate",
-"posted": "2026-11-24T00:59:34Z",
-"pay": "$90k \u2013 $120k",
-"no_sponsor": false
-},
-{
-"company": "Posh",
-"id": "4867282",
-"title": "Customer Success Manager, SMB",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4867282-customer-success-manager-smb",
-"posted": "2026-11-11T01:06:59Z",
-"pay": "$110k \u2013 $130k",
-"no_sponsor": false
-},
-{
-"company": "Posh",
-"id": "4970423",
-"title": "Revenue Operations Lead",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4970423-revenue-operations-lead",
-"posted": "2026-11-04T00:56:01Z",
-"pay": "$150k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Posh",
-"id": "4943391",
-"title": "Head of Data & ML",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4943391-head-of-data-ml",
-"posted": "2026-10-30T23:52:53Z",
-"pay": "$300k \u2013 $350k",
-"no_sponsor": false
-}
-]
-},
 "posthoghq": {
 "fetched": "2026-12-09",
 "jobs": [
@@ -67230,7 +67000,7 @@
 ]
 },
 "programmable-1": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Programmable",
@@ -67487,7 +67257,7 @@
 ]
 },
 "quilter-3": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Quilter",
@@ -67832,8 +67602,19 @@
 ]
 },
 "quora": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "Quora",
+"id": "4698050",
+"title": "Senior Machine Learning Engineer, Ads - Quora (Remote)",
+"location": "Remote (United States, Ireland, Canada); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/4698050-senior-machine-learning-engineer-ads-quora-remote",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$190k \u2013 $275k",
+"no_sponsor": false
+},
 {
 "company": "Quora",
 "id": "4391602",
@@ -67853,7 +67634,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4881337-staff-machine-learning-engineer-recommendation-systems-quora-remote",
 "posted": "2026-10-22T23:25:43Z",
-"pay": "$220k \u2013 $321k",
+"pay": "$211k \u2013 $304k",
 "no_sponsor": false
 },
 {
@@ -67865,17 +67646,6 @@
 "url": "https://wellfound.com/jobs/4869794-full-stack-software-engineer-new-grad-quora-remote",
 "posted": "2026-10-20T23:25:45Z",
 "pay": "$98k \u2013 $139k",
-"no_sponsor": false
-},
-{
-"company": "Quora",
-"id": "4849889",
-"title": "Machine Learning Engineer, New Grad - Quora (Remote)",
-"location": "Remote (United States, Canada); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4849889-machine-learning-engineer-new-grad-quora-remote",
-"posted": "2026-10-15T23:26:12Z",
-"pay": "$107k \u2013 $153k",
 "no_sponsor": false
 }
 ]
@@ -68132,10 +67902,6 @@
 }
 ]
 },
-"raisedesk": {
-"fetched": "2026-12-02",
-"jobs": []
-},
 "ravenna-software": {
 "fetched": "2026-12-09",
 "jobs": [
@@ -68387,8 +68153,30 @@
 ]
 },
 "recidiviz": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "Recidiviz",
+"id": "5269134",
+"title": "Partnerships Manager",
+"location": "Remote (United States)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269134-partnerships-manager",
+"posted": "2026-12-09T21:17:23Z",
+"pay": "$112k \u2013 $131k",
+"no_sponsor": false
+},
+{
+"company": "Recidiviz",
+"id": "4811736",
+"title": "State Partnerships Manager",
+"location": "Remote (United States)",
+"remote": true,
+"url": "https://wellfound.com/jobs/4811736-state-partnerships-manager",
+"posted": "2026-12-09T21:17:21Z",
+"pay": "$118k \u2013 $138k",
+"no_sponsor": false
+},
 {
 "company": "Recidiviz",
 "id": "5191818",
@@ -68436,10 +68224,10 @@
 {
 "company": "Recidiviz",
 "id": "4897680",
-"title": "Director of Funder Relations",
+"title": "Director of Philanthropic Strategy & Major Gifts",
 "location": "Remote (United States); New York City; Oakland",
 "remote": true,
-"url": "https://wellfound.com/jobs/4897680-director-of-funder-relations",
+"url": "https://wellfound.com/jobs/4897680-director-of-philanthropic-strategy-major-gifts",
 "posted": "2026-10-27T20:18:53Z",
 "pay": "$170k \u2013 $170k",
 "no_sponsor": false
@@ -68469,7 +68257,7 @@
 ]
 },
 "recruiterflow": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Recruiterflow",
@@ -68770,7 +68558,7 @@
 ]
 },
 "reformation": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Reformation",
@@ -70430,7 +70218,7 @@
 ]
 },
 "scope-labs": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Scope Labs",
@@ -71839,7 +71627,7 @@
 "jobs": []
 },
 "simplismart": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Simplismart",
@@ -71882,6 +71670,17 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5176271-hyperscaler-partnerships",
 "posted": "2026-12-03T10:24:35Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Simplismart",
+"id": "4126035",
+"title": "Site Reliability Engineer (SRE)",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/4126035-site-reliability-engineer-sre",
+"posted": "2026-12-02T17:31:06Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -72067,7 +71866,7 @@
 ]
 },
 "skm-group-2": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "SKM Group",
@@ -72785,7 +72584,7 @@
 ]
 },
 "somewear-labs": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Somewear Labs",
@@ -74097,7 +73896,7 @@
 ]
 },
 "stockx": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": []
 },
 "stripe": {
@@ -77676,7 +77475,7 @@
 ]
 },
 "travefy": {
-"fetched": "2026-12-06",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Travefy",
@@ -78594,22 +78393,6 @@
 }
 ]
 },
-"twenty5-1": {
-"fetched": "2026-12-02",
-"jobs": [
-{
-"company": "Twenty5",
-"id": "4492797",
-"title": "SAP Presales Solutions Engineer (Aerospace & Defense)",
-"location": "Remote (United States); Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4492797-sap-presales-solutions-engineer-aerospace-defense",
-"posted": "2026-10-22T16:30:31Z",
-"pay": "$100k \u2013 $130k",
-"no_sponsor": false
-}
-]
-},
 "twin-health": {
 "fetched": "2026-12-08",
 "jobs": []
@@ -79256,7 +79039,7 @@
 "jobs": []
 },
 "usepepper": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Pepper",
@@ -80618,226 +80401,226 @@
 ]
 },
 "verizon-5g-labs": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
 {
 "company": "Verizon 5G Labs",
-"id": "5237985",
-"title": "Lead Inside Sales (Strategic Account Manager)",
-"location": "Remote (San Diego, San Diego County); New Jersey",
-"remote": true,
-"url": "https://wellfound.com/jobs/5237985-lead-inside-sales-strategic-account-manager",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$61k \u2013 $100k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5237708",
-"title": "Distinguished Architect - Sales Engineer",
-"location": "Lone Tree",
-"remote": false,
-"url": "https://wellfound.com/jobs/5237708-distinguished-architect-sales-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$164k \u2013 $286k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5237586",
-"title": "Associate Director - Sales Engineer",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/5237586-associate-director-sales-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$159k \u2013 $278k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5237525",
-"title": "Account Manager - SMB Business Sales",
-"location": "Carmel",
-"remote": false,
-"url": "https://wellfound.com/jobs/5237525-account-manager-smb-business-sales",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5237048",
-"title": "Associate Director - Sales Engineer",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5237048-associate-director-sales-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$159k \u2013 $278k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236944",
-"title": "Associate Director - Sales Engineering",
-"location": "Irvine",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236944-associate-director-sales-engineering",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$159k \u2013 $278k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236942",
-"title": "Princpal Engineer- Telecom Technology Strategy",
-"location": "Irving",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236942-princpal-engineer-telecom-technology-strategy",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$120k \u2013 $231k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236715",
-"title": "Distinguished Architect - Sales Engineer",
-"location": "Ashburn",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236715-distinguished-architect-sales-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$149k \u2013 $286k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236696",
-"title": "Associate Director - Sales Engineer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236696-associate-director-sales-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$159k \u2013 $278k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236618",
-"title": "Distinguished Architect - Sales Engineer",
-"location": "Rolling Meadows",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236618-distinguished-architect-sales-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$164k \u2013 $286k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236403",
-"title": "Senior Account Manager-Business Sales",
-"location": "Irving",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236403-senior-account-manager-business-sales",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236392",
-"title": "Distinguished Architect - Sales Engineer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236392-distinguished-architect-sales-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$164k \u2013 $286k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236296",
-"title": "Associate Director - Sales Engineer",
-"location": "Maryland",
-"remote": false,
-"url": "https://wellfound.com/jobs/5236296-associate-director-sales-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$159k \u2013 $278k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236170",
-"title": "Advanced Solutions 5G RF Engineer",
-"location": "Remote (Alpharetta, Georgia); New Jersey",
-"remote": true,
-"url": "https://wellfound.com/jobs/5236170-advanced-solutions-5g-rf-engineer",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$74k \u2013 $142k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5236159",
-"title": "Director Enterprise Sales",
-"location": "Remote (Denver, Colorado); New Jersey",
-"remote": true,
-"url": "https://wellfound.com/jobs/5236159-director-enterprise-sales",
-"posted": "2026-11-17T00:00:00Z",
-"pay": "$160k \u2013 $279k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5235990",
-"title": "Princpal Engineer- Telecom Technology Strategy",
-"location": "Alpharetta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5235990-princpal-engineer-telecom-technology-strategy",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$120k \u2013 $231k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5235881",
-"title": "AI Connect : Senior Client Partner Sales - Hyperscalers",
+"id": "5268863",
+"title": "Business Sales Account Manager",
 "location": "Detroit",
 "remote": false,
-"url": "https://wellfound.com/jobs/5235881-ai-connect-senior-client-partner-sales-hyperscalers",
-"posted": "2026-11-06T00:00:00Z",
-"pay": "$115k \u2013 $222k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5235814",
-"title": "Princpal Engineer- Telecom Technology Strategy",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/5235814-princpal-engineer-telecom-technology-strategy",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$120k \u2013 $231k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5235806",
-"title": "Client Executive - SLED Sales",
-"location": "Phoenix",
-"remote": false,
-"url": "https://wellfound.com/jobs/5235806-client-executive-sled-sales",
-"posted": "2026-11-14T00:00:00Z",
+"url": "https://wellfound.com/jobs/5268863-business-sales-account-manager",
+"posted": "2026-12-04T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Verizon 5G Labs",
-"id": "5235730",
-"title": "Director Enterprise Sales",
-"location": "New Jersey",
+"id": "5268157",
+"title": "Account Manager SMB- Business Sales",
+"location": "Charlotte",
 "remote": false,
-"url": "https://wellfound.com/jobs/5235730-director-enterprise-sales",
-"posted": "2026-11-17T00:00:00Z",
-"pay": "$145k \u2013 $279k",
+"url": "https://wellfound.com/jobs/5268157-account-manager-smb-business-sales",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5267748",
+"title": "Business Sales Account Manager - Field Sales",
+"location": "York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267748-business-sales-account-manager-field-sales",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5267466",
+"title": "Account Manager SMB- Business Sales",
+"location": "Opelika",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267466-account-manager-smb-business-sales",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5267410",
+"title": "Business Sales Account Manager - Field Sales",
+"location": "Pompano Beach",
+"remote": false,
+"url": "https://wellfound.com/jobs/5267410-business-sales-account-manager-field-sales",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5266605",
+"title": "Business Sales Account Executive",
+"location": "San Antonio",
+"remote": false,
+"url": "https://wellfound.com/jobs/5266605-business-sales-account-executive",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5266599",
+"title": "Business Sales Account Executive",
+"location": "Modesto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5266599-business-sales-account-executive",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$53k \u2013 $92k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5266235",
+"title": "Business Sales Account Executive",
+"location": "Las Vegas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5266235-business-sales-account-executive",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$53k \u2013 $92k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5265884",
+"title": "Business Sales Account Executive - Field Sales",
+"location": "Wichita",
+"remote": false,
+"url": "https://wellfound.com/jobs/5265884-business-sales-account-executive-field-sales",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5265868",
+"title": "Business Sales Account Executive - Field Sales",
+"location": "Raleigh",
+"remote": false,
+"url": "https://wellfound.com/jobs/5265868-business-sales-account-executive-field-sales",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5265720",
+"title": "Network Construction Engineer Specialist",
+"location": "Hempstead",
+"remote": false,
+"url": "https://wellfound.com/jobs/5265720-network-construction-engineer-specialist",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$82k \u2013 $134k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5264751",
+"title": "Business Sales Account Executive - Field Sales",
+"location": "Coeur d'Alene",
+"remote": false,
+"url": "https://wellfound.com/jobs/5264751-business-sales-account-executive-field-sales",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$53k \u2013 $92k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5263029",
+"title": "Account Manager - SMB Sales",
+"location": "Huber Heights",
+"remote": false,
+"url": "https://wellfound.com/jobs/5263029-account-manager-smb-sales",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$33k \u2013 $59k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5262365",
+"title": "Sr Director - Business Sales",
+"location": "Florida; Wallingford",
+"remote": false,
+"url": "https://wellfound.com/jobs/5262365-sr-director-business-sales",
+"posted": "2026-11-30T00:00:00Z",
+"pay": "$153k \u2013 $294k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5261780",
+"title": "Account Manager SMB- Business Sales",
+"location": "Olathe",
+"remote": false,
+"url": "https://wellfound.com/jobs/5261780-account-manager-smb-business-sales",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5260221",
+"title": "Account Manager SMB- Business Sales",
+"location": "Cincinnati",
+"remote": false,
+"url": "https://wellfound.com/jobs/5260221-account-manager-smb-business-sales",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$33k \u2013 $59k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5259519",
+"title": "Account Manager SMB - Business Sales",
+"location": "Salinas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5259519-account-manager-smb-business-sales",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$37k \u2013 $64k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5257359",
+"title": "Account Manager- SMB Business Sales",
+"location": "Des Moines",
+"remote": false,
+"url": "https://wellfound.com/jobs/5257359-account-manager-smb-business-sales",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5256934",
+"title": "Sales Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5256934-sales-engineer",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$98k \u2013 $172k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5256884",
+"title": "Associate Director Enterprise Sales",
+"location": "Remote (New Jersey, United States); New Jersey",
+"remote": true,
+"url": "https://wellfound.com/jobs/5256884-associate-director-enterprise-sales",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$149k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -83722,8 +83505,41 @@
 ]
 },
 "yipitdata": {
-"fetched": "2026-12-08",
+"fetched": "2026-12-10",
 "jobs": [
+{
+"company": "YipitData",
+"id": "5269113",
+"title": "Senior Security Operations Analyst",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269113-senior-security-operations-analyst",
+"posted": "2026-12-09T21:07:39Z",
+"pay": "$175k \u2013 $175k",
+"no_sponsor": false
+},
+{
+"company": "YipitData",
+"id": "4437273",
+"title": "Data Scientist, Corporate",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/4437273-data-scientist-corporate",
+"posted": "2026-12-09T21:07:32Z",
+"pay": "Up to $170k",
+"no_sponsor": false
+},
+{
+"company": "YipitData",
+"id": "5245495",
+"title": "Manager, Sales Development",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5245495-manager-sales-development",
+"posted": "2026-12-08T21:07:21Z",
+"pay": "$110k \u2013 $120k",
+"no_sponsor": false
+},
 {
 "company": "YipitData",
 "id": "5206273",
@@ -83909,39 +83725,6 @@
 "url": "https://wellfound.com/jobs/4953778-senior-sales-executive-strategic-banking",
 "posted": "2026-10-31T10:07:39Z",
 "pay": "$130k \u2013 $160k",
-"no_sponsor": false
-},
-{
-"company": "YipitData",
-"id": "4901395",
-"title": "AI Engineer",
-"location": "Remote (India)",
-"remote": true,
-"url": "https://wellfound.com/jobs/4901395-ai-engineer",
-"posted": "2026-10-28T10:07:25Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "YipitData",
-"id": "4897471",
-"title": "Backend Engineer",
-"location": "Remote (India)",
-"remote": true,
-"url": "https://wellfound.com/jobs/4897471-backend-engineer",
-"posted": "2026-10-27T08:07:40Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "YipitData",
-"id": "4420355",
-"title": "Business Development Executive",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4420355-business-development-executive",
-"posted": "2026-10-26T20:07:44Z",
-"pay": "$150k \u2013 $150k",
 "no_sponsor": false
 }
 ]
