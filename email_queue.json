@@ -1,7 +1,926 @@
 {
-"jobs": {},
+"jobs": {
+"Anthropic:5508491008": {
+"id": "5508491008",
+"title": "Data Center Electrical Engineer",
+"location": "Remote-Friendly (Travel Required), United States",
+"remote": true,
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508491008",
+"posted": "2026-12-11T17:26:02Z",
+"company": "Anthropic",
+"role": "engineering",
+"us_h1b": true
+},
+"Anthropic:5508496008": {
+"id": "5508496008",
+"title": "Data Center Mechanical Engineer",
+"location": "Remote-Friendly (Travel Required), United States",
+"remote": true,
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508496008",
+"posted": "2026-12-11T17:27:27Z",
+"company": "Anthropic",
+"role": "engineering",
+"us_h1b": true
+},
+"Amazon:10626978": {
+"id": "10626978",
+"title": "Senior Software Development Engineer, Alexa Shopping",
+"location": "Bengaluru, Karnataka, IND",
+"remote": false,
+"url": "https://www.amazon.jobs/en/jobs/10626978/senior-software-development-engineer-alexa-shopping",
+"company": "Amazon",
+"role": "engineering"
+},
+"Arista Networks:744000166682614": {
+"id": "744000166682614",
+"title": "FPGA Design Engineer",
+"location": "Bengaluru, KA, in",
+"remote": false,
+"url": "https://jobs.smartrecruiters.com/aristanetworks/744000166682614",
+"posted": "2026-12-11T15:14:45Z",
+"company": "Arista Networks",
+"role": "engineering"
+},
+"Baseten:ee81ef97-b9b6-480c-ab01-4952150b264e": {
+"id": "ee81ef97-b9b6-480c-ab01-4952150b264e",
+"title": "Analytics Engineer - GTM",
+"location": "San Francisco",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/baseten/ee81ef97-b9b6-480c-ab01-4952150b264e",
+"posted": "2026-12-11T16:36:36Z",
+"company": "Baseten",
+"role": "engineering",
+"us_h1b": true
+},
+"BlackRock:R264031": {
+"id": "R264031",
+"title": "Associate, AI Data Scientist- Private Markets",
+"location": "Bengaluru, India",
+"remote": false,
+"url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031",
+"posted": "2026-12-10",
+"company": "BlackRock",
+"role": "science"
+},
+"Adobe:R174160": {
+"id": "R174160",
+"title": "Information Systems Engineer 3",
+"location": "Bangalore",
+"remote": false,
+"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Information-Systems-Engineer-3_R174160",
+"posted": "2026-12-11",
+"company": "Adobe",
+"role": "engineering"
+},
+"Adobe:R173712": {
+"id": "R173712",
+"title": "AEM Technical Architect",
+"location": "Bangalore",
+"remote": false,
+"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Professional-Services-Consultant-4_R173712-1",
+"posted": "2026-12-11",
+"company": "Adobe",
+"role": "engineering"
+},
+"Adobe:R172249": {
+"id": "R172249",
+"title": "Computer Scientist 1",
+"location": "Noida",
+"remote": false,
+"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Computer-Scientist-2_R172249",
+"posted": "2026-12-11",
+"company": "Adobe",
+"role": "science"
+},
+"Adobe:R171863": {
+"id": "R171863",
+"title": "Senior Computer Scientist - C++",
+"location": "Noida",
+"remote": false,
+"url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Senior-Computer-Scientist---C--_R171863",
+"posted": "2026-12-10",
+"company": "Adobe",
+"role": "science"
+},
+"Booking.com:30361": {
+"id": "30361",
+"title": "Enterprise Applications Engineering - IC - E",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://jobs.booking.com/booking/jobs/30361",
+"company": "Booking.com",
+"role": "engineering"
+},
+"Cohere:1fa01a03-9253-4f62-8f10-0fe368b38cb9": {
+"id": "1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+"title": "Forward Deployed Engineer, Agentic Platform",
+"location": "San Francisco",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+"posted": "2026-12-11T17:01:52Z",
+"company": "Cohere",
+"role": "engineering",
+"us_hub": true
+},
+"Citi:261010616": {
+"id": "261010616",
+"title": "Apps Dev Intmd Programmer Analyst",
+"location": "PUNE, Mah\u0101r\u0101shtra, India",
+"remote": false,
+"url": "https://citi.eightfold.ai/careers/job/859039173488",
+"posted": "2026-12-11T00:00:00Z",
+"company": "Citi",
+"role": "engineering"
+},
+"CrowdStrike:R31168": {
+"id": "R31168",
+"title": "Incident Response Principal Consultant (Remote)",
+"location": "USA - Remote",
+"remote": true,
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Incident-Response-Principal-Consultant--Remote-_R31168",
+"posted": "2026-12-11",
+"company": "CrowdStrike",
+"role": "security",
+"us_h1b": true
+},
+"CrowdStrike:R31165": {
+"id": "R31165",
+"title": "Principal Consultant, Cloud Incident Response (Remote)",
+"location": "USA - Remote",
+"remote": true,
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Principal-Consultant--Cloud-Incident-Response--Remote-_R31165",
+"posted": "2026-12-11",
+"company": "CrowdStrike",
+"role": "security",
+"us_h1b": true
+},
+"CrowdStrike:R31172": {
+"id": "R31172",
+"title": "Incident Response Sr. Consultant - Weekend Shift Team (Remote)",
+"location": "USA - Remote",
+"remote": true,
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Incident-Response-Sr-Consultant---Weekend-Shift-Team--Remote-_R31172",
+"posted": "2026-12-11",
+"company": "CrowdStrike",
+"role": "security",
+"us_h1b": true
+},
+"CrowdStrike:R31158": {
+"id": "R31158",
+"title": "Sr. Business Tech Engineer II (Remote)",
+"location": "USA - Remote, CA",
+"remote": true,
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Sr-Business-Tech-Engineer-II--Remote-_R31158",
+"posted": "2026-12-11",
+"company": "CrowdStrike",
+"role": "engineering",
+"us_h1b": true
+},
+"CrowdStrike:R31221": {
+"id": "R31221",
+"title": "Sr. IT Systems Administrator (Remote)",
+"location": "USA - Remote",
+"remote": true,
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-IT-Systems-Administrator--Remote-_R31221",
+"posted": "2026-12-11",
+"company": "CrowdStrike",
+"role": "engineering",
+"us_h1b": true
+},
+"CrowdStrike:R31251": {
+"id": "R31251",
+"title": "Senior Threat Hunting Intelligence Analyst - West (Remote)",
+"location": "USA   Remote CA (+7 more)",
+"remote": true,
+"url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Senior-Threat-Hunting-Intelligence-Analyst---West--Remote-_R31251",
+"posted": "2026-12-11",
+"company": "CrowdStrike",
+"role": "security",
+"us_h1b": true
+},
+"Capital One:R1007516": {
+"id": "R1007516",
+"title": "Senior Manager, Full-Stack-Back-End Engineer",
+"location": "McLean, VA",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Manager--Full-Stack-Back-End-Engineer_R1007516-1",
+"posted": "2026-12-11",
+"company": "Capital One",
+"role": "engineering",
+"us_h1b": true
+},
+"Capital One:R1007001": {
+"id": "R1007001",
+"title": "Manager, Product Management, Backoffice Enablement",
+"location": "New York NY (+2 more)",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Product-Management--Backoffice-Enablement_R1007001",
+"posted": "2026-12-11",
+"company": "Capital One",
+"role": "product",
+"us_h1b": true
+},
+"Capital One:R1007503": {
+"id": "R1007503",
+"title": "Senior Manager, Product Management - Enterprise Core Platform Team",
+"location": "New York NY (+2 more)",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Manager--Product-Management---Enterprise-Core-Platform-Team_R1007503-1",
+"posted": "2026-12-11",
+"company": "Capital One",
+"role": "product",
+"us_h1b": true
+},
+"Capital One:R1007499": {
+"id": "R1007499",
+"title": "AI Engineer 5 (MLX, Agentic AI, Gen AI platform Services)",
+"location": "San Jose CA (+4 more)",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/AI-Engineer-5--MLX--Agentic-AI--Gen-AI-platform-Services-_R1007499-1",
+"posted": "2026-12-11",
+"company": "Capital One",
+"role": "engineering",
+"us_h1b": true
+},
+"Capital One:R1007455": {
+"id": "R1007455",
+"title": "Full-stack Engineer 4 (TypeScript, Node.js)",
+"location": "Richmond, VA",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-stack-Engineer-4--TypeScript--Nodejs-_R1007455-1",
+"posted": "2026-12-11",
+"company": "Capital One",
+"role": "engineering",
+"us_h1b": true
+},
+"Capital One:R1007373": {
+"id": "R1007373",
+"title": "Full-stack Engineer 4 (Java, Golang, AWS) (Enterprise Platforms Technology)",
+"location": "Plano, TX",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS---Enterprise-Platforms-Technology-_R1007373-1",
+"posted": "2026-12-11",
+"company": "Capital One",
+"role": "engineering",
+"us_h1b": true
+},
+"eBay:R0075757": {
+"id": "R0075757",
+"title": "AI Engineer - AI & Automation",
+"location": "Austin",
+"remote": false,
+"url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Austin/Data-Scientist---AI---Automation_R0075757",
+"posted": "2026-12-11",
+"company": "eBay",
+"role": "engineering",
+"us_h1b": true
+},
+"eBay:R0077570": {
+"id": "R0077570",
+"title": "Software Engineer \u2013 ES Tools",
+"location": "Bengaluru, India",
+"remote": false,
+"url": "https://ebay.wd5.myworkdayjobs.com/apply/job/Bengaluru-India/Software-Engineer---ES-Tools_R0077570",
+"posted": "2026-12-11",
+"company": "eBay",
+"role": "engineering"
+},
+"GitHub:9417": {
+"id": "9417",
+"title": "Senior Software Engineer, Security Products Growth & Enablement",
+"location": "United States",
+"remote": false,
+"url": "https://www.github.careers/careers-home/jobs/9417",
+"company": "GitHub",
+"role": "engineering",
+"us_h1b": true
+},
+"Handshake AI:cc0876a4-3f7e-4b3e-ba31-08f1ceb39deb": {
+"id": "cc0876a4-3f7e-4b3e-ba31-08f1ceb39deb",
+"title": "Staff Software Engineer, Pay, Trust and Safety",
+"location": "San Francisco, CA",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/handshake/cc0876a4-3f7e-4b3e-ba31-08f1ceb39deb",
+"posted": "2026-12-11T16:58:44Z",
+"company": "Handshake AI",
+"role": "engineering",
+"us_hub": true
+},
+"Handshake AI:593e9ac8-e9c9-4f95-9c34-fa674fcfbbad": {
+"id": "593e9ac8-e9c9-4f95-9c34-fa674fcfbbad",
+"title": "Forward Deployed Engineer",
+"location": "San Francisco, CA",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/handshake/593e9ac8-e9c9-4f95-9c34-fa674fcfbbad",
+"posted": "2026-12-11T17:35:14Z",
+"company": "Handshake AI",
+"role": "engineering",
+"us_hub": true
+},
+"Google:97217264746406598": {
+"id": "97217264746406598",
+"title": "Staff Mechanical Product Design Engineer, Platforms",
+"location": "Sunnyvale, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/97217264746406598",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Google:127906283545076422": {
+"id": "127906283545076422",
+"title": "Silicon Engineering Manager, EMIR and Power Grid, AI/ML",
+"location": "Sunnyvale, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/127906283545076422",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Intel:JR0289988": {
+"id": "JR0289988",
+"title": "Silicon Packaging Design Engineer",
+"location": "US Texas Austin (+3 more)",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Texas-Austin/Silicon-Packaging-Design-Engineer_JR0289988",
+"posted": "2026-12-11",
+"company": "Intel",
+"role": "engineering",
+"us_h1b": true
+},
+"Intel:JR0289989": {
+"id": "JR0289989",
+"title": "Software Application Development Engineer",
+"location": "Costa Rica, San Jose",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Software-Application-Development-Engineer_JR0289989",
+"posted": "2026-12-11",
+"company": "Intel",
+"role": "engineering",
+"us_h1b": true
+},
+"Intel:JR0290020": {
+"id": "JR0290020",
+"title": "Module Development Engineer  - RF Test",
+"location": "US, Arizona, Phoenix",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Module-Development-Engineer----RF-Test_JR0290020",
+"posted": "2026-12-11",
+"company": "Intel",
+"role": "engineering",
+"us_h1b": true
+},
+"Intel:JR0289849": {
+"id": "JR0289849",
+"title": "SoC Physical Layout and Full-Chip Integration Engineer",
+"location": "India, Bangalore",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/SoC-Physical-Layout-and-Full-Chip-Integration-Engineer_JR0289849",
+"posted": "2026-12-11",
+"company": "Intel",
+"role": "security"
+},
+"Intel:JR0289787": {
+"id": "JR0289787",
+"title": "Systems and Solutions Engineer",
+"location": "India, Bangalore",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/India-Bangalore/Systems-and-Solutions-Engineer_JR0289787",
+"posted": "2026-12-11",
+"company": "Intel",
+"role": "engineering"
+},
+"Intel:JR0289855": {
+"id": "JR0289855",
+"title": "Configuration Transfer Engineer - Contract",
+"location": "US Oregon Hillsboro (+1 more)",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Configuration-Transfer-Engineer---Contract_JR0289855",
+"posted": "2026-12-10",
+"company": "Intel",
+"role": "engineering",
+"us_h1b": true
+},
+"Intel:JR0289991": {
+"id": "JR0289991",
+"title": "AI Platforms Engineer",
+"location": "Costa Rica, San Jose",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/AI-Platforms-Engineer_JR0289991",
+"posted": "2026-12-10",
+"company": "Intel",
+"role": "engineering",
+"us_h1b": true
+},
+"Intel:JR0289990": {
+"id": "JR0289990",
+"title": "AI Platforms Engineer",
+"location": "US California Folsom (+2 more)",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/AI-Platforms-Engineer_JR0289990",
+"posted": "2026-12-10",
+"company": "Intel",
+"role": "engineering",
+"us_h1b": true
+},
+"Intel:JR0289977": {
+"id": "JR0289977",
+"title": "Quantum Packaging Thermal Architect",
+"location": "US, Oregon, Hillsboro",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Quantum-Packaging-Thermal-Architect_JR0289977",
+"posted": "2026-12-10",
+"company": "Intel",
+"role": "engineering",
+"us_h1b": true
+},
+"Intel:JR0289953": {
+"id": "JR0289953",
+"title": "Wafer Sort Module Engineer",
+"location": "US, New Mexico, Albuquerque",
+"remote": false,
+"url": "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Wafer-Sort-Module-Engineer_JR0289953",
+"posted": "2026-12-10",
+"company": "Intel",
+"role": "engineering",
+"us_h1b": true
+},
+"Mercury:6289483004": {
+"id": "6289483004",
+"title": "Senior Data Scientist - Risk ML and AI",
+"location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+"remote": true,
+"url": "https://job-boards.greenhouse.io/mercury/jobs/6289483004",
+"posted": "2026-12-11T15:56:16Z",
+"company": "Mercury",
+"role": "science",
+"us_h1b": true
+},
+"Neuralink:8231802003": {
+"id": "8231802003",
+"title": "Manufacturing Process Engineer",
+"location": "Austin, Texas, United States",
+"remote": false,
+"url": "https://boards.greenhouse.io/neuralink/jobs/8231802003?gh_jid=8231802003",
+"posted": "2026-12-11T17:44:24Z",
+"company": "Neuralink",
+"role": "engineering",
+"us_h1b": true
+},
+"Palo Alto Networks:JR-024778": {
+"id": "JR-024778",
+"title": "Principal Threat Researcher",
+"location": "Remote   USA   NY (+50 more)",
+"remote": true,
+"url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Remote---USA---NY/Principal-Threat-Researcher_JR-024778",
+"posted": "2026-12-11",
+"company": "Palo Alto Networks",
+"role": "security",
+"us_h1b": true
+},
+"Palo Alto Networks:JR-025392": {
+"id": "JR-025392",
+"title": "Staff IT Software Engineer",
+"location": "Office - India - Bangalore Bagmane Tech Park",
+"remote": false,
+"url": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---India---Bangalore-Bagmane-Tech-Park/Staff-IT-Software-Engineer_JR-025392",
+"posted": "2026-12-11",
+"company": "Palo Alto Networks",
+"role": "engineering"
+},
+"Netflix:JR43033": {
+"id": "JR43033",
+"title": "Distributed Systems Engineer (L5+6) - Cloud App Platform",
+"location": "Los Gatos,California,United States of America",
+"remote": false,
+"url": "https://explore.jobs.netflix.net/careers/job/790318981529",
+"posted": "2026-10-15T00:00:00Z",
+"company": "Netflix",
+"role": "engineering",
+"us_h1b": true
+},
+"PayPal:R0139482": {
+"id": "R0139482",
+"title": "Lead Product Manager",
+"location": "San Jose California United States of America (+1 more)",
+"remote": false,
+"url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Lead-Product-Manager_R0139482",
+"posted": "2026-12-11",
+"company": "PayPal",
+"role": "product",
+"us_h1b": true
+},
+"PayPal:R0139481": {
+"id": "R0139481",
+"title": "Senior Product Manager",
+"location": "San Jose, California, United States of America",
+"remote": false,
+"url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Senior-Product-Manager_R0139481",
+"posted": "2026-12-11",
+"company": "PayPal",
+"role": "product",
+"us_h1b": true
+},
+"Rippling:e5136ed7-e76a-4960-93fb-ddc74a2e935d": {
+"id": "e5136ed7-e76a-4960-93fb-ddc74a2e935d",
+"title": "Sr. Program Manager, Sales Enablement - Learning & Content Architect",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://ats.rippling.com/rippling/jobs/e5136ed7-e76a-4960-93fb-ddc74a2e935d",
+"company": "Rippling",
+"role": "engineering"
+},
+"Snowflake:7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2": {
+"id": "7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2",
+"title": "Account Engineer",
+"location": "US-GA-Atlanta",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/snowflake/7d81a1dc-eab3-4d97-89b8-a031c5a7e7e2",
+"posted": "2026-12-11T17:18:45Z",
+"company": "Snowflake",
+"role": "engineering",
+"us_h1b": true
+},
+"Stripe:8477185": {
+"id": "8477185",
+"title": "Staff Software Engineer, Core Infrastructure",
+"location": "Seattle, San Francisco, New York",
+"remote": false,
+"url": "https://stripe.com/jobs/search?gh_jid=8477185",
+"posted": "2026-12-11T18:02:22Z",
+"company": "Stripe",
+"role": "engineering",
+"us_h1b": true
+},
+"Superhuman:2e63b2a8-3b28-47d6-bdb6-dc62f349c814": {
+"id": "2e63b2a8-3b28-47d6-bdb6-dc62f349c814",
+"title": "Media & Content Engineer, GPTZero",
+"location": "Hub - New York",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/2e63b2a8-3b28-47d6-bdb6-dc62f349c814",
+"posted": "2026-12-11T17:52:37Z",
+"company": "Superhuman",
+"role": "engineering",
+"us_h1b": true
+},
+"Temporal:351a4688-4edf-4156-ac3f-53eb61cb1148": {
+"id": "351a4688-4edf-4156-ac3f-53eb61cb1148",
+"title": "Senior Software Engineer, AI Foundations - Agent Optimization",
+"location": "United States (Remote)",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/temporal/351a4688-4edf-4156-ac3f-53eb61cb1148",
+"posted": "2026-12-11T17:36:53Z",
+"company": "Temporal",
+"role": "engineering",
+"us_h1b": true
+},
+"Temporal:b69a5cca-fc99-40a0-92f8-6f8616369a8e": {
+"id": "b69a5cca-fc99-40a0-92f8-6f8616369a8e",
+"title": "Manager, Platform Architecture",
+"location": "United States (Remote)",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/temporal/b69a5cca-fc99-40a0-92f8-6f8616369a8e",
+"posted": "2026-12-11T15:59:12Z",
+"company": "Temporal",
+"role": "engineering",
+"us_h1b": true
+},
+"Oracle:353003": {
+"id": "353003",
+"title": "Senior Core Infrastructure Engineer",
+"location": "BENGALURU, KARNATAKA, India; India",
+"remote": false,
+"url": "https://careers.oracle.com/en/sites/jobsearch/job/353003",
+"posted": "2026-12-11",
+"company": "Oracle",
+"role": "engineering"
+},
+"Oracle:353640": {
+"id": "353640",
+"title": "Principal Application Software Engineer",
+"location": "HYDERABAD, TELANGANA, India",
+"remote": false,
+"url": "https://careers.oracle.com/en/sites/jobsearch/job/353640",
+"posted": "2026-12-11",
+"company": "Oracle",
+"role": "engineering"
+},
+"Zoox:8da03765-1087-49e7-922b-09c69c436633": {
+"id": "8da03765-1087-49e7-922b-09c69c436633",
+"title": "Senior Brake Performance Engineer",
+"location": "Foster City, CA",
+"remote": false,
+"url": "https://jobs.lever.co/zoox/8da03765-1087-49e7-922b-09c69c436633",
+"posted": "2026-12-10T22:27:06Z",
+"company": "Zoox",
+"role": "engineering",
+"us_h1b": true
+},
+"Workday:JR-0111307": {
+"id": "JR-0111307",
+"title": "Machine Learning Engineer",
+"location": "IND.Pune",
+"remote": false,
+"url": "https://workday.wd5.myworkdayjobs.com/Workday/job/INDPune/Machine-Learning-Engineer_JR-0111307-1",
+"posted": "2026-12-08",
+"company": "Workday",
+"role": "engineering"
+},
+"Target:R0000475869": {
+"id": "R0000475869",
+"title": "Sr Engineer",
+"location": "Bangalore,India",
+"remote": false,
+"url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Engineer_R0000475869",
+"posted": "2026-12-11",
+"company": "Target",
+"role": "engineering"
+},
+"Target:R0000482434": {
+"id": "R0000482434",
+"title": "Sr Engineering Manager - Target India",
+"location": "Bangalore,India",
+"remote": false,
+"url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Engineering-Manager---Target-India_R0000482434",
+"posted": "2026-12-08",
+"company": "Target",
+"role": "engineering"
+},
+"Target:R0000431693": {
+"id": "R0000431693",
+"title": "Sr Engineering Manager",
+"location": "Bangalore,India",
+"remote": false,
+"url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Engineering-Manager_R0000431693",
+"posted": "2026-12-03",
+"company": "Target",
+"role": "engineering"
+},
+"Target:R0000374071": {
+"id": "R0000374071",
+"title": "Principal Engineer",
+"location": "Bangalore,India",
+"remote": false,
+"url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Principal-Engineer_R0000374071",
+"posted": "2026-12-03",
+"company": "Target",
+"role": "engineering"
+},
+"Target:R0000477714": {
+"id": "R0000477714",
+"title": "Principal Engineer - Target India",
+"location": "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+"remote": false,
+"url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Principal-Engineer---Target-India_R0000477714-1",
+"posted": "2026-12-02",
+"company": "Target",
+"role": "engineering"
+},
+"Wells Fargo:R-591541": {
+"id": "R-591541",
+"title": "Principal Engineer",
+"location": "CHARLOTTE, NC",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Principal-Engineer_R-591541",
+"posted": "2026-12-11",
+"company": "Wells Fargo",
+"role": "engineering",
+"us_h1b": true
+},
+"Netskope:5303618": {
+"company": "Netskope",
+"id": "5303618",
+"title": "Staff  / Sr. Staff Software Developement Engineer in Test, Endpoint",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5303618-staff-sr-staff-software-developement-engineer-in-test-endpoint",
+"posted": "2026-12-11T11:07:02Z",
+"pay": "",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true
+},
+"GoodLeap:3459830": {
+"company": "GoodLeap",
+"id": "3459830",
+"title": "Principal AI Engineer, Payments",
+"location": "Austin; California; Dallas; San Diego; San Francisco; Irvine; West Palm Beach; Lehi; Plano; Bentonville",
+"remote": false,
+"url": "https://wellfound.com/jobs/3459830-principal-ai-engineer-payments",
+"posted": "2026-12-11T14:10:35Z",
+"pay": "$202k \u2013 $237k",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+},
+"Nuel:4670364": {
+"company": "Nuel",
+"id": "4670364",
+"title": "Full Stack Engineer (Clone)",
+"location": "Remote; San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/4670364-full-stack-engineer-clone",
+"posted": "2026-12-04T17:30:29Z",
+"pay": "$30k \u2013 $50k",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+},
+"Pencil:5301857": {
+"company": "Pencil",
+"id": "5301857",
+"title": "AI Software Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5301857-ai-software-engineer",
+"posted": "2026-12-10T22:50:35Z",
+"pay": "$130k \u2013 $160k \u2022 0.125% \u2013 0.5%",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+},
+"Pencil:5301787": {
+"company": "Pencil",
+"id": "5301787",
+"title": "Software Engineer (3D AI)",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5301787-software-engineer-3d-ai",
+"posted": "2026-12-10T22:47:28Z",
+"pay": "$130k \u2013 $160k \u2022 0.125% \u2013 0.5%",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+},
+"ION:3868920": {
+"company": "ION",
+"id": "3868920",
+"title": "Principal Tech Lead (Full stack), New York",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/3868920-principal-tech-lead-full-stack-new-york",
+"posted": "2026-12-11T16:37:52Z",
+"pay": "$190k \u2013 $230k",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+},
+"Charlie Health:5299810": {
+"company": "Charlie Health",
+"id": "5299810",
+"title": "Senior/Staff Salesforce Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5299810-senior-staff-salesforce-engineer",
+"posted": "2026-12-09T16:19:10Z",
+"pay": "$160k \u2013 $245k",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+},
+"Malwarebytes:5292320": {
+"company": "Malwarebytes",
+"id": "5292320",
+"title": "Senior Application Security Engineer",
+"location": "Remote (Illinois, United States); California",
+"remote": true,
+"url": "https://wellfound.com/jobs/5292320-senior-application-security-engineer",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$70k \u2013 $87k",
+"no_sponsor": false,
+"role": "security",
+"wellfound": true,
+"us_hub": true
+}
+},
 "contracts": {},
 "labs": {},
-"funded": {},
+"funded": {
+"Edgecom|series a|2026-12-11": {
+"company": "Edgecom",
+"round": "series a",
+"amount_m": null,
+"date": "2026-12-11",
+"headline": "Energy management platform Edgecom raises $8-million Series A round",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMikAFBVV95cUxQRHZEUnVucUJURjRIMnNjb2Y3dVFxYzkxT0sxczFIWjd5dmRldzRoQ0FJMERFeWUyZUd6SjBaajlHQkQxZlk0ODJINHN4TDRabXZJX2NwanE5eGp6NEVZVmRyd1M0bUxGWC1jVnpITG5DNDh1ZDNscFdLcFRwVkJiemRPbXRKOXdHQUpYQVU2UkU?oc=5"
+],
+"source": "BetaKit",
+"first_seen": "2026-12-11",
+"tracked": "",
+"board": {
+"url": "https://jobs.ashbyhq.com/edgecom",
+"jobs": 12
+},
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Edgecom%20founder",
+"x": "https://x.com/search?q=Edgecom%20founder&f=user",
+"web": "https://www.google.com/search?q=Edgecom%20startup"
+}
+},
+"QIZ Security|series a|2026-12-07": {
+"company": "QIZ Security",
+"round": "series a",
+"amount_m": 19.0,
+"date": "2026-12-07",
+"headline": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmh4LWg3Smd3Yi05Z2phS1hqNFJ2eGhqeUU4UmxvRjFWcnF2ZHZlOEJIQXI4ZnVfWEJQU3paM3V2Uy14YVZzZmJaTmVGUjVvVTBZQnRXbm4xNGR4akhpWnRFaFQzRzRnZTJ0YmVmRWV3aGZNbE9uZzUyVlZINU8wS3cxX010ZjhLR1lseDJJNzhYeGlhMU5HejhxNlBWQ1hKUUxxR0VDaUlVcTdLdlVCd3c0ZVB6OWxpVjJsVEFLaWVqaXRwM0NLMw?oc=5",
+"https://news.google.com/rss/articles/CBMilAJBVV95cUxPVkNMakYwdTJFZWctWXdXOEFlZjdRcUlmTnNXYmRJaGlOLV9DOE0zaDBmRUE5ZGlma3Y1Wk9yWXZGdHFZQzZDRm5tZUVXU2hfakY3T1RuVy1YdEUtNXhMTTR3VE9PQVM3c1hSS1hfclVnSGJITnBBa0dOT3EtYko3Y2Rnd2pOSHF4WDNGdlMwR0dNdGI1N3hoRmhNM0tpOGY0XzRDenFVakd2NWxQekpDLWltcVFUN2daMG01V3NDdi1kYVJPdEVRajB5aEJrN0NjZkpHWGxCbnktQzNnSzRFNzh2NF9IQWRLZjViajJDUnc5Mk9YWVZQSWFBS0w3ZGlLV25EYVIwOEpaaDE4YnAzLTlZUEw?oc=5",
+"https://news.google.com/rss/articles/CBMi5gFBVV95cUxORWN5a3dOQmp1T1JYcFhhUktVaFZVamFwT3JSc1J1eUFvOVRaTXg3TzVmN2JmMDE5bmJVMF9tZS1NNXoxQlBORXRIb3YxWG1acHBncndCTkJ3SmVSWUo2cDgzODZoRTZkdzBuUzdNb25fcU5hM2VPNkpiMkMwLWdvOEdvUUx2RDR4R0prSVFkSDlkNEt5NnNZX3NiVURPRGxFT25SMk5FeHZQUGJZWGVTcEt5RHAxTmJPakNFYk9YOFJXQkRsdFB6YV9KU1NoWXI0cGJuQnVYR1pBU3A0VElWQlpJSThsd9IB6wFBVV95cUxPTHF2ajRBWUpUeGxtSFoybWlnakE5R2V0NVFOSWpzLWZ5aTRLeDJneWx5NS1rRUlmakY2SDJYeF9jdDRsWVJKWDZYVHFDUngzY3F3QnktTXFyX2VVRjZLNG55djVwYUxiY3lrSjRNYlp4S1VqU0toX2RlYnZvNzZpeTJ4M2pJQklfUnBIM0xFbldldzFLV0xHbnpTaVJfbUZDRHl3U192SEgzSC1lMHJHZTg0MFlTV2VaODNLVmhScUxha2gzV3R0aXhqTGNxdHJIN19HMEtZckdtWjk0aEk0bmliWUFTRGNKMld3?oc=5",
+"https://news.google.com/rss/articles/CBMirwFBVV95cUxOVG1IbHdzZmdsZGEzWTRQOEI1Ym1CN3Y3VW4zZ2JqV0tkNUx6dDhId0FnTWJTWkxvaXBJZVYwTS1LeHRwNHVrZHZCWEZWUnRIUThCRy1BRjJyakx5bnZXd1dhV0FDRWRaVVp5R2M0SDh4M2N4WmxrSTBla0lQSkZSWGJoMEZJcEdiQ1lxV0xkOENHbUxoRW9pSDRsTjZYSTRuR0ltTUlQUDJ3MllMRldV?oc=5",
+"https://news.google.com/rss/articles/CBMilgJBVV95cUxNRU12RGtMRkhXbWRFa2lsc3pITzBmYjhSNDNSUXVsQzVDOFZCRlJkZ2hNNzVEaUplNkJ6aTF0TE5kbXR6OUZManJoTlA4bmFBQkd4cEc5aXFOenotbFVaZ3JHeHFyaVVtODRaMXJmNU15eEpySzNxb2NBOUd3Mzc3VzBhNGV3eTNmeXhYMTRQQ1BPNkVHTUZxZUZnSE93Zjd5SUd1SDZlUjlOUW1td250Z2Q1aGRZSnJ6VEhIX0dvNTdPSkZ3SHJ1Q3BGLXMxbExScGcwbldOUnNiSFV6eGFGZFRSSWd1a2VwTDhuN3JFMWduYzZfMXZKVmtMb1BBRmFMQ2JoYi04T21WbmY3UTlhX1BTRGlTZw?oc=5",
+"https://news.google.com/rss/articles/CBMikgJBVV95cUxQX01PYVBpcjVDY180MFkxZjZqQ0V1dDZwRmJRRmpJaWxkVGEyM3o5YURLVEgtSnhMQThQR1pseGJpY2Q0amk0UDJyN3R5MVlOOXd1NEl0Rk9Ka3RHcjJQZmxFbWFEM0VXWGlLaldHVWFhcGgwWWRZV1d2MzY0RW5udjU4cU11aVAwbWhGaEFON2JSSzAxTDFPWTYyaTZIYW85aW1iR0dIN21CQUQtcDZHUUgxT0pYWjRLLW1NTW9Wa2tnT1FMSnV5ZXUzbmN6SkpYNzVJWVpfNFQ3OGtaUWlLZEJVRi1raS1XY1p4bzZqaUJ1bndmSFREYVUtaVViemFlSFJRdy1DT3htSjNzSUFHcmNR?oc=5"
+],
+"source": "TechCrunch",
+"first_seen": "2026-12-11",
+"tracked": "",
+"board": null,
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=QIZ%20Security%20founder",
+"x": "https://x.com/search?q=QIZ%20Security%20founder&f=user",
+"web": "https://www.google.com/search?q=QIZ%20Security%20startup"
+}
+},
+"SandBase|seed|2026-12-11": {
+"company": "SandBase",
+"round": "seed",
+"amount_m": null,
+"date": "2026-12-11",
+"headline": "SandBase Raises Multimillion-Dollar Seed Round to Expand AI Agent Infrastructure Platform",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMixwFBVV95cUxOb0V6cnI3NWJxVWVfWjVOLWFIM0RWV1plRmM1ZFVGZjE3SEI5Ui1oMy00cEJmemViYXRzVkt5M3dTMVRGVHJtOW1lY0tJc3k2VXAwUFhEWDdXTWo4X09lU2ctTXI0eDUySTFpeXJFZ29VZE1sWWhiLVdyYUxxVGtQQTNLQnpEYWdNS2xoLXFrUS1NNkFFeHFTSWZPNldJQ3otdzFvSU9NVEpZRXZSRUR0MHZlTUFKU1cxYWw5TWNheGpwTUVsWEhV?oc=5",
+"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPanRxejhCYjd5NWIydmNQNFpyMjJJRTVfNGdwZVBMdmtpSXJaa2UtODVUV2pFc29lcjRPc29rdzJIOUMybldHZFAxUmxWTU1KS2hJbEpuWDFZSXZvSlowbWxlM1ZkX1NRVktaMTk3SDhQR3YweHI3RU10MkE2TDNIbDdLRFk1dnNZNWNyYm40R1FVNkgyRUdoQUpjc1hnNmNXZklXSXE3NGNUOGxWN2JRWDk4WjJraVpqaFRKNV9rOXhaVHlBWVgtWGRkak5JMWFhUEZv?oc=5"
+],
+"source": "citybiz",
+"first_seen": "2026-12-11",
+"tracked": "",
+"board": null,
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=SandBase%20founder",
+"x": "https://x.com/search?q=SandBase%20founder&f=user",
+"web": "https://www.google.com/search?q=SandBase%20startup"
+}
+},
+"Tuner|pre-seed|2026-12-07": {
+"company": "Tuner",
+"round": "pre-seed",
+"amount_m": 1.5,
+"date": "2026-12-07",
+"headline": "Tuner raises $1.5 million in a pre-seed funding round to develop the reliability of voice agents",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMipgFBVV95cUxQaWxHR0p6NEVSeDJqQS1tNGdNbWZyQmRneE9PM3dWUUoyTy1aOWd5VXV5VzdyVktRN21CcGliTzhDNmwtRXBsRXpwU3JoNmh4Y0h6TlJqenRjeFFEeUZScmZmbUJXOFRaUzZOTUp3al9GdEhaTmVGejlkQ1drWktJQTRRNFVTbnowQ3JDMmtmMk43c1pkQUN3bFRRMjJKTW9penpGT2VB?oc=5"
+],
+"source": "entARABI",
+"first_seen": "2026-12-11",
+"tracked": "",
+"board": null,
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Tuner%20founder",
+"x": "https://x.com/search?q=Tuner%20founder&f=user",
+"web": "https://www.google.com/search?q=Tuner%20startup"
+}
+},
+"WarpWare|seed|2026-12-11": {
+"company": "WarpWare",
+"round": "seed",
+"amount_m": 3.5,
+"date": "2026-12-11",
+"headline": "WarpWare Raises Over $3.5 Million Seed Funding To Expand Spacecraft Software Platform",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMipwFBVV95cUxOblpnaGxMQWxzejNVREZZWGRrTi1rZzY3TnktS1JzMzl6S25DWm04WmVJNldPcmpDeUd6Skk5aE1jei1RZE1wcU1INFdNQ1NjSGN5cnFfbWlncHhsdEdzcDhFMjd3TTVlMV90V2tlN2MtMV9HRWNrZDczc2JEdmNuX0U2VVFkSnVDRnlWd183bjBpLWxzdU1BQ0QxYlNpd1VfUUNDOTNjUQ?oc=5"
+],
+"source": "Pulse 2.0",
+"first_seen": "2026-12-11",
+"tracked": "",
+"board": null,
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=WarpWare%20founder",
+"x": "https://x.com/search?q=WarpWare%20founder&f=user",
+"web": "https://www.google.com/search?q=WarpWare%20startup"
+}
+}
+},
 "last_sent": "2026-12-11T15:27:38.878414+00:00"
 }
