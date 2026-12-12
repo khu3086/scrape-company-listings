@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 668  |  Unresolved: 350
+# Resolved: 669  |  Unresolved: 350
 
 companies:
   1Password:
@@ -2562,6 +2562,9 @@ companies:
     host: wd1.myworkdaysite.com
     tenant: wf
     site: WellsFargoJobs
+  White Circle:
+    ats: ashby
+    slug: whitecircle
   WhiteLab Genomics:
     ats: yc
     slug: whitelab-genomics
