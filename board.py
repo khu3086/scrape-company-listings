@@ -189,11 +189,12 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
     # linkedin_jobs.json; fold those roles in unless the same posting is already here.
     try:
         with open(LINKEDIN_JOBS) as f:
-            li = json.load(f).get("jobs", [])
+            pub = json.load(f)
     except (OSError, ValueError):
-        li = []
+        pub = {}
     have = {j.get("url") for j in jobs}
-    jobs = list(jobs) + [{**j, "via": "LinkedIn"} for j in li if j.get("url") not in have]
+    jobs = (list(jobs) + [{**j, "via": "LinkedIn"} for j in pub.get("jobs", []) if j.get("url") not in have]
+            + [{**j, "contract": True} for j in pub.get("contracts", []) if j.get("url") not in have])
 
     groups = {}
     for j in jobs:

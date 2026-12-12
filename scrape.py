@@ -415,8 +415,12 @@ LINKEDIN_PUBLISHED = "linkedin_jobs.json"              # repo path the hosted bo
 LINKEDIN_KEEP_DAYS = 30
 
 
-def publish_linkedin(found):
-    """Push the LinkedIn roles to the repo so the hosted board (built in CI) can show them.
+def publish_linkedin(found, local_contracts=None):
+    """Push the LinkedIn roles (and contract roles from Mac-only platforms like micro1) to the
+    repo so the hosted board (built in CI) can show them.
+
+    local_contracts replaces the published contract list (each platform returns its full
+    current list); None keeps the last one, e.g. when the platform failed this run.
 
     Each run only reaches part of the company list, so roles accumulate in a local cache
     and drop out LINKEDIN_KEEP_DAYS after they were last seen. The commit is built with
@@ -429,14 +433,18 @@ def publish_linkedin(found):
             cache = json.load(f)
     except (OSError, ValueError):
         cache = {}
+    contracts_now = cache.pop("_contracts", [])
+    if local_contracts is not None:
+        contracts_now = local_contracts
     for j in found:
         cache[j["url"]] = {**{k: j.get(k) for k in ("id", "company", "title", "location", "remote", "url", "role")},
                            "last_seen": today.isoformat()}
     cutoff = (today - dt.timedelta(days=LINKEDIN_KEEP_DAYS)).isoformat()
     cache = {u: j for u, j in cache.items() if j.get("last_seen", "") >= cutoff}
     with open(LINKEDIN_LOCAL, "w") as f:
-        json.dump(cache, f, indent=0)
-    body = json.dumps({"jobs": sorted(cache.values(), key=lambda j: (j["company"].lower(), j["title"]))},
+        json.dump({**cache, "_contracts": contracts_now}, f, indent=0)
+    body = json.dumps({"jobs": sorted(cache.values(), key=lambda j: (j["company"].lower(), j["title"])),
+                       "contracts": sorted(contracts_now, key=lambda j: (j["company"].lower(), j["title"]))},
                       indent=0) + "\n"
 
     def git(*a, **kw):
@@ -461,10 +469,11 @@ def publish_linkedin(found):
             tree = subprocess.run(["git", "-C", REPO, "write-tree"], check=True, env=env,
                                   capture_output=True, text=True).stdout.strip()
             commit = git("commit-tree", tree, "-p", "origin/main",
-                         "-m", f"Update LinkedIn roles ({len(cache)}) [skip ci]")
+                         "-m", f"Update LinkedIn roles ({len(cache)}) and Mac-only contracts ({len(contracts_now)}) [skip ci]")
             if subprocess.run(["git", "-C", REPO, "push", "-q", "origin", f"{commit}:refs/heads/main"],
                               capture_output=True).returncode == 0:
-                print(f"Pushed {len(cache)} LinkedIn roles to the hosted board.", file=sys.stderr)
+                print(f"Pushed {len(cache)} LinkedIn roles and {len(contracts_now)} Mac-only contract roles "
+                      f"to the hosted board.", file=sys.stderr)
                 return
             time.sleep(5 * (attempt + 1))
         print("! Could not push LinkedIn roles (will retry next run).", file=sys.stderr)
@@ -921,6 +930,7 @@ def main():
               f"{n_hub} SF/CA/NYC roles at {len(hubs)} startups and {n_abroad} abroad "
               f"(any_location boards).", file=sys.stderr)
 
+    li_found = None
     if args.linkedin:
         unresolved = load_unresolved()
         ids = load_linkedin_ids()
@@ -929,8 +939,6 @@ def main():
         li_found = gather_linkedin(unresolved, location=args.linkedin_location, ids=ids,
                                    rotate=not args.dry_run)
         matches.extend(li_found)
-        if not args.dry_run:
-            publish_linkedin(li_found)
         print(f"Total matched: {len(matches)}.", file=sys.stderr)
 
     seen = load_state(args.state)
@@ -1011,6 +1019,10 @@ def main():
                   f"tracked platform(s) without emailing.", file=sys.stderr)
         contract_seeded |= set(answered)
     new_contracts = [j for j in contract_jobs if contract_key(j) not in seen]
+    # The Mac run's finds (LinkedIn, micro1) never reach CI's board on their own: push them.
+    if (li_found is not None or only) and not args.dry_run:
+        local = [j for j in contract_jobs if j["company"] in set(answered) & contracts.LOCAL_ONLY] if only else []
+        publish_linkedin(li_found or [], local if only and set(only) <= set(answered) else None)
     if args.dump_matches:
         # board.py builds the hosted board from this file; contract=True puts them in their own section.
         with open(args.dump_matches, "w") as f:
