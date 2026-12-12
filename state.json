@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-12T10:18:19Z",
+"last_run": "2026-12-12T13:23:11Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -11904,6 +11904,8 @@
 "Gusto:5204666",
 "Gusto:5222642",
 "Gusto:5240269",
+"Gusto:5277083",
+"Gusto:5296554",
 "Gyrus.AI:447840",
 "HSBC:41313",
 "HSBC:54196",
@@ -11991,6 +11993,7 @@
 "HSBC:69993",
 "HSBC:70003",
 "HSBC:70725",
+"HYPR:5305496",
 "HackerEarth:5158236",
 "Haize Labs:4627852008",
 "Haize Labs:4685944008",
@@ -30155,6 +30158,7 @@
 "Uniphore:JR101259",
 "Unity:4996276",
 "Unity:5121594",
+"Unlearn.AI:5306177",
 "Uno Wallet:5085745",
 "Unsiloed AI:am9icG9zdDqQgSFOr3DY5LAjjPQuxNbE",
 "UpClear:5035329",
@@ -36380,7 +36384,7 @@
 ]
 },
 "amplemarket": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Amplemarket",
@@ -36412,28 +36416,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4897688-operations-specialist",
 "posted": "2026-10-27T20:21:52Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Amplemarket",
-"id": "4445998",
-"title": "Senior Backend Software Engineer",
-"location": "Remote (North America, Europe, South America); Lisbon",
-"remote": true,
-"url": "https://wellfound.com/jobs/4445998-senior-backend-software-engineer",
-"posted": "2026-10-12T16:30:50Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Amplemarket",
-"id": "4445999",
-"title": "Fullstack Software Engineer",
-"location": "Remote (Europe, North America, South America, Central America); Lisbon",
-"remote": true,
-"url": "https://wellfound.com/jobs/4445999-fullstack-software-engineer",
-"posted": "2026-10-12T16:30:50Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -36767,7 +36749,7 @@
 "jobs": []
 },
 "ariveguru-technology-solutions": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Ariveguru Technology Solutions",
@@ -37805,7 +37787,7 @@
 ]
 },
 "assured-claims": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Assured",
@@ -37920,7 +37902,7 @@
 ]
 },
 "astoria-ai-1": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Astoria AI",
@@ -37958,7 +37940,7 @@
 ]
 },
 "astranis": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "augment-technologies-1": {
@@ -39958,7 +39940,7 @@
 ]
 },
 "breezeway": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "brex": {
@@ -40666,7 +40648,7 @@
 ]
 },
 "carbon-direct-1": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "casca-3": {
@@ -41736,7 +41718,7 @@
 ]
 },
 "citizenapp": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Citizen",
@@ -42134,8 +42116,19 @@
 ]
 },
 "clipboard": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Clipboard",
+"id": "4388375",
+"title": "SDR Manager",
+"location": "Remote (Canada, United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/4388375-sdr-manager",
+"posted": "2026-12-11T00:46:31Z",
+"pay": "$150k \u2013 $180k",
+"no_sponsor": false
+},
 {
 "company": "Clipboard",
 "id": "2827429",
@@ -42344,22 +42337,11 @@
 "posted": "2026-10-13T11:46:15Z",
 "pay": "$75k \u2013 $90k",
 "no_sponsor": false
-},
-{
-"company": "Clipboard",
-"id": "4781779",
-"title": "Strategy & Ops Lead, Applied AI",
-"location": "Remote (United Kingdom, Germany, Ireland, Canada); Canada",
-"remote": true,
-"url": "https://wellfound.com/jobs/4781779-strategy-ops-lead-applied-ai",
-"posted": "2026-10-12T23:46:47Z",
-"pay": "$120k \u2013 $140k",
-"no_sponsor": false
 }
 ]
 },
 "cloaked-inc": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Cloaked",
@@ -44203,7 +44185,7 @@
 "jobs": []
 },
 "counsel-health": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Counsel Health",
@@ -46619,7 +46601,7 @@
 ]
 },
 "digital-factory-inc": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Digital Factory Inc.",
@@ -47411,7 +47393,7 @@
 "jobs": []
 },
 "dropbox": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Dropbox",
@@ -47795,8 +47777,52 @@
 ]
 },
 "elasticsearch": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Elastic",
+"id": "5301195",
+"title": "Federal Account Executive - Department of Justice",
+"location": "Washington DC",
+"remote": false,
+"url": "https://wellfound.com/jobs/5301195-federal-account-executive-department-of-justice",
+"posted": "2026-12-09T14:01:36Z",
+"pay": "$226k \u2013 $358k",
+"no_sponsor": false
+},
+{
+"company": "Elastic",
+"id": "5299633",
+"title": "Regional Vice President - NYC",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5299633-regional-vice-president-nyc",
+"posted": "2026-12-09T12:36:27Z",
+"pay": "$170k \u2013 $268k",
+"no_sponsor": false
+},
+{
+"company": "Elastic",
+"id": "5295461",
+"title": "Senior Product Manager - Self service cloud",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5295461-senior-product-manager-self-service-cloud",
+"posted": "2026-12-08T13:19:26Z",
+"pay": "$133k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Elastic",
+"id": "5287260",
+"title": "Senior Product Manager - Self service cloud",
+"location": "Remote (Canada); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5287260-senior-product-manager-self-service-cloud",
+"posted": "2026-12-08T13:19:24Z",
+"pay": "$128k \u2013 $203k",
+"no_sponsor": false
+},
 {
 "company": "Elastic",
 "id": "5258089",
@@ -47850,6 +47876,17 @@
 "url": "https://wellfound.com/jobs/5241133-enterprise-account-executive-calgary-alberta-canada",
 "posted": "2026-12-03T14:20:55Z",
 "pay": "$123k \u2013 $391k",
+"no_sponsor": false
+},
+{
+"company": "Elastic",
+"id": "4493642",
+"title": "Senior Java Developer - Core/Infra - Elasticsearch",
+"location": "Remote (Canada); Mountain View",
+"remote": true,
+"url": "https://wellfound.com/jobs/4493642-senior-java-developer-core-infra-elasticsearch",
+"posted": "2026-12-12T06:37:09Z",
+"pay": "$128k \u2013 $203k",
 "no_sponsor": false
 },
 {
@@ -47960,61 +47997,6 @@
 "url": "https://wellfound.com/jobs/5149273-senior-software-developer-serverless-platform-control-plane",
 "posted": "2026-11-28T11:51:33Z",
 "pay": "$128k \u2013 $203k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5148840",
-"title": "Senior Software Engineer - Serverless - Platform Control Plane",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5148840-senior-software-engineer-serverless-platform-control-plane",
-"posted": "2026-11-28T11:51:35Z",
-"pay": "$133k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5142790",
-"title": "Sr. Strategic Account Marketing Manager (AI Natives)",
-"location": "Austin; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5142790-sr-strategic-account-marketing-manager-ai-natives",
-"posted": "2026-11-25T12:52:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5142533",
-"title": "Senior Growth Marketing Manager (Paid Media) - Self Service Cloud",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5142533-senior-growth-marketing-manager-paid-media-self-service-cloud",
-"posted": "2026-11-25T11:09:11Z",
-"pay": "$128k \u2013 $202k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5140670",
-"title": "Sr. Solutions Architect, Enterprise West (Presales)",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5140670-sr-solutions-architect-enterprise-west-presales",
-"posted": "2026-11-24T17:15:31Z",
-"pay": "$107k \u2013 $170k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5140569",
-"title": "Sr. Solutions Architect - Mid Market West (Presales)",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5140569-sr-solutions-architect-mid-market-west-presales",
-"posted": "2026-11-24T17:18:46Z",
-"pay": "$107k \u2013 $170k",
 "no_sponsor": false
 }
 ]
@@ -49522,8 +49504,30 @@
 ]
 },
 "figma-com": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Figma",
+"id": "5300819",
+"title": "Director, Product Management - Design Systems",
+"location": "Remote (United States); New York City; San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5300819-director-product-management-design-systems",
+"posted": "2026-12-09T10:34:41Z",
+"pay": "$290k \u2013 $376k",
+"no_sponsor": false
+},
+{
+"company": "Figma",
+"id": "5300673",
+"title": "Customer Support Specialist",
+"location": "Remote (United States); New York City; San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5300673-customer-support-specialist",
+"posted": "2026-12-10T08:30:53Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Figma",
 "id": "5285504",
@@ -49669,6 +49673,17 @@
 },
 {
 "company": "Figma",
+"id": "4934795",
+"title": "Designer Advocate, Payload",
+"location": "Remote (United States); New York City; San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/4934795-designer-advocate-payload",
+"posted": "2026-12-11T15:59:01Z",
+"pay": "$115k \u2013 $269k",
+"no_sponsor": false
+},
+{
+"company": "Figma",
 "id": "5131718",
 "title": "Product Manager, Billing",
 "location": "Remote (United States); New York City; San Francisco",
@@ -49709,39 +49724,6 @@
 "url": "https://wellfound.com/jobs/5061173-manager-recruiting-engineering",
 "posted": "2026-11-12T12:30:03Z",
 "pay": "$169k \u2013 $296k",
-"no_sponsor": false
-},
-{
-"company": "Figma",
-"id": "5060149",
-"title": "Applied Data Researcher",
-"location": "Remote (United States); New York City; San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5060149-applied-data-researcher",
-"posted": "2026-11-12T12:36:31Z",
-"pay": "$235k \u2013 $376k",
-"no_sponsor": false
-},
-{
-"company": "Figma",
-"id": "5052755",
-"title": "Senior Inside Sales Representative",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5052755-senior-inside-sales-representative",
-"posted": "2026-11-10T17:28:57Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Figma",
-"id": "5042243",
-"title": "Strategic Finance",
-"location": "Remote (United States); New York City; San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5042243-strategic-finance",
-"posted": "2026-11-10T12:10:13Z",
-"pay": "$140k \u2013 $245k",
 "no_sponsor": false
 }
 ]
@@ -51448,6 +51430,231 @@
 }
 ]
 },
+"fx31-labs-ahmedabad-1": {
+"fetched": "2026-12-12",
+"jobs": [
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5303882",
+"title": "Forward Deployed Engineer (FDE)",
+"location": "Remote (India); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/5303882-forward-deployed-engineer-fde",
+"posted": "2026-12-11T12:21:29Z",
+"pay": "\u20b915L \u2013 \u20b920L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5245373",
+"title": "Logistics & Procurement Coordinator",
+"location": "Ahmedabad; Gandhinagar",
+"remote": false,
+"url": "https://wellfound.com/jobs/5245373-logistics-procurement-coordinator",
+"posted": "2026-12-08T12:00:45Z",
+"pay": "\u20b918L \u2013 \u20b920L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5232032",
+"title": "Data Quality & Analytics Engineer \u2013 Healthcare Data",
+"location": "Remote (India); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/5232032-data-quality-analytics-engineer-healthcare-data",
+"posted": "2026-12-05T07:26:05Z",
+"pay": "\u20b99L \u2013 \u20b915L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5206333",
+"title": "L1 Operations Support Specialist / Team Lead",
+"location": "Sharjah",
+"remote": false,
+"url": "https://wellfound.com/jobs/5206333-l1-operations-support-specialist-team-lead",
+"posted": "2026-12-04T12:30:31Z",
+"pay": "\u20b914L \u2013 \u20b918L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5206313",
+"title": "Senior Business Operations Specialist / Team Lead",
+"location": "Sharjah",
+"remote": false,
+"url": "https://wellfound.com/jobs/5206313-senior-business-operations-specialist-team-lead",
+"posted": "2026-12-04T11:22:26Z",
+"pay": "\u20b914L \u2013 \u20b918L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5206212",
+"title": "Chief Technology Officer",
+"location": "Remote (India); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/5206212-chief-technology-officer",
+"posted": "2026-12-04T07:22:06Z",
+"pay": "\u20b940L \u2013 \u20b955L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5178902",
+"title": "Cloud Security & Compliance Engineer",
+"location": "Remote (United States); New Jersey",
+"remote": true,
+"url": "https://wellfound.com/jobs/5178902-cloud-security-compliance-engineer",
+"posted": "2026-12-03T12:21:41Z",
+"pay": "$70k \u2013 $90k",
+"no_sponsor": true
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5172620",
+"title": "Business Analyst (EHR)",
+"location": "Remote (India); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/5172620-business-analyst-ehr",
+"posted": "2026-12-03T07:34:45Z",
+"pay": "\u20b99L \u2013 \u20b912L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5138008",
+"title": "Fractional CTO (US Healthcare)",
+"location": "Remote (India); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/5138008-fractional-cto-us-healthcare",
+"posted": "2026-11-26T10:11:48Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5105876",
+"title": "Business Analyst \u2013 US Healthcare (RCM & EDI)",
+"location": "Remote (India); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/5105876-business-analyst-us-healthcare-rcm-edi",
+"posted": "2026-11-19T09:40:34Z",
+"pay": "\u20b912L \u2013 \u20b915L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5101749",
+"title": "Cloud Security & Compliance Engineer",
+"location": "Remote (United States); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/5101749-cloud-security-compliance-engineer",
+"posted": "2026-11-18T12:43:56Z",
+"pay": "$70k \u2013 $80k",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5101381",
+"title": "Product Manager",
+"location": "Mexico City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5101381-product-manager",
+"posted": "2026-11-18T07:49:10Z",
+"pay": "$60k \u2013 $80k MXN",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5086038",
+"title": "Tax Manager",
+"location": "Gandhinagar",
+"remote": false,
+"url": "https://wellfound.com/jobs/5086038-tax-manager",
+"posted": "2026-11-16T11:51:23Z",
+"pay": "\u20b930L \u2013 \u20b935L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "5085699",
+"title": "Database Migration & Azure Cloud Specialist (US Based)",
+"location": "Remote (United States); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/5085699-database-migration-azure-cloud-specialist-us-based",
+"posted": "2026-11-16T05:28:04Z",
+"pay": "$75k \u2013 $85k",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "4967243",
+"title": "Principal Officer \u2013 GIFT City (Fund Management)",
+"location": "Gandhinagar",
+"remote": false,
+"url": "https://wellfound.com/jobs/4967243-principal-officer-gift-city-fund-management",
+"posted": "2026-11-03T06:45:59Z",
+"pay": "\u20b912L \u2013 \u20b918L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "4949399",
+"title": "Senior Data Architect",
+"location": "Remote (India); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/4949399-senior-data-architect",
+"posted": "2026-10-31T07:35:05Z",
+"pay": "\u20b925L \u2013 \u20b930L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "4938707",
+"title": "Lead AI Architect",
+"location": "Mexico City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4938707-lead-ai-architect",
+"posted": "2026-10-30T06:02:56Z",
+"pay": "$80k \u2013 $100k MXN",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "4903506",
+"title": "Forward Deployment Engineer",
+"location": "Remote (India); Ahmedabad",
+"remote": true,
+"url": "https://wellfound.com/jobs/4903506-forward-deployment-engineer",
+"posted": "2026-10-29T12:50:28Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "4903427",
+"title": "Business Development Manager",
+"location": "Pune",
+"remote": false,
+"url": "https://wellfound.com/jobs/4903427-business-development-manager",
+"posted": "2026-10-29T07:32:16Z",
+"pay": "\u20b910L \u2013 \u20b915L",
+"no_sponsor": false
+},
+{
+"company": "Fx31 Labs Ahmedabad",
+"id": "4903414",
+"title": "OLB / J5 Senior Developer",
+"location": "Jubail City Center",
+"remote": false,
+"url": "https://wellfound.com/jobs/4903414-olb-j5-senior-developer",
+"posted": "2026-10-29T06:20:15Z",
+"pay": "\u20b925L \u2013 \u20b930L",
+"no_sponsor": false
+}
+]
+},
 "garner-health": {
 "fetched": "2026-12-12",
 "jobs": [
@@ -51888,7 +52095,7 @@
 ]
 },
 "get-my-parking": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Get My Parking",
@@ -51931,17 +52138,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4839992-deployment-specialist",
 "posted": "2026-10-15T07:24:46Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Get My Parking",
-"id": "2516487",
-"title": "Technical Support Engineer",
-"location": "Bengaluru",
-"remote": false,
-"url": "https://wellfound.com/jobs/2516487-technical-support-engineer",
-"posted": "2026-10-12T06:03:53Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -52090,8 +52286,19 @@
 ]
 },
 "github": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "GitHub",
+"id": "5302841",
+"title": "Revenue Planning Analyst",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5302841-revenue-planning-analyst",
+"posted": "2026-11-29T00:00:00Z",
+"pay": "$85k \u2013 $225k",
+"no_sponsor": false
+},
 {
 "company": "GitHub",
 "id": "5263775",
@@ -52298,17 +52505,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5038304-senior-software-engineer-incident-lifecycle",
 "posted": "2026-11-10T00:00:00Z",
-"pay": "$127k \u2013 $339k",
-"no_sponsor": false
-},
-{
-"company": "GitHub",
-"id": "5020572",
-"title": "Senior Software Engineer, Secret Scanning",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5020572-senior-software-engineer-secret-scanning",
-"posted": "2026-11-06T00:00:00Z",
 "pay": "$127k \u2013 $339k",
 "no_sponsor": false
 }
@@ -52544,7 +52740,7 @@
 "jobs": []
 },
 "gomotive": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "google": {
@@ -53132,8 +53328,30 @@
 ]
 },
 "gustohq": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Gusto",
+"id": "5296554",
+"title": "Staff Software Engineer, Retirement AI",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5296554-staff-software-engineer-retirement-ai",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$244k \u2013 $309k",
+"no_sponsor": false
+},
+{
+"company": "Gusto",
+"id": "5277083",
+"title": "Staff Software Engineer, Retirement AI",
+"location": "Remote (Denver, Colorado); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5277083-staff-software-engineer-retirement-ai",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$208k \u2013 $263k",
+"no_sponsor": false
+},
 {
 "company": "Gusto",
 "id": "5244440",
@@ -53330,28 +53548,6 @@
 "url": "https://wellfound.com/jobs/5171035-ai-control-lead",
 "posted": "2026-11-23T00:00:00Z",
 "pay": "$168k \u2013 $207k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5170956",
-"title": "Staff Software Engineer, Agent and Partner Experiences",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5170956-staff-software-engineer-agent-and-partner-experiences",
-"posted": "2026-11-24T00:00:00Z",
-"pay": "$197k \u2013 $247k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5170550",
-"title": "Staff Software Engineer, Retirement Financial Platform",
-"location": "San Diego",
-"remote": false,
-"url": "https://wellfound.com/jobs/5170550-staff-software-engineer-retirement-financial-platform",
-"posted": "2026-11-25T00:00:00Z",
-"pay": "$197k \u2013 $247k",
 "no_sponsor": false
 }
 ]
@@ -55540,8 +55736,41 @@
 ]
 },
 "juniper-square": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Juniper Square",
+"id": "5306154",
+"title": "Director - People Operations, Systems, and Insights",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5306154-director-people-operations-systems-and-insights",
+"posted": "2026-12-12T00:28:56Z",
+"pay": "$201k \u2013 $251k",
+"no_sponsor": false
+},
+{
+"company": "Juniper Square",
+"id": "5306153",
+"title": "Deal Desk Manager",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5306153-deal-desk-manager",
+"posted": "2026-12-12T00:28:54Z",
+"pay": "$95k \u2013 $115k",
+"no_sponsor": false
+},
+{
+"company": "Juniper Square",
+"id": "5306151",
+"title": "Account Executive 1, Titan",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5306151-account-executive-1-titan",
+"posted": "2026-12-12T00:28:50Z",
+"pay": "$85k \u2013 $100k",
+"no_sponsor": false
+},
 {
 "company": "Juniper Square",
 "id": "4238940",
@@ -55727,39 +55956,6 @@
 "url": "https://wellfound.com/jobs/5106010-principal-engineer-fullstack",
 "posted": "2026-11-19T16:33:52Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Juniper Square",
-"id": "4219955",
-"title": "Assistant Manager, Fund Administration (Core IS)",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4219955-assistant-manager-fund-administration-core-is",
-"posted": "2026-11-18T00:33:55Z",
-"pay": "$80k \u2013 $100k",
-"no_sponsor": false
-},
-{
-"company": "Juniper Square",
-"id": "3241750",
-"title": "Associate II, Fund Administration (Accounting)",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/3241750-2-associate-ii-fund-administration-accounting",
-"posted": "2026-11-17T00:30:19Z",
-"pay": "$65k \u2013 $80k",
-"no_sponsor": false
-},
-{
-"company": "Juniper Square",
-"id": "3261145",
-"title": "Senior Site Reliability Engineer II",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/3261145-senior-site-reliability-engineer-ii",
-"posted": "2026-11-17T00:00:00Z",
-"pay": "$165k \u2013 $195k",
 "no_sponsor": false
 }
 ]
@@ -56028,7 +56224,7 @@
 ]
 },
 "kitab": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Kitab",
@@ -57972,7 +58168,7 @@
 "jobs": []
 },
 "livelyhsa": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "liveramp": {
@@ -58576,7 +58772,7 @@
 ]
 },
 "macroscope-3": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "mactores-1": {
@@ -59844,7 +60040,7 @@
 ]
 },
 "medidata-solutions": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Medidata Solutions",
@@ -60692,7 +60888,7 @@
 ]
 },
 "metropolistech": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "microsoft": {
@@ -61074,7 +61270,7 @@
 ]
 },
 "miralabsai": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Mira Labs Ai",
@@ -61390,7 +61586,7 @@
 ]
 },
 "modash": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Modash.io",
@@ -61461,7 +61657,7 @@
 ]
 },
 "modemobile": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "mongodb": {
@@ -67602,7 +67798,7 @@
 ]
 },
 "platform-science": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "plato-so": {
@@ -71006,7 +71202,7 @@
 ]
 },
 "safetykit-1": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "salesforce": {
@@ -73539,7 +73735,7 @@
 ]
 },
 "skylight-9": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Skylight",
@@ -76318,7 +76514,7 @@
 ]
 },
 "sydecar-2": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Sydecar",
@@ -77612,7 +77808,7 @@
 ]
 },
 "the-college-board": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "College Board",
@@ -78071,7 +78267,7 @@
 ]
 },
 "the-walt-disney-company": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Walt Disney",
@@ -79297,7 +79493,7 @@
 ]
 },
 "travefy": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Travefy",
@@ -81976,7 +82172,7 @@
 ]
 },
 "verizon": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Verizon",
@@ -84114,7 +84310,7 @@
 ]
 },
 "weave-26": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Weave",
@@ -84653,7 +84849,7 @@
 ]
 },
 "workday-1": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Workday",
@@ -85107,7 +85303,7 @@
 ]
 },
 "xds-5": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "XDS",
@@ -86086,28 +86282,17 @@
 ]
 },
 "zoocad": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Zoo",
-"id": "5187708",
-"title": "Senior Software Engineer, CAD Interoperability",
+"id": "5300032",
+"title": "Designer",
 "location": "Remote (United States); Los Angeles",
 "remote": true,
-"url": "https://wellfound.com/jobs/5187708-senior-software-engineer-cad-interoperability",
-"posted": "2026-12-07T21:16:27Z",
-"pay": "$145k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Zoo",
-"id": "5187709",
-"title": "Solutions Engineer",
-"location": "Remote (United States); Los Angeles",
-"remote": true,
-"url": "https://wellfound.com/jobs/5187709-solutions-engineer",
-"posted": "2026-12-07T21:16:27Z",
-"pay": "$150k \u2013 $210k",
+"url": "https://wellfound.com/jobs/5300032-designer",
+"posted": "2026-12-10T21:18:41Z",
+"pay": "$125k \u2013 $165k",
 "no_sponsor": false
 },
 {
@@ -86123,11 +86308,33 @@
 },
 {
 "company": "Zoo",
-"id": "5187705",
-"title": "Senior Software Engineer, Geometry Engine",
+"id": "5187709",
+"title": "Solutions Engineer",
 "location": "Remote (United States); Los Angeles",
 "remote": true,
-"url": "https://wellfound.com/jobs/5187705-senior-software-engineer-geometry-engine",
+"url": "https://wellfound.com/jobs/5187709-solutions-engineer",
+"posted": "2026-12-07T21:16:27Z",
+"pay": "$150k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Zoo",
+"id": "5187708",
+"title": "Senior Software Engineer, CAD Interoperability",
+"location": "Remote (United States); Los Angeles",
+"remote": true,
+"url": "https://wellfound.com/jobs/5187708-senior-software-engineer-cad-interoperability",
+"posted": "2026-12-07T21:16:27Z",
+"pay": "$145k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Zoo",
+"id": "5187707",
+"title": "Senior Software Engineer, Frontend",
+"location": "Remote (United States); Los Angeles",
+"remote": true,
+"url": "https://wellfound.com/jobs/5187707-senior-software-engineer-frontend",
 "posted": "2026-12-07T21:16:26Z",
 "pay": "$145k \u2013 $210k",
 "no_sponsor": false
@@ -86145,11 +86352,11 @@
 },
 {
 "company": "Zoo",
-"id": "5187707",
-"title": "Senior Software Engineer, Frontend",
+"id": "5187705",
+"title": "Senior Software Engineer, Geometry Engine",
 "location": "Remote (United States); Los Angeles",
 "remote": true,
-"url": "https://wellfound.com/jobs/5187707-senior-software-engineer-frontend",
+"url": "https://wellfound.com/jobs/5187705-senior-software-engineer-geometry-engine",
 "posted": "2026-12-07T21:16:26Z",
 "pay": "$145k \u2013 $210k",
 "no_sponsor": false
@@ -86185,231 +86392,6 @@
 "url": "https://wellfound.com/jobs/5187703-general-application",
 "posted": "2026-12-03T19:12:28Z",
 "pay": "$130k \u2013 $210k",
-"no_sponsor": false
-}
-]
-},
-"fx31-labs-ahmedabad-1": {
-"fetched": "2026-12-12",
-"jobs": [
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5303882",
-"title": "Forward Deployed Engineer (FDE)",
-"location": "Remote (India); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/5303882-forward-deployed-engineer-fde",
-"posted": "2026-12-11T12:21:29Z",
-"pay": "\u20b915L \u2013 \u20b920L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5245373",
-"title": "Logistics & Procurement Coordinator",
-"location": "Ahmedabad; Gandhinagar",
-"remote": false,
-"url": "https://wellfound.com/jobs/5245373-logistics-procurement-coordinator",
-"posted": "2026-12-08T12:00:45Z",
-"pay": "\u20b918L \u2013 \u20b920L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5232032",
-"title": "Data Quality & Analytics Engineer \u2013 Healthcare Data",
-"location": "Remote (India); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/5232032-data-quality-analytics-engineer-healthcare-data",
-"posted": "2026-12-05T07:26:05Z",
-"pay": "\u20b99L \u2013 \u20b915L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5206333",
-"title": "L1 Operations Support Specialist / Team Lead",
-"location": "Sharjah",
-"remote": false,
-"url": "https://wellfound.com/jobs/5206333-l1-operations-support-specialist-team-lead",
-"posted": "2026-12-04T12:30:31Z",
-"pay": "\u20b914L \u2013 \u20b918L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5206313",
-"title": "Senior Business Operations Specialist / Team Lead",
-"location": "Sharjah",
-"remote": false,
-"url": "https://wellfound.com/jobs/5206313-senior-business-operations-specialist-team-lead",
-"posted": "2026-12-04T11:22:26Z",
-"pay": "\u20b914L \u2013 \u20b918L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5206212",
-"title": "Chief Technology Officer",
-"location": "Remote (India); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/5206212-chief-technology-officer",
-"posted": "2026-12-04T07:22:06Z",
-"pay": "\u20b940L \u2013 \u20b955L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5178902",
-"title": "Cloud Security & Compliance Engineer",
-"location": "Remote (United States); New Jersey",
-"remote": true,
-"url": "https://wellfound.com/jobs/5178902-cloud-security-compliance-engineer",
-"posted": "2026-12-03T12:21:41Z",
-"pay": "$70k \u2013 $90k",
-"no_sponsor": true
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5172620",
-"title": "Business Analyst (EHR)",
-"location": "Remote (India); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/5172620-business-analyst-ehr",
-"posted": "2026-12-03T07:34:45Z",
-"pay": "\u20b99L \u2013 \u20b912L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5138008",
-"title": "Fractional CTO (US Healthcare)",
-"location": "Remote (India); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/5138008-fractional-cto-us-healthcare",
-"posted": "2026-11-26T10:11:48Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5105876",
-"title": "Business Analyst \u2013 US Healthcare (RCM & EDI)",
-"location": "Remote (India); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/5105876-business-analyst-us-healthcare-rcm-edi",
-"posted": "2026-11-19T09:40:34Z",
-"pay": "\u20b912L \u2013 \u20b915L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5101749",
-"title": "Cloud Security & Compliance Engineer",
-"location": "Remote (United States); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/5101749-cloud-security-compliance-engineer",
-"posted": "2026-11-18T12:43:56Z",
-"pay": "$70k \u2013 $80k",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5101381",
-"title": "Product Manager",
-"location": "Mexico City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5101381-product-manager",
-"posted": "2026-11-18T07:49:10Z",
-"pay": "$60k \u2013 $80k MXN",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5086038",
-"title": "Tax Manager",
-"location": "Gandhinagar",
-"remote": false,
-"url": "https://wellfound.com/jobs/5086038-tax-manager",
-"posted": "2026-11-16T11:51:23Z",
-"pay": "\u20b930L \u2013 \u20b935L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "5085699",
-"title": "Database Migration & Azure Cloud Specialist (US Based)",
-"location": "Remote (United States); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/5085699-database-migration-azure-cloud-specialist-us-based",
-"posted": "2026-11-16T05:28:04Z",
-"pay": "$75k \u2013 $85k",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "4967243",
-"title": "Principal Officer \u2013 GIFT City (Fund Management)",
-"location": "Gandhinagar",
-"remote": false,
-"url": "https://wellfound.com/jobs/4967243-principal-officer-gift-city-fund-management",
-"posted": "2026-11-03T06:45:59Z",
-"pay": "\u20b912L \u2013 \u20b918L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "4949399",
-"title": "Senior Data Architect",
-"location": "Remote (India); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/4949399-senior-data-architect",
-"posted": "2026-10-31T07:35:05Z",
-"pay": "\u20b925L \u2013 \u20b930L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "4938707",
-"title": "Lead AI Architect",
-"location": "Mexico City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4938707-lead-ai-architect",
-"posted": "2026-10-30T06:02:56Z",
-"pay": "$80k \u2013 $100k MXN",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "4903506",
-"title": "Forward Deployment Engineer",
-"location": "Remote (India); Ahmedabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/4903506-forward-deployment-engineer",
-"posted": "2026-10-29T12:50:28Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "4903427",
-"title": "Business Development Manager",
-"location": "Pune",
-"remote": false,
-"url": "https://wellfound.com/jobs/4903427-business-development-manager",
-"posted": "2026-10-29T07:32:16Z",
-"pay": "\u20b910L \u2013 \u20b915L",
-"no_sponsor": false
-},
-{
-"company": "Fx31 Labs Ahmedabad",
-"id": "4903414",
-"title": "OLB / J5 Senior Developer",
-"location": "Jubail City Center",
-"remote": false,
-"url": "https://wellfound.com/jobs/4903414-olb-j5-senior-developer",
-"posted": "2026-10-29T06:20:15Z",
-"pay": "\u20b925L \u2013 \u20b930L",
 "no_sponsor": false
 }
 ]
