@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-12T00:44:36Z",
+"last_run": "2026-12-12T03:50:42Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -4624,6 +4624,7 @@
 "Cerebras Systems:9c7da4b8-446b-4bf2-8d07-23241590bf2e",
 "Cerebras Systems:9f6c08a7-66c5-4b54-9951-07b2d33b3beb",
 "Cerebras Systems:a3f0196e-3ca9-40ca-a3d6-b0c4611b15b6",
+"Cerebras Systems:a7794e41-5064-491b-a753-a336ca4fc426",
 "Cerebras Systems:aa63c764-2bca-479f-92eb-e2e2c942e383",
 "Cerebras Systems:ad571479-117a-474d-a980-b825922ae791",
 "Cerebras Systems:ae958e4c-2f4b-43e6-bdbd-47ab32b80e03",
@@ -4777,6 +4778,13 @@
 "Cisco:5292100",
 "Cisco:5292249",
 "Cisco:5292878",
+"Cisco:5294275",
+"Cisco:5294658",
+"Cisco:5294913",
+"Cisco:5294923",
+"Cisco:5295357",
+"Cisco:5296779",
+"Cisco:5298655",
 "Citi:261000054",
 "Citi:261000161",
 "Citi:261000354",
@@ -6351,6 +6359,7 @@
 "Cyberhaven:5008724",
 "Cyberhaven:5101954",
 "Cyberhaven:5101955",
+"Cyberhaven:5303884",
 "Cyble:118154",
 "Cyble:119441",
 "Cyera:24.F3C",
@@ -12273,6 +12282,7 @@
 "Harvey:5239780",
 "Harvey:5244635",
 "Harvey:5244702",
+"Harvey:5281069",
 "HashiCorp:07423494a09e14516c5ccbe306ba4712fd77e47e3fda86df9797fff355c0050c",
 "HashiCorp:094c6eb841f8397a72ab4827d9bbf5acedabaf8f7e5a04b7d0928446a48e3db5",
 "HashiCorp:195c738c0ff06ef632600f358b5ed10361e99bd1ac3d937785e40188e4f5aa32",
@@ -17474,8 +17484,12 @@
 "Lambda:5273738",
 "Lambda:5275349",
 "Lambda:5279072",
+"Lambda:5289403",
+"Lambda:5296493",
+"Lambda:5299583",
 "Lambda:5299650",
 "Lambda:5299740",
+"Lambda:5301449",
 "LandOffer:5206327",
 "LandOffer:5206330",
 "LandOffer:5243240",
@@ -27684,6 +27698,7 @@
 "Sonatype:0bb269f9-2045-40f1-a3b3-77a2bb7b26c6",
 "Sonatype:88dce200-e0c5-404b-a33b-20efbe82fba1",
 "Songbird Fusion Labs:5067375",
+"SonicAI:4903558",
 "Sosuv Consulting:2150668",
 "Sosuv Consulting:5106113",
 "Sourcegraph:5855148004",
@@ -30579,6 +30594,7 @@
 "Voleon:4172fea8-68c0-4bb1-b462-b100f6b50900",
 "Voleon:5c966855-af8b-4bf5-9f58-6701e1cc2238",
 "Voleon:5fa35ccb-35bd-430d-bbaf-6fd86f9debac",
+"Voltus:3469680",
 "Vooma:19e61d82-8d3d-453d-815d-051bf1fc57d3",
 "Vooma:19e806f0-fca9-4e71-98aa-21d1b9751c37",
 "Vooma:27eff832-988e-4d53-a6b4-b758085ae334",
@@ -31030,6 +31046,7 @@
 "Wayve:e2bba4ea-40aa-4710-9cb4-8e6f50ff772c",
 "Wayve:e3933d8e-8619-4ff3-ad68-f696dc9abb68",
 "Wayve:e43c1c44-787e-471b-89fb-ff986c3ab588",
+"Wayve:e5138d04-38ed-41df-95fc-d3774d212419",
 "Wayve:e781b706-4494-472d-8831-74140ad1a10e",
 "Wayve:e928926b-20bb-4295-9f77-8f0524501756",
 "Wayve:ee26cd69-b81c-4696-8b2c-5002594fa455",
@@ -31631,6 +31648,7 @@
 "Zoox:ffb6c8ea-a939-4440-819c-c737737ae6de",
 "Zscaler:5039307",
 "Zscaler:5123910",
+"Zscaler:5298350",
 "Zylu:5078002",
 "Zymbly:94540",
 "Zynnex AI:4849705",
@@ -31835,6 +31853,7 @@
 "contract:Terac:e0c66ca2-459c-49a4-8d40-c629a83963d5",
 "contract:Terac:ec78d0cb-e906-4428-97bb-7cf916be7fb6",
 "contract:Terac:ecd749d3-9a85-44bb-830a-3d55cf523186",
+"contract:Terac:ee72dafc-2a6c-44be-a29d-0372d89d6e2d",
 "contract:micro1:03ef0cc7-8c09-466f-9b37-b4d8b3c97de5",
 "contract:micro1:0db2a044-3c6c-47e9-b610-292eddd305d2",
 "contract:micro1:10d08059-db58-47b3-8456-be749e353a08",
@@ -34348,7 +34367,7 @@
 "jobs": []
 },
 "affirm": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Affirm",
@@ -36733,7 +36752,7 @@
 ]
 },
 "arcade-dev-1": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "ariveguru-technology-solutions": {
@@ -38671,6 +38690,44 @@
 }
 ]
 },
+"big-leap-health": {
+"fetched": "2026-12-12",
+"jobs": [
+{
+"company": "Big Leap Health",
+"id": "3917644",
+"title": "Senior Specialty Benefits Navigator (New York City)",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/3917644-senior-specialty-benefits-navigator-new-york-city",
+"posted": "2026-12-12T00:48:08Z",
+"pay": "$60k \u2013 $80k",
+"no_sponsor": false
+},
+{
+"company": "Big Leap Health",
+"id": "3531260",
+"title": "Senior Specialty Benefits Navigator",
+"location": "Remote (United States); New York City; United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/3531260-senior-specialty-benefits-navigator",
+"posted": "2026-12-12T00:48:07Z",
+"pay": "$60k \u2013 $70k",
+"no_sponsor": false
+},
+{
+"company": "Big Leap Health",
+"id": "4844829",
+"title": "Manager, Partner Success",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4844829-manager-partner-success",
+"posted": "2026-10-14T23:49:55Z",
+"pay": "$130k \u2013 $140k",
+"no_sponsor": false
+}
+]
+},
 "binocs-1": {
 "fetched": "2026-12-10",
 "jobs": []
@@ -39274,7 +39331,7 @@
 ]
 },
 "blend": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "blockstream": {
@@ -39898,7 +39955,7 @@
 "jobs": []
 },
 "briidgeone": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Briidge.one",
@@ -40752,7 +40809,7 @@
 "jobs": []
 },
 "checkhq": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Check",
@@ -41218,8 +41275,184 @@
 ]
 },
 "cisco": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Cisco",
+"id": "5302197",
+"title": "Software Developer Embedded Systems I (Full Time) - Canada",
+"location": "Ottawa",
+"remote": false,
+"url": "https://wellfound.com/jobs/5302197-software-developer-embedded-systems-i-full-time-canada",
+"posted": "2026-12-02T20:12:55Z",
+"pay": "$107k \u2013 $157k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5301812",
+"title": "Account Executive - Portfolio",
+"location": "Birmingham",
+"remote": false,
+"url": "https://wellfound.com/jobs/5301812-account-executive-portfolio",
+"posted": "2026-12-08T01:36:39Z",
+"pay": "$236k \u2013 $374k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5301659",
+"title": "Account Executive, Portfolio - US Commercial - Cincinnati",
+"location": "Richfield",
+"remote": false,
+"url": "https://wellfound.com/jobs/5301659-account-executive-portfolio-us-commercial-cincinnati",
+"posted": "2026-12-08T23:35:33Z",
+"pay": "$262k \u2013 $338k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5300800",
+"title": "Leader, Sales",
+"location": "Vancouver",
+"remote": false,
+"url": "https://wellfound.com/jobs/5300800-leader-sales",
+"posted": "2026-12-08T11:33:24Z",
+"pay": "$325k \u2013 $412k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5299636",
+"title": "Customer Experience Customer Success Technical Leader",
+"location": "Charleston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5299636-customer-experience-customer-success-technical-leader",
+"posted": "2026-12-10T04:28:38Z",
+"pay": "$173k \u2013 $280k",
+"no_sponsor": true
+},
+{
+"company": "Cisco",
+"id": "5299356",
+"title": "Senior Data Scientist",
+"location": "Durham",
+"remote": false,
+"url": "https://wellfound.com/jobs/5299356-senior-data-scientist",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$169k \u2013 $214k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5299056",
+"title": "Inside Sales Representative - Splunk (Remote)",
+"location": "Remote (Tampa, Florida); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5299056-inside-sales-representative-splunk-remote",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$104k \u2013 $132k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5298655",
+"title": "Software Engineering Technical Leader, Milpitas, CA, Hybrid",
+"location": "Remote (Milpitas, California); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5298655-software-engineering-technical-leader-milpitas-ca-hybrid",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$186k \u2013 $307k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5297812",
+"title": "Hardware Engineering Technical Leader",
+"location": "Milpitas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5297812-hardware-engineering-technical-leader",
+"posted": "2026-12-07T17:47:20Z",
+"pay": "$194k \u2013 $328k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5296779",
+"title": "Hardware Tech Lead -Optomechanical Engineer- Quantum",
+"location": "Remote (Santa Monica, Los Angeles County); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5296779-hardware-tech-lead-optomechanical-engineer-quantum",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$151k \u2013 $281k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5295454",
+"title": "Product Lifecycle Supply Chain Project Manager",
+"location": "Remote (Austin, Texas); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5295454-product-lifecycle-supply-chain-project-manager",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$124k \u2013 $181k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5295357",
+"title": "Technical Projects Systems Engineer",
+"location": "Remote (San Jose, California); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5295357-technical-projects-systems-engineer",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$145k \u2013 $216k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5294923",
+"title": "Mechanical Engineering Technical Leader",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5294923-mechanical-engineering-technical-leader",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$171k \u2013 $281k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5294913",
+"title": "Product Manager, Campus Switching Management & AgenticOps",
+"location": "Remote (San Francisco, California); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5294913-product-manager-campus-switching-management-agenticops",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$136k \u2013 $259k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5294658",
+"title": "Site Reliability Engineer Platforms  Hybrid",
+"location": "Remote (Richardson, Texas); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5294658-site-reliability-engineer-platforms-hybrid",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$167k \u2013 $282k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5294275",
+"title": "Hardware Engineering Technical Leader",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5294275-hardware-engineering-technical-leader",
+"posted": "2026-12-08T01:36:37Z",
+"pay": "$194k \u2013 $328k",
+"no_sponsor": false
+},
 {
 "company": "Cisco",
 "id": "5293731",
@@ -41262,182 +41495,6 @@
 "url": "https://wellfound.com/jobs/5292832-product-lifecycle-project-manager-hybrid",
 "posted": "2026-11-30T00:00:00Z",
 "pay": "$143k \u2013 $213k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5292569",
-"title": "Sales I (Intern) - United States",
-"location": "Milpitas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5292569-sales-i-intern-united-states",
-"posted": "2026-12-04T05:35:33Z",
-"pay": "$44k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5292249",
-"title": "Director, AI Engineering",
-"location": "Remote (San Jose, California); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5292249-director-ai-engineering",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$250k \u2013 $416k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5292100",
-"title": "Technical Product Management Specialist - Transactability",
-"location": "Remote (Durham, North Carolina); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5292100-technical-product-management-specialist-transactability",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$97k \u2013 $133k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5290941",
-"title": "Senior Cloud Engineer, Hybrid in RTP, North Carolina",
-"location": "Remote (Durham, North Carolina); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5290941-senior-cloud-engineer-hybrid-in-rtp-north-carolina",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$139k \u2013 $203k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5289747",
-"title": "Senior Software Engineer in Test (Network Security, Performance), Hybrid, RTP, NC",
-"location": "Remote (Chapel Hill, North Carolina); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5289747-senior-software-engineer-in-test-network-security-performance-hybrid-rtp-nc",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$137k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5289079",
-"title": "Solutions Engineer",
-"location": "North Carolina",
-"remote": false,
-"url": "https://wellfound.com/jobs/5289079-solutions-engineer",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$209k \u2013 $344k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5288444",
-"title": "Solutions Engineer",
-"location": "Elk Grove Village",
-"remote": false,
-"url": "https://wellfound.com/jobs/5288444-solutions-engineer",
-"posted": "2026-12-03T01:36:39Z",
-"pay": "$155k \u2013 $203k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5288378",
-"title": "Hardware Engineering Leader, Acacia",
-"location": "Maynard",
-"remote": false,
-"url": "https://wellfound.com/jobs/5288378-hardware-engineering-leader-acacia",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$179k \u2013 $328k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5287518",
-"title": "Leader, Sales",
-"location": "Old Toronto",
-"remote": false,
-"url": "https://wellfound.com/jobs/5287518-leader-sales",
-"posted": "2026-12-08T11:33:24Z",
-"pay": "$325k \u2013 $412k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5287399",
-"title": "Product Manager, High-Speed Pluggable Optics",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5287399-product-manager-high-speed-pluggable-optics",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$154k \u2013 $259k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5287160",
-"title": "Leader, Solutions Engineer- Splunk PBST - Military Defense",
-"location": "Remote (Birmingham, Alabama); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5287160-leader-solutions-engineer-splunk-pbst-military-defense",
-"posted": "2026-11-30T00:00:00Z",
-"pay": "$246k \u2013 $394k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5286899",
-"title": "Executive Communications Manager - Security and Networking Sales",
-"location": "Remote (Durham, North Carolina); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5286899-executive-communications-manager-security-and-networking-sales",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$120k \u2013 $152k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5286595",
-"title": "Regional Sales Manager - US Commercial - Tennessee",
-"location": "Memphis",
-"remote": false,
-"url": "https://wellfound.com/jobs/5286595-regional-sales-manager-us-commercial-tennessee",
-"posted": "2026-12-04T23:32:39Z",
-"pay": "$317k \u2013 $404k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5286580",
-"title": "Account Executive - Global Enterprise - Bentonville",
-"location": "Remote (Chicago, Illinois); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5286580-account-executive-global-enterprise-bentonville",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$262k \u2013 $440k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5286304",
-"title": "Leader, Solutions Engineer",
-"location": "El Paso",
-"remote": false,
-"url": "https://wellfound.com/jobs/5286304-leader-solutions-engineer",
-"posted": "2026-12-05T04:28:18Z",
-"pay": "$239k \u2013 $314k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5285996",
-"title": "Inside Account Executive - Architecture",
-"location": "Durham",
-"remote": false,
-"url": "https://wellfound.com/jobs/5285996-inside-account-executive-architecture",
-"posted": "2026-12-05T07:36:53Z",
-"pay": "$112k \u2013 $177k",
 "no_sponsor": false
 }
 ]
@@ -45394,8 +45451,19 @@
 ]
 },
 "cyberhaven": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Cyberhaven",
+"id": "5303884",
+"title": "Senior/ Staff Software Engineer- Endpoint Inspector",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5303884-senior-staff-software-engineer-endpoint-inspector",
+"posted": "2026-12-11T12:22:31Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Cyberhaven",
 "id": "4231326",
@@ -45570,28 +45638,6 @@
 "url": "https://wellfound.com/jobs/4865504-enterprise-account-executive",
 "posted": "2026-10-18T11:22:03Z",
 "pay": "$150k \u2013 $175k",
-"no_sponsor": false
-},
-{
-"company": "Cyberhaven",
-"id": "3685279",
-"title": "Senior Software Engineer (Cloud API)",
-"location": "Remote (India); Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/3685279-2-senior-software-engineer-cloud-api",
-"posted": "2026-10-12T23:21:57Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Cyberhaven",
-"id": "3187188",
-"title": "Staff Software Engineer (Cloud API)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/3187188-staff-software-engineer-cloud-api",
-"posted": "2026-10-12T23:21:56Z",
-"pay": "$220k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -45871,8 +45917,52 @@
 ]
 },
 "datadog": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Datadog",
+"id": "5295690",
+"title": "Customer Success Associate - Boston",
+"location": "Remote (Boston, Massachusetts); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5295690-customer-success-associate-boston",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$54k \u2013 $72k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5292614",
+"title": "Senior Partner Manager - Channels (PubSec Distribution)",
+"location": "Remote (District of Columbia, United States, Maryland, United States, Virginia, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5292614-senior-partner-manager-channels-pubsec-distribution",
+"posted": "2026-12-08T10:22:46Z",
+"pay": "$113k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5284370",
+"title": "Director, Enterprise Security Sales",
+"location": "Boston; New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5284370-director-enterprise-security-sales",
+"posted": "2026-12-08T12:44:18Z",
+"pay": "$158k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5281023",
+"title": "Senior Partner Manager - Channels (PubSec Resellers)",
+"location": "Remote (District of Columbia, United States, Maryland, United States, Virginia, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5281023-senior-partner-manager-channels-pubsec-resellers",
+"posted": "2026-12-08T10:22:56Z",
+"pay": "$113k \u2013 $150k",
+"no_sponsor": false
+},
 {
 "company": "Datadog",
 "id": "5268852",
@@ -46048,50 +46138,6 @@
 "posted": "2026-12-02T17:59:47Z",
 "pay": "$185k \u2013 $246k",
 "no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5235436",
-"title": "Curriculum Manager, Product",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5235436-curriculum-manager-product",
-"posted": "2026-12-02T12:24:49Z",
-"pay": "$95k \u2013 $127k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5230296",
-"title": "Enterprise Sales Engineer - NorthCentral",
-"location": "Remote (Illinois, United States, Minnesota, United States, Missouri, United States, Wisconsin, United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5230296-enterprise-sales-engineer-northcentral",
-"posted": "2026-12-02T17:42:15Z",
-"pay": "$149k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5230229",
-"title": "Major Account Manager",
-"location": "Florida",
-"remote": false,
-"url": "https://wellfound.com/jobs/5230229-major-account-manager",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "$128k \u2013 $170k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5229198",
-"title": "Manager, Business Recruiting - Enterprise Sales",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5229198-manager-business-recruiting-enterprise-sales",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "$143k \u2013 $190k",
-"no_sponsor": false
 }
 ]
 },
@@ -46100,7 +46146,7 @@
 "jobs": []
 },
 "datagrail": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "dealpath": {
@@ -48572,7 +48618,7 @@
 ]
 },
 "eveo": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "EveoAI",
@@ -48654,7 +48700,7 @@
 ]
 },
 "evonaireinc": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Evonaire",
@@ -48947,7 +48993,7 @@
 ]
 },
 "farther-finance": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Farther Finance",
@@ -49236,7 +49282,7 @@
 ]
 },
 "fictiv": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "fieldguide": {
@@ -51381,8 +51427,19 @@
 ]
 },
 "garner-health": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Garner Health",
+"id": "5303659",
+"title": "Chief of Staff",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5303659-chief-of-staff",
+"posted": "2026-12-11T11:15:33Z",
+"pay": "$224k \u2013 $288k",
+"no_sponsor": false
+},
 {
 "company": "Garner Health",
 "id": "5268011",
@@ -52236,8 +52293,63 @@
 ]
 },
 "gitlab": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "GitLab",
+"id": "5301866",
+"title": "Staff Backend Engineer, Unified Search and Query API",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5301866-staff-backend-engineer-unified-search-and-query-api",
+"posted": "2026-12-09T12:07:18Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "GitLab",
+"id": "5301648",
+"title": "Strategic Account Executive - SoCal",
+"location": "Remote (South Gate, California); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5301648-strategic-account-executive-socal",
+"posted": "2026-12-10T08:11:25Z",
+"pay": "$114k \u2013 $172k",
+"no_sponsor": false
+},
+{
+"company": "GitLab",
+"id": "5301593",
+"title": "Regional Sales Director - California",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5301593-regional-sales-director-california",
+"posted": "2026-12-10T08:19:38Z",
+"pay": "$153k \u2013 $248k",
+"no_sponsor": false
+},
+{
+"company": "GitLab",
+"id": "5297927",
+"title": "Director, Ecosystem Operations",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5297927-director-ecosystem-operations",
+"posted": "2026-12-08T12:11:30Z",
+"pay": "$168k \u2013 $285k",
+"no_sponsor": false
+},
+{
+"company": "GitLab",
+"id": "5288000",
+"title": "Intermediate Backend Engineer",
+"location": "Remote (Canada, United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5288000-intermediate-backend-engineer",
+"posted": "2026-12-08T16:24:49Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "GitLab",
 "id": "5247687",
@@ -52401,61 +52513,6 @@
 "url": "https://wellfound.com/jobs/5175304-intermediate-security-engineer-security-incident-response-team-sirt",
 "posted": "2026-11-23T00:00:00Z",
 "pay": "$115k \u2013 $165k",
-"no_sponsor": false
-},
-{
-"company": "GitLab",
-"id": "5144106",
-"title": "Enterprise Applications Engineer, Zendesk",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5144106-enterprise-applications-engineer-zendesk",
-"posted": "2026-11-26T18:18:03Z",
-"pay": "$86k \u2013 $146k",
-"no_sponsor": false
-},
-{
-"company": "GitLab",
-"id": "5140421",
-"title": "Director, Professional Services Technical Architects",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5140421-director-professional-services-technical-architects",
-"posted": "2026-11-16T18:18:11Z",
-"pay": "$207k \u2013 $348k",
-"no_sponsor": false
-},
-{
-"company": "GitLab",
-"id": "5138724",
-"title": "Commercial Account Executive - Mid-Market, East",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5138724-commercial-account-executive-mid-market-east",
-"posted": "2026-11-24T12:15:32Z",
-"pay": "$68k \u2013 $114k",
-"no_sponsor": false
-},
-{
-"company": "GitLab",
-"id": "5138558",
-"title": "Senior Professional Services Engineer - PubSec - Chantilly, VA",
-"location": "Chantilly",
-"remote": false,
-"url": "https://wellfound.com/jobs/5138558-senior-professional-services-engineer-pubsec-chantilly-va",
-"posted": "2026-11-24T11:45:31Z",
-"pay": "$136k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "GitLab",
-"id": "5138424",
-"title": "Manager, Corporate Security - Platform Security",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5138424-manager-corporate-security-platform-security",
-"posted": "2026-11-17T10:54:24Z",
-"pay": "$152k \u2013 $220k",
 "no_sponsor": false
 }
 ]
@@ -52694,7 +52751,7 @@
 ]
 },
 "govwell": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "GovWell",
@@ -53278,8 +53335,52 @@
 ]
 },
 "harvey-ai": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Harvey",
+"id": "5305039",
+"title": "Sales Manager, SMB",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5305039-sales-manager-smb",
+"posted": "2026-11-23T00:00:00Z",
+"pay": "$280k \u2013 $320k",
+"no_sponsor": false
+},
+{
+"company": "Harvey",
+"id": "5301265",
+"title": "Customer Success Manager, Mid-Market - Asset Management",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5301265-customer-success-manager-mid-market-asset-management",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$120k \u2013 $140k",
+"no_sponsor": false
+},
+{
+"company": "Harvey",
+"id": "5296504",
+"title": "Sales Manager - SMB",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5296504-sales-manager-smb",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$280k \u2013 $320k",
+"no_sponsor": false
+},
+{
+"company": "Harvey",
+"id": "5281069",
+"title": "Staff Software Engineer, Full Stack",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5281069-staff-software-engineer-full-stack",
+"posted": "2026-11-30T00:00:00Z",
+"pay": "$231k \u2013 $314k",
+"no_sponsor": false
+},
 {
 "company": "Harvey",
 "id": "5267332",
@@ -53454,50 +53555,6 @@
 "url": "https://wellfound.com/jobs/5180147-legal-engineering-manager-custom-solutions",
 "posted": "2026-11-23T00:00:00Z",
 "pay": "$315k \u2013 $385k",
-"no_sponsor": false
-},
-{
-"company": "Harvey",
-"id": "5165133",
-"title": "Legal Engineer, Product Specialist (Asset Management)",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5165133-legal-engineer-product-specialist-asset-management",
-"posted": "2026-11-24T00:00:00Z",
-"pay": "$220k \u2013 $320k",
-"no_sponsor": false
-},
-{
-"company": "Harvey",
-"id": "5162288",
-"title": "GTM Onboarding Lead",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5162288-gtm-onboarding-lead",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "$180k \u2013 $247k",
-"no_sponsor": false
-},
-{
-"company": "Harvey",
-"id": "5134677",
-"title": "Creative AI Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5134677-creative-ai-engineer",
-"posted": "2026-11-21T00:00:00Z",
-"pay": "$168k \u2013 $252k",
-"no_sponsor": false
-},
-{
-"company": "Harvey",
-"id": "5134407",
-"title": "Account Executive - Enterprise",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5134407-account-executive-enterprise",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "$330k \u2013 $330k",
 "no_sponsor": false
 }
 ]
@@ -54068,7 +54125,7 @@
 "jobs": []
 },
 "hunarstreet-technologies-1": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Hunarstreet Technologies",
@@ -54444,7 +54501,7 @@
 ]
 },
 "in-all-media": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "In All Media",
@@ -54513,7 +54570,7 @@
 "jobs": []
 },
 "intuition-machines-1": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Intuition Machines",
@@ -55330,7 +55387,7 @@
 ]
 },
 "jotpsych": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "JotPsych",
@@ -55933,7 +55990,7 @@
 "jobs": []
 },
 "kepler": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Kepler",
@@ -56108,8 +56165,63 @@
 ]
 },
 "klaviyo": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Klaviyo",
+"id": "5305506",
+"title": "Customer Success Manager",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5305506-customer-success-manager",
+"posted": "2026-12-11T21:12:14Z",
+"pay": "$72k \u2013 $108k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5303640",
+"title": "Sr. Executive Business Partner",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5303640-sr-executive-business-partner",
+"posted": "2026-12-11T11:13:01Z",
+"pay": "$108k \u2013 $162k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5303637",
+"title": "Large Enterprise Account Executive",
+"location": "Paris",
+"remote": false,
+"url": "https://wellfound.com/jobs/5303637-large-enterprise-account-executive",
+"posted": "2026-12-11T11:12:58Z",
+"pay": "\u20ac112k \u2013 \u20ac168k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5303636",
+"title": "Mid Enterprise Account Executive",
+"location": "Paris",
+"remote": false,
+"url": "https://wellfound.com/jobs/5303636-mid-enterprise-account-executive",
+"posted": "2026-12-11T11:12:56Z",
+"pay": "\u20ac105k \u2013 \u20ac105k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5303635",
+"title": "Commercial Account Executive - ANZ",
+"location": "Sydney",
+"remote": false,
+"url": "https://wellfound.com/jobs/5303635-commercial-account-executive-anz",
+"posted": "2026-12-11T11:12:53Z",
+"pay": "$100k \u2013 $100k AUD",
+"no_sponsor": false
+},
 {
 "company": "Klaviyo",
 "id": "5269126",
@@ -56206,7 +56318,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5159335-customer-growth-account-executive-commercial",
 "posted": "2026-12-02T11:14:03Z",
-"pay": "$65k \u2013 $65k",
+"pay": "$56k \u2013 $102k",
 "no_sponsor": false
 },
 {
@@ -56217,7 +56329,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5153977-sales-open-house-customer-growth-account-executives-12-17",
 "posted": "2026-12-01T21:13:45Z",
-"pay": "$65k \u2013 $65k",
+"pay": "$56k \u2013 $102k",
 "no_sponsor": false
 },
 {
@@ -56273,61 +56385,6 @@
 "url": "https://wellfound.com/jobs/5137804-customer-growth-account-executive-eastern-europe",
 "posted": "2026-11-25T21:13:40Z",
 "pay": "\u20ac57k \u2013 \u20ac57k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5137803",
-"title": "Senior Software Engineer, Applied AI",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137803-senior-software-engineer-applied-ai",
-"posted": "2026-11-25T21:13:38Z",
-"pay": "$148k \u2013 $222k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5137802",
-"title": "Engineering Manager - Applied AI",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137802-engineering-manager-applied-ai",
-"posted": "2026-11-25T21:13:37Z",
-"pay": "$176k \u2013 $264k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "3915966",
-"title": "Customer Growth Account Executive, Commercial",
-"location": "Denver",
-"remote": false,
-"url": "https://wellfound.com/jobs/3915966-customer-growth-account-executive-commercial",
-"posted": "2026-11-24T21:15:05Z",
-"pay": "$65k \u2013 $65k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "3794914",
-"title": "Customer Growth Account Executive, Commercial",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/3794914-customer-growth-account-executive-commercial",
-"posted": "2026-11-24T21:15:04Z",
-"pay": "$65k \u2013 $65k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5137310",
-"title": "Customer Success Manager, At Scale (German speaking)",
-"location": "Dublin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137310-customer-success-manager-at-scale-german-speaking",
-"posted": "2026-11-24T11:14:00Z",
-"pay": "\u20ac52k \u2013 \u20ac78k",
 "no_sponsor": false
 }
 ]
@@ -56750,8 +56807,107 @@
 ]
 },
 "lambdalabs": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Lambda",
+"id": "5301569",
+"title": "Manager, Financial Reporting & Technical Accounting",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5301569-manager-financial-reporting-technical-accounting",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$169k \u2013 $197k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5301449",
+"title": "Senior IT Systems Engineer - Compliance",
+"location": "San Francisco; San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5301449-senior-it-systems-engineer-compliance",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$206k \u2013 $275k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5299740",
+"title": "Senior IT Client Platform Engineer",
+"location": "San Francisco; San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5299740-senior-it-client-platform-engineer",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$206k \u2013 $275k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5299650",
+"title": "Software Engineer",
+"location": "San Francisco; Bellevue",
+"remote": false,
+"url": "https://wellfound.com/jobs/5299650-software-engineer",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$203k \u2013 $300k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5299583",
+"title": "Senior IT Systems Engineer - IAM",
+"location": "San Francisco; San Jose; Nueva Ecija",
+"remote": false,
+"url": "https://wellfound.com/jobs/5299583-senior-it-systems-engineer-iam",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$206k \u2013 $275k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5296493",
+"title": "Engineering Director - Storage",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5296493-engineering-director-storage",
+"posted": "2026-12-02T04:44:19Z",
+"pay": "$378k \u2013 $560k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5295388",
+"title": "Senior Financial Reporting Analyst",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5295388-senior-financial-reporting-analyst",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$135k \u2013 $158k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5291431",
+"title": "Enterprise Acount Executive - BFSI, Public Cloud",
+"location": "San Francisco; Bellevue; Nueva Ecija",
+"remote": false,
+"url": "https://wellfound.com/jobs/5291431-enterprise-acount-executive-bfsi-public-cloud",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$145k \u2013 $188k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5289403",
+"title": "Sourcing Manager, ODM/OEM Systems",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5289403-sourcing-manager-odm-oem-systems",
+"posted": "2026-12-04T04:29:05Z",
+"pay": "$203k \u2013 $271k",
+"no_sponsor": false
+},
 {
 "company": "Lambda",
 "id": "5279981",
@@ -56871,105 +57027,6 @@
 "url": "https://wellfound.com/jobs/5146053-vp-data-center-power-site-development",
 "posted": "2026-11-26T00:00:00Z",
 "pay": "$400k \u2013 $500k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5141219",
-"title": "Head of Master Data Lifecycle Management",
-"location": "San Francisco; San Jose; Nueva Ecija",
-"remote": false,
-"url": "https://wellfound.com/jobs/5141219-head-of-master-data-lifecycle-management",
-"posted": "2026-11-25T00:00:00Z",
-"pay": "$188k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5109676",
-"title": "Software Engineer - Data Center Tooling",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5109676-software-engineer-data-center-tooling",
-"posted": "2026-11-14T22:29:11Z",
-"pay": "$230k \u2013 $340k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5109641",
-"title": "Senior Account Executive - Lambda Cloud",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5109641-senior-account-executive-lambda-cloud",
-"posted": "2026-11-14T04:16:49Z",
-"pay": "$118k \u2013 $175k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5109629",
-"title": "Director, Data Center Equipment Quality",
-"location": "Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/5109629-director-data-center-equipment-quality",
-"posted": "2026-10-23T19:51:36Z",
-"pay": "$227k \u2013 $336k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5109617",
-"title": "Senior Director, Network Reliability Engineering",
-"location": "Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/5109617-senior-director-network-reliability-engineering",
-"posted": "2026-10-23T01:51:45Z",
-"pay": "$399k \u2013 $531k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5109615",
-"title": "Data Center Operations System Engineer II (Plano, TX)",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5109615-data-center-operations-system-engineer-ii-plano-tx",
-"posted": "2026-10-23T20:03:57Z",
-"pay": "$89k \u2013 $119k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5109614",
-"title": "Data Center Operations System Engineer III (Plano, TX)",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5109614-data-center-operations-system-engineer-iii-plano-tx",
-"posted": "2026-10-23T19:52:18Z",
-"pay": "$109k \u2013 $145k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5097570",
-"title": "Engineering Manager, Kubernetes Control Plane - Lambda Kubernetes Service",
-"location": "San Francisco; Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/5097570-engineering-manager-kubernetes-control-plane-lambda-kubernetes-service",
-"posted": "2026-11-16T00:00:00Z",
-"pay": "$297k \u2013 $440k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5081320",
-"title": "Staff Product Manager - Storage",
-"location": "San Francisco; Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/5081320-staff-product-manager-storage",
-"posted": "2026-11-13T00:00:00Z",
-"pay": "$291k \u2013 $430k",
 "no_sponsor": false
 }
 ]
@@ -58126,225 +58183,225 @@
 "jobs": []
 },
 "lowe-s": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Lowe's",
-"id": "5237261",
-"title": "Full Time - Sales Associate - Plumbing - Day",
-"location": "Texas",
+"id": "5306456",
+"title": "Full Time - Sales Specialist - Flooring - Day",
+"location": "Saginaw",
 "remote": false,
-"url": "https://wellfound.com/jobs/5237261-full-time-sales-associate-plumbing-day",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5231075",
-"title": "Full Time - Sales Associate - Building Materials - Closing",
-"location": "Indianapolis",
-"remote": false,
-"url": "https://wellfound.com/jobs/5231075-full-time-sales-associate-building-materials-closing",
-"posted": "2026-11-21T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5224193",
-"title": "Full Time - Sales Associate - Outside Lawn & Garden - Day",
-"location": "Lone Jack",
-"remote": false,
-"url": "https://wellfound.com/jobs/5224193-full-time-sales-associate-outside-lawn-garden-day",
-"posted": "2026-11-07T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5223067",
-"title": "Full Time - Sales Associate - Building Materials - Closing",
-"location": "Evansville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5223067-full-time-sales-associate-building-materials-closing",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5220776",
-"title": "Full Time - Sales Associate - Building Materials - Day",
-"location": "Evansville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5220776-full-time-sales-associate-building-materials-day",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5220669",
-"title": "Full Time - Sales Associate - Building Materials - Day",
-"location": "Wilmington",
-"remote": false,
-"url": "https://wellfound.com/jobs/5220669-full-time-sales-associate-building-materials-day",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5220336",
-"title": "Full Time - Sales Associate - Building Materials - Opening",
-"location": "Phoenix",
-"remote": false,
-"url": "https://wellfound.com/jobs/5220336-full-time-sales-associate-building-materials-opening",
-"posted": "2026-11-21T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5219606",
-"title": "Full Time - Sales Associate - Tools - Opening",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5219606-full-time-sales-associate-tools-opening",
+"url": "https://wellfound.com/jobs/5306456-full-time-sales-specialist-flooring-day",
 "posted": "2026-11-20T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Lowe's",
-"id": "5219328",
-"title": "Full Time - Sales Associate - Outside Lawn & Garden - Opening",
-"location": "Warrington",
+"id": "5306452",
+"title": "Full Time - Sales Specialist - Millwork - Day",
+"location": "Virginia",
 "remote": false,
-"url": "https://wellfound.com/jobs/5219328-full-time-sales-associate-outside-lawn-garden-opening",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5219290",
-"title": "Full Time - Sales Specialist - Appliances - Closing",
-"location": "Remote (Neosho, Missouri); Mooresville",
-"remote": true,
-"url": "https://wellfound.com/jobs/5219290-full-time-sales-specialist-appliances-closing",
-"posted": "2026-11-19T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5218314",
-"title": "Full Time - Sales Associate - Inside Lawn & Garden - Opening",
-"location": "Ridgeland",
-"remote": false,
-"url": "https://wellfound.com/jobs/5218314-full-time-sales-associate-inside-lawn-garden-opening",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5218242",
-"title": "Full Time - Sales Specialist - ProServices - Day",
-"location": "Lexington",
-"remote": false,
-"url": "https://wellfound.com/jobs/5218242-full-time-sales-specialist-proservices-day",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5218049",
-"title": "BDC General Manager",
-"location": "Madison",
-"remote": false,
-"url": "https://wellfound.com/jobs/5218049-bdc-general-manager",
-"posted": "2026-11-19T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5216391",
-"title": "Sales Floor Dept Supervisor - Inside Garden",
-"location": "Cincinnati",
-"remote": false,
-"url": "https://wellfound.com/jobs/5216391-sales-floor-dept-supervisor-inside-garden",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5216369",
-"title": "Full Time - Sales Associate - Building Materials - Day",
-"location": "Noblesville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5216369-full-time-sales-associate-building-materials-day",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5215285",
-"title": "Full Time - Sales Associate - Building Materials - Day",
-"location": "Waterford",
-"remote": false,
-"url": "https://wellfound.com/jobs/5215285-full-time-sales-associate-building-materials-day",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5215213",
-"title": "Full Time - Sales Specialist - ProServices - Day",
-"location": "Albuquerque",
-"remote": false,
-"url": "https://wellfound.com/jobs/5215213-full-time-sales-specialist-proservices-day",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5214927",
-"title": "Full Time - Sales Associate - Building Materials - Day",
-"location": "South Burlington",
-"remote": false,
-"url": "https://wellfound.com/jobs/5214927-full-time-sales-associate-building-materials-day",
-"posted": "2026-11-19T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5214844",
-"title": "Full Time - Sales Associate - Tools - Day",
-"location": "Waterford",
-"remote": false,
-"url": "https://wellfound.com/jobs/5214844-full-time-sales-associate-tools-day",
+"url": "https://wellfound.com/jobs/5306452-full-time-sales-specialist-millwork-day",
 "posted": "2026-11-17T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Lowe's",
-"id": "5214746",
-"title": "Full Time - Sales Associate - Building Materials - Closing",
-"location": "Hammond",
+"id": "5304982",
+"title": "Full Time - Sales Specialist - Millwork - Day",
+"location": "Mount Pleasant",
 "remote": false,
-"url": "https://wellfound.com/jobs/5214746-full-time-sales-associate-building-materials-closing",
-"posted": "2026-11-19T00:00:00Z",
+"url": "https://wellfound.com/jobs/5304982-full-time-sales-specialist-millwork-day",
+"posted": "2026-11-16T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5304828",
+"title": "Full Time - Sales Associate - Internet Fulfillment - Day",
+"location": "Hagerstown",
+"remote": false,
+"url": "https://wellfound.com/jobs/5304828-full-time-sales-associate-internet-fulfillment-day",
+"posted": "2026-11-20T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5304743",
+"title": "Full Time - Sales Associate - Inside Lawn & Garden - Closing",
+"location": "Ridgeland",
+"remote": false,
+"url": "https://wellfound.com/jobs/5304743-full-time-sales-associate-inside-lawn-garden-closing",
+"posted": "2026-11-20T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5303239",
+"title": "Full Time - Sales Specialist - ProServices - Day",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5303239-full-time-sales-specialist-proservices-day",
+"posted": "2026-11-13T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5299238",
+"title": "Full Time - Sales Specialist - Appliances - Closing - Bilingual Encouraged",
+"location": "Remote (South Burlington, Vermont); Mooresville",
+"remote": true,
+"url": "https://wellfound.com/jobs/5299238-full-time-sales-specialist-appliances-closing-bilingual-encouraged",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5299165",
+"title": "Sales Specialist - ProServices (Bilingual Preferred)",
+"location": "Remote (Mount Dora, Florida); Mooresville",
+"remote": true,
+"url": "https://wellfound.com/jobs/5299165-sales-specialist-proservices-bilingual-preferred",
+"posted": "2026-11-30T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5298639",
+"title": "Full Time - Sales Associate - Appliances - Day",
+"location": "Framingham",
+"remote": false,
+"url": "https://wellfound.com/jobs/5298639-full-time-sales-associate-appliances-day",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5297970",
+"title": "Full Time - Sales Specialist - Millwork - Day",
+"location": "Millsboro",
+"remote": false,
+"url": "https://wellfound.com/jobs/5297970-full-time-sales-specialist-millwork-day",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5297926",
+"title": "Full Time - Sales Associate - ProServices - Day - Bilingual Preferred",
+"location": "Remote (Sebring, Florida); Mooresville",
+"remote": true,
+"url": "https://wellfound.com/jobs/5297926-full-time-sales-associate-proservices-day-bilingual-preferred",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5297893",
+"title": "Full Time - Sales Specialist - Millwork - Day",
+"location": "Grand Forks",
+"remote": false,
+"url": "https://wellfound.com/jobs/5297893-full-time-sales-specialist-millwork-day",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5297100",
+"title": "Sales Floor Dept Supervisor - Building Materials",
+"location": "Columbia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5297100-sales-floor-dept-supervisor-building-materials",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5296833",
+"title": "Full Time - Sales Associate - Inside Lawn & Garden - Closing",
+"location": "Festus",
+"remote": false,
+"url": "https://wellfound.com/jobs/5296833-full-time-sales-associate-inside-lawn-garden-closing",
+"posted": "2026-11-30T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5295637",
+"title": "Full Time - Sales Associate - Building Materials - Opening",
+"location": "Woburn",
+"remote": false,
+"url": "https://wellfound.com/jobs/5295637-full-time-sales-associate-building-materials-opening",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5295555",
+"title": "Full Time - Sales Associate - Plumbing - Closing",
+"location": "East Point",
+"remote": false,
+"url": "https://wellfound.com/jobs/5295555-full-time-sales-associate-plumbing-closing",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5295498",
+"title": "Full Time - Sales Associate - Building Materials - Closing",
+"location": "Alton",
+"remote": false,
+"url": "https://wellfound.com/jobs/5295498-full-time-sales-associate-building-materials-closing",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5295413",
+"title": "Full Time - Sales Specialist - Millwork - Day",
+"location": "Kansas City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5295413-full-time-sales-specialist-millwork-day",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5295066",
+"title": "Full Time - Sales Specialist - ProServices - Day",
+"location": "Saint Peters",
+"remote": false,
+"url": "https://wellfound.com/jobs/5295066-full-time-sales-specialist-proservices-day",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Lowe's",
+"id": "5294800",
+"title": "Full Time - Sales Specialist - Millwork - Day",
+"location": "Wenatchee",
+"remote": false,
+"url": "https://wellfound.com/jobs/5294800-full-time-sales-specialist-millwork-day",
+"posted": "2026-12-02T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -58550,7 +58607,7 @@
 ]
 },
 "madhive": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Madhive",
@@ -59065,8 +59122,19 @@
 ]
 },
 "marketeq-digital": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Marketeq Digital",
+"id": "4670358",
+"title": "Data Science & Predictive Lead Intelligence Internship (U.S.A Only)",
+"location": "Remote; Miami",
+"remote": true,
+"url": "https://wellfound.com/jobs/4670358-data-science-predictive-lead-intelligence-internship-u-s-a-only-clone",
+"posted": "2026-12-04T17:30:29Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Marketeq Digital",
 "id": "4574510",
@@ -60837,6 +60905,55 @@
 "url": "https://wellfound.com/jobs/5285128-events-coordinator-contract",
 "posted": "2026-12-03T00:00:00Z",
 "pay": "",
+"no_sponsor": false
+}
+]
+},
+"mintlify-2": {
+"fetched": "2026-12-12",
+"jobs": [
+{
+"company": "Mintlify",
+"id": "4435646",
+"title": "Senior Forward Deployed Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4435646-senior-forward-deployed-engineer",
+"posted": "2026-12-04T00:25:26Z",
+"pay": "$190k \u2013 $265k",
+"no_sponsor": false
+},
+{
+"company": "Mintlify",
+"id": "3528747",
+"title": "Customer Success Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/3528747-customer-success-manager",
+"posted": "2026-10-26T23:24:53Z",
+"pay": "$200k \u2013 $240k",
+"no_sponsor": false
+},
+{
+"company": "Mintlify",
+"id": "3548040",
+"title": "Account Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/3548040-account-manager",
+"posted": "2026-10-23T11:24:41Z",
+"pay": "$230k \u2013 $290k",
+"no_sponsor": false
+},
+{
+"company": "Mintlify",
+"id": "4875225",
+"title": "Sales Development Representative",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4875225-sales-development-representative",
+"posted": "2026-10-21T23:26:06Z",
+"pay": "$80k \u2013 $115k",
 "no_sponsor": false
 }
 ]
@@ -62936,7 +63053,7 @@
 ]
 },
 "new-york-times": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "The New York Times",
@@ -65046,8 +65163,195 @@
 ]
 },
 "optum": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Optum",
+"id": "5298232",
+"title": "Sr. Product Manager, Client Experience - Remote",
+"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5298232-sr-product-manager-client-experience-remote",
+"posted": "2026-11-30T00:00:00Z",
+"pay": "$112k \u2013 $193k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5296306",
+"title": "Actuarial Analyst - Multiple Locations",
+"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5296306-actuarial-analyst-multiple-locations",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$60k \u2013 $107k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5295467",
+"title": "Home Health Account Executive",
+"location": "Minneapolis",
+"remote": false,
+"url": "https://wellfound.com/jobs/5295467-home-health-account-executive",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$62k \u2013 $93k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5294939",
+"title": "Service Account Management Supervisor",
+"location": "Remote (Dallas, Texas); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5294939-service-account-management-supervisor",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$60k \u2013 $107k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5294044",
+"title": "Data Analyst - Data Mining - Remote",
+"location": "Remote (Brentwood, Tennessee); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5294044-data-analyst-data-mining-remote",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$72k \u2013 $130k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5291907",
+"title": "Senior Linux Engineer - Remote",
+"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5291907-senior-linux-engineer-remote",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$91k \u2013 $163k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5291542",
+"title": "Senior Full Stack Software Engineer",
+"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5291542-senior-full-stack-software-engineer",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$91k \u2013 $163k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5287282",
+"title": "Systems Support Technician",
+"location": "Remote (Lafayette, Louisiana); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5287282-systems-support-technician",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5282893",
+"title": "Senior Financial Analyst,",
+"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5282893-senior-financial-analyst",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$60k \u2013 $107k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5280948",
+"title": "Senior Financial Analyst - Government Contracts-Remote",
+"location": "Remote (La Crosse, Wisconsin); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5280948-senior-financial-analyst-government-contracts-remote",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$60k \u2013 $107k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5280350",
+"title": "Per Diem Clinical Quality Analyst",
+"location": "Remote (Dallas, Texas); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5280350-per-diem-clinical-quality-analyst",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5280090",
+"title": "Senior Manager, Technical Product Management",
+"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5280090-senior-manager-technical-product-management",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$112k \u2013 $193k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5279382",
+"title": "Business Office Customer Service Representative Kelsey Seybold Pearland",
+"location": "Remote (Pearland, Texas); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5279382-business-office-customer-service-representative-kelsey-seybold-pearland",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5278997",
+"title": "Sr Business Analyst, Issue Management Program, APL Operations - Remote",
+"location": "Remote (San Antonio, Texas); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5278997-sr-business-analyst-issue-management-program-apl-operations-remote",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$72k \u2013 $130k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5278305",
+"title": "Sr Product Manager, Directed Spend, Pharmacy - Remote",
+"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5278305-sr-product-manager-directed-spend-pharmacy-remote",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$112k \u2013 $193k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5272708",
+"title": "Data Scientist 2",
+"location": "Remote (Plymouth, Minnesota); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5272708-data-scientist-2",
+"posted": "2026-12-01T00:00:00Z",
+"pay": "$72k \u2013 $130k",
+"no_sponsor": false
+},
+{
+"company": "Optum",
+"id": "5271708",
+"title": "PBM Sr. Strategic Account Executive - Coalitions - Remote",
+"location": "Remote (Schaumburg, Illinois); Eden Prairie",
+"remote": true,
+"url": "https://wellfound.com/jobs/5271708-pbm-sr-strategic-account-executive-coalitions-remote",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$112k \u2013 $193k",
+"no_sponsor": false
+},
 {
 "company": "Optum",
 "id": "5268544",
@@ -65079,193 +65383,6 @@
 "url": "https://wellfound.com/jobs/5268299-sr-data-analyst",
 "posted": "2026-12-04T00:00:00Z",
 "pay": "$91k \u2013 $163k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5266824",
-"title": "Epic Tapestry Systems Analyst",
-"location": "Remote (United States); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5266824-epic-tapestry-systems-analyst",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$72k \u2013 $130k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5266221",
-"title": "Associate Director, Strategic Finance - Eden Prairie, MN preferred, remote considered",
-"location": "Eden Prairie",
-"remote": false,
-"url": "https://wellfound.com/jobs/5266221-associate-director-strategic-finance-eden-prairie-mn-preferred-remote-considered",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$112k \u2013 $193k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5265312",
-"title": "Lead AI Engineer - Remote",
-"location": "Remote (Charleston, West Virginia); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5265312-lead-ai-engineer-remote",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$112k \u2013 $193k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5262275",
-"title": "Lead AI/ML Engineer - Optimization & Operations Research - Remote",
-"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5262275-lead-ai-ml-engineer-optimization-operations-research-remote",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$145k \u2013 $249k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5262028",
-"title": "Vice President, Solutions Sales Executive-Payer Market-Remote",
-"location": "Eden Prairie",
-"remote": false,
-"url": "https://wellfound.com/jobs/5262028-vice-president-solutions-sales-executive-payer-market-remote",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$75k \u2013 $160k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5261750",
-"title": "Sr Software Engineer-Remote (Except Hybrid In MN)",
-"location": "Remote (Minnetonka, Minnesota); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5261750-sr-software-engineer-remote-except-hybrid-in-mn",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$91k \u2013 $163k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5261008",
-"title": "Senior AI/ML Engineer - 2406079",
-"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5261008-senior-ai-ml-engineer-2406079",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5258123",
-"title": "Strategic Account Executive, Integrated Pharmacy Payer Services",
-"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5258123-strategic-account-executive-integrated-pharmacy-payer-services",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$72k \u2013 $130k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5257432",
-"title": "Technical Product Manager",
-"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5257432-technical-product-manager",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$72k \u2013 $130k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5257017",
-"title": "Lead Software/ DevOps Engineer - Remote (EST/CST)",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/5257017-lead-software-devops-engineer-remote-est-cst",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$112k \u2013 $193k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5256668",
-"title": "Lead Software Engineer - 2406077",
-"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5256668-lead-software-engineer-2406077",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$149k \u2013 $229k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5255615",
-"title": "Financial Analyst - Minnetonka, MN",
-"location": "Eden Prairie",
-"remote": false,
-"url": "https://wellfound.com/jobs/5255615-financial-analyst-minnetonka-mn",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$49k \u2013 $88k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5255577",
-"title": "Sr Data Engineer - OptumRx",
-"location": "Mesa",
-"remote": false,
-"url": "https://wellfound.com/jobs/5255577-sr-data-engineer-optumrx",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$91k \u2013 $163k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5254352",
-"title": "Lead Software Engineer",
-"location": "Remote (Saint Paul, Minnesota); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5254352-lead-software-engineer",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$112k \u2013 $193k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5254203",
-"title": "Chief Facilities Engineer - Kelsey-Seybold Clinic - Bay Area Campus",
-"location": "Webster",
-"remote": false,
-"url": "https://wellfound.com/jobs/5254203-chief-facilities-engineer-kelsey-seybold-clinic-bay-area-campus",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5253509",
-"title": "Senior Software Engineer - 2406075",
-"location": "Remote (Eden Prairie, Minnesota); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5253509-senior-software-engineer-2406075",
-"posted": "2026-12-05T23:29:24Z",
-"pay": "$149k \u2013 $229k",
-"no_sponsor": false
-},
-{
-"company": "Optum",
-"id": "5252530",
-"title": "Coding Quality Analyst",
-"location": "Remote (Bangor, Maine); Eden Prairie",
-"remote": true,
-"url": "https://wellfound.com/jobs/5252530-coding-quality-analyst",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -73055,8 +73172,19 @@
 ]
 },
 "sierra-studio-2": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
+{
+"company": "Sierra Studio",
+"id": "5138691",
+"title": "Head of Engineering (TypeScript / React / GCP / AI), Supply Chain Operations",
+"location": "Remote (Brazil); S\u00e3o Paulo",
+"remote": true,
+"url": "https://wellfound.com/jobs/5138691-head-of-engineering-typescript-react-gcp-ai-supply-chain-operations",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$100k \u2013 $130k",
+"no_sponsor": false
+},
 {
 "company": "Sierra Studio",
 "id": "5269574",
@@ -73066,17 +73194,6 @@
 "url": "https://wellfound.com/jobs/5269574-senior-security-engineer",
 "posted": "2026-12-10T00:52:07Z",
 "pay": "$60k \u2013 $100k",
-"no_sponsor": false
-},
-{
-"company": "Sierra Studio",
-"id": "5138691",
-"title": "Head of Engineering (TypeScript / React / GCP / AI), Supply Chain Operations",
-"location": "Remote (Brazil); S\u00e3o Paulo",
-"remote": true,
-"url": "https://wellfound.com/jobs/5138691-head-of-engineering-typescript-react-gcp-ai-supply-chain-operations",
-"posted": "2026-12-09T00:50:42Z",
-"pay": "$100k \u2013 $130k",
 "no_sponsor": false
 },
 {
@@ -73099,17 +73216,6 @@
 "url": "https://wellfound.com/jobs/4575954-engineering-manager",
 "posted": "2026-11-12T17:31:02Z",
 "pay": "$80k \u2013 $120k",
-"no_sponsor": false
-},
-{
-"company": "Sierra Studio",
-"id": "4470128",
-"title": "Founding Engineer (Python / FastAPI / Next.js), Supply Chain SaaS",
-"location": "Remote (Brazil); S\u00e3o Paulo",
-"remote": true,
-"url": "https://wellfound.com/jobs/4470128-founding-engineer-python-fastapi-next-js-supply-chain-saas",
-"posted": "2026-11-04T00:48:29Z",
-"pay": "",
 "no_sponsor": false
 },
 {
@@ -74102,7 +74208,7 @@
 ]
 },
 "somewear-labs": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Somewear Labs",
@@ -74878,7 +74984,7 @@
 ]
 },
 "starbridge-ai": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Starbridge.AI",
@@ -74921,17 +75027,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4855358-senior-security-infrastructure-engineer",
 "posted": "2026-10-16T23:38:14Z",
-"pay": "$200k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Starbridge.AI",
-"id": "4824913",
-"title": "Senior Product Engineer | NYC",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4824913-senior-product-engineer-nyc",
-"posted": "2026-10-12T23:36:51Z",
 "pay": "$200k \u2013 $300k",
 "no_sponsor": false
 }
@@ -79229,7 +79324,7 @@
 ]
 },
 "tremendous": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Tremendous",
@@ -79841,7 +79936,7 @@
 ]
 },
 "tulip-1": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Tulip Interfaces",
@@ -79999,17 +80094,6 @@
 },
 {
 "company": "Tulip Interfaces",
-"id": "4943308",
-"title": "Senior Product Marketing Manager",
-"location": "Somerville",
-"remote": false,
-"url": "https://wellfound.com/jobs/4943308-senior-product-marketing-manager",
-"posted": "2026-10-30T20:18:09Z",
-"pay": "$122k \u2013 $162k",
-"no_sponsor": false
-},
-{
-"company": "Tulip Interfaces",
 "id": "4943306",
 "title": "IT Engineer",
 "location": "Budapest",
@@ -80061,6 +80145,17 @@
 "url": "https://wellfound.com/jobs/4901598-manufacturing-solutions-engineer",
 "posted": "2026-10-28T20:17:10Z",
 "pay": "$90k \u2013 $125k",
+"no_sponsor": false
+},
+{
+"company": "Tulip Interfaces",
+"id": "4901597",
+"title": "Senior Enterprise Account Executive, General Manufacturing",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/4901597-senior-enterprise-account-executive-general-manufacturing",
+"posted": "2026-10-28T20:17:08Z",
+"pay": "$100k \u2013 $150k",
 "no_sponsor": false
 }
 ]
@@ -80270,7 +80365,7 @@
 "jobs": []
 },
 "unite-us": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": []
 },
 "upbound": {
@@ -81508,7 +81603,7 @@
 ]
 },
 "venturseed": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Venturseed",
@@ -82912,7 +83007,7 @@
 ]
 },
 "virtuous-2": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Virtuous",
@@ -85445,7 +85540,7 @@
 ]
 },
 "yuzuhealth": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-12",
 "jobs": [
 {
 "company": "Yuzu Health",
@@ -85504,17 +85599,6 @@
 },
 {
 "company": "Yuzu Health",
-"id": "4962703",
-"title": "Senior Sales Director, TPA Solutions",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4962703-senior-sales-director-tpa-solutions",
-"posted": "2026-11-02T00:46:06Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Yuzu Health",
 "id": "4962704",
 "title": "Backend Engineer",
 "location": "New York City",
@@ -85522,6 +85606,17 @@
 "url": "https://wellfound.com/jobs/4962704-backend-engineer",
 "posted": "2026-11-02T00:46:06Z",
 "pay": "$140k \u2013 $260k",
+"no_sponsor": false
+},
+{
+"company": "Yuzu Health",
+"id": "4962703",
+"title": "Senior Sales Director, TPA Solutions",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/4962703-senior-sales-director-tpa-solutions",
+"posted": "2026-11-02T00:46:06Z",
+"pay": "",
 "no_sponsor": false
 },
 {
