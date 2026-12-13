@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-13T17:08:09Z",
+"last_run": "2026-12-13T20:13:29Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -6226,6 +6226,7 @@
 "CrowdStrike:R31259",
 "CrowdStrike:R31277",
 "Crucibl AI:4607095",
+"Crunchyroll:5310990",
 "Crusoe Energy:0027f489-8720-4bba-ba86-23d16799541e",
 "Crusoe Energy:042fbe44-edfa-4447-8982-0487c39078d7",
 "Crusoe Energy:059284e3-7e71-4d8a-9379-7a485a8a4513",
@@ -16481,6 +16482,7 @@
 "Iris Energy:5231830",
 "Iris Energy:5270280",
 "Ironclad:5182960",
+"Ironclad:5312090",
 "Isomorph AI:5081931",
 "Isomorph AI:5081933",
 "Isomorph AI:5081934",
@@ -24412,6 +24414,7 @@
 "Perplexity AI:5fe2b80d-9d59-42bb-90e6-9a0b78d7d403",
 "Perplexity AI:60deb376-51b5-46c6-9e17-55377a5ef34e",
 "Perplexity AI:63785f62-07ac-4dc5-8f68-57779dddb1f3",
+"Perplexity AI:63abf041-c7ba-4bd6-840c-1a4ac7925dee",
 "Perplexity AI:656b4b2e-5670-411c-9091-f355983a92a0",
 "Perplexity AI:69fd6a56-0050-44f7-9ed2-2c3a7320908d",
 "Perplexity AI:6c9b3c71-85ba-47db-bce5-44fd9fa95d03",
@@ -34438,7 +34441,7 @@
 ]
 },
 "actioneer-hq": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Actioneer",
@@ -34742,7 +34745,7 @@
 "jobs": []
 },
 "agave-api": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Agave API",
@@ -35886,7 +35889,7 @@
 ]
 },
 "alphasense": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "AlphaSense",
@@ -36854,11 +36857,11 @@
 ]
 },
 "arcade-dev-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "ariveguru-technology-solutions": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Ariveguru Technology Solutions",
@@ -37704,7 +37707,7 @@
 ]
 },
 "assemblyai-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "AssemblyAI",
@@ -38276,7 +38279,7 @@
 ]
 },
 "avalon-healthcare-solutions-1": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Avalon Healthcare Solutions",
@@ -40031,7 +40034,7 @@
 "jobs": []
 },
 "brex": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "briidgeone": {
@@ -40900,7 +40903,7 @@
 "jobs": []
 },
 "checkhq": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Check",
@@ -43367,7 +43370,7 @@
 ]
 },
 "commercehub-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "concurrencehq": {
@@ -43508,7 +43511,7 @@
 ]
 },
 "constructor-io": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Constructor.io",
@@ -43994,7 +43997,7 @@
 ]
 },
 "coreweave-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "CoreWeave",
@@ -45794,7 +45797,7 @@
 ]
 },
 "databricks-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Databricks",
@@ -46338,7 +46341,7 @@
 "jobs": []
 },
 "dearhiringmanager-io": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "deepgram": {
@@ -47465,7 +47468,7 @@
 "jobs": []
 },
 "doss-com": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Doss",
@@ -47798,8 +47801,19 @@
 ]
 },
 "eightsleep": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Eight Sleep",
+"id": "4232766",
+"title": "Growth Marketing Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4232766-growth-marketing-manager",
+"posted": "2026-12-13T00:50:14Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Eight Sleep",
 "id": "5269741",
@@ -52916,7 +52930,7 @@
 ]
 },
 "glossgenius": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "gomotive": {
@@ -54119,8 +54133,52 @@
 "jobs": []
 },
 "horizon3-ai-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Horizon3.ai",
+"id": "5311846",
+"title": "Staff Product Manager, Firewall",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5311846-staff-product-manager-firewall",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$190k \u2013 $260k",
+"no_sponsor": false
+},
+{
+"company": "Horizon3.ai",
+"id": "5311829",
+"title": "Senior Manager, Federal Sales Operations",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5311829-senior-manager-federal-sales-operations",
+"posted": "2026-12-10T00:00:00Z",
+"pay": "$142k \u2013 $186k",
+"no_sponsor": false
+},
+{
+"company": "Horizon3.ai",
+"id": "5310778",
+"title": "Country Manager, Canada",
+"location": "Remote (Canada); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5310778-country-manager-canada",
+"posted": "2026-12-10T00:00:00Z",
+"pay": "$300k \u2013 $370k",
+"no_sponsor": false
+},
+{
+"company": "Horizon3.ai",
+"id": "5309738",
+"title": "Staff Software Engineer, Image Build & Release",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5309738-staff-software-engineer-image-build-release",
+"posted": "2026-10-23T17:52:50Z",
+"pay": "$229k \u2013 $260k",
+"no_sponsor": false
+},
 {
 "company": "Horizon3.ai",
 "id": "5301143",
@@ -54296,50 +54354,6 @@
 "posted": "2026-12-01T00:00:00Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "Horizon3.ai",
-"id": "5182650",
-"title": "Renewals Manager, Southeast",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5182650-renewals-manager-southeast",
-"posted": "2026-11-30T00:00:00Z",
-"pay": "$130k \u2013 $151k",
-"no_sponsor": false
-},
-{
-"company": "Horizon3.ai",
-"id": "5181966",
-"title": "Renewal Manager, Chicago",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5181966-renewal-manager-chicago",
-"posted": "2026-11-30T00:00:00Z",
-"pay": "$130k \u2013 $151k",
-"no_sponsor": false
-},
-{
-"company": "Horizon3.ai",
-"id": "5171578",
-"title": "Engineering Manager, Reliability Tools",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5171578-engineering-manager-reliability-tools",
-"posted": "2026-11-23T00:00:00Z",
-"pay": "$220k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "Horizon3.ai",
-"id": "5141130",
-"title": "Senior Federal Attack Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5141130-senior-federal-attack-engineer",
-"posted": "2026-11-25T00:00:00Z",
-"pay": "$206k \u2013 $240k",
-"no_sponsor": false
 }
 ]
 },
@@ -54413,7 +54427,7 @@
 "jobs": []
 },
 "hunarstreet-technologies-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Hunarstreet Technologies",
@@ -54546,17 +54560,6 @@
 "posted": "2026-10-15T06:23:21Z",
 "pay": "\u20b930L \u2013 \u20b940L",
 "no_sponsor": false
-},
-{
-"company": "Hunarstreet Technologies",
-"id": "4825057",
-"title": "Dotnet Fullstack AI Principal Consultant",
-"location": "Remote; Hyderabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/4825057-dotnet-fullstack-ai-principal-consultant",
-"posted": "2026-10-13T06:44:05Z",
-"pay": "\u20b950L \u2013 \u20b970L",
-"no_sponsor": false
 }
 ]
 },
@@ -54565,7 +54568,7 @@
 "jobs": []
 },
 "i-wonder-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "i.Wonder",
@@ -54912,7 +54915,7 @@
 ]
 },
 "ionq": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "isomorph-ai": {
@@ -55795,7 +55798,7 @@
 ]
 },
 "juniper-square": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Juniper Square",
@@ -57062,8 +57065,19 @@
 ]
 },
 "lambdalabs": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Lambda",
+"id": "5313304",
+"title": "Director, Customer Marketing",
+"location": "San Francisco; Bellevue; Nueva Ecija",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313304-director-customer-marketing",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$199k \u2013 $295k",
+"no_sponsor": false
+},
 {
 "company": "Lambda",
 "id": "5301569",
@@ -57269,17 +57283,6 @@
 "location": "United States",
 "remote": false,
 "url": "https://wellfound.com/jobs/5147329-vp-engineering-data-center-design",
-"posted": "2026-11-26T00:00:00Z",
-"pay": "$400k \u2013 $500k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5146053",
-"title": "VP, Data Center Power & Site Development",
-"location": "United States",
-"remote": false,
-"url": "https://wellfound.com/jobs/5146053-vp-data-center-power-site-development",
 "posted": "2026-11-26T00:00:00Z",
 "pay": "$400k \u2013 $500k",
 "no_sponsor": false
@@ -57764,7 +57767,7 @@
 ]
 },
 "layer-22": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Layer",
@@ -58249,7 +58252,7 @@
 "jobs": []
 },
 "livelyhsa": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "liveramp": {
@@ -58700,7 +58703,7 @@
 "jobs": []
 },
 "luna-24": {
-"fetched": "2026-12-09",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "LUNA",
@@ -59410,8 +59413,30 @@
 ]
 },
 "marketeq-digital": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Marketeq Digital",
+"id": "5305943",
+"title": "Data Science & Predictive Lead Intelligence Internship (U.S.A. Only)",
+"location": "Remote (United States); Miami",
+"remote": true,
+"url": "https://wellfound.com/jobs/5305943-data-science-predictive-lead-intelligence-internship-u-s-a-only",
+"posted": "2026-12-11T23:24:26Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Marketeq Digital",
+"id": "5305929",
+"title": "HR Technical Recruiting Internship (I/O Psychology, HR)",
+"location": "Remote (United States); Miami",
+"remote": true,
+"url": "https://wellfound.com/jobs/5305929-hr-technical-recruiting-internship-i-o-psychology-hr",
+"posted": "2026-12-11T23:21:54Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Marketeq Digital",
 "id": "4670358",
@@ -61760,7 +61785,7 @@
 ]
 },
 "modemobile": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "mongodb": {
@@ -67382,7 +67407,7 @@
 "jobs": []
 },
 "perchwell": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Perchwell",
@@ -67484,7 +67509,7 @@
 "jobs": []
 },
 "permitflow": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "PermitFlow",
@@ -67649,17 +67674,6 @@
 "url": "https://wellfound.com/jobs/3933981-administrative-assistant-international",
 "posted": "2026-10-15T16:30:36Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "PermitFlow",
-"id": "4829855",
-"title": "Director, Strategic Partnerships",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/4829855-director-strategic-partnerships",
-"posted": "2026-10-13T23:31:28Z",
-"pay": "$230k \u2013 $280k",
 "no_sponsor": false
 }
 ]
@@ -69070,7 +69084,7 @@
 ]
 },
 "pylon-18": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Pylon",
@@ -77981,7 +77995,7 @@
 "jobs": []
 },
 "taskade": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Taskade",
@@ -79292,7 +79306,7 @@
 ]
 },
 "the-walt-disney-company": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Walt Disney",
@@ -80726,7 +80740,7 @@
 ]
 },
 "trialspark": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "triumph-arcade": {
@@ -83937,7 +83951,7 @@
 ]
 },
 "virta-health": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Virta Health",
@@ -84616,7 +84630,7 @@
 ]
 },
 "walgreens-5": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Walgreens",
@@ -85249,7 +85263,7 @@
 "jobs": []
 },
 "wolters-kluwer": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Wolters Kluwer",
@@ -86153,7 +86167,7 @@
 ]
 },
 "xds-5": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "XDS",
@@ -86734,7 +86748,7 @@
 ]
 },
 "zaniaai": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Zania",
@@ -87302,7 +87316,7 @@
 ]
 },
 "zoocad": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Zoo",
