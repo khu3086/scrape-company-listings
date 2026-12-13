@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-13T07:52:53Z",
+"last_run": "2026-12-13T10:57:52Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -6373,6 +6373,7 @@
 "Current:5135324",
 "Current:5137794",
 "Current:5243418",
+"Current:5308159",
 "Cursive:https://cursive.ai/careers/founding-product-engineer-training-infrastructure",
 "Cursive:https://cursive.ai/careers/member-of-technical-staff",
 "Cursive:https://cursive.ai/careers/research-engineer-product",
@@ -17804,6 +17805,7 @@
 "Lila Sciences:4477299009",
 "Lila Sciences:4477310009",
 "Lila Sciences:4505107009",
+"Link Logistics:4616820",
 "Link Logistics:5098820",
 "Linq:5102012",
 "Linq:5102014",
@@ -20957,6 +20959,7 @@
 "Naijaluxemart:4632591",
 "Naijaluxemart:4662932",
 "Nametag:3828354",
+"Nametag:5305550",
 "Nammu21:5034749",
 "NanoNets:5054797008",
 "NanoNets:5152992008",
@@ -24787,6 +24790,7 @@
 "Polygon(Previously Matic Network):5124121",
 "Polymarket:4874296",
 "Polymarket:4874505",
+"Pomelo Care:3992242",
 "Posh:3c29a47d-d0f0-4596-a739-4712bcf951c5",
 "Posh:69fb94ed-f8ee-446d-b757-4f6abda500cb",
 "Posh:97e1f46e-6984-45f9-a65e-0c11e41545ca",
@@ -28668,6 +28672,12 @@
 "Supernova AI:5101388",
 "Superside:4954380",
 "Supraway:5238414",
+"Supraway:5314368",
+"Supraway:5314370",
+"Supraway:5314372",
+"Supraway:5314376",
+"Supraway:5314377",
+"Supraway:5314379",
 "SureBright:95252",
 "Surventrix Systems:4881159",
 "Susquehanna (SIG):10032",
@@ -34716,7 +34726,7 @@
 ]
 },
 "afresh-technologies": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "agave-api": {
@@ -34960,7 +34970,7 @@
 ]
 },
 "airbnb": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Airbnb",
@@ -35015,6 +35025,17 @@
 "url": "https://wellfound.com/jobs/5241078-staff-ios-engineer-app-foundation",
 "posted": "2026-12-03T13:46:01Z",
 "pay": "$212k \u2013 $265k",
+"no_sponsor": false
+},
+{
+"company": "Airbnb",
+"id": "4984363",
+"title": "Senior Machine Learning Engineer, Relevance",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/4984363-senior-machine-learning-engineer-relevance",
+"posted": "2026-12-12T00:38:35Z",
+"pay": "$200k \u2013 $235k",
 "no_sponsor": false
 },
 {
@@ -35169,17 +35190,6 @@
 "url": "https://wellfound.com/jobs/5185260-staff-software-engineer-service-tools",
 "posted": "2026-12-01T11:23:36Z",
 "pay": "$212k \u2013 $265k",
-"no_sponsor": false
-},
-{
-"company": "Airbnb",
-"id": "5173342",
-"title": "Senior Web Engineer, Profile & Community",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5173342-senior-web-engineer-profile-community",
-"posted": "2026-11-23T00:00:00Z",
-"pay": "$195k \u2013 $220k",
 "no_sponsor": false
 }
 ]
@@ -35639,8 +35649,52 @@
 ]
 },
 "alpaca-health-1": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Alpaca Health",
+"id": "4824949",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Tomball",
+"remote": false,
+"url": "https://wellfound.com/jobs/4824949-registered-behavior-technician-rbt",
+"posted": "2026-12-12T00:56:28Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "4683428",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/4683428-registered-behavior-technician-rbt",
+"posted": "2026-12-12T00:56:27Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "5306286",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Brush",
+"remote": false,
+"url": "https://wellfound.com/jobs/5306286-registered-behavior-technician-rbt",
+"posted": "2026-12-12T00:56:23Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "4130758",
+"title": "Founding Product Designer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4130758-founding-product-designer",
+"posted": "2026-12-12T00:56:17Z",
+"pay": "$160k \u2013 $200k",
+"no_sponsor": false
+},
 {
 "company": "Alpaca Health",
 "id": "5302068",
@@ -35814,50 +35868,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5008774-registered-behavior-technician-rbt",
 "posted": "2026-12-08T00:58:17Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "4867293",
-"title": "Registered Behavior Technician (RBT)",
-"location": "New Braunfels",
-"remote": false,
-"url": "https://wellfound.com/jobs/4867293-registered-behavior-technician-rbt",
-"posted": "2026-12-08T00:58:11Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5243702",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Lillington",
-"remote": false,
-"url": "https://wellfound.com/jobs/5243702-registered-behavior-technician-rbt",
-"posted": "2026-12-08T00:58:02Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "4612569",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Saginaw",
-"remote": false,
-"url": "https://wellfound.com/jobs/4612569-registered-behavior-technician-rbt",
-"posted": "2026-12-05T12:57:17Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "4612561",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Haslet",
-"remote": false,
-"url": "https://wellfound.com/jobs/4612561-registered-behavior-technician-rbt",
-"posted": "2026-12-05T12:57:09Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -36973,7 +36983,7 @@
 ]
 },
 "arize-ai": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Arize AI",
@@ -38415,7 +38425,7 @@
 ]
 },
 "basis-36": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Basis AI",
@@ -39164,7 +39174,7 @@
 ]
 },
 "bitwarden": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Bitwarden",
@@ -41174,7 +41184,7 @@
 ]
 },
 "cipherschools": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "CipherSchools",
@@ -43003,7 +43013,7 @@
 ]
 },
 "code-for-america": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Code for America",
@@ -43063,7 +43073,7 @@
 ]
 },
 "codepath-org": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "coder-3": {
@@ -48067,7 +48077,7 @@
 ]
 },
 "eliseai-1": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "EliseAI",
@@ -48605,8 +48615,30 @@
 "jobs": []
 },
 "ethos": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Ethos",
+"id": "4670610",
+"title": "Customer Operations Associate",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/4670610-customer-operations-associate",
+"posted": "2026-12-04T17:30:31Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Ethos",
+"id": "4670557",
+"title": "Software Engineer, Test",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/4670557-software-engineer-test",
+"posted": "2026-12-04T17:30:31Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Ethos",
 "id": "3489067",
@@ -49265,7 +49297,7 @@
 ]
 },
 "feathr": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "feeld": {
@@ -49843,7 +49875,7 @@
 ]
 },
 "first-gen-financial": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "First Gen Financial",
@@ -49925,7 +49957,7 @@
 ]
 },
 "fixd-automotive": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "FIXD",
@@ -51057,7 +51089,7 @@
 ]
 },
 "forma-ai": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "forushq": {
@@ -52176,8 +52208,19 @@
 ]
 },
 "getaleph": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Aleph",
+"id": "5306182",
+"title": "Applied Products - MBA Internship (Spring)",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5306182-applied-products-mba-internship-spring",
+"posted": "2026-12-12T00:35:40Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Aleph",
 "id": "4718661",
@@ -52302,8 +52345,19 @@
 ]
 },
 "getnametag": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Nametag",
+"id": "5305550",
+"title": "Senior iOS Engineer",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5305550-senior-ios-engineer",
+"posted": "2026-12-11T21:20:25Z",
+"pay": "$160k \u2013 $185k",
+"no_sponsor": false
+},
 {
 "company": "Nametag",
 "id": "3828354",
@@ -54902,8 +54956,19 @@
 "jobs": []
 },
 "ivo-https-www-ivo-ai": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Ivo",
+"id": "4782249",
+"title": "Senior Product Marketing Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4782249-senior-product-marketing-manager",
+"posted": "2026-12-12T00:58:04Z",
+"pay": "$121k \u2013 $151k",
+"no_sponsor": false
+},
 {
 "company": "Ivo",
 "id": "5302073",
@@ -55112,23 +55177,23 @@
 "posted": "2026-10-15T16:30:37Z",
 "pay": "$340k \u2013 $370k",
 "no_sponsor": false
-},
-{
-"company": "Ivo",
-"id": "4849734",
-"title": "Legal Engineer",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4849734-legal-engineer",
-"posted": "2026-10-15T11:59:06Z",
-"pay": "$200k \u2013 $320k",
-"no_sponsor": false
 }
 ]
 },
 "january-tech": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "January",
+"id": "3428414",
+"title": "Recovery Specialist",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/3428414-recovery-specialist",
+"posted": "2026-12-12T00:36:52Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "January",
 "id": "4644428",
@@ -55193,17 +55258,6 @@
 "url": "https://wellfound.com/jobs/4313207-strategy-operations",
 "posted": "2026-10-20T16:30:54Z",
 "pay": "$130k \u2013 $192k",
-"no_sponsor": false
-},
-{
-"company": "January",
-"id": "4824911",
-"title": "Exceptional Builder: Shape Your Role",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4824911-exceptional-builder-shape-your-role",
-"posted": "2026-10-12T23:36:20Z",
-"pay": "$170k \u2013 $230k",
 "no_sponsor": false
 }
 ]
@@ -56722,7 +56776,7 @@
 ]
 },
 "kyra-creator": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Kyra",
@@ -57640,15 +57694,15 @@
 "jobs": []
 },
 "leantaas": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "ledgy": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "lestolabs-com": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "lestolabs.com",
@@ -58015,7 +58069,7 @@
 ]
 },
 "linq-app": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Linq",
@@ -58548,7 +58602,7 @@
 ]
 },
 "ltk-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "luna-24": {
@@ -59573,7 +59627,7 @@
 "jobs": []
 },
 "maybern": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Maybern",
@@ -60569,7 +60623,7 @@
 "jobs": []
 },
 "methodfi": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Method Financial",
@@ -65528,7 +65582,7 @@
 ]
 },
 "ora-organic": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Ora Organic",
@@ -65577,7 +65631,7 @@
 ]
 },
 "orchard-robotics": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Orchard Robotics",
@@ -69719,7 +69773,7 @@
 ]
 },
 "recargapay": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "RecargaPay",
@@ -71397,7 +71451,7 @@
 ]
 },
 "samara-aerospace": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Samara Aerospace",
@@ -71407,17 +71461,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5105900-electrical-engineering-technician",
 "posted": "2026-11-19T11:24:15Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Samara Aerospace",
-"id": "5105899",
-"title": "Machinist (Part Time)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5105899-machinist-part-time",
-"posted": "2026-11-19T11:24:14Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -73521,8 +73564,19 @@
 ]
 },
 "siena-ai": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Siena AI",
+"id": "4436837",
+"title": "Strategic Account Manager",
+"location": "Remote (United Kingdom); United Kingdom",
+"remote": true,
+"url": "https://wellfound.com/jobs/4436837-strategic-account-manager",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$170k \u2013 $265k",
+"no_sponsor": false
+},
 {
 "company": "Siena AI",
 "id": "5154565",
@@ -73612,7 +73666,7 @@
 "jobs": []
 },
 "similarweb-3": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "simplismart": {
@@ -76279,7 +76333,7 @@
 "jobs": []
 },
 "stripe": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Stripe",
@@ -76755,6 +76809,231 @@
 }
 ]
 },
+"supraway": {
+"fetched": "2026-12-13",
+"jobs": [
+{
+"company": "Supraway",
+"id": "5314379",
+"title": "Machine Learning Engineer \u2014 Multimodal and Video Data",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5314379-machine-learning-engineer-multimodal-and-video-data",
+"posted": "2026-12-13T05:56:29Z",
+"pay": "$358k \u2013 $438k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5314377",
+"title": "Machine Learning Engineer \u2014 Data Quality and Reward Systems",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5314377-machine-learning-engineer-data-quality-and-reward-systems",
+"posted": "2026-12-13T05:56:09Z",
+"pay": "$545k \u2013 $625k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5314376",
+"title": "Data Engineer \u2014 Enterprise Training Data",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5314376-data-engineer-enterprise-training-data",
+"posted": "2026-12-13T05:55:46Z",
+"pay": "$358k \u2013 $438k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5314372",
+"title": "Research Engineer \u2014 Pre-Training Data and Curation",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5314372-research-engineer-pre-training-data-and-curation",
+"posted": "2026-12-13T05:55:24Z",
+"pay": "$545k \u2013 $625k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5314370",
+"title": "Research Engineer \u2014 Evaluations and Benchmarks",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5314370-research-engineer-evaluations-and-benchmarks",
+"posted": "2026-12-13T05:54:52Z",
+"pay": "$545k \u2013 $625k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5314368",
+"title": "Research Engineer \u2014 RL Environments and Post-Training",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5314368-research-engineer-rl-environments-and-post-training",
+"posted": "2026-12-13T05:53:42Z",
+"pay": "$545k \u2013 $625k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5244814",
+"title": "Video Data Contributor \u2014 Canada (Pilot)",
+"location": "Remote (Canada); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5244814-video-data-contributor-united-states-pilot-clone",
+"posted": "2026-12-08T05:18:46Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5244813",
+"title": "Video Data Contributor \u2014 United States (Pilot)",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5244813-video-data-contributor-portugal-pilot-clone",
+"posted": "2026-12-08T05:18:06Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5244812",
+"title": "Video Data Contributor \u2014 Portugal (Pilot)",
+"location": "Remote (Portugal); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5244812-video-data-contributor-madagascar-pilot-clone",
+"posted": "2026-12-08T05:17:09Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5244811",
+"title": "Video Data Contributor \u2014 Madagascar (Pilot)",
+"location": "Remote (Madagascar); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5244811-business-development-representative-ai-data-sales-clone",
+"posted": "2026-12-08T05:16:04Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5244810",
+"title": "Video Data Contributor \u2014 Egypt (Pilot)",
+"location": "Remote (Egypt); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5244810-video-data-contributor-tunisia-pilot-clone",
+"posted": "2026-12-08T05:14:55Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5244803",
+"title": "Video Data Contributor \u2014 Tunisia (Pilot)",
+"location": "Remote (Tunisia); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5244803-video-data-contributor-tunisia-pilot",
+"posted": "2026-12-08T05:13:42Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5238421",
+"title": "Field Data Collection Coordinator \u2014 Workplace Capture and Equipment",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5238421-customer-success-and-dataset-delivery-manager-ai-data-programs-clone",
+"posted": "2026-12-06T01:26:17Z",
+"pay": "$126k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5238420",
+"title": "Customer Success and Dataset Delivery Manager \u2014 AI Data Programs",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5238420-video-data-quality-and-annotation-lead-capture-review-and-dataset-acceptance-clone",
+"posted": "2026-12-06T01:25:51Z",
+"pay": "$316k \u2013 $396k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5238419",
+"title": "Video Data Quality and Annotation Lead \u2014 Capture Review and Dataset Acceptance",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5238419-contributor-acquisition-and-community-lead-real-world-data-collection-clone",
+"posted": "2026-12-06T01:25:20Z",
+"pay": "$272k \u2013 $352k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5238418",
+"title": "Contributor Acquisition and Community Lead \u2014 Real World Data Collection",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5238418-data-sourcing-and-licensing-lead-existing-video-and-domain-datasets-clone",
+"posted": "2026-12-06T01:24:43Z",
+"pay": "$272k \u2013 $352k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5238417",
+"title": "Data Sourcing and Licensing Lead \u2014 Existing Video and Domain Datasets",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5238417-business-development-representative-ai-data-sales-clone",
+"posted": "2026-12-06T01:24:21Z",
+"pay": "$250k \u2013 $330k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5238416",
+"title": "Business Development Representative \u2014 AI Data Sales",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5238416-data-collection-operations-lead-contributor-and-partner-programs-clone",
+"posted": "2026-12-06T01:23:55Z",
+"pay": "$144k \u2013 $209k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5238415",
+"title": "Data Collection Operations Lead \u2014 Contributor and Partner Programs",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5238415-solutions-engineer-ai-data-and-technical-sales-clone",
+"posted": "2026-12-06T01:23:33Z",
+"pay": "$272k \u2013 $352k",
+"no_sponsor": false
+},
+{
+"company": "Supraway",
+"id": "5238414",
+"title": "Solutions Engineer \u2014 AI Data and Technical Sales",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5238414-capture-partnerships-lead-businesses-and-professional-workplaces-clone",
+"posted": "2026-12-06T01:22:59Z",
+"pay": "$316k \u2013 $396k",
+"no_sponsor": false
+}
+]
+},
 "sweep360": {
 "fetched": "2026-12-12",
 "jobs": [
@@ -77144,7 +77423,7 @@
 ]
 },
 "symmetric-health-solutions": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Symmetric Health Solutions",
@@ -77879,7 +78158,7 @@
 ]
 },
 "tensorpass": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "TensorPass",
@@ -78526,7 +78805,7 @@
 ]
 },
 "the-farmers-dog": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "the-home-depot": {
@@ -81727,7 +82006,7 @@
 ]
 },
 "vdart-7": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "VDart",
@@ -83263,7 +83542,7 @@
 ]
 },
 "vibe-co-2": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Vibe.co",
@@ -83296,17 +83575,6 @@
 "url": "https://wellfound.com/jobs/5269953-events-manager-apps-gaming",
 "posted": "2026-12-10T01:04:27Z",
 "pay": "$96k \u2013 $186k",
-"no_sponsor": false
-},
-{
-"company": "Vibe.co",
-"id": "5245805",
-"title": "Senior Account Executive",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5245805-senior-account-executive",
-"posted": "2026-12-09T01:02:36Z",
-"pay": "$174k \u2013 $236k",
 "no_sponsor": false
 },
 {
@@ -83417,17 +83685,6 @@
 "url": "https://wellfound.com/jobs/4970432-vp-gtm-operations-programs",
 "posted": "2026-11-04T00:59:22Z",
 "pay": "$275k \u2013 $350k",
-"no_sponsor": false
-},
-{
-"company": "Vibe.co",
-"id": "4970431",
-"title": "GTM Recruiter",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4970431-gtm-recruiter",
-"posted": "2026-11-04T00:59:19Z",
-"pay": "$96k \u2013 $186k",
 "no_sponsor": false
 },
 {
