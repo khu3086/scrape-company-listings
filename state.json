@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-13T10:57:52Z",
+"last_run": "2026-12-13T14:02:55Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -13454,6 +13454,7 @@
 "IBM:4b562b538b4ca458f557263e31873457d58fe7a4a3c1a957628d7d8221c1ebb4",
 "IBM:4b5b78ccff33d4ed60e387ea28870f02638f1e2bd693f4e73312824efc96bca4",
 "IBM:4b8338bdf32b35f5d3c706d17dadd104187dd65cb2c6c1a5af9cfa8561b58ff5",
+"IBM:4b8eb69e134fff9d7f5018f9d5ea5e909ec1d88018951140e64bb416a44fedae",
 "IBM:4ba106be66a6632f63221a89aca238739c080f9957d8645c1db680825f1bd416",
 "IBM:4ba876861807a015fe781a46401cf0463d4e9718006dc1a1047e2022c27435a0",
 "IBM:4bb1d51420884ad8e447705e6588ae86e698338d4d5f6653e716c980d81bbb58",
@@ -36099,11 +36100,11 @@
 ]
 },
 "altana-trade": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "amazon": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Amazon",
@@ -36744,7 +36745,7 @@
 ]
 },
 "anza-4": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Anza",
@@ -37467,7 +37468,7 @@
 "jobs": []
 },
 "ashbyhq": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Ashby",
@@ -38015,7 +38016,7 @@
 ]
 },
 "astranis": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "augment-technologies-1": {
@@ -38666,7 +38667,7 @@
 ]
 },
 "beacon-holdings": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Beacon Holdings",
@@ -39399,7 +39400,7 @@
 ]
 },
 "blend": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "blockstream": {
@@ -39615,7 +39616,7 @@
 ]
 },
 "botsync": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Botsync",
@@ -40269,7 +40270,7 @@
 ]
 },
 "butterfly-network": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "capgemini": {
@@ -40747,8 +40748,19 @@
 "jobs": []
 },
 "certa-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Certa",
+"id": "2894265",
+"title": "Software Development Engineer in Test - SDET",
+"location": "Remote (India); India",
+"remote": true,
+"url": "https://wellfound.com/jobs/2894265-software-development-engineer-in-test-sdet",
+"posted": "2026-12-04T17:30:24Z",
+"pay": "\u20b920L \u2013 \u20b925L",
+"no_sponsor": false
+},
 {
 "company": "Certa",
 "id": "4762772",
@@ -41793,7 +41805,7 @@
 ]
 },
 "citizenapp": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Citizen",
@@ -42898,7 +42910,7 @@
 ]
 },
 "codal-5": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Codal",
@@ -44271,7 +44283,7 @@
 "jobs": []
 },
 "counsel-health": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Counsel Health",
@@ -46221,7 +46233,7 @@
 ]
 },
 "datadome-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "datagrail": {
@@ -46835,7 +46847,7 @@
 ]
 },
 "docusign": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "DocuSign",
@@ -47060,8 +47072,19 @@
 ]
 },
 "domino-data-lab": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Domino Data Lab",
+"id": "4550886",
+"title": "Vulnerability Engineer",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/4550886-vulnerability-engineer",
+"posted": "2026-12-04T17:30:26Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Domino Data Lab",
 "id": "5137783",
@@ -47115,17 +47138,6 @@
 "url": "https://wellfound.com/jobs/4844724-engagement-manager-life-sciences",
 "posted": "2026-10-14T20:06:36Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Domino Data Lab",
-"id": "4829779",
-"title": "Solution Architect",
-"location": "Remote (United States)",
-"remote": true,
-"url": "https://wellfound.com/jobs/4829779-solution-architect",
-"posted": "2026-10-13T20:06:45Z",
-"pay": "$200k \u2013 $250k",
 "no_sponsor": false
 }
 ]
@@ -48861,7 +48873,7 @@
 ]
 },
 "eyesatop-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "faire-wholesale": {
@@ -50263,7 +50275,7 @@
 ]
 },
 "flexbase-6": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Flexbase",
@@ -50980,7 +50992,7 @@
 ]
 },
 "fluxauto": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Flux Auto",
@@ -51934,7 +51946,7 @@
 ]
 },
 "general-motors": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "General Motors",
@@ -52597,8 +52609,30 @@
 ]
 },
 "gitlab": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "GitLab",
+"id": "5310224",
+"title": "Senior Backend Engineer",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5310224-senior-backend-engineer",
+"posted": "2026-12-10T18:44:39Z",
+"pay": "$139k \u2013 $235k",
+"no_sponsor": false
+},
+{
+"company": "GitLab",
+"id": "5308051",
+"title": "Senior Solutions Architect Operations Manager",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5308051-senior-solutions-architect-operations-manager",
+"posted": "2026-11-21T00:00:00Z",
+"pay": "$115k \u2013 $194k",
+"no_sponsor": false
+},
 {
 "company": "GitLab",
 "id": "5301866",
@@ -52795,28 +52829,6 @@
 "url": "https://wellfound.com/jobs/5183400-new-business-account-executive-dow",
 "posted": "2026-11-30T15:23:13Z",
 "pay": "$75k \u2013 $127k",
-"no_sponsor": false
-},
-{
-"company": "GitLab",
-"id": "5176295",
-"title": "Senior Applied AI Engineer, Enterprise AI",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5176295-senior-applied-ai-engineer-enterprise-ai",
-"posted": "2026-11-24T00:00:00Z",
-"pay": "$139k \u2013 $218k",
-"no_sponsor": false
-},
-{
-"company": "GitLab",
-"id": "5175304",
-"title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5175304-intermediate-security-engineer-security-incident-response-team-sirt",
-"posted": "2026-11-23T00:00:00Z",
-"pay": "$115k \u2013 $165k",
 "no_sponsor": false
 }
 ]
@@ -58850,7 +58862,7 @@
 ]
 },
 "madison-reed": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Madison Reed",
@@ -61573,7 +61585,7 @@
 ]
 },
 "modash": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Modash.io",
@@ -61922,7 +61934,7 @@
 ]
 },
 "moog-4": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "MOOG",
@@ -62310,7 +62322,7 @@
 "jobs": []
 },
 "naijaluxemart": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Naijaluxemart",
@@ -63247,7 +63259,7 @@
 ]
 },
 "new-york-times": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "The New York Times",
@@ -65987,7 +65999,7 @@
 ]
 },
 "palantir-technologies": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Palantir Technologies",
@@ -66962,11 +66974,11 @@
 "jobs": []
 },
 "pave-3": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "payhawk": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Payhawk",
@@ -67075,7 +67087,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5303647-quality-assurance-programme-manager-compliance",
 "posted": "2026-12-11T11:14:46Z",
-"pay": "",
+"pay": "\u20ac75k \u2013 \u20ac90k",
 "no_sponsor": false
 },
 {
@@ -67785,7 +67797,7 @@
 ]
 },
 "platform-science": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "plato-so": {
@@ -69009,7 +69021,7 @@
 ]
 },
 "quilter-3": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Quilter",
@@ -69724,7 +69736,7 @@
 "jobs": []
 },
 "rec-8": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Rec",
@@ -70584,7 +70596,7 @@
 ]
 },
 "rentableapts": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "revolut-12": {
@@ -71844,7 +71856,7 @@
 "jobs": []
 },
 "scan-com-3": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Scan.com",
@@ -72145,7 +72157,7 @@
 ]
 },
 "scratchly-4": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Scratchly",
@@ -75804,7 +75816,7 @@
 ]
 },
 "starbridge-ai": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Starbridge.AI",
@@ -77127,7 +77139,7 @@
 ]
 },
 "swoop-search-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Swoop Technologies",
@@ -77352,7 +77364,7 @@
 ]
 },
 "sydecar-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Sydecar",
@@ -79346,7 +79358,7 @@
 ]
 },
 "thresh-consulting": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Thresh Consulting",
@@ -84725,7 +84737,7 @@
 ]
 },
 "waymo": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Waymo",
