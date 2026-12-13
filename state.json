@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-13T14:02:55Z",
+"last_run": "2026-12-13T17:08:09Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -1191,6 +1191,7 @@
 "Amazon:10627460",
 "Amazon:10627463",
 "Amazon:10627464",
+"Amazon:10627524",
 "Ambient.ai:0a43c6a3-8f88-47a3-b45b-6d5b04430fe6",
 "Ambient.ai:0e41df72-b6c6-43c5-9601-8bf48226acc1",
 "Ambient.ai:16078dde-74dc-4fd9-a16f-d6d96b87eb4f",
@@ -7249,6 +7250,9 @@
 "Dataminr:5176550",
 "DataraAI:4866667",
 "Dataviv:5101346",
+"Dataviv:5314464",
+"Dataviv:5314467",
+"Dataviv:5314471",
 "David AI:04943bcf-5496-4eb5-a515-d8c2e13cc539",
 "David AI:1099cdd1-063f-4204-9ba6-a75a72bb05b6",
 "David AI:111cd71f-99c3-48ad-9cdc-73354f7ff0b9",
@@ -8838,6 +8842,7 @@
 "General Translation:05d33170-2b35-4597-849c-6efbb612fa9b",
 "General Translation:e8b7eb44-f36b-4032-a5f4-fff189f29f51",
 "Genesis10:4903511",
+"Genworth:3998930",
 "Get My Parking:2516487",
 "Get My Parking:4897468",
 "GetCrux:123917",
@@ -12327,6 +12332,7 @@
 "Harvey:5244635",
 "Harvey:5244702",
 "Harvey:5281069",
+"Harvey:5310451",
 "HashiCorp:07423494a09e14516c5ccbe306ba4712fd77e47e3fda86df9797fff355c0050c",
 "HashiCorp:094c6eb841f8397a72ab4827d9bbf5acedabaf8f7e5a04b7d0928446a48e3db5",
 "HashiCorp:195c738c0ff06ef632600f358b5ed10361e99bd1ac3d937785e40188e4f5aa32",
@@ -25001,6 +25007,7 @@
 "Qualcomm:3095946",
 "Qualcomm:3095986",
 "Qualcomm:3095996",
+"Qualcomm:3095997",
 "Qualcomm:3096017",
 "Qualcomm:3096032",
 "Qualcomm:3096036",
@@ -29948,6 +29955,7 @@
 "Topsort:5153988",
 "Topsort:5305541",
 "Topsort:5305542",
+"Topsort:5308196",
 "Tower Research Capital:4357723",
 "Tower Research Capital:6629676",
 "Tower Research Capital:7080209",
@@ -30221,6 +30229,7 @@
 "UiPath:f03db39a-2d09-4131-8fb1-661a5e76f207",
 "UiPath:f312ccc8-c71e-4d86-a1d5-767dba970edd",
 "Uniblox:2311171",
+"Uniblox:3201527",
 "Uniphore:JR100462",
 "Uniphore:JR100694",
 "Uniphore:JR100749",
@@ -30289,6 +30298,7 @@
 "Upscale AI:8cf81887-c003-4382-85bd-1ab05a07aff8",
 "Upscale AI:8ef66006-75c8-4294-976e-fadc98af0bee",
 "Upscale AI:9149e72d-ee97-498a-a587-3546d293afb2",
+"Upscale AI:92bd3153-a8c3-4310-a026-bf178d8290a9",
 "Upscale AI:a445c22c-108c-4525-8626-5a98b255c09b",
 "Upscale AI:b49482aa-a281-414b-bffd-19d04476017e",
 "Upscale AI:bbb777dd-5534-4be7-8fe6-271f82ecf4ff",
@@ -30780,6 +30790,7 @@
 "Waabi:c3aba94e-3718-42e3-a4d5-a17a062929ab",
 "Waabi:ca67aa9c-d647-41d5-a45b-38d94304344a",
 "WalkMe:5110510",
+"Walt Disney:4755680",
 "Walt Disney:5123460",
 "Walt Disney:5174618",
 "Walt Disney:5174629",
@@ -34807,7 +34818,7 @@
 ]
 },
 "ai-sales-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "AI Sales",
@@ -39027,7 +39038,7 @@
 "jobs": []
 },
 "bitgo": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "BitGo",
@@ -40744,7 +40755,7 @@
 ]
 },
 "cashclever": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "certa-2": {
@@ -42428,7 +42439,7 @@
 ]
 },
 "cloaked-inc": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Cloaked",
@@ -43963,7 +43974,7 @@
 ]
 },
 "cookunity": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "coreshield-technologies": {
@@ -44279,7 +44290,7 @@
 ]
 },
 "corvee": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "counsel-health": {
@@ -44314,7 +44325,7 @@
 "jobs": []
 },
 "courier-health": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Courier Health",
@@ -44873,8 +44884,19 @@
 ]
 },
 "crossk-worldwide": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5314550",
+"title": "Co-founder \u2013 Service Design, Ecosystem & Operating Model Architecture | Experience & Programme Architecture | Equity Only",
+"location": "Remote; Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/5314550-co-founder-service-design-ecosystem-operating-model-architecture-experience-programme-architecture-equity-only",
+"posted": "2026-12-13T14:47:45Z",
+"pay": "1.0% \u2013 1.5%",
+"no_sponsor": false
+},
 {
 "company": "CROSSK - Creator of Whitebrinjal",
 "id": "5308929",
@@ -45083,22 +45105,11 @@
 "posted": "2026-12-10T16:15:47Z",
 "pay": "0.5% \u2013 1.5%",
 "no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "4823697",
-"title": "Co-founder, Capital, Institutional Development & Strategic Partnerships | Commercial Strategy & Company Building | Equity Only (Gurugram, Sector 39)",
-"location": "Gurgaon",
-"remote": false,
-"url": "https://wellfound.com/jobs/4823697-co-founder-capital-institutional-development-strategic-partnerships-commercial-strategy-company-building-equity-only-gurugram-sector-39",
-"posted": "2026-12-10T16:15:42Z",
-"pay": "4.0% \u2013 5.0%",
-"no_sponsor": false
 }
 ]
 },
 "crusoe-energy-systems": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Crusoe",
@@ -46240,6 +46251,88 @@
 "fetched": "2026-12-12",
 "jobs": []
 },
+"dataviv": {
+"fetched": "2026-12-13",
+"jobs": [
+{
+"company": "Dataviv",
+"id": "5314471",
+"title": "Senior AI Engineer \u2013 LLMs, Agentic AI, Computer Vision & Python Backend",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314471-senior-ai-engineer-llms-agentic-ai-computer-vision-python-backend",
+"posted": "2026-12-13T08:15:07Z",
+"pay": "\u20b96L \u2013 \u20b97.2L",
+"no_sponsor": false
+},
+{
+"company": "Dataviv",
+"id": "5314467",
+"title": "Senior AI Engineer \u2013 LLMs, Agentic AI, Computer Vision & Python Backend",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314467-senior-ai-engineer-llms-agentic-ai-computer-vision-python-backend",
+"posted": "2026-12-13T08:10:09Z",
+"pay": "\u20b96L \u2013 \u20b97.2L",
+"no_sponsor": false
+},
+{
+"company": "Dataviv",
+"id": "5314466",
+"title": "AI & Digital Content Intern",
+"location": "Gurgaon; Maharashtra",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314466-ai-digital-content-intern",
+"posted": "2026-12-13T08:08:17Z",
+"pay": "\u20b95,000 \u2013 \u20b910,000",
+"no_sponsor": false
+},
+{
+"company": "Dataviv",
+"id": "5314464",
+"title": "QA Automation Engineer \u2013 UI/UX, Backend & AI Testing",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314464-qa-automation-engineer-ui-ux-backend-ai-testing",
+"posted": "2026-12-13T08:05:03Z",
+"pay": "\u20b93.6L \u2013 \u20b95.4L",
+"no_sponsor": false
+},
+{
+"company": "Dataviv",
+"id": "5138057",
+"title": "AI intern",
+"location": "Mumbai Central",
+"remote": false,
+"url": "https://wellfound.com/jobs/5138057-ai-intern-clone-clone",
+"posted": "2026-11-26T12:31:48Z",
+"pay": "\u20b95,000 \u2013 \u20b910,000",
+"no_sponsor": false
+},
+{
+"company": "Dataviv",
+"id": "5137946",
+"title": "AI intern",
+"location": "Mumbai Central",
+"remote": false,
+"url": "https://wellfound.com/jobs/5137946-ai-intern",
+"posted": "2026-11-26T07:18:28Z",
+"pay": "\u20b95,000 \u2013 \u20b910,000",
+"no_sponsor": false
+},
+{
+"company": "Dataviv",
+"id": "5101346",
+"title": "Senior AI engineer",
+"location": "Gurugram",
+"remote": false,
+"url": "https://wellfound.com/jobs/5101346-senior-ai-engineer",
+"posted": "2026-11-18T05:15:01Z",
+"pay": "\u20b93L \u2013 \u20b95L",
+"no_sponsor": false
+}
+]
+},
 "dealpath": {
 "fetched": "2026-12-12",
 "jobs": []
@@ -46474,7 +46567,7 @@
 ]
 },
 "deloitte": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Deloitte",
@@ -48532,7 +48625,7 @@
 ]
 },
 "emplay-analytics": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Emplay",
@@ -48587,17 +48680,6 @@
 "url": "https://wellfound.com/jobs/4995243-l1-support-intern",
 "posted": "2026-11-05T13:25:22Z",
 "pay": "\u20b920,000 \u2013 \u20b920,000",
-"no_sponsor": false
-},
-{
-"company": "Emplay",
-"id": "4829609",
-"title": "Associate\u2013Agentic AI Automation Engineer (Exp-2Yrs & abv)",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/4829609-associate-agentic-ai-automation-engineer-exp-2yrs-abv-clone",
-"posted": "2026-10-13T11:37:30Z",
-"pay": "\u20b912L \u2013 \u20b915L",
 "no_sponsor": false
 }
 ]
@@ -49377,7 +49459,7 @@
 "jobs": []
 },
 "fieldguide": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Fieldguide",
@@ -51105,7 +51187,7 @@
 "jobs": []
 },
 "forushq": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Forus",
@@ -51176,7 +51258,7 @@
 ]
 },
 "forward-networks": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "foxo-2": {
@@ -51282,7 +51364,7 @@
 ]
 },
 "fresh-prints-3": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Fresh Prints",
@@ -53651,8 +53733,30 @@
 ]
 },
 "harvey-ai": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Harvey",
+"id": "5311433",
+"title": "Customer Success Leader, Enterprise",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5311433-customer-success-leader-enterprise",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$191k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Harvey",
+"id": "5310451",
+"title": "Engineering Manager, API Platform",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5310451-engineering-manager-api-platform",
+"posted": "2026-12-10T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Harvey",
 "id": "5305039",
@@ -53849,28 +53953,6 @@
 "url": "https://wellfound.com/jobs/5180304-global-head-of-sales-development",
 "posted": "2026-11-23T00:00:00Z",
 "pay": "$275k \u2013 $324k",
-"no_sponsor": false
-},
-{
-"company": "Harvey",
-"id": "5180253",
-"title": "Global Head of Sales Development",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5180253-global-head-of-sales-development",
-"posted": "2026-11-23T00:00:00Z",
-"pay": "$265k \u2013 $325k",
-"no_sponsor": false
-},
-{
-"company": "Harvey",
-"id": "5180147",
-"title": "Legal Engineering Manager, Custom Solutions",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5180147-legal-engineering-manager-custom-solutions",
-"posted": "2026-11-23T00:00:00Z",
-"pay": "$315k \u2013 $385k",
 "no_sponsor": false
 }
 ]
@@ -55346,7 +55428,7 @@
 ]
 },
 "jerry-ai-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Jerry.ai",
@@ -55938,7 +56020,7 @@
 ]
 },
 "kaizen-labs-2": {
-"fetched": "2026-12-10",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Kaizen Labs",
@@ -58385,7 +58467,7 @@
 ]
 },
 "logicmonitor": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "lowe-s": {
@@ -58813,7 +58895,7 @@
 ]
 },
 "madhive": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Madhive",
@@ -61116,8 +61198,30 @@
 ]
 },
 "mintlify-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "Mintlify",
+"id": "5306134",
+"title": "Senior Sales Enablement Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5306134-senior-sales-enablement-manager",
+"posted": "2026-12-12T00:24:54Z",
+"pay": "$180k \u2013 $230k",
+"no_sponsor": false
+},
+{
+"company": "Mintlify",
+"id": "5306133",
+"title": "Enterprise Sales Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5306133-enterprise-sales-manager",
+"posted": "2026-12-12T00:24:53Z",
+"pay": "$425k \u2013 $450k",
+"no_sponsor": false
+},
 {
 "company": "Mintlify",
 "id": "4435646",
@@ -61660,7 +61764,7 @@
 "jobs": []
 },
 "mongodb": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "MongoDB",
@@ -62318,7 +62422,7 @@
 ]
 },
 "mozee": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "naijaluxemart": {
@@ -62524,7 +62628,7 @@
 ]
 },
 "neoware-technology-solutions": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Neoware Technology Solutions",
@@ -63982,6 +64086,66 @@
 }
 ]
 },
+"noether-meridian": {
+"fetched": "2026-12-13",
+"jobs": [
+{
+"company": "Noether Meridian",
+"id": "5309542",
+"title": "Head of Industry, Business Development & Partnerships (Part-Time)",
+"location": "Remote; Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5309542-head-of-industry-business-development-partnerships-part-time",
+"posted": "2026-12-12T20:31:42Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Noether Meridian",
+"id": "5309460",
+"title": "Quantitative Researcher, Systematic Strategies (Part-Time)",
+"location": "Remote; Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5309460-quant-engineer-part-time-clone",
+"posted": "2026-12-12T19:53:57Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Noether Meridian",
+"id": "5130495",
+"title": "Software Engineer, Research Platforms & APIs (Part-Time)",
+"location": "Remote; Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5130495-quant-engineer-part-time-clone",
+"posted": "2026-12-12T19:53:54Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Noether Meridian",
+"id": "5130494",
+"title": "Quantitative Engineer, High Performance Computing (Part-Time)",
+"location": "Remote; Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5130494-quant-engineer-part-time",
+"posted": "2026-12-12T19:53:38Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Noether Meridian",
+"id": "5137835",
+"title": "Quantitative Analyst, Market Analysis",
+"location": "Remote; Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5137835-quantitative-analyst-market-analysis",
+"posted": "2026-11-25T23:00:00Z",
+"pay": "",
+"no_sponsor": false
+}
+]
+},
 "northbeam-io": {
 "fetched": "2026-12-13",
 "jobs": [
@@ -64377,8 +64541,19 @@
 ]
 },
 "numeralhq-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
+{
+"company": "NumeralHQ",
+"id": "5306223",
+"title": "Indirect Tax Manager, Incubation Team",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5306223-indirect-tax-manager-incubation-team",
+"posted": "2026-12-12T00:44:04Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "NumeralHQ",
 "id": "5302036",
@@ -66877,7 +67052,7 @@
 ]
 },
 "pandadoc": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "PandaDoc",
@@ -69114,7 +69289,7 @@
 ]
 },
 "quixta": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Quixta",
@@ -70333,7 +70508,7 @@
 ]
 },
 "reflow-5": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Reflow",
@@ -72425,7 +72600,7 @@
 ]
 },
 "sent-dm": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Sent",
@@ -73674,7 +73849,7 @@
 ]
 },
 "sigma-computing-2": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": []
 },
 "similarweb-3": {
@@ -74107,7 +74282,7 @@
 ]
 },
 "smartly-io": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Smartly.io",
@@ -75575,7 +75750,7 @@
 ]
 },
 "stackguard": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "StackGuard",
@@ -80343,7 +80518,7 @@
 ]
 },
 "travefy": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Travefy",
@@ -80555,7 +80730,7 @@
 "jobs": []
 },
 "triumph-arcade": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Triumph Arcade",
@@ -81015,7 +81190,7 @@
 ]
 },
 "tulip-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Tulip Interfaces",
@@ -81742,7 +81917,7 @@
 "jobs": []
 },
 "usepepper": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Pepper",
@@ -85011,7 +85186,7 @@
 ]
 },
 "weknow-group": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "WeKnow Group",
@@ -85524,7 +85699,7 @@
 ]
 },
 "workday-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-13",
 "jobs": [
 {
 "company": "Workday",
