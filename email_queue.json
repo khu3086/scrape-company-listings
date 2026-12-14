@@ -1,7 +1,652 @@
 {
-"jobs": {},
+"jobs": {
+"1X Technologies:fe350cca-d648-4c64-a054-be804bcd1729": {
+"id": "fe350cca-d648-4c64-a054-be804bcd1729",
+"title": "Test Engineer",
+"location": "San Carlos, CA",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/1x/fe350cca-d648-4c64-a054-be804bcd1729",
+"posted": "2026-12-14T17:56:17Z",
+"company": "1X Technologies",
+"role": "engineering",
+"us_h1b": true
+},
+"Anthropic:5509744008": {
+"id": "5509744008",
+"title": "Staff+ Research Engineer, RL Data",
+"location": "San Francisco, CA",
+"remote": false,
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008",
+"posted": "2026-12-14T14:59:08Z",
+"company": "Anthropic",
+"role": "engineering",
+"us_h1b": true
+},
+"Amazon:10628256": {
+"id": "10628256",
+"title": "Software Dev Engineer II, Amazon Freight",
+"location": "Hyderabad, Telangana, IND",
+"remote": false,
+"url": "https://www.amazon.jobs/en/jobs/10628256/software-dev-engineer-ii-amazon-freight",
+"company": "Amazon",
+"role": "engineering"
+},
+"Bedrock Robotics:62d3fe79-0118-4c07-ad94-e169893ac378": {
+"id": "62d3fe79-0118-4c07-ad94-e169893ac378",
+"title": "Platform Verification & Validation Lead",
+"location": "San Francisco, CA",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/bedrock-robotics/62d3fe79-0118-4c07-ad94-e169893ac378",
+"posted": "2026-12-14T17:13:20Z",
+"company": "Bedrock Robotics",
+"role": "engineering",
+"us_hub": true
+},
+"AMD:109673": {
+"id": "109673",
+"title": "DFT-Verification Engineer",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://careers.amd.com/careers-home/jobs/109673",
+"company": "AMD",
+"role": "engineering"
+},
+"AMD:109675": {
+"id": "109675",
+"title": "DFT Architect - Lead",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://careers.amd.com/careers-home/jobs/109675",
+"company": "AMD",
+"role": "engineering"
+},
+"AMD:110284": {
+"id": "110284",
+"title": "RTL Design (SoC Microarchitecture)",
+"location": "Hyderabad, India",
+"remote": false,
+"url": "https://careers.amd.com/careers-home/jobs/110284",
+"company": "AMD",
+"role": "security"
+},
+"AMD:111407": {
+"id": "111407",
+"title": "DFT Engineer (ATPG & Scan Insertion)",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://careers.amd.com/careers-home/jobs/111407",
+"company": "AMD",
+"role": "engineering"
+},
+"Caltech:11275": {
+"id": "11275",
+"title": "Enterprise AI Engineer",
+"location": "Pasadena, CA",
+"remote": false,
+"url": "https://phf.tbe.taleo.net/phf03/ats/careers/v2/viewRequisition?org=CALTECH&cws=37&rid=11275",
+"company": "Caltech",
+"role": "engineering",
+"abroad": true
+},
+"Coinbase:8477169": {
+"id": "8477169",
+"title": "Senior Software Engineer (Wallet Payment)",
+"location": "Remote - USA",
+"remote": true,
+"url": "https://www.coinbase.com/careers/positions/8477169?gh_jid=8477169",
+"posted": "2026-12-14T18:02:06Z",
+"company": "Coinbase",
+"role": "engineering",
+"us_h1b": true
+},
+"Citi:261012526": {
+"id": "261012526",
+"title": "QA Automation Platform and Tooling Lead  - Vice President",
+"location": "PUNE, Mah\u0101r\u0101shtra, India",
+"remote": false,
+"url": "https://citi.eightfold.ai/careers/job/859039219508",
+"posted": "2026-12-14T00:00:00Z",
+"company": "Citi",
+"role": "engineering"
+},
+"CoreWeave:4735607006": {
+"id": "4735607006",
+"title": "Senior Software Engineer I, CoreUX",
+"location": "San Francisco, CA",
+"remote": false,
+"url": "https://coreweave.com/careers/job?4735607006&board=coreweave&gh_jid=4735607006",
+"posted": "2026-12-14T17:35:17Z",
+"company": "CoreWeave",
+"role": "engineering",
+"us_h1b": true
+},
+"CoreWeave:4735873006": {
+"id": "4735873006",
+"title": "Staff Technical Program Manager - Product Security",
+"location": "New York, NY / San Francisco, CA / Sunnyvale, CA / Washington, DC /Seattle, WA / Bellevue, WA",
+"remote": false,
+"url": "https://coreweave.com/careers/job?4735873006&board=coreweave&gh_jid=4735873006",
+"posted": "2026-12-14T15:25:02Z",
+"company": "CoreWeave",
+"role": "security",
+"us_h1b": true
+},
+"Capital One:R1007449": {
+"id": "R1007449",
+"title": "Site Reliability Engineer 5 (Bank Tech)",
+"location": "New York NY (+1 more)",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Site-Reliability-Engineer-5--Bank-Tech-_R1007449-2",
+"posted": "2026-12-14",
+"company": "Capital One",
+"role": "engineering",
+"us_h1b": true
+},
+"Capital One:R1007600": {
+"id": "R1007600",
+"title": "Manager, Product Manager  - Bank Modnerization Account Servicing",
+"location": "New York NY (+4 more)",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Manager--Product-Manager----Bank-Modnerization-Account-Servicing_R1007600-2",
+"posted": "2026-12-14",
+"company": "Capital One",
+"role": "product",
+"us_h1b": true
+},
+"Capital One:R1007254": {
+"id": "R1007254",
+"title": "Full-stack Engineer 4 (Java, Python, Node.js, AWS)",
+"location": "Cambridge, MA",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Cambridge-MA/Full-stack-Engineer-4--Java--Python--Nodejs--AWS-_R1007254-1",
+"posted": "2026-12-14",
+"company": "Capital One",
+"role": "engineering",
+"us_h1b": true
+},
+"Capital One:R1007554": {
+"id": "R1007554",
+"title": "Senior Manager, Full-stack Engineer",
+"location": "New York, NY",
+"remote": false,
+"url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Senior-Manager--Full-stack-Engineer_R1007554-1",
+"posted": "2026-12-14",
+"company": "Capital One",
+"role": "engineering",
+"us_h1b": true
+},
+"DoorDash:8485149": {
+"id": "8485149",
+"title": "Manufacturing Test Engineer - Dot",
+"location": "Oakland, CA",
+"remote": false,
+"url": "https://job-boards.greenhouse.io/doordashusa/jobs/8485149",
+"posted": "2026-12-14T15:47:48Z",
+"company": "DoorDash",
+"role": "engineering",
+"us_h1b": true
+},
+"Encord:4a170d89-a286-45b9-af0c-6891a3c2c35b": {
+"id": "4a170d89-a286-45b9-af0c-6891a3c2c35b",
+"title": "Senior Site Reliability Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/encord/4a170d89-a286-45b9-af0c-6891a3c2c35b",
+"posted": "2026-12-14T17:34:43Z",
+"company": "Encord",
+"role": "engineering",
+"us_hub": true
+},
+"Factory AI:17556a04-7c87-49c7-ae63-2ed06eed1c65": {
+"id": "17556a04-7c87-49c7-ae63-2ed06eed1c65",
+"title": "Head of Cyber Partnerships",
+"location": "San Francisco, CA",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/factory/17556a04-7c87-49c7-ae63-2ed06eed1c65",
+"posted": "2026-12-10T17:18:04Z",
+"company": "Factory AI",
+"role": "security",
+"us_hub": true
+},
+"Figma:6283943004": {
+"id": "6283943004",
+"title": "AI Engineer",
+"location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+"remote": false,
+"url": "https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004",
+"posted": "2026-12-14T16:00:08Z",
+"company": "Figma",
+"role": "engineering",
+"us_h1b": true
+},
+"Google DeepMind:133253380389642950": {
+"id": "133253380389642950",
+"title": "Senior Research Scientist, DeepMind",
+"location": "Mountain View, CA, USA; Kirkland, WA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/133253380389642950",
+"company": "Google DeepMind",
+"role": "science",
+"us_h1b": true
+},
+"Google DeepMind:101495086532960966": {
+"id": "101495086532960966",
+"title": "Product Manager, Deep Zoom, DeepMind",
+"location": "Mountain View, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/101495086532960966",
+"company": "Google DeepMind",
+"role": "product",
+"us_h1b": true
+},
+"Groq:am9icG9zdDrF8pESS6qVV2UbPnzasDdM": {
+"id": "am9icG9zdDrF8pESS6qVV2UbPnzasDdM",
+"title": "Compute Engineer, AI/HPC Design",
+"location": "Dallas, United States",
+"remote": false,
+"url": "https://jobs.gem.com/groq/am9icG9zdDrF8pESS6qVV2UbPnzasDdM",
+"posted": "2026-12-14T15:20:28Z",
+"company": "Groq",
+"role": "engineering",
+"us_h1b": true
+},
+"Handshake AI:b153259e-1c23-4822-a768-e14142f4218b": {
+"id": "b153259e-1c23-4822-a768-e14142f4218b",
+"title": "Senior Security Engineer",
+"location": "San Francisco, CA",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/handshake/b153259e-1c23-4822-a768-e14142f4218b",
+"posted": "2026-12-14T15:12:27Z",
+"company": "Handshake AI",
+"role": "security",
+"us_hub": true
+},
+"Handshake AI:0c8bf209-317f-4c01-ae18-c9a97ab70de9": {
+"id": "0c8bf209-317f-4c01-ae18-c9a97ab70de9",
+"title": "Senior Staff Software Engineer, AI Developer Platform",
+"location": "San Francisco, CA",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/handshake/0c8bf209-317f-4c01-ae18-c9a97ab70de9",
+"posted": "2026-12-14T17:29:48Z",
+"company": "Handshake AI",
+"role": "engineering",
+"us_hub": true
+},
+"Harvey AI:00e4fffc-b066-4f5b-a829-2aa0b1061614": {
+"id": "00e4fffc-b066-4f5b-a829-2aa0b1061614",
+"title": "Staff Software Engineer, Applied AI",
+"location": "New York",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/harvey/00e4fffc-b066-4f5b-a829-2aa0b1061614",
+"posted": "2026-12-14T17:33:07Z",
+"company": "Harvey AI",
+"role": "engineering",
+"us_hub": true
+},
+"Harvey AI:169f613b-30b6-4446-b2dc-4b63c052a43f": {
+"id": "169f613b-30b6-4446-b2dc-4b63c052a43f",
+"title": "Legal Engineering Manager, In-House (Corporate)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/harvey/169f613b-30b6-4446-b2dc-4b63c052a43f",
+"posted": "2026-12-14T17:36:42Z",
+"company": "Harvey AI",
+"role": "engineering",
+"us_hub": true
+},
+"Google:84857276581454534": {
+"id": "84857276581454534",
+"title": "Software Engineer, Geo, Computer Vision",
+"location": "Mountain View, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/84857276581454534",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Google:90075558766879430": {
+"id": "90075558766879430",
+"title": "Staff Applied ML Software Engineer, Recommendations, YouTube",
+"location": "San Bruno, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/90075558766879430",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Google:116043824391692998": {
+"id": "116043824391692998",
+"title": "Principal Engineer, Agent Trust and Safety",
+"location": "Sunnyvale, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/116043824391692998",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Google:132015330296767174": {
+"id": "132015330296767174",
+"title": "Practice Customer Engineer, Data Management, Google Cloud, Startup, North, Canada",
+"location": "Cambridge, MA, USA; Atlanta, GA, USA; Addison, TX, USA; New York, NY, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/132015330296767174",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Jerry:743c7d73-7d7d-456b-b967-9c331e7a39aa": {
+"id": "743c7d73-7d7d-456b-b967-9c331e7a39aa",
+"title": "Product Manager (2x YC founder mentorship)",
+"location": "Palo Alto, California",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Jerry.ai/743c7d73-7d7d-456b-b967-9c331e7a39aa",
+"posted": "2026-12-14T17:00:37Z",
+"company": "Jerry",
+"role": "product",
+"us_hub": true
+},
+"Jerry:4f0e0848-f73b-42e5-83a7-0fd74d05805c": {
+"id": "4f0e0848-f73b-42e5-83a7-0fd74d05805c",
+"title": "Senior Product Manager, New Products (0-1)",
+"location": "Remote",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Jerry.ai/4f0e0848-f73b-42e5-83a7-0fd74d05805c",
+"posted": "2026-12-14T17:02:18Z",
+"company": "Jerry",
+"role": "product"
+},
+"Jerry:3967a27e-69bf-4450-aee8-32165a9f9ccd": {
+"id": "3967a27e-69bf-4450-aee8-32165a9f9ccd",
+"title": "Staff Data Scientist (growth-stage startup)",
+"location": "New York, New York",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Jerry.ai/3967a27e-69bf-4450-aee8-32165a9f9ccd",
+"posted": "2026-12-14T16:59:30Z",
+"company": "Jerry",
+"role": "science",
+"us_hub": true
+},
+"Jerry:1cbcc6c9-6aba-4d06-8d59-1069d0dcc665": {
+"id": "1cbcc6c9-6aba-4d06-8d59-1069d0dcc665",
+"title": "Senior Data Scientist (growth-stage startup)",
+"location": "New York, New York",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Jerry.ai/1cbcc6c9-6aba-4d06-8d59-1069d0dcc665",
+"posted": "2026-12-14T16:59:54Z",
+"company": "Jerry",
+"role": "science",
+"us_hub": true
+},
+"Jerry:13fc1324-2a61-4f8b-9a23-a5a766075618": {
+"id": "13fc1324-2a61-4f8b-9a23-a5a766075618",
+"title": "Product Manager-in-Training (YC cofounder/CEO-led)",
+"location": "Palo Alto, California",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Jerry.ai/13fc1324-2a61-4f8b-9a23-a5a766075618",
+"posted": "2026-12-14T17:01:55Z",
+"company": "Jerry",
+"role": "product",
+"us_hub": true
+},
+"Jerry:116371de-dea9-4aca-9dc5-3cef99ab6ea8": {
+"id": "116371de-dea9-4aca-9dc5-3cef99ab6ea8",
+"title": "Senior Product Manager, Retention (5M to 50M users)",
+"location": "San Francisco Bay Area",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Jerry.ai/116371de-dea9-4aca-9dc5-3cef99ab6ea8",
+"posted": "2026-12-14T17:02:38Z",
+"company": "Jerry",
+"role": "product",
+"us_hub": true
+},
+"Jerry:83975ca6-4fcb-480f-95e8-7b4b5a9c6e63": {
+"id": "83975ca6-4fcb-480f-95e8-7b4b5a9c6e63",
+"title": "Senior Product Manager (2x YC founder mentorship)",
+"location": "Palo Alto, California",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Jerry.ai/83975ca6-4fcb-480f-95e8-7b4b5a9c6e63",
+"posted": "2026-12-14T17:01:00Z",
+"company": "Jerry",
+"role": "product",
+"us_hub": true
+},
+"Legora:2aebff38-729d-496c-a8be-8daf6b642336": {
+"id": "2aebff38-729d-496c-a8be-8daf6b642336",
+"title": "Senior Product Manager, In-House Product",
+"location": "New York City",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/legora/2aebff38-729d-496c-a8be-8daf6b642336",
+"posted": "2026-12-14T15:41:01Z",
+"company": "Legora",
+"role": "product",
+"us_hub": true
+},
+"IBM:91947ec070fb4c01e2cf81f1deb57f343ccd90bf7c05660aab82cbbf61fac98c": {
+"id": "91947ec070fb4c01e2cf81f1deb57f343ccd90bf7c05660aab82cbbf61fac98c",
+"title": "Data Scientist-Artificial Intelligence",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://careers.ibm.com/careers/JobDetail?jobId=138695",
+"posted": "2026-12-14",
+"company": "IBM",
+"role": "science"
+},
+"IBM:bfcffbd6dc1faf1cb77f5c7394a56794d58efb4c32759fb15f6c95e71203f080": {
+"id": "bfcffbd6dc1faf1cb77f5c7394a56794d58efb4c32759fb15f6c95e71203f080",
+"title": "Security Consultant-AI-Driven Threat Management",
+"location": "MUMBAI, India",
+"remote": false,
+"url": "https://careers.ibm.com/careers/JobDetail?jobId=148901",
+"posted": "2026-12-14",
+"company": "IBM",
+"role": "security"
+},
+"OpenAI:6fd4c9f4-2599-4017-aed6-de901c9b1a62": {
+"id": "6fd4c9f4-2599-4017-aed6-de901c9b1a62",
+"title": "Data Engineer, People Innovation Labs",
+"location": "San Francisco",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62",
+"posted": "2026-12-14T16:37:11Z",
+"company": "OpenAI",
+"role": "engineering",
+"us_h1b": true
+},
+"OpenAI:0da7a34f-b2c8-40ec-8dbf-2063842d458b": {
+"id": "0da7a34f-b2c8-40ec-8dbf-2063842d458b",
+"title": "Support Systems Architect",
+"location": "San Francisco",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b",
+"posted": "2026-12-14T16:01:40Z",
+"company": "OpenAI",
+"role": "engineering",
+"us_h1b": true
+},
+"OpenAI:d2389bb3-5c37-46cb-b171-855193b7f149": {
+"id": "d2389bb3-5c37-46cb-b171-855193b7f149",
+"title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+"location": "New York City",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
+"posted": "2026-12-14T16:41:49Z",
+"company": "OpenAI",
+"role": "engineering",
+"us_h1b": true
+},
+"OpenAI:e0064896-6918-4b6c-8e85-13f13fecbde8": {
+"id": "e0064896-6918-4b6c-8e85-13f13fecbde8",
+"title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+"location": "New York City",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8",
+"posted": "2026-12-14T16:42:04Z",
+"company": "OpenAI",
+"role": "engineering",
+"us_h1b": true
+},
+"PLAUD:36b5d86d-6a3b-46a3-a67e-247a62db7569": {
+"id": "36b5d86d-6a3b-46a3-a67e-247a62db7569",
+"title": "Backend Engineer, API & Real-time Infrastructure",
+"location": "San Francisco",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569",
+"posted": "2026-12-14T17:27:28Z",
+"company": "PLAUD",
+"role": "engineering",
+"us_h1b": true
+},
+"PLAUD:e571b286-49df-4ad6-a3a5-29a4dd026a09": {
+"id": "e571b286-49df-4ad6-a3a5-29a4dd026a09",
+"title": "Senior Backend Engineer, File System",
+"location": "San Francisco",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/Plaud/e571b286-49df-4ad6-a3a5-29a4dd026a09",
+"posted": "2026-12-14T17:26:09Z",
+"company": "PLAUD",
+"role": "engineering",
+"us_h1b": true
+},
+"Qualcomm:3099533": {
+"id": "3099533",
+"title": "Engineer, Senior",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://careers.qualcomm.com/careers/job/446722576607",
+"posted": "2026-12-14T00:00:00Z",
+"company": "Qualcomm",
+"role": "engineering"
+},
+"Qualcomm:3095207": {
+"id": "3095207",
+"title": "Associate Engineer - DFT",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://careers.qualcomm.com/careers/job/446720647233",
+"posted": "2026-12-14T00:00:00Z",
+"company": "Qualcomm",
+"role": "engineering"
+},
+"SambaNova Systems:6291957004": {
+"id": "6291957004",
+"title": "Principal Compiler Engineer",
+"location": "Austin, Texas, United States; San Jose, California, United States",
+"remote": false,
+"url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6291957004",
+"posted": "2026-12-14T17:59:55Z",
+"company": "SambaNova Systems",
+"role": "engineering",
+"us_hub": true
+},
+"Suno:57060694-5b78-452f-a2e7-fe2b545272f5": {
+"id": "57060694-5b78-452f-a2e7-fe2b545272f5",
+"title": "Staff Software Engineer, Detection & Response",
+"location": "San Francisco",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/suno/57060694-5b78-452f-a2e7-fe2b545272f5",
+"posted": "2026-08-04T19:00:54Z",
+"company": "Suno",
+"role": "security",
+"us_hub": true
+},
+"Wells Fargo:R-592456": {
+"id": "R-592456",
+"title": "Lead Specialty Software Engineer | Capital Markets Reference Data Platform",
+"location": "CHARLOTTE, NC",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Lead-Specialty-Software-Engineer---Capital-Markets-Reference-Data_R-592456",
+"posted": "2026-12-14",
+"company": "Wells Fargo",
+"role": "engineering",
+"us_h1b": true
+},
+"Wells Fargo:R-592457": {
+"id": "R-592457",
+"title": "Senior Software Engineer | Capital Markets Reference Data Platform",
+"location": "CHARLOTTE, NC",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Senior-Software-Engineer---Capital-Markets-Reference-Data-Platform_R-592457",
+"posted": "2026-12-14",
+"company": "Wells Fargo",
+"role": "engineering",
+"us_h1b": true
+},
+"General Medicine:5314878": {
+"company": "General Medicine",
+"id": "5314878",
+"title": "Software Engineer, Infrastructure (SF)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314878-software-engineer-infrastructure-sf",
+"posted": "2026-12-14T12:53:09Z",
+"pay": "",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+},
+"General Medicine:5314876": {
+"company": "General Medicine",
+"id": "5314876",
+"title": "Security Engineer (SF)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314876-security-engineer-sf",
+"posted": "2026-12-14T12:53:06Z",
+"pay": "",
+"no_sponsor": false,
+"role": "security",
+"wellfound": true,
+"us_hub": true
+}
+},
 "contracts": {},
 "labs": {},
-"funded": {},
+"funded": {
+"Saudi deeptech Hazen.ai|series a|2026-12-14": {
+"company": "Saudi deeptech Hazen.ai",
+"round": "series a",
+"amount_m": null,
+"date": "2026-12-14",
+"headline": "Saudi deeptech Hazen.ai raises Series A funding led by IMPACT46",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUxSSFpGMG9nWHljZ1RUWjNXY1RxaGp5MUNna0pNTkpEMkUzN3lJYld3UHRWUUVyS1dvUnhidXlJUDhXQVowdmJEZGR6eUQxUHhIUXNrX3U5anZHbWtoWUVnNDBiWjVsX2ZYSzZrczBPU2VsazVIUElYY19SbDhCczI4UU8zMEFBWmZPLUhJbUdaams?oc=5"
+],
+"source": "Wamda",
+"first_seen": "2026-12-14",
+"tracked": "",
+"board": null,
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Saudi%20deeptech%20Hazen.ai%20founder",
+"x": "https://x.com/search?q=Saudi%20deeptech%20Hazen.ai%20founder&f=user",
+"web": "https://www.google.com/search?q=Saudi%20deeptech%20Hazen.ai%20startup"
+}
+},
+"Stag|seed|2026-12-14": {
+"company": "Stag",
+"round": "seed",
+"amount_m": 10.2,
+"date": "2026-12-14",
+"headline": "Stag Raises $10.2 Million Seed Round Led By Costanoa To Simulate Code Changes Before They Ship",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMiswFBVV95cUxQb2VPTG1HdEJIT2FYNVNJRFBuQzBaXzZuXzZlaG1JTXpzeFFDYTR4NFBqWnF6cUdPbktOcW42NDY1R2hTcnpIZGNpUnVBQkZjNjlQZ2Rha0dmVjFGUE9wcFlyeVpjdGN1dklrQmJFWm11cGJJZ2xpTjVwNkNEV2lhYjlJaWtNQzQ2a3c0M214WGJJSmY1eWYwQXFtTFNjeWpENVYwN1pRemxLQlU2eTVfeHhtaw?oc=5"
+],
+"source": "Pulse 2.0",
+"first_seen": "2026-12-14",
+"tracked": "",
+"board": null,
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Stag%20founder",
+"x": "https://x.com/search?q=Stag%20founder&f=user",
+"web": "https://www.google.com/search?q=Stag%20startup"
+}
+}
+},
 "last_sent": "2026-12-14T15:08:37.728109+00:00"
 }

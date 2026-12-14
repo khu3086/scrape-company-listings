@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-14T15:08:39Z",
+"last_run": "2026-12-14T18:21:45Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -106,6 +106,7 @@
 "1X Technologies:fba70e1c-0c7f-482c-97e5-1492df69ef0a",
 "1X Technologies:fda0ba2e-d1eb-4a21-a666-7e7ee6e20763",
 "1X Technologies:fe2aaee8-a1d7-48a9-9344-fa593f56d7ac",
+"1X Technologies:fe350cca-d648-4c64-a054-be804bcd1729",
 "1X Technologies:fe801c98-3344-47d0-8b8f-3958fc453fc0",
 "247 Apps:5135234",
 "314e:4829546",
@@ -209,10 +210,14 @@
 "AMD:108006",
 "AMD:108238",
 "AMD:109128",
+"AMD:109673",
+"AMD:109675",
 "AMD:110217",
+"AMD:110284",
 "AMD:110845",
 "AMD:110846",
 "AMD:110847",
+"AMD:111407",
 "AMD:111538",
 "AMD:111540",
 "AMD:111603",
@@ -1216,6 +1221,7 @@
 "Amazon:10627615",
 "Amazon:10627794",
 "Amazon:10628058",
+"Amazon:10628256",
 "Ambient.ai:0a43c6a3-8f88-47a3-b45b-6d5b04430fe6",
 "Ambient.ai:0e41df72-b6c6-43c5-9601-8bf48226acc1",
 "Ambient.ai:16078dde-74dc-4fd9-a16f-d6d96b87eb4f",
@@ -1833,6 +1839,7 @@
 "Anthropic:5508491008",
 "Anthropic:5508496008",
 "Anthropic:5508560008",
+"Anthropic:5509744008",
 "Antier Solutions Pvt. Ltd.:5149736",
 "Anyscale:01aef589-e268-4b22-b513-d1f9f076210f",
 "Anyscale:02ed9406-2b43-4009-a80f-2dd94e2f6e96",
@@ -3106,6 +3113,7 @@
 "Bedrock Robotics:5516dd68-5507-421a-8b10-4f45bc9b7bd5",
 "Bedrock Robotics:59f4cf4c-e0cc-4c39-a9a6-0e8a7c52a488",
 "Bedrock Robotics:5c2c834d-61f1-4ec9-812b-8665a9f5024d",
+"Bedrock Robotics:62d3fe79-0118-4c07-ad94-e169893ac378",
 "Bedrock Robotics:6bdf1631-35c1-429c-939a-a72757c5ff7a",
 "Bedrock Robotics:7053c514-3ca6-4e1d-b428-c84c20463e28",
 "Bedrock Robotics:70765480-d706-49bb-abb3-1b1eb8a070c5",
@@ -3693,6 +3701,7 @@
 "Caltech:11238",
 "Caltech:11251",
 "Caltech:11265",
+"Caltech:11275",
 "Camunda:5068058",
 "Canary Technologies:26a4979a-8e52-4e0b-8d81-bac4f05db2a9",
 "Canary Technologies:a94cde58-922d-4d4b-9056-7964181f3561",
@@ -4486,6 +4495,7 @@
 "Capital One:R1007208",
 "Capital One:R1007216",
 "Capital One:R1007241",
+"Capital One:R1007254",
 "Capital One:R1007280",
 "Capital One:R1007302",
 "Capital One:R1007332",
@@ -4496,14 +4506,17 @@
 "Capital One:R1007414",
 "Capital One:R1007420",
 "Capital One:R1007431",
+"Capital One:R1007449",
 "Capital One:R1007455",
 "Capital One:R1007467",
 "Capital One:R1007479",
 "Capital One:R1007499",
 "Capital One:R1007503",
 "Capital One:R1007516",
+"Capital One:R1007554",
 "Capital One:R1007560",
 "Capital One:R1007564",
+"Capital One:R1007600",
 "Capital One:R221589",
 "Capital One:R225766",
 "Capital One:R225774",
@@ -5067,6 +5080,7 @@
 "Citi:261012262",
 "Citi:261012263",
 "Citi:261012387",
+"Citi:261012526",
 "Citi:261012546",
 "Citi:261012560",
 "Citi:261012574",
@@ -5499,6 +5513,7 @@
 "Coinbase:8460910",
 "Coinbase:8464961",
 "Coinbase:8474238",
+"Coinbase:8477169",
 "Collabora:1d10fee4-5504-4abb-a623-276c926aad03",
 "Collabora:fb757480-1900-48c6-b903-2db192408c63",
 "College Board:4886340",
@@ -5824,7 +5839,9 @@
 "CoreWeave:4734795006",
 "CoreWeave:4735208006",
 "CoreWeave:4735211006",
+"CoreWeave:4735607006",
 "CoreWeave:4735688006",
+"CoreWeave:4735873006",
 "Coreshield Technologies:4874965",
 "Corgi:124589",
 "Cornelis Networks:4875979",
@@ -7174,6 +7191,7 @@
 "Databricks:8968061002",
 "Databricks:8968108002",
 "Databricks:8969148002",
+"Databricks:8969769002",
 "Databricks:8970734002",
 "Databricks:8971681002",
 "Databricks:8972003002",
@@ -7712,6 +7730,7 @@
 "DoorDash:8473973",
 "DoorDash:8476229",
 "DoorDash:8484679",
+"DoorDash:8485149",
 "Doppel:4238803009",
 "Doppel:4281999009",
 "Doppel:4289119009",
@@ -8056,6 +8075,7 @@
 "Encord:4028d589-6973-42ab-919d-4b8e625b4913",
 "Encord:464595db-7142-481c-b23c-712fa72a7eb3",
 "Encord:48e61550-e427-4048-a1b1-b1e1b483a6bf",
+"Encord:4a170d89-a286-45b9-af0c-6891a3c2c35b",
 "Encord:594f819f-16b9-4e22-bc12-64efc7c55100",
 "Encord:70ff84bd-9cb5-47a9-856f-5110f5b25d61",
 "Encord:8c3e46a8-3b25-4672-9d5d-4c2d649035d4",
@@ -8082,6 +8102,7 @@
 "Epic Games:6217250004",
 "Epic Games:6248481004",
 "Epic Games:6270309004",
+"Epic Games:6291555004",
 "Epochal:87b45545-f21b-4ca4-9e98-b4a05beafa14",
 "Epochal:af77feab-341c-4afa-88c7-cbdaf3dad6d4",
 "Epsilon3:4b0e06e7-2073-4e85-8c56-d92d739ebf46",
@@ -8296,6 +8317,7 @@
 "FOXO:4824482",
 "FOXO:4901331",
 "Fabric:5172430",
+"Factory AI:17556a04-7c87-49c7-ae63-2ed06eed1c65",
 "Factory AI:2243dab2-62dc-4c64-b4bc-8f7314475607",
 "Factory AI:372c8423-be64-463e-9bdd-0dbeb361b81e",
 "Factory AI:48962b15-6796-4f34-a4ca-4cebe142103d",
@@ -8456,6 +8478,7 @@
 "Figma:6281612004",
 "Figma:6282558004",
 "Figma:6283245004",
+"Figma:6283943004",
 "Figure AI:4007375006",
 "Figure AI:4303098006",
 "Figure AI:4313470006",
@@ -8895,6 +8918,8 @@
 "General Intuition:cdaff12a-47cf-46e9-9fa3-2b1f483578c7",
 "General Intuition:f23aeed1-b633-4643-ac3e-3defb5a26875",
 "General Medicine:5243699",
+"General Medicine:5314876",
+"General Medicine:5314878",
 "General Motors:5124441",
 "General Motors:5129429",
 "General Motors:5146288",
@@ -9148,6 +9173,7 @@
 "Goldman Sachs:186503_GS_MID_CAREER",
 "Goldman Sachs:186504_GS_MID_CAREER",
 "Goldman Sachs:186506_GS_MID_CAREER",
+"Goldman Sachs:186566_GS_MID_CAREER",
 "Goldman Sachs:186814_GS_MID_CAREER",
 "Goldman Sachs:186815_GS_MID_CAREER",
 "Goldman Sachs:186816_GS_EARLY_CAREER",
@@ -9192,6 +9218,7 @@
 "Google DeepMind:100168617022104262",
 "Google DeepMind:100710573175382726",
 "Google DeepMind:101314227876045510",
+"Google DeepMind:101495086532960966",
 "Google DeepMind:101527080012784326",
 "Google DeepMind:101874890490946246",
 "Google DeepMind:102723867012670150",
@@ -9262,6 +9289,7 @@
 "Google DeepMind:131962862976279238",
 "Google DeepMind:132143957051089606",
 "Google DeepMind:132535440367329990",
+"Google DeepMind:133253380389642950",
 "Google DeepMind:135513115423843014",
 "Google DeepMind:135707687911334598",
 "Google DeepMind:136669348268778182",
@@ -9288,6 +9316,7 @@
 "Google DeepMind:75520748898132678",
 "Google DeepMind:76410318229512902",
 "Google DeepMind:77383491246793414",
+"Google DeepMind:78957297186808518",
 "Google DeepMind:79472586961887942",
 "Google DeepMind:79634996049912518",
 "Google DeepMind:80207760003605190",
@@ -9921,6 +9950,7 @@
 "Google:115993784801469126",
 "Google:115997757646217926",
 "Google:116017260287402694",
+"Google:116043824391692998",
 "Google:116192177930805958",
 "Google:116212871351673542",
 "Google:116233737376539334",
@@ -10478,6 +10508,7 @@
 "Google:131985274384065222",
 "Google:131995717597045446",
 "Google:132010913996645062",
+"Google:132015330296767174",
 "Google:132024621384770246",
 "Google:132064590618862278",
 "Google:132086833986052806",
@@ -11402,6 +11433,7 @@
 "Google:84788943651775174",
 "Google:84794894597399238",
 "Google:84803519697035974",
+"Google:84857276581454534",
 "Google:84928260579697350",
 "Google:84942995538748102",
 "Google:84965956433912518",
@@ -11586,6 +11618,7 @@
 "Google:90053602894062278",
 "Google:90057840953041606",
 "Google:90071921198015174",
+"Google:90075558766879430",
 "Google:90089827721978566",
 "Google:90108472175010502",
 "Google:90195327151153862",
@@ -12003,6 +12036,7 @@
 "Groq:am9icG9zdDr97KzWW6wlhiZalkAnkMRr",
 "Groq:am9icG9zdDrBeziviiJb2m-OCIKpPAoO",
 "Groq:am9icG9zdDrBkPL5-kjq6fDslx-E2UFy",
+"Groq:am9icG9zdDrF8pESS6qVV2UbPnzasDdM",
 "Groq:am9icG9zdDrQUtJ16kelGKN0rvbumrIM",
 "Groq:am9icG9zdDrSv8FWUMueU_bX3z1_1ZhO",
 "Groq:am9icG9zdDrZmQyHGKuHKcCzekXlPzrF",
@@ -12139,6 +12173,7 @@
 "Hamming AI:69910",
 "Hamming AI:69911",
 "Handshake AI:08651bf1-c977-49d4-9a82-e8a770bb9970",
+"Handshake AI:0c8bf209-317f-4c01-ae18-c9a97ab70de9",
 "Handshake AI:185fca2b-8022-4ff9-8c21-f14ceeb5b494",
 "Handshake AI:1aa9394e-0080-42b2-8402-f2f5fe7fa15b",
 "Handshake AI:24b8fa12-7c5d-44f8-98f9-8b85d0585f28",
@@ -12154,6 +12189,7 @@
 "Handshake AI:84843202-b7eb-4b25-891b-43e6a8a22203",
 "Handshake AI:900c3f02-ea0e-493c-b2c9-51d444003bc1",
 "Handshake AI:9c1fe075-be13-468f-bc0f-c8cfb5d62581",
+"Handshake AI:b153259e-1c23-4822-a768-e14142f4218b",
 "Handshake AI:b99dd0a6-11f9-4d42-b8f7-970c32d4cd75",
 "Handshake AI:c2cea12b-4dba-4782-ac2d-279c6865a4b7",
 "Handshake AI:c57961b2-fdfa-4537-84b0-6416c42de9e4",
@@ -12249,6 +12285,7 @@
 "Harmonic:a936691b-d40e-439c-a551-a7e5bebab5d6",
 "Harmonic:bd097815-97f5-49ec-aacc-2f62b637bc1d",
 "Harmonic:ded2ec7b-195f-469d-b091-bef9c62c7f72",
+"Harvey AI:00e4fffc-b066-4f5b-a829-2aa0b1061614",
 "Harvey AI:01da8934-d3e3-4ebb-beb9-681b3c24fb9c",
 "Harvey AI:02005c77-4871-4100-8030-27aa08ed7aa7",
 "Harvey AI:09449e28-78b5-4d28-b38a-7ead854f7885",
@@ -12259,6 +12296,7 @@
 "Harvey AI:11571c63-2fc5-41ce-b855-c949ead5efca",
 "Harvey AI:1321b20d-d6f8-4bdb-b2de-ec33c0948b53",
 "Harvey AI:14852d91-3ba5-46c9-8eca-311b8feb09c0",
+"Harvey AI:169f613b-30b6-4446-b2dc-4b63c052a43f",
 "Harvey AI:17c2e1da-6d41-42b8-80c6-3043685209ee",
 "Harvey AI:18f569eb-49e9-4766-bb4b-49c2b3243f41",
 "Harvey AI:19db4c0a-8883-43c3-b667-60463098feb2",
@@ -14350,6 +14388,7 @@
 "IBM:9107ea1b17bf2a25a928eb586e3b9777fb9c7dcc468c067b8fcff9e4685208ba",
 "IBM:917d01ea22f10499e057f43e99d7747270fc225996cccc2c509d33317ff829f4",
 "IBM:918887f5388117a45b796c3ff15b23c1c6973a8388076fe0ee41081760f28cb3",
+"IBM:91947ec070fb4c01e2cf81f1deb57f343ccd90bf7c05660aab82cbbf61fac98c",
 "IBM:919726246bbcf3dd10d45d121eedcdfbc7532f1428ce8ff4561236d6e9e67287",
 "IBM:91a1524663477037833d0510b36d890767852a10dafb5acf00428cf3e562177a",
 "IBM:91c957f78ad80fad0e693094531563bd05ce8c8ee9a76357f4d1aeda5b839144",
@@ -14876,6 +14915,7 @@
 "IBM:bf9c791c5e86ef8c417e6b008e6fcb1c1fce7454fa72ddab02e00ac8cb8eeec9",
 "IBM:bfb09e22b2def0b7368afcd69d64575ecbb4cabf8792aec1155956a57c5fca92",
 "IBM:bfc298048d97ede8cdbdb87596f47ab3dd5c60bcb84bbed91b4f26920c1c5765",
+"IBM:bfcffbd6dc1faf1cb77f5c7394a56794d58efb4c32759fb15f6c95e71203f080",
 "IBM:bfe80213909a3d02b4f326965fe60f77da576d624d69e83aac01ff01c8713a03",
 "IBM:c01638457b0ae0ece3267581d071b488b7f0a6cdbfb5a5a3aede988d63e89319",
 "IBM:c01e7af4dc7a1ab27f808b86eb655863004047d3423427643bc7dbf5031b08bb",
@@ -17126,6 +17166,7 @@
 "JPMorgan Chase:210815200",
 "JPMorgan Chase:210816605",
 "JPMorgan Chase:210816633",
+"JPMorgan Chase:210816638",
 "Jacobs Engineering Group:4952790",
 "Jacobs Engineering Group:5054180",
 "Jane Street:4274288002",
@@ -17245,15 +17286,22 @@
 "Jerry.ai:5243695",
 "Jerry.ai:5243698",
 "Jerry:0081a0a9-e34a-4932-bf55-f6737a17b46a",
+"Jerry:116371de-dea9-4aca-9dc5-3cef99ab6ea8",
+"Jerry:13fc1324-2a61-4f8b-9a23-a5a766075618",
+"Jerry:1cbcc6c9-6aba-4d06-8d59-1069d0dcc665",
 "Jerry:263b19da-29af-4d85-a1b5-e2b5d08a32ac",
 "Jerry:2b8e9349-ad10-46a8-8ecc-5a7b2e5d0cd3",
 "Jerry:312844bc-5e59-4ad7-8b4a-99281bafef3e",
+"Jerry:3967a27e-69bf-4450-aee8-32165a9f9ccd",
+"Jerry:4f0e0848-f73b-42e5-83a7-0fd74d05805c",
 "Jerry:5f75ed43-c9b9-40fb-8edc-c945c52600b3",
 "Jerry:62d15042-9e60-405a-a14b-5689ce1bdcf0",
 "Jerry:67b832c4-8d9f-4953-ba43-ba892d06fe8a",
 "Jerry:73a77834-3613-47c0-b9fd-915da114a969",
 "Jerry:73fb6f6d-8e64-4507-9759-dc35e3a57e29",
+"Jerry:743c7d73-7d7d-456b-b967-9c331e7a39aa",
 "Jerry:7a08d6a8-7b28-4ddf-a790-b2bbad3c82c7",
+"Jerry:83975ca6-4fcb-480f-95e8-7b4b5a9c6e63",
 "Jerry:8b1437f6-bb33-4458-a8ac-6441df02fbdb",
 "Jerry:96f0201b-6403-4318-a47c-81e59a7f0c6c",
 "Jerry:9a2efccf-3dd9-4488-8422-0f0c4f86bdd5",
@@ -17804,6 +17852,7 @@
 "Legora:04b07165-621b-4a2c-b31a-415ff250e490",
 "Legora:04f2f382-7760-4f42-a7da-f85ae8de8a62",
 "Legora:0805e695-f393-4dcf-bf8e-29c37d614914",
+"Legora:2aebff38-729d-496c-a8be-8daf6b642336",
 "Legora:31c4ef70-35ea-487d-8dd1-a0a7db074807",
 "Legora:33c8b9c1-f7b7-43bc-94f8-a16d540b8bd2",
 "Legora:3f351429-5b70-467c-99bc-b47b4e23c554",
@@ -21843,6 +21892,7 @@
 "OLIX:06bdab65-af8d-4d2a-8a3a-388b8c5428d2",
 "OLIX:19333ffd-57ce-4cd5-977c-6c4e041e3af0",
 "OLIX:1dfe5f74-f411-49fd-94c9-672daad0952d",
+"OLIX:2c44965e-abd9-43e6-a2dd-ac94d6fe676e",
 "OLIX:4e8a1bbe-3fb9-4007-bb1e-74365e5ff8b9",
 "OLIX:637bdddf-c941-4863-84b9-22ce62e2bd71",
 "OLIX:af4f522f-4d02-4325-94a0-04bba179a252",
@@ -22165,6 +22215,7 @@
 "OpenAI:0ca02747-5c97-432b-95c5-4b9099bce992",
 "OpenAI:0cbc1196-37ee-4c41-b02b-12653309a8f7",
 "OpenAI:0d06daee-298b-4594-a67b-8955d07adb22",
+"OpenAI:0da7a34f-b2c8-40ec-8dbf-2063842d458b",
 "OpenAI:0e76e8eb-cd22-43c8-a9d0-cc35a3b9cb08",
 "OpenAI:0ed12b35-0115-4ad3-81f5-ea1bb05c9f6b",
 "OpenAI:0f4da2b4-df8a-4560-809d-d0a6ac1ad9bc",
@@ -22396,6 +22447,7 @@
 "OpenAI:6eb386ac-9056-4795-aa79-a27e105faf5c",
 "OpenAI:6fbb72e6-1d69-4863-aaf3-3c5830e49e8a",
 "OpenAI:6fc25168-bc4c-47a0-8601-583dfaf7fcbd",
+"OpenAI:6fd4c9f4-2599-4017-aed6-de901c9b1a62",
 "OpenAI:70042d81-4db6-4c5c-bdb2-76c133ee2917",
 "OpenAI:708121e8-51ac-4a24-a2ff-bd9889ba5486",
 "OpenAI:70aaaafa-fe2f-4409-9a72-c0faf50d7d01",
@@ -22640,6 +22692,7 @@
 "OpenAI:d1906ab2-b829-4a13-b1f2-f4af97d699fa",
 "OpenAI:d1c6cb87-a44d-4d04-92a8-dc40eccd090e",
 "OpenAI:d22b6934-3bdc-459f-b801-87195d79be8a",
+"OpenAI:d2389bb3-5c37-46cb-b171-855193b7f149",
 "OpenAI:d2aad13c-6ed0-4905-ae12-8ea2397b190c",
 "OpenAI:d2ab1c9b-5c0c-4b43-a7c3-c9301854c023",
 "OpenAI:d2b97783-e212-4914-beda-5646c14581e1",
@@ -22671,6 +22724,7 @@
 "OpenAI:debaf5f8-c166-4b35-81c1-5bda75124373",
 "OpenAI:deff9215-217d-4392-825e-7788cb8205f3",
 "OpenAI:df242b29-6a84-4968-8d57-cbeec20dee67",
+"OpenAI:e0064896-6918-4b6c-8e85-13f13fecbde8",
 "OpenAI:e0e05de8-e313-4249-bb84-2a44b2ed6d8e",
 "OpenAI:e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2",
 "OpenAI:e1823ba3-a94c-410f-b064-217a1d71c866",
@@ -23514,6 +23568,7 @@
 "PLAUD:284468e5-ef86-4c8a-b458-2ba68bff17d2",
 "PLAUD:29e0664c-9fb9-4e5f-96ba-6ae5708219ec",
 "PLAUD:32fb0190-3a98-4615-9934-a4042dfb1497",
+"PLAUD:36b5d86d-6a3b-46a3-a67e-247a62db7569",
 "PLAUD:3a36edb2-0070-4d6e-b91a-b9e5dda187b4",
 "PLAUD:3ef5652c-0f5c-4145-a632-6adefda1497d",
 "PLAUD:4106fa24-a247-4a2a-be46-625d71e78383",
@@ -23533,6 +23588,7 @@
 "PLAUD:c2b90220-4121-4913-a932-514b0a0098c0",
 "PLAUD:c4b99f9b-1436-458b-809f-fdfe3fa1bd14",
 "PLAUD:e0b1ba1a-01c9-494e-b622-cb8eb95aa6ab",
+"PLAUD:e571b286-49df-4ad6-a3a5-29a4dd026a09",
 "PLAUD:e5efdb4c-e30b-4e40-9dbc-dbd8629656f2",
 "PLAUD:ecf3e881-5ca7-4b81-9016-9dec4518a620",
 "PLAUD:f44f96c7-5a11-45ba-a252-8104cc4c0e55",
@@ -25136,6 +25192,7 @@
 "Qualcomm:3095047",
 "Qualcomm:3095069",
 "Qualcomm:3095090",
+"Qualcomm:3095207",
 "Qualcomm:3095213",
 "Qualcomm:3095322",
 "Qualcomm:3095329",
@@ -25265,6 +25322,7 @@
 "Qualcomm:3099528",
 "Qualcomm:3099529",
 "Qualcomm:3099531",
+"Qualcomm:3099533",
 "Qualcomm:3099539",
 "Qualcomm:3099540",
 "Qualcomm:3099541",
@@ -26816,6 +26874,7 @@
 "SambaNova Systems:6271352004",
 "SambaNova Systems:6271382004",
 "SambaNova Systems:6271395004",
+"SambaNova Systems:6291957004",
 "San Francisco Compute Company:3906601",
 "San Francisco Compute Company:5044747",
 "San Francisco Compute Company:5101751",
@@ -28724,6 +28783,7 @@
 "Suno:5444295f-78b1-490e-a9a1-f93120d06f77",
 "Suno:56372310-e8cd-4406-b843-394128dac97d",
 "Suno:56970f07-68a2-4880-80e9-bdf7e1d42ba0",
+"Suno:57060694-5b78-452f-a2e7-fe2b545272f5",
 "Suno:5801efc0-4cef-461e-9274-30dde415a0b3",
 "Suno:6ae1d382-e70b-4c30-9fab-32d14d52497b",
 "Suno:70bb2a0c-b32d-41ad-9848-158edd5e9bac",
@@ -30989,6 +31049,7 @@
 "Walt Disney:5219754",
 "Walt Disney:5222957",
 "Walt Disney:5230936",
+"Walt Disney:5314401",
 "WareIQ:https://wareiq.com/careers/senior-software-engineer/",
 "Warner Music Group - Level:4898190",
 "Warner Music Group - Level:5083030",
@@ -31563,6 +31624,8 @@
 "Wells Fargo:R-591627",
 "Wells Fargo:R-591633",
 "Wells Fargo:R-591634",
+"Wells Fargo:R-592456",
+"Wells Fargo:R-592457",
 "WhatBytes:4235690",
 "Whatnot:5187015",
 "White Circle:1a5253d6-1ef1-4db8-9eb6-008be4d03bff",
@@ -36969,7 +37032,7 @@
 ]
 },
 "apolo-p2p-crypto-learning": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "APOLO - P2P CRYPTO LEARNING",
@@ -37055,7 +37118,7 @@
 "jobs": []
 },
 "ariveguru-technology-solutions": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Ariveguru Technology Solutions",
@@ -39927,7 +39990,7 @@
 ]
 },
 "brave": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Brave",
@@ -40944,7 +41007,7 @@
 "jobs": []
 },
 "certa-2": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Certa",
@@ -41064,17 +41127,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4126102-solution-engineer-post-implementation",
 "posted": "2026-10-16T16:30:43Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Certa",
-"id": "4496853",
-"title": "AI Engineer",
-"location": "India",
-"remote": false,
-"url": "https://wellfound.com/jobs/4496853-ai-engineer",
-"posted": "2026-10-14T00:04:30Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -44126,7 +44178,7 @@
 ]
 },
 "cookunity": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "coreshield-technologies": {
@@ -46393,7 +46445,7 @@
 "jobs": []
 },
 "dataviv": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Dataviv",
@@ -47710,11 +47762,11 @@
 ]
 },
 "drivewealth-1": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "dropbox": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Dropbox",
@@ -47939,7 +47991,7 @@
 ]
 },
 "eightsleep": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Eight Sleep",
@@ -49052,7 +49104,7 @@
 ]
 },
 "eyesatop-1": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "faire-wholesale": {
@@ -49422,7 +49474,7 @@
 ]
 },
 "feathr": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "feeld": {
@@ -50377,7 +50429,7 @@
 ]
 },
 "flexbase-6": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Flexbase",
@@ -51057,7 +51109,7 @@
 "jobs": []
 },
 "foxo-2": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "FOXO",
@@ -51807,6 +51859,33 @@
 "url": "https://wellfound.com/jobs/4855304-business-development-representative-provider",
 "posted": "2026-10-16T20:16:06Z",
 "pay": "$70k \u2013 $75k",
+"no_sponsor": false
+}
+]
+},
+"general-medicine-3": {
+"fetched": "2026-12-14",
+"jobs": [
+{
+"company": "General Medicine",
+"id": "5243699",
+"title": "Full-Stack Engineer (SF)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5243699-full-stack-engineer-sf",
+"posted": "2026-12-08T00:56:08Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Medicine",
+"id": "4817954",
+"title": "Fullstack Engineer (Boston)",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/4817954-fullstack-engineer-boston",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$150k \u2013 $225k",
 "no_sponsor": false
 }
 ]
@@ -53090,7 +53169,7 @@
 ]
 },
 "great-question": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Great Question",
@@ -54197,7 +54276,7 @@
 "jobs": []
 },
 "hunarstreet-technologies-1": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Hunarstreet Technologies",
@@ -56643,7 +56722,7 @@
 ]
 },
 "kyra-creator": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Kyra",
@@ -56818,17 +56897,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4901427-account-director-sports-entertainment-us-fully-remote-et-hours",
 "posted": "2026-11-04T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kyra",
-"id": "4844611",
-"title": "Freelance Campaign Manager, Beauty (UK/ Europe)",
-"location": "Europe",
-"remote": false,
-"url": "https://wellfound.com/jobs/4844611-freelance-campaign-manager-beauty-uk-europe",
-"posted": "2026-10-14T11:57:42Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -57569,7 +57637,7 @@
 "jobs": []
 },
 "lestolabs-com": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "lestolabs.com",
@@ -59002,7 +59070,7 @@
 ]
 },
 "manufex": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Manufex",
@@ -64303,7 +64371,7 @@
 ]
 },
 "numeralhq-1": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "NumeralHQ",
@@ -66900,7 +66968,7 @@
 "jobs": []
 },
 "pave-3": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "payhawk": {
@@ -68361,7 +68429,7 @@
 ]
 },
 "prime-intellect": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Prime Intellect",
@@ -68586,7 +68654,7 @@
 ]
 },
 "procurify": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Procurify",
@@ -68657,7 +68725,7 @@
 ]
 },
 "programmable-1": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Programmable",
@@ -69629,7 +69697,7 @@
 "jobs": []
 },
 "rec-8": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Rec",
@@ -70226,7 +70294,7 @@
 ]
 },
 "reflow-5": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Reflow",
@@ -70624,7 +70692,7 @@
 ]
 },
 "rima-6": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Rima",
@@ -72943,7 +73011,7 @@
 ]
 },
 "shield-ai": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Shield AI",
@@ -73469,7 +73537,7 @@
 ]
 },
 "siena-ai": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Siena AI",
@@ -77268,7 +77336,7 @@
 ]
 },
 "sydecar-2": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Sydecar",
@@ -79017,8 +79085,19 @@
 ]
 },
 "the-walt-disney-company": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
+{
+"company": "Walt Disney",
+"id": "5314401",
+"title": "Manager, Product Software Engineering - Frontend",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314401-manager-product-software-engineering-frontend",
+"posted": "2026-11-11T00:00:00Z",
+"pay": "$182k \u2013 $244k",
+"no_sponsor": false
+},
 {
 "company": "Walt Disney",
 "id": "5230936",
@@ -79225,17 +79304,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5190633-data-engineering-intern-summer-2027",
 "posted": "2026-11-16T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walt Disney",
-"id": "5190624",
-"title": "Tech Data Analytics Intern",
-"location": "Santa Monica",
-"remote": false,
-"url": "https://wellfound.com/jobs/5190624-tech-data-analytics-intern",
-"posted": "2026-11-17T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -81171,7 +81239,7 @@
 ]
 },
 "understood-org-1": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "unifize-1": {
@@ -81761,7 +81829,7 @@
 "jobs": []
 },
 "vannevar-labs": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "vantage-sh": {
@@ -81880,7 +81948,7 @@
 ]
 },
 "vdart-7": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "VDart",
@@ -83416,7 +83484,7 @@
 ]
 },
 "vibe-co-2": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Vibe.co",
@@ -83571,17 +83639,6 @@
 "posted": "2026-10-16T23:59:52Z",
 "pay": "$108k \u2013 $216k",
 "no_sponsor": false
-},
-{
-"company": "Vibe.co",
-"id": "4829892",
-"title": "Salesforce Administrator",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4829892-salesforce-administrator",
-"posted": "2026-10-14T00:01:09Z",
-"pay": "$125k \u2013 $175k",
-"no_sponsor": false
 }
 ]
 },
@@ -83624,7 +83681,7 @@
 ]
 },
 "virta-health": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Virta Health",
@@ -84314,8 +84371,19 @@
 ]
 },
 "walgreens-5": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
+{
+"company": "Walgreens",
+"id": "5314147",
+"title": "Manager, Business Partnerships",
+"location": "Deerfield",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314147-manager-business-partnerships",
+"posted": "2026-12-04T16:55:48Z",
+"pay": "$100k \u2013 $175k",
+"no_sponsor": false
+},
 {
 "company": "Walgreens",
 "id": "5301945",
@@ -84522,17 +84590,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5300046-pharmacy-customer-service-associate",
 "posted": "2026-12-07T17:11:38Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5299901",
-"title": "Pharmacy Customer Service Assoc. Cert",
-"location": "Mason",
-"remote": false,
-"url": "https://wellfound.com/jobs/5299901-pharmacy-customer-service-assoc-cert",
-"posted": "2026-12-08T16:55:20Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -85851,7 +85908,7 @@
 ]
 },
 "xds-5": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "XDS",
@@ -85944,7 +86001,7 @@
 ]
 },
 "xoxoday": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Xoxoday",
@@ -86507,7 +86564,7 @@
 "jobs": []
 },
 "zentrades-3": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "ZenTrades",
