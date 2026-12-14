@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:50+00:00",
+ "updated": "2026-12-14T08:57+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -8441,6 +8441,94 @@
     "x": "https://x.com/search?q=Nairobi%20Insurtech%20Agrails%20founder&f=user",
     "web": "https://www.google.com/search?q=Nairobi%20Insurtech%20Agrails%20startup"
    }
+  },
+  "olivelabs": {
+   "company": "OliveLabs",
+   "round": "seed",
+   "amount_m": null,
+   "date": "2026-12-14",
+   "headline": "OliveLabs raises seed round for AI freight-forwarding workers",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTDRDNEZxbzZjbjdfeWFValNTRTBMVDZVZHVJbE9jSEZxX2NQNGNGODdPY1ExbUZsbmsxeVQ1RlRFVWJ6Vno0N2lTR285UkhxSElDOWZuNk1LalNmVzR5M3lKdVlZZEt2d1dwSXFvb296VGJ0cC1XcDVyX0gzUUVZYlkxUVp6N0xkUUZ3TEQ0eU16empwWlBDaXdtaw?oc=5"
+   ],
+   "source": "Dealroom",
+   "first_seen": "2026-12-14",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=OliveLabs%20founder",
+    "x": "https://x.com/search?q=OliveLabs%20founder&f=user",
+    "web": "https://www.google.com/search?q=OliveLabs%20startup"
+   }
+  },
+  "alitamed": {
+   "company": "ALITAMED",
+   "round": "seed",
+   "amount_m": 1.0,
+   "date": "2026-12-14",
+   "headline": "Coronary IVL Developer ALITAMED Raises USD 1M in Seed Funding",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LSFNBblZxOXZibTFZTzZsYndqZGpLSV9ocTBVbUhkaXZIYTBScHFLajZwTlB2ZHY2TmdZWk1yaE9OVXczd25sS0paTGREWUlkMjNr?oc=5"
+   ],
+   "source": "Wowtale",
+   "first_seen": "2026-12-14",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ALITAMED%20founder",
+    "x": "https://x.com/search?q=ALITAMED%20founder&f=user",
+    "web": "https://www.google.com/search?q=ALITAMED%20startup"
+   }
+  },
+  "kinolights": {
+   "company": "Kinolights",
+   "round": "series b",
+   "amount_m": null,
+   "date": "2026-12-14",
+   "headline": "Content Tech Startup Kinolights Raises Series B as It Completes Watcha Acquisition",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPX1RuV1lHQzI3aEhEX1czemRZMGRYbVZIWGlhSjZUM1M2YktWLWdHQ082RjNraUlxN1VwWVQwLVg0azZST3BVVmRyQWtlc05Gc2w0?oc=5"
+   ],
+   "source": "Wowtale",
+   "first_seen": "2026-12-14",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kinolights%20founder",
+    "x": "https://x.com/search?q=Kinolights%20founder&f=user",
+    "web": "https://www.google.com/search?q=Kinolights%20startup"
+   }
+  },
+  "nabhdrishtiaerospace": {
+   "company": "Nabhdrishti Aerospace",
+   "round": "series a",
+   "amount_m": 9.17,
+   "date": "2026-12-14",
+   "headline": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
+   "india": true,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%e2%82%b977-cr-to-scale-jet-engine-manufacturing/"
+   ],
+   "source": "",
+   "first_seen": "2026-12-14",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nabhdrishti%20Aerospace%20founder",
+    "x": "https://x.com/search?q=Nabhdrishti%20Aerospace%20founder&f=user",
+    "web": "https://www.google.com/search?q=Nabhdrishti%20Aerospace%20startup"
+   }
   }
  },
  "probes": {
@@ -8942,7 +9030,11 @@
   "agenticaicompilerhoid": null,
   "connectmoney": null,
   "exteslateam": null,
-  "nairobiinsurtechagrails": null
+  "nairobiinsurtechagrails": null,
+  "olivelabs": null,
+  "alitamed": null,
+  "kinolights": null,
+  "nabhdrishtiaerospace": null
  },
  "sec_seen": []
 }
