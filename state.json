@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-13T23:19:39Z",
+"last_run": "2026-12-14T02:44:53Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -4790,6 +4790,7 @@
 "Cisco:5155890",
 "Cisco:5210960",
 "Cisco:5275910",
+"Cisco:5279940",
 "Cisco:5280040",
 "Cisco:5287160",
 "Cisco:5287399",
@@ -7121,6 +7122,7 @@
 "Databricks:8972003002",
 "Databricks:8972004002",
 "Databricks:8978977002",
+"Databricks:8980004002",
 "Datadog:3851927",
 "Datadog:3851935",
 "Datadog:6572669",
@@ -23248,6 +23250,7 @@
 "Oracle:353034",
 "Oracle:353035",
 "Oracle:353038",
+"Oracle:353102",
 "Oracle:353105",
 "Oracle:353109",
 "Oracle:353111",
@@ -23262,6 +23265,7 @@
 "Oracle:353384",
 "Oracle:353406",
 "Oracle:353409",
+"Oracle:353422",
 "Oracle:353426",
 "Oracle:353443",
 "Oracle:353452",
@@ -28225,6 +28229,7 @@
 "Stealth:5008733",
 "Stealth:5008734",
 "Stealth:5008736",
+"Steinn Labs:4146092",
 "Steinn Labs:4851930",
 "Steinn Labs:5133351",
 "Steinn Labs:5133352",
@@ -33786,7 +33791,7 @@
 "jobs": []
 },
 "6sense": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "6sense",
@@ -33968,7 +33973,7 @@
 "company": "6sense",
 "id": "4852663",
 "title": "Sr. Software Engineer",
-"location": "Austin; San Francisco Bay Area",
+"location": "Austin; San Francisco",
 "remote": false,
 "url": "https://wellfound.com/jobs/4852663-sr-software-engineer",
 "posted": "2026-10-15T13:38:29Z",
@@ -34785,7 +34790,7 @@
 ]
 },
 "agencyenterprise": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "AE Studio",
@@ -37164,7 +37169,7 @@
 ]
 },
 "artemis-18": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Artemis",
@@ -39001,7 +39006,7 @@
 ]
 },
 "big-leap-health": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Big Leap Health",
@@ -39023,17 +39028,6 @@
 "url": "https://wellfound.com/jobs/3531260-senior-specialty-benefits-navigator",
 "posted": "2026-12-12T00:48:07Z",
 "pay": "$60k \u2013 $70k",
-"no_sponsor": false
-},
-{
-"company": "Big Leap Health",
-"id": "4844829",
-"title": "Manager, Partner Success",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4844829-manager-partner-success",
-"posted": "2026-10-14T23:49:55Z",
-"pay": "$130k \u2013 $140k",
 "no_sponsor": false
 }
 ]
@@ -39440,8 +39434,30 @@
 "jobs": []
 },
 "bobyard": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
+{
+"company": "Bobyard",
+"id": "5310221",
+"title": "Technical Recruiter",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5310221-technical-recruiter",
+"posted": "2026-12-13T00:47:57Z",
+"pay": "$140k \u2013 $180k",
+"no_sponsor": false
+},
+{
+"company": "Bobyard",
+"id": "5310220",
+"title": "Recruiting Coordinator & Sourcer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5310220-recruiting-coordinator-sourcer",
+"posted": "2026-12-13T00:47:53Z",
+"pay": "$100k \u2013 $120k",
+"no_sponsor": false
+},
 {
 "company": "Bobyard",
 "id": "5164907",
@@ -43952,7 +43968,7 @@
 ]
 },
 "convex_dev": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Convex",
@@ -46328,7 +46344,7 @@
 ]
 },
 "dealpath": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "dearhiringmanager-io": {
@@ -48416,7 +48432,7 @@
 "jobs": []
 },
 "embedding-vc": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Embedding VC",
@@ -48571,61 +48587,6 @@
 "posted": "2026-10-16T23:50:28Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "Embedding VC",
-"id": "4829885",
-"title": "Product Designer",
-"location": "Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/4829885-product-designer",
-"posted": "2026-10-13T23:51:23Z",
-"pay": "$120k \u2013 $170k",
-"no_sponsor": false
-},
-{
-"company": "Embedding VC",
-"id": "4829882",
-"title": "Growth Product Manager - Product Marketing",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4829882-growth-product-manager-product-marketing",
-"posted": "2026-10-13T23:51:18Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Embedding VC",
-"id": "4829881",
-"title": "Growth Product Manager",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4829881-growth-product-manager",
-"posted": "2026-10-13T23:51:17Z",
-"pay": "$300k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Embedding VC",
-"id": "4829880",
-"title": "Director of Product",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4829880-director-of-product",
-"posted": "2026-10-13T23:51:15Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Embedding VC",
-"id": "4829878",
-"title": "Brand Designer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4829878-brand-designer",
-"posted": "2026-10-13T23:51:12Z",
-"pay": "$90k \u2013 $140k",
-"no_sponsor": false
 }
 ]
 },
@@ -48710,7 +48671,7 @@
 ]
 },
 "enurgen": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "ethos": {
@@ -48878,7 +48839,7 @@
 ]
 },
 "evonaireinc": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Evonaire",
@@ -50578,231 +50539,6 @@
 "flipcx": {
 "fetched": "2026-12-12",
 "jobs": []
-},
-"flow-engineering": {
-"fetched": "2026-12-06",
-"jobs": [
-{
-"company": "Flow Engineering",
-"id": "5151007",
-"title": "Solutions Architect",
-"location": "Washington DC",
-"remote": false,
-"url": "https://wellfound.com/jobs/5151007-solutions-architect",
-"posted": "2026-11-30T23:35:59Z",
-"pay": "$160k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5151006",
-"title": "Solutions Architect",
-"location": "Los Angeles; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5151006-solutions-architect",
-"posted": "2026-11-30T23:35:25Z",
-"pay": "$160k \u2013 $225k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5151005",
-"title": "Solutions Architect",
-"location": "Remote (United States); Los Angeles",
-"remote": true,
-"url": "https://wellfound.com/jobs/5151005-solutions-architect",
-"posted": "2026-11-30T23:34:52Z",
-"pay": "$160k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5151003",
-"title": "Solutions Architect",
-"location": "Remote (United States); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5151003-solutions-architect",
-"posted": "2026-11-30T23:34:13Z",
-"pay": "$160k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5151002",
-"title": "Solutions Architect",
-"location": "London",
-"remote": false,
-"url": "https://wellfound.com/jobs/5151002-solutions-architect",
-"posted": "2026-11-30T23:33:31Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5151001",
-"title": "Forward Deployed Engineer",
-"location": "London",
-"remote": false,
-"url": "https://wellfound.com/jobs/5151001-forward-deployed-engineer",
-"posted": "2026-11-30T23:31:09Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5151000",
-"title": "Tech Lead Manager",
-"location": "London",
-"remote": false,
-"url": "https://wellfound.com/jobs/5151000-tech-lead-manager",
-"posted": "2026-11-30T23:30:29Z",
-"pay": "\u00a3200k \u2013 \u00a3250k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150999",
-"title": "Head of Solutions Engineering",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150999-head-of-solutions-engineering",
-"posted": "2026-11-30T23:29:37Z",
-"pay": "$195k \u2013 $265k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150998",
-"title": "Head of Customer Engineering",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150998-head-of-customer-engineering",
-"posted": "2026-11-30T23:29:09Z",
-"pay": "$210k \u2013 $270k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150997",
-"title": "Executive Assistant",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150997-executive-assistant",
-"posted": "2026-11-30T23:28:44Z",
-"pay": "$155k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150996",
-"title": "Content & Editorial Marketing Writer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150996-content-editorial-marketing-writer",
-"posted": "2026-11-30T23:28:18Z",
-"pay": "$100k \u2013 $175k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150995",
-"title": "Tech Lead Manager",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150995-tech-lead-manager",
-"posted": "2026-11-30T23:27:49Z",
-"pay": "$300k \u2013 $350k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150994",
-"title": "Staff Software Engineer, Infrastructure",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150994-staff-software-engineer-infrastructure",
-"posted": "2026-11-30T23:27:18Z",
-"pay": "$240k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150993",
-"title": "Staff Software Engineer - Security",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150993-staff-software-engineer-security",
-"posted": "2026-11-30T23:26:42Z",
-"pay": "$240k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150992",
-"title": "Staff Software Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150992-staff-software-engineer",
-"posted": "2026-11-30T23:26:07Z",
-"pay": "$260k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150991",
-"title": "Senior Software Engineer - Integrations",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150991-senior-software-engineer-integrations",
-"posted": "2026-11-30T23:24:49Z",
-"pay": "$190k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150990",
-"title": "Senior Software Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150990-senior-software-engineer",
-"posted": "2026-11-30T23:24:15Z",
-"pay": "$190k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150983",
-"title": "Senior Product Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150983-senior-product-engineer",
-"posted": "2026-11-30T23:23:44Z",
-"pay": "$190k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150982",
-"title": "Head of Forward Deployed Engineering",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150982-head-of-forward-deployed-engineering",
-"posted": "2026-11-30T23:23:12Z",
-"pay": "$240k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Flow Engineering",
-"id": "5150981",
-"title": "Forward Deployed Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150981-forward-deployed-engineer",
-"posted": "2026-11-30T23:22:22Z",
-"pay": "$165k \u2013 $230k",
-"no_sponsor": false
-}
-]
 },
 "flox-dev": {
 "fetched": "2026-12-12",
@@ -53154,7 +52890,7 @@
 ]
 },
 "govwell": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "GovWell",
@@ -53170,12 +52906,12 @@
 {
 "company": "GovWell",
 "id": "4602707",
-"title": "Senior Growth Marketing Manager",
+"title": "Growth Marketing",
 "location": "New York",
 "remote": false,
-"url": "https://wellfound.com/jobs/4602707-senior-growth-marketing-manager",
+"url": "https://wellfound.com/jobs/4602707-growth-marketing",
 "posted": "2026-11-10T00:00:00Z",
-"pay": "$150k \u2013 $180k",
+"pay": "$160k \u2013 $200k",
 "no_sponsor": false
 }
 ]
@@ -56239,7 +55975,7 @@
 "jobs": []
 },
 "kepler": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Kepler",
@@ -57828,7 +57564,7 @@
 ]
 },
 "lightfield-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Lightfield",
@@ -57916,17 +57652,6 @@
 "url": "https://wellfound.com/jobs/4875257-deployment-strategist",
 "posted": "2026-10-21T23:57:00Z",
 "pay": "$170k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Lightfield",
-"id": "4844593",
-"title": "Applied Product Manager",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4844593-applied-product-manager",
-"posted": "2026-10-14T11:48:14Z",
-"pay": "$250k \u2013 $320k",
 "no_sponsor": false
 }
 ]
@@ -58765,7 +58490,7 @@
 ]
 },
 "lunar-systems-inc": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Lunar",
@@ -60680,7 +60405,7 @@
 ]
 },
 "metabase": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Metabase",
@@ -60985,7 +60710,7 @@
 ]
 },
 "metropolistech": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "microsoft": {
@@ -61575,7 +61300,7 @@
 ]
 },
 "moab-3": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "mochi-health": {
@@ -66130,7 +65855,7 @@
 ]
 },
 "pace-34": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Pace",
@@ -66173,17 +65898,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5034977-2-agent-strategist",
 "posted": "2026-11-11T01:15:54Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Pace",
-"id": "4626167",
-"title": "Member of GTM Staff, GTM AI Associate Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4626167-member-of-gtm-staff-gtm-ai-associate-manager",
-"posted": "2026-10-14T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -66618,7 +66332,7 @@
 ]
 },
 "palmetto-3": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Palmetto",
@@ -67458,7 +67172,7 @@
 ]
 },
 "perfect-venue": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Perfect Venue",
@@ -69809,7 +69523,7 @@
 ]
 },
 "raise-robotics-2": {
-"fetched": "2026-12-11",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Raise Robotics",
@@ -71414,7 +71128,7 @@
 ]
 },
 "safetykit-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "salesforce": {
@@ -72032,7 +71746,7 @@
 ]
 },
 "scale-ai": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "scan-com-3": {
@@ -72173,7 +71887,7 @@
 ]
 },
 "sciative-solutions": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Sciative - We Price Right",
@@ -72266,7 +71980,7 @@
 ]
 },
 "scope-labs": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Scope Labs",
@@ -72397,7 +72111,7 @@
 ]
 },
 "secfix": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Secfix",
@@ -73531,7 +73245,7 @@
 ]
 },
 "siemens-healthcare": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Siemens Healthineers",
@@ -74852,7 +74566,7 @@
 ]
 },
 "somewear-labs": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Somewear Labs",
@@ -76105,8 +75819,19 @@
 ]
 },
 "steinnlabspvtltd": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
+{
+"company": "Steinn Labs",
+"id": "4146092",
+"title": "AI EVALUATION ENGINEER (LLM/Langfuse)",
+"location": "Remote (India); Pune",
+"remote": true,
+"url": "https://wellfound.com/jobs/4146092-ai-evaluation-engineer-llm-langfuse",
+"posted": "2026-12-13T05:18:25Z",
+"pay": "\u20b95L \u2013 \u20b915L \u2022 1.0% \u2013 2.0%",
+"no_sponsor": false
+},
 {
 "company": "Steinn Labs",
 "id": "5149747",
@@ -76227,22 +75952,11 @@
 "posted": "2026-10-16T07:58:39Z",
 "pay": "\u20b96L \u2013 \u20b914L",
 "no_sponsor": false
-},
-{
-"company": "Steinn Labs",
-"id": "4844642",
-"title": "Junior Sales Development Representative",
-"location": "Remote (India); Pune",
-"remote": true,
-"url": "https://wellfound.com/jobs/4844642-junior-sales-development-representative",
-"posted": "2026-10-14T14:26:23Z",
-"pay": "\u20b95L \u2013 \u20b96L \u2022 1.0% \u2013 2.0%",
-"no_sponsor": false
 }
 ]
 },
 "stepful-3": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Stepful",
@@ -76467,7 +76181,7 @@
 ]
 },
 "steps-ai": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Steps AI",
@@ -78142,10 +77856,6 @@
 "fetched": "2026-12-12",
 "jobs": []
 },
-"temporal-technologies": {
-"fetched": "2026-12-06",
-"jobs": []
-},
 "tennr-2": {
 "fetched": "2026-12-13",
 "jobs": [
@@ -79001,225 +78711,225 @@
 "jobs": []
 },
 "the-home-depot": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Home Depot",
-"id": "5308408",
-"title": "Sales Specialist",
-"location": "Pensacola",
-"remote": false,
-"url": "https://wellfound.com/jobs/5308408-sales-specialist",
-"posted": "2026-11-08T18:16:05Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5305786",
-"title": "Sales Specialist",
-"location": "Spartanburg",
-"remote": false,
-"url": "https://wellfound.com/jobs/5305786-sales-specialist",
-"posted": "2026-11-08T18:15:46Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5301983",
+"id": "5314241",
 "title": "Pro Customer Service/Sales",
-"location": "Algonquin",
+"location": "Canton",
 "remote": false,
-"url": "https://wellfound.com/jobs/5301983-pro-customer-service-sales",
-"posted": "2026-12-05T18:16:39Z",
+"url": "https://wellfound.com/jobs/5314241-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:40Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5301864",
+"id": "5314180",
 "title": "Pro Customer Service/Sales",
-"location": "Mundelein",
+"location": "Greenville",
 "remote": false,
-"url": "https://wellfound.com/jobs/5301864-pro-customer-service-sales",
-"posted": "2026-12-05T18:17:53Z",
+"url": "https://wellfound.com/jobs/5314180-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:29Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5301837",
+"id": "5314111",
 "title": "Pro Customer Service/Sales",
-"location": "Port Charlotte",
+"location": "Weslaco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5301837-pro-customer-service-sales",
-"posted": "2026-12-05T18:16:35Z",
+"url": "https://wellfound.com/jobs/5314111-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:14Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5301733",
-"title": "Pro Customer Service/Sales",
-"location": "Louisville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5301733-pro-customer-service-sales",
-"posted": "2026-12-05T18:16:38Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5301702",
+"id": "5314036",
 "title": "Pro Customer Service/Sales",
 "location": "Brandon",
 "remote": false,
-"url": "https://wellfound.com/jobs/5301702-pro-customer-service-sales",
-"posted": "2026-12-05T18:15:59Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5301499",
-"title": "Pro Customer Service/Sales",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5301499-pro-customer-service-sales",
-"posted": "2026-12-05T18:17:37Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5301445",
-"title": "Pro Customer Service/Sales",
-"location": "Novi",
-"remote": false,
-"url": "https://wellfound.com/jobs/5301445-pro-customer-service-sales",
-"posted": "2026-12-05T18:15:36Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5301427",
-"title": "Pro Customer Service/Sales",
-"location": "Gastonia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5301427-pro-customer-service-sales",
-"posted": "2026-12-05T18:17:23Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5301415",
-"title": "Pro Customer Service/Sales",
-"location": "Harper Woods",
-"remote": false,
-"url": "https://wellfound.com/jobs/5301415-pro-customer-service-sales",
-"posted": "2026-12-05T18:16:06Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5301079",
-"title": "Pro Customer Service/Sales",
-"location": "Clinton",
-"remote": false,
-"url": "https://wellfound.com/jobs/5301079-pro-customer-service-sales",
+"url": "https://wellfound.com/jobs/5314036-pro-customer-service-sales",
 "posted": "2026-12-05T18:17:17Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5300946",
+"id": "5313959",
 "title": "Pro Customer Service/Sales",
-"location": "Brookhaven",
+"location": "Pueblo",
 "remote": false,
-"url": "https://wellfound.com/jobs/5300946-pro-customer-service-sales",
-"posted": "2026-12-05T18:15:35Z",
+"url": "https://wellfound.com/jobs/5313959-pro-customer-service-sales",
+"posted": "2026-12-05T18:16:38Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5300921",
+"id": "5313794",
 "title": "Pro Customer Service/Sales",
-"location": "Loveland",
+"location": "Brighton",
 "remote": false,
-"url": "https://wellfound.com/jobs/5300921-pro-customer-service-sales",
-"posted": "2026-12-05T18:17:39Z",
+"url": "https://wellfound.com/jobs/5313794-pro-customer-service-sales",
+"posted": "2026-12-05T18:17:33Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5300914",
+"id": "5313730",
 "title": "Pro Customer Service/Sales",
-"location": "Harlingen",
+"location": "Corpus Christi",
 "remote": false,
-"url": "https://wellfound.com/jobs/5300914-pro-customer-service-sales",
-"posted": "2026-12-05T18:15:16Z",
+"url": "https://wellfound.com/jobs/5313730-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:31Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5300745",
+"id": "5313607",
 "title": "Pro Customer Service/Sales",
-"location": "Fairborn",
+"location": "Powell",
 "remote": false,
-"url": "https://wellfound.com/jobs/5300745-pro-customer-service-sales",
-"posted": "2026-12-05T18:17:41Z",
+"url": "https://wellfound.com/jobs/5313607-pro-customer-service-sales",
+"posted": "2026-12-05T18:17:19Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5300741",
+"id": "5313603",
 "title": "Pro Customer Service/Sales",
-"location": "Dunkirk",
+"location": "Northville",
 "remote": false,
-"url": "https://wellfound.com/jobs/5300741-pro-customer-service-sales",
-"posted": "2026-12-05T18:16:58Z",
+"url": "https://wellfound.com/jobs/5313603-pro-customer-service-sales",
+"posted": "2026-12-05T18:17:17Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5300456",
+"id": "5313580",
 "title": "Pro Customer Service/Sales",
-"location": "Destin",
+"location": "Fort Walton Beach",
 "remote": false,
-"url": "https://wellfound.com/jobs/5300456-pro-customer-service-sales",
-"posted": "2026-12-05T18:16:50Z",
+"url": "https://wellfound.com/jobs/5313580-pro-customer-service-sales",
+"posted": "2026-12-05T18:16:02Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5300431",
+"id": "5313554",
 "title": "Pro Customer Service/Sales",
-"location": "Simpsonville",
+"location": "Tampa",
 "remote": false,
-"url": "https://wellfound.com/jobs/5300431-pro-customer-service-sales",
-"posted": "2026-12-05T18:16:56Z",
+"url": "https://wellfound.com/jobs/5313554-pro-customer-service-sales",
+"posted": "2026-12-05T18:18:34Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Home Depot",
-"id": "5300364",
+"id": "5313519",
 "title": "Pro Customer Service/Sales",
-"location": "Detroit",
+"location": "Newark",
 "remote": false,
-"url": "https://wellfound.com/jobs/5300364-pro-customer-service-sales",
-"posted": "2026-12-05T18:15:41Z",
+"url": "https://wellfound.com/jobs/5313519-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:22Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5313458",
+"title": "Pro Customer Service/Sales",
+"location": "Erie",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313458-pro-customer-service-sales",
+"posted": "2026-12-05T18:16:13Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5313435",
+"title": "Pro Customer Service/Sales",
+"location": "Lewiston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313435-pro-customer-service-sales",
+"posted": "2026-12-05T18:16:30Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5313429",
+"title": "Pro Customer Service/Sales",
+"location": "Altamonte Springs",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313429-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:57Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5313406",
+"title": "Pro Customer Service/Sales",
+"location": "Pottstown",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313406-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:56Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5313400",
+"title": "Pro Customer Service/Sales",
+"location": "Woodridge",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313400-pro-customer-service-sales",
+"posted": "2026-12-05T18:17:57Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5313227",
+"title": "Pro Customer Service/Sales",
+"location": "Orlando",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313227-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:50Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5313212",
+"title": "Pro Customer Service/Sales",
+"location": "Delafield",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313212-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:24Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5313175",
+"title": "Pro Customer Service/Sales",
+"location": "Houston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313175-pro-customer-service-sales",
+"posted": "2026-12-05T18:15:53Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -79860,7 +79570,7 @@
 ]
 },
 "toggleglobal": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Toggle",
@@ -80128,8 +79838,52 @@
 ]
 },
 "topsort": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
+{
+"company": "Topsort",
+"id": "5308196",
+"title": "Senior AI Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5308196-senior-ai-engineer",
+"posted": "2026-12-12T11:18:36Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Topsort",
+"id": "5308195",
+"title": "Legal Associate",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5308195-legal-associate",
+"posted": "2026-12-12T11:18:35Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Topsort",
+"id": "5308194",
+"title": "HR Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5308194-hr-manager",
+"posted": "2026-12-12T11:18:33Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Topsort",
+"id": "5308193",
+"title": "Account Executive",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5308193-account-executive",
+"posted": "2026-12-12T11:18:32Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Topsort",
 "id": "5305542",
@@ -80305,44 +80059,11 @@
 "posted": "2026-11-25T21:21:19Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "Topsort",
-"id": "5027411",
-"title": "Account Executive",
-"location": "Bogota",
-"remote": false,
-"url": "https://wellfound.com/jobs/5027411-account-executive",
-"posted": "2026-11-09T21:21:09Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Topsort",
-"id": "4986176",
-"title": "Account Executive",
-"location": "Emeabiam",
-"remote": false,
-"url": "https://wellfound.com/jobs/4986176-account-executive",
-"posted": "2026-11-04T21:20:42Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Topsort",
-"id": "4986174",
-"title": "Account Executive",
-"location": "Buenos Aires",
-"remote": false,
-"url": "https://wellfound.com/jobs/4986174-account-executive",
-"posted": "2026-11-04T21:20:39Z",
-"pay": "",
-"no_sponsor": false
 }
 ]
 },
 "traba-work": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Traba",
@@ -80397,17 +80118,6 @@
 "url": "https://wellfound.com/jobs/5243564-director-of-analytics-data",
 "posted": "2026-12-08T00:33:43Z",
 "pay": "$200k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "Traba",
-"id": "5198719",
-"title": "Field Operator - Belle Isle, FL",
-"location": "Belle Isle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5198719-field-operator-belle-isle-fl",
-"posted": "2026-12-04T00:37:43Z",
-"pay": "",
 "no_sponsor": false
 },
 {
@@ -81477,7 +81187,7 @@
 "jobs": []
 },
 "unifize-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "unite-us": {
@@ -82054,22 +81764,6 @@
 "url": "https://wellfound.com/jobs/4849820-senior-accountant",
 "posted": "2026-10-15T19:59:58Z",
 "pay": "$100k \u2013 $120k \u2022 0.011% \u2013 0.014%",
-"no_sponsor": false
-}
-]
-},
-"uvik-software-1": {
-"fetched": "2026-12-06",
-"jobs": [
-{
-"company": "UVIK Software",
-"id": "4853516",
-"title": "SAP BW Expert",
-"location": "Remote (Eastern Europe, Western Europe); Tallinna linn",
-"remote": true,
-"url": "https://wellfound.com/jobs/4853516-sap-bw-expert",
-"posted": "2026-10-16T08:36:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -82719,7 +82413,7 @@
 ]
 },
 "venturseed": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Venturseed",
@@ -83284,7 +82978,7 @@
 ]
 },
 "verizon-5g-labs": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Verizon 5G Labs",
@@ -83904,7 +83598,7 @@
 ]
 },
 "vidoc-security-lab-1": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": [
 {
 "company": "Vidoc Security Lab",
@@ -86810,7 +86504,7 @@
 ]
 },
 "zenefits": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-14",
 "jobs": []
 },
 "zentrades-3": {
