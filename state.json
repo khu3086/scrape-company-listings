@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-15T12:54:25Z",
+"last_run": "2026-12-15T16:00:08Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -224,6 +224,8 @@
 "AMD:111540",
 "AMD:111603",
 "AMD:111604",
+"AMD:111834",
+"AMD:112264",
 "AMD:71190",
 "AMD:71633",
 "AMD:79743",
@@ -1212,6 +1214,7 @@
 "Amazon:10625291",
 "Amazon:10625716",
 "Amazon:10625763",
+"Amazon:10626056",
 "Amazon:10626634",
 "Amazon:10626644",
 "Amazon:10626645",
@@ -3283,6 +3286,7 @@
 "BlackRock:R267443",
 "BlackRock:R267474",
 "BlackRock:R267475",
+"BlackRock:R267480",
 "Blackstone:39706",
 "Blackstone:40240",
 "Blackstone:41555",
@@ -3734,6 +3738,7 @@
 "Canonical Plus:5155417",
 "Canonical:1747487",
 "Canonical:2456563",
+"Canonical:2804965",
 "Canonical:2925180",
 "Canonical:3029798",
 "Canonical:3062022",
@@ -3754,6 +3759,7 @@
 "Canonical:3821346",
 "Canonical:4192903",
 "Canonical:4209375",
+"Canonical:4417916",
 "Canonical:4439935",
 "Canonical:4468036",
 "Canonical:4581200",
@@ -3761,6 +3767,7 @@
 "Canonical:4676823",
 "Canonical:4676858",
 "Canonical:4717512",
+"Canonical:4754075",
 "Canonical:4810491",
 "Canonical:4857458",
 "Canonical:4953222",
@@ -4506,6 +4513,7 @@
 "Capital One:R1007013",
 "Capital One:R1007022",
 "Capital One:R1007026",
+"Capital One:R1007032",
 "Capital One:R1007036",
 "Capital One:R1007039",
 "Capital One:R1007042",
@@ -4977,6 +4985,7 @@
 "Citi:261007008",
 "Citi:261007031",
 "Citi:261007039",
+"Citi:261007041",
 "Citi:261007043",
 "Citi:261007052",
 "Citi:261007059",
@@ -5158,9 +5167,14 @@
 "Citi:261013889",
 "Citi:261013953",
 "Citi:261014063",
+"Citi:261014093",
+"Citi:261014100",
+"Citi:261014106",
+"Citi:261014113",
 "Citi:261014118",
 "Citi:261014226",
 "Citi:261014229",
+"Citi:261014237",
 "Citi:261014283",
 "Citi:261014305",
 "Citi:261014367",
@@ -5175,6 +5189,7 @@
 "Citi:261015282",
 "Citi:261016351",
 "Citi:261016352",
+"Citi:261017015",
 "Citi:26970847",
 "Citi:26979800",
 "Citi:26984086",
@@ -6524,6 +6539,7 @@
 "Cyberhaven:5303884",
 "Cyble:118154",
 "Cyble:119441",
+"Cyble:63387",
 "Cyera:24.F3C",
 "Cyera:36.27F",
 "Cyera:6A.55A",
@@ -7969,6 +7985,7 @@
 "EPAM:5001151",
 "ESPN:4876850",
 "ESPN:4878510",
+"EarnIn:4209801",
 "EarnIn:5150957",
 "EarnIn:5308158",
 "Earnest:5044708",
@@ -7977,6 +7994,7 @@
 "EcoPackables:5238410",
 "EcoPackables:5238411",
 "Edmo:5008558",
+"Edmo:5318350",
 "Eduflute Academy:5138141",
 "Eight Sleep:5035366",
 "Eight Sleep:5044750",
@@ -9375,6 +9393,7 @@
 "Google DeepMind:136669348268778182",
 "Google DeepMind:136766307423920838",
 "Google DeepMind:136860781672047302",
+"Google DeepMind:137166267394990790",
 "Google DeepMind:137385797132133062",
 "Google DeepMind:137845506809176774",
 "Google DeepMind:139353118713225926",
@@ -9447,6 +9466,7 @@
 "Google:100032880217858758",
 "Google:100039037053477574",
 "Google:100126282871644870",
+"Google:100147909911028422",
 "Google:100154542414275270",
 "Google:100168617022104262",
 "Google:100190083268649670",
@@ -9736,6 +9756,7 @@
 "Google:107699429053473478",
 "Google:107701780548068038",
 "Google:107722676369269446",
+"Google:107787329585717958",
 "Google:107802935617823430",
 "Google:107811213898851014",
 "Google:107817324563571398",
@@ -10038,6 +10059,7 @@
 "Google:115997757646217926",
 "Google:116017260287402694",
 "Google:116043824391692998",
+"Google:116046860933571270",
 "Google:116192177930805958",
 "Google:116212871351673542",
 "Google:116233737376539334",
@@ -10254,6 +10276,7 @@
 "Google:121840168641405638",
 "Google:121854175335064262",
 "Google:121913443736265414",
+"Google:121940230373548742",
 "Google:121951668945199814",
 "Google:122005430393021126",
 "Google:122014095221105350",
@@ -10356,6 +10379,7 @@
 "Google:124598213834351302",
 "Google:124620434921398982",
 "Google:124658169698755270",
+"Google:124693407489499846",
 "Google:124707716441481926",
 "Google:124713395193553606",
 "Google:124722811104043718",
@@ -10435,6 +10459,7 @@
 "Google:126754223260869318",
 "Google:126767008036332230",
 "Google:126771261127697094",
+"Google:126786890513687238",
 "Google:126788454955524806",
 "Google:126845514938229446",
 "Google:126946200514372294",
@@ -10918,6 +10943,7 @@
 "Google:140592058938073798",
 "Google:140612345410790086",
 "Google:140626616244937414",
+"Google:140649520231785158",
 "Google:140671157203280582",
 "Google:140703144240652998",
 "Google:140711083219264198",
@@ -11237,6 +11263,7 @@
 "Google:77031606992151238",
 "Google:77065023347663558",
 "Google:77141172681614022",
+"Google:77203301262598854",
 "Google:77207725347349190",
 "Google:77229889526080198",
 "Google:77243702946210502",
@@ -11841,6 +11868,7 @@
 "Google:93246463328297670",
 "Google:93306738899329734",
 "Google:93313228594913990",
+"Google:93326552657208006",
 "Google:93340518011806406",
 "Google:93355030706299590",
 "Google:93392001784783558",
@@ -12151,6 +12179,7 @@
 "Groq:am9icG9zdDrQUtJ16kelGKN0rvbumrIM",
 "Groq:am9icG9zdDrSv8FWUMueU_bX3z1_1ZhO",
 "Groq:am9icG9zdDrZmQyHGKuHKcCzekXlPzrF",
+"Growith.io:5315529",
 "Guidewheel:5132381",
 "Guidewheel:5135509",
 "Guidewire Software:4879489",
@@ -12273,6 +12302,7 @@
 "HSBC:69993",
 "HSBC:70003",
 "HSBC:70725",
+"HSBC:71100",
 "HYPR:5305496",
 "HackerEarth:5158236",
 "Haize Labs:4627852008",
@@ -12736,6 +12766,7 @@
 "Horizon3.ai:7a47e756-3a9a-4042-b114-bf05015e011c",
 "Horizon3.ai:9981ea4d-1182-4458-a634-190ce0deacc9",
 "Horizon3.ai:f8146886-3fb1-4c85-bb88-e6e8704dabce",
+"Hospitable.com:4677826",
 "Hospitable.com:5101708",
 "Hotelzify:4642732",
 "Hotplate:5134635",
@@ -15945,6 +15976,7 @@
 "Intel:JR0284688",
 "Intel:JR0284864",
 "Intel:JR0284973",
+"Intel:JR0285009",
 "Intel:JR0285094",
 "Intel:JR0285104",
 "Intel:JR0285206",
@@ -16434,6 +16466,7 @@
 "Intel:JR0288316",
 "Intel:JR0288317",
 "Intel:JR0288318",
+"Intel:JR0288323",
 "Intel:JR0288325",
 "Intel:JR0288327",
 "Intel:JR0288328",
@@ -16606,6 +16639,8 @@
 "Intel:JR0289001",
 "Intel:JR0289002",
 "Intel:JR0289004",
+"Intel:JR0289005",
+"Intel:JR0289018",
 "Intel:JR0289027",
 "Intel:JR0289029",
 "Intel:JR0289031",
@@ -16643,6 +16678,7 @@
 "Intel:JR0289436",
 "Intel:JR0289460",
 "Intel:JR0289539",
+"Intel:JR0289571",
 "Intel:JR0289599",
 "Intel:JR0289620",
 "Intel:JR0289628",
@@ -16657,18 +16693,21 @@
 "Intel:JR0289711",
 "Intel:JR0289714",
 "Intel:JR0289715",
+"Intel:JR0289720",
 "Intel:JR0289721",
 "Intel:JR0289725",
 "Intel:JR0289728",
 "Intel:JR0289752",
 "Intel:JR0289775",
 "Intel:JR0289787",
+"Intel:JR0289817",
 "Intel:JR0289822",
 "Intel:JR0289830",
 "Intel:JR0289831",
 "Intel:JR0289833",
 "Intel:JR0289840",
 "Intel:JR0289849",
+"Intel:JR0289850",
 "Intel:JR0289855",
 "Intel:JR0289861",
 "Intel:JR0289863",
@@ -16680,6 +16719,7 @@
 "Intel:JR0289887",
 "Intel:JR0289890",
 "Intel:JR0289893",
+"Intel:JR0289894",
 "Intel:JR0289895",
 "Intel:JR0289896",
 "Intel:JR0289897",
@@ -16687,6 +16727,7 @@
 "Intel:JR0289915",
 "Intel:JR0289928",
 "Intel:JR0289929",
+"Intel:JR0289933",
 "Intel:JR0289938",
 "Intel:JR0289940",
 "Intel:JR0289944",
@@ -16704,12 +16745,20 @@
 "Intel:JR0289990",
 "Intel:JR0289991",
 "Intel:JR0289992",
+"Intel:JR0289994",
 "Intel:JR0289996",
+"Intel:JR0290000",
 "Intel:JR0290001",
+"Intel:JR0290006",
 "Intel:JR0290008",
+"Intel:JR0290009",
 "Intel:JR0290020",
+"Intel:JR0290031",
 "Intel:JR0290041",
+"Intel:JR0290057",
 "Intel:JR0290063",
+"Intel:JR0290066",
+"Intel:JR0290073",
 "Intel:Spotlight Job",
 "Intelligence Factory:100368",
 "Intelliswift Software:4851710",
@@ -17312,6 +17361,7 @@
 "JPMorgan Chase:210816541",
 "JPMorgan Chase:210816550",
 "JPMorgan Chase:210816571",
+"JPMorgan Chase:210816589",
 "JPMorgan Chase:210816605",
 "JPMorgan Chase:210816633",
 "JPMorgan Chase:210816638",
@@ -18332,8 +18382,17 @@
 "Mastercard:4990268",
 "Mastercard:4990469",
 "Mastercard:5052094",
+"Matters.AI:https://www.matters.ai/careers#customer success engineer",
+"Matters.AI:https://www.matters.ai/careers#devops/devsecops engineer",
+"Matters.AI:https://www.matters.ai/careers#forward deployed engineer (customer success)",
+"Matters.AI:https://www.matters.ai/careers#forward deployed engineer (fde)",
+"Matters.AI:https://www.matters.ai/careers#founder\u2019s office engineer",
 "Matters.AI:https://www.matters.ai/careers#lead security researcher",
 "Matters.AI:https://www.matters.ai/careers#machine learning / ai engineer (systems & scalability focus)",
+"Matters.AI:https://www.matters.ai/careers#senior engineering manager",
+"Matters.AI:https://www.matters.ai/careers#senior/ staff software engineer - endpoint platform",
+"Matters.AI:https://www.matters.ai/careers#software development engineer - 2, backend",
+"Matters.AI:https://www.matters.ai/careers#software development engineer - 3, backend",
 "Matters.AI:https://www.matters.ai/careers#solutions engineer (se)",
 "Matters.AI:https://www.matters.ai/careers#staff software engineer (sde4) - product & platform",
 "MaxHome.ai:3049915",
@@ -25805,6 +25864,7 @@
 "Razorpay:4759463005",
 "Razorpay:4762060005",
 "Razorpay:4762435005",
+"Razorpay:4764674005",
 "ReLearn Labs:5300430",
 "Reach Security:4618040",
 "RealityEngines.AI:5012444",
@@ -27038,6 +27098,7 @@
 "Salesforce:JR368837",
 "Salesforce:JR369122",
 "Salesforce:JR369235",
+"Salesforce:JR369240",
 "Salesforce:JR369322",
 "Salesforce:JR369342",
 "Salesforce:JR369417",
@@ -29000,6 +29061,7 @@
 "Stripe:8447249",
 "Stripe:8464634",
 "Stripe:8465328",
+"Stripe:8467496",
 "Stripe:8469541",
 "Stripe:8474306",
 "Stripe:8477185",
@@ -29349,6 +29411,7 @@
 "TRM Labs:0b8546c0-39ba-44db-aba5-3425bcb2e68d",
 "TRM Labs:0f8feeff-b2fd-492b-9f43-a24fcd6c72eb",
 "TRM Labs:223d83e0-50d4-4d96-b9d9-dd0dbf4cc3b0",
+"TRM Labs:3472d260-da0b-498c-903a-e231ba57f50b",
 "TRM Labs:5b1c4862-550f-48fe-89bf-33a9181f9bdc",
 "TRM Labs:8c0ea2a6-e423-4898-9e7b-810719030013",
 "TRM Labs:b8924cbb-3581-458c-bfd0-9f5bcb633474",
@@ -29928,6 +29991,7 @@
 "Texas Instruments:25017505",
 "Texas Instruments:25017514",
 "Texas Instruments:25017521",
+"Texas Instruments:25017537",
 "Texas Instruments:25017538",
 "Texas Instruments:25017539",
 "Texas Instruments:25017540",
@@ -30264,6 +30328,7 @@
 "Texas Instruments:25020770",
 "Texas Instruments:25020788",
 "Texas Instruments:25020799",
+"Texas Instruments:25020807",
 "Texas Instruments:25020827",
 "Texas Instruments:25020831",
 "Texas Instruments:25020842",
@@ -30629,6 +30694,7 @@
 "Turing:6234874004",
 "Turing:6255357004",
 "Turing:6266941004",
+"Turmitech:2764841",
 "Turnitin:744000141704095",
 "Turo:3791500",
 "Turquoise Health:21ccc42d-aa61-47d0-8764-aee7cf6ff7ba",
@@ -35075,7 +35141,7 @@
 "jobs": []
 },
 "affirm": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Affirm",
@@ -35304,7 +35370,7 @@
 "jobs": []
 },
 "agave-api": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Agave API",
@@ -35325,7 +35391,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4540152-account-executive",
 "posted": "2026-11-20T17:31:08Z",
-"pay": "$140k \u2013 $225k \u2022 0.05% \u2013 0.15%",
+"pay": "$150k \u2013 $250k \u2022 0.05% \u2013 0.15%",
 "no_sponsor": false
 },
 {
@@ -36617,7 +36683,7 @@
 ]
 },
 "altana-trade": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "amazon": {
@@ -38468,7 +38534,7 @@
 ]
 },
 "astoria-ai-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Astoria AI",
@@ -38892,7 +38958,7 @@
 ]
 },
 "avela-ed": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "awear-ai": {
@@ -39064,7 +39130,7 @@
 ]
 },
 "bask-health": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Bask Health",
@@ -40495,7 +40561,7 @@
 ]
 },
 "breezeway": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "brex": {
@@ -42273,7 +42339,7 @@
 ]
 },
 "citizenapp": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Citizen",
@@ -44407,7 +44473,7 @@
 ]
 },
 "coreweave-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "CoreWeave",
@@ -46185,7 +46251,7 @@
 ]
 },
 "databricks-2": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Databricks",
@@ -46635,7 +46701,7 @@
 ]
 },
 "datadome-2": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "datagrail": {
@@ -46826,7 +46892,7 @@
 ]
 },
 "deepgram": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Deepgram",
@@ -46995,17 +47061,6 @@
 },
 {
 "company": "Deepgram",
-"id": "4890562",
-"title": "Marketing & GTM Data Analyst",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4890562-marketing-gtm-data-analyst",
-"posted": "2026-10-24T11:30:17Z",
-"pay": "$115k \u2013 $148k",
-"no_sponsor": false
-},
-{
-"company": "Deepgram",
 "id": "4869811",
 "title": "Revenue Operations Analyst",
 "location": "Remote (United States); United States",
@@ -47047,11 +47102,22 @@
 "posted": "2026-10-19T23:31:19Z",
 "pay": "$216k \u2013 $338k",
 "no_sponsor": false
+},
+{
+"company": "Deepgram",
+"id": "4867226",
+"title": "Account Executive (India)",
+"location": "Remote (India); India",
+"remote": true,
+"url": "https://wellfound.com/jobs/4867226-account-executive-india",
+"posted": "2026-10-19T23:31:10Z",
+"pay": "",
+"no_sponsor": false
 }
 ]
 },
 "deloitte": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Deloitte",
@@ -48880,7 +48946,7 @@
 ]
 },
 "embarkcorp": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "embedding-vc": {
@@ -49720,7 +49786,7 @@
 ]
 },
 "feathr": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "feeld": {
@@ -51446,7 +51512,7 @@
 ]
 },
 "fresh-prints-3": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Fresh Prints",
@@ -51896,7 +51962,7 @@
 ]
 },
 "garner-health": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Garner Health",
@@ -53322,7 +53388,7 @@
 "jobs": []
 },
 "gray-swan-ai": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Gray Swan AI",
@@ -53432,17 +53498,6 @@
 "url": "https://wellfound.com/jobs/4781868-technical-recruiter",
 "posted": "2026-10-16T00:00:00Z",
 "pay": "$122k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "Gray Swan AI",
-"id": "4849733",
-"title": "Head of People",
-"location": "Pittsburgh",
-"remote": false,
-"url": "https://wellfound.com/jobs/4849733-head-of-people",
-"posted": "2026-10-15T11:55:08Z",
-"pay": "$155k \u2013 $245k",
 "no_sponsor": false
 }
 ]
@@ -55129,7 +55184,7 @@
 ]
 },
 "ispot-tv-3": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "iterative-health": {
@@ -58003,8 +58058,19 @@
 ]
 },
 "lilt": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "LILT",
+"id": "5316165",
+"title": "Marketing MTPE Linguist (Payments & Fintech) \u2013 Offers & Promotions - Georgian (ka-GE) \u00b7 Russian for Kazakhstan (ru-KZ) \u00b7 Kazakh (kk-KZ) \u00b7 Montenegrin (cnr)",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316165-marketing-mtpe-linguist-payments-fintech-offers-promotions-georgian-ka-ge-russian-for-kazakhstan-ru-kz-kazakh-kk-kz-montenegrin-cnr",
+"posted": "2026-12-15T00:27:31Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "LILT",
 "id": "4589354",
@@ -58211,17 +58277,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4290068-ai-training-contributor-tswana-remote",
 "posted": "2026-10-22T16:30:29Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "LILT",
-"id": "4875231",
-"title": "Community Lead | Multiple Langs",
-"location": "Boston; Indianapolis; New York City; Washington DC; San Francisco; London; Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/4875231-community-lead-multiple-langs",
-"posted": "2026-10-21T23:29:28Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -58960,7 +59015,7 @@
 ]
 },
 "madhive": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Madhive",
@@ -59579,7 +59634,7 @@
 ]
 },
 "mastercard": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Mastercard",
@@ -61049,8 +61104,41 @@
 "jobs": []
 },
 "microsoft": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Microsoft",
+"id": "5313894",
+"title": "Cloud Solution Architect - Modern Work & Copilot",
+"location": "Old Toronto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313894-cloud-solution-architect-modern-work-copilot",
+"posted": "2026-12-10T16:04:51Z",
+"pay": "$128k \u2013 $222k",
+"no_sponsor": false
+},
+{
+"company": "Microsoft",
+"id": "5313664",
+"title": "Construction Project Manager",
+"location": "Aldie",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313664-construction-project-manager",
+"posted": "2026-12-09T16:03:53Z",
+"pay": "$116k \u2013 $203k",
+"no_sponsor": false
+},
+{
+"company": "Microsoft",
+"id": "5313122",
+"title": "Cloud & AI Data Solution Engineer",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313122-cloud-ai-data-solution-engineer",
+"posted": "2026-12-06T00:00:00Z",
+"pay": "$106k \u2013 $203k",
+"no_sponsor": false
+},
 {
 "company": "Microsoft",
 "id": "5309507",
@@ -61236,39 +61324,6 @@
 "url": "https://wellfound.com/jobs/5293033-corporate-counsel-marketing",
 "posted": "2026-12-03T00:00:00Z",
 "pay": "$105k \u2013 $204k",
-"no_sponsor": false
-},
-{
-"company": "Microsoft",
-"id": "5291246",
-"title": "Business Program Management -GitHub Execution Excellence",
-"location": "Redmond",
-"remote": false,
-"url": "https://wellfound.com/jobs/5291246-business-program-management-github-execution-excellence",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$116k \u2013 $203k",
-"no_sponsor": false
-},
-{
-"company": "Microsoft",
-"id": "5290374",
-"title": "Principal Software Engineer, AI Infrastructure - Performance",
-"location": "Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5290374-principal-software-engineer-ai-infrastructure-performance",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$188k \u2013 $304k",
-"no_sponsor": false
-},
-{
-"company": "Microsoft",
-"id": "5290108",
-"title": "People Operations Solutions Manager",
-"location": "Redmond",
-"remote": false,
-"url": "https://wellfound.com/jobs/5290108-people-operations-solutions-manager",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$97k \u2013 $188k",
 "no_sponsor": false
 }
 ]
@@ -61650,15 +61705,15 @@
 "jobs": []
 },
 "mochi-health": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Mochi Health",
 "id": "5303680",
-"title": "Licensed Therapist",
+"title": "Founding Licensed Therapist, Behavioral Health",
 "location": "Remote (United States)",
 "remote": true,
-"url": "https://wellfound.com/jobs/5303680-licensed-therapist",
+"url": "https://wellfound.com/jobs/5303680-founding-licensed-therapist-behavioral-health",
 "posted": "2026-12-11T11:19:38Z",
 "pay": "",
 "no_sponsor": false
@@ -63587,13 +63642,13 @@
 ]
 },
 "nex-7": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Nex",
 "id": "5305557",
 "title": "Director, Internationalization Engineering",
-"location": "Remote (United States); Hong Kong; San Jose",
+"location": "Remote (United States); San Jose; Hong Kong",
 "remote": true,
 "url": "https://wellfound.com/jobs/5305557-director-internationalization-engineering",
 "posted": "2026-12-11T21:21:31Z",
@@ -63604,7 +63659,7 @@
 "company": "Nex",
 "id": "5177691",
 "title": "Software Engineer (Game Development)",
-"location": "Hong Kong; San Jose",
+"location": "San Jose; Hong Kong",
 "remote": false,
 "url": "https://wellfound.com/jobs/5177691-software-engineer-game-development",
 "posted": "2026-12-03T11:25:38Z",
@@ -63615,7 +63670,7 @@
 "company": "Nex",
 "id": "5177690",
 "title": "Producer",
-"location": "Hong Kong; San Jose",
+"location": "San Jose; Hong Kong",
 "remote": false,
 "url": "https://wellfound.com/jobs/5177690-producer",
 "posted": "2026-12-03T11:25:37Z",
@@ -63626,7 +63681,7 @@
 "company": "Nex",
 "id": "5177689",
 "title": "Customer Experience Manager, Japan",
-"location": "Hong Kong; San Jose",
+"location": "San Jose; Hong Kong",
 "remote": false,
 "url": "https://wellfound.com/jobs/5177689-customer-experience-manager-japan",
 "posted": "2026-12-03T11:25:35Z",
@@ -63637,7 +63692,7 @@
 "company": "Nex",
 "id": "5137820",
 "title": "Senior Engineering Program Manager, Platform Software",
-"location": "Hong Kong; San Jose",
+"location": "San Jose; Hong Kong",
 "remote": false,
 "url": "https://wellfound.com/jobs/5137820-senior-engineering-program-manager-platform-software",
 "posted": "2026-11-25T21:25:14Z",
@@ -63648,7 +63703,7 @@
 "company": "Nex",
 "id": "5137661",
 "title": "Senior Material & Supply Planning Manager / Material & Supply Planning Manager",
-"location": "Hong Kong; San Jose",
+"location": "San Jose; Hong Kong",
 "remote": false,
 "url": "https://wellfound.com/jobs/5137661-senior-material-supply-planning-manager-material-supply-planning-manager",
 "posted": "2026-11-25T11:24:01Z",
@@ -63670,7 +63725,7 @@
 "company": "Nex",
 "id": "5137317",
 "title": "Senior Embedded Software / AOSP Engineer",
-"location": "Hong Kong; San Jose",
+"location": "San Jose; Hong Kong",
 "remote": false,
 "url": "https://wellfound.com/jobs/5137317-senior-embedded-software-aosp-engineer",
 "posted": "2026-11-24T11:26:10Z",
@@ -63681,7 +63736,7 @@
 "company": "Nex",
 "id": "5126962",
 "title": "Part Time Data Analyst (For Students Only)",
-"location": "Hong Kong; San Jose",
+"location": "San Jose; Hong Kong",
 "remote": false,
 "url": "https://wellfound.com/jobs/5126962-part-time-data-analyst-for-students-only",
 "posted": "2026-11-20T11:25:12Z",
@@ -63725,7 +63780,7 @@
 "company": "Nex",
 "id": "4884711",
 "title": "Workplace Experience Specialist (12-month Fixed Term Contract)",
-"location": "Hong Kong; San Jose",
+"location": "San Jose; Hong Kong",
 "remote": false,
 "url": "https://wellfound.com/jobs/4884711-workplace-experience-specialist-12-month-fixed-term-contract",
 "posted": "2026-10-23T20:23:57Z",
@@ -63762,17 +63817,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4855313-sr-marketing-manager-events",
 "posted": "2026-10-16T20:25:09Z",
-"pay": "$140k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "Nex",
-"id": "4855312",
-"title": "Senior Marketing Manager, Accessories",
-"location": "Remote (United States); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/4855312-senior-marketing-manager-accessories",
-"posted": "2026-10-16T20:25:08Z",
 "pay": "$140k \u2013 $185k",
 "no_sponsor": false
 },
@@ -64272,7 +64316,7 @@
 ]
 },
 "northrop-grumman-33": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Northrop Grumman",
@@ -68818,7 +68862,7 @@
 ]
 },
 "procurify": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Procurify",
@@ -71326,7 +71370,7 @@
 ]
 },
 "safetykit-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "salesforce": {
@@ -71719,7 +71763,7 @@
 ]
 },
 "sardine-1": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Sardine",
@@ -71917,28 +71961,6 @@
 "url": "https://wellfound.com/jobs/4458004-strategic-account-executive",
 "posted": "2026-10-16T16:30:51Z",
 "pay": "$230k \u2013 $320k",
-"no_sponsor": false
-},
-{
-"company": "Sardine",
-"id": "4849881",
-"title": "Senior Application Security Engineer",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4849881-senior-application-security-engineer",
-"posted": "2026-10-15T23:21:56Z",
-"pay": "$135k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "Sardine",
-"id": "3798237",
-"title": "Strategic Account Manager",
-"location": "Remote (United States); Berkeley",
-"remote": true,
-"url": "https://wellfound.com/jobs/3798237-strategic-account-manager",
-"posted": "2026-10-14T23:21:29Z",
-"pay": "$150k \u2013 $220k CAD",
 "no_sponsor": false
 }
 ]
@@ -74943,7 +74965,7 @@
 "jobs": []
 },
 "spacex": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "SpaceX",
@@ -75272,7 +75294,7 @@
 ]
 },
 "squarespace": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Squarespace",
@@ -79669,7 +79691,7 @@
 ]
 },
 "toggleglobal": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Toggle",
@@ -81268,7 +81290,7 @@
 "jobs": []
 },
 "unite-us": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "upbound": {
@@ -81480,7 +81502,7 @@
 ]
 },
 "usaa-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "USAA",
@@ -82243,7 +82265,7 @@
 ]
 },
 "veeva-systems": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Veeva Systems",
@@ -82468,7 +82490,7 @@
 ]
 },
 "venturseed": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Venturseed",
@@ -83680,7 +83702,7 @@
 ]
 },
 "virta-health": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Virta Health",
@@ -83888,7 +83910,7 @@
 ]
 },
 "vitalize-care": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Vitalize Care (YC W23)",
@@ -84359,8 +84381,30 @@
 ]
 },
 "walgreens-5": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Walgreens",
+"id": "5315665",
+"title": "Pharmacy Customer Service Associate",
+"location": "Allen",
+"remote": false,
+"url": "https://wellfound.com/jobs/5315665-pharmacy-customer-service-associate",
+"posted": "2026-12-09T16:56:43Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5315234",
+"title": "Data Scientist",
+"location": "Deerfield",
+"remote": false,
+"url": "https://wellfound.com/jobs/5315234-data-scientist",
+"posted": "2026-12-09T17:19:39Z",
+"pay": "$65k \u2013 $113k",
+"no_sponsor": false
+},
 {
 "company": "Walgreens",
 "id": "5314147",
@@ -84556,28 +84600,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5300243-pharmacy-customer-service-associate",
 "posted": "2026-12-08T16:58:28Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5300145",
-"title": "Pharmacy Customer Service Associate",
-"location": "Jackson",
-"remote": false,
-"url": "https://wellfound.com/jobs/5300145-pharmacy-customer-service-associate",
-"posted": "2026-12-08T17:09:56Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5300046",
-"title": "Pharmacy Customer Service Associate",
-"location": "Canaan",
-"remote": false,
-"url": "https://wellfound.com/jobs/5300046-pharmacy-customer-service-associate",
-"posted": "2026-12-07T17:11:38Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -84880,7 +84902,7 @@
 ]
 },
 "weave-26": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Weave",
