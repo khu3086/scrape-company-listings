@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-15T16:00:08Z",
+"last_run": "2026-12-15T19:07:34Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -216,6 +216,7 @@
 "AMD:109675",
 "AMD:110217",
 "AMD:110284",
+"AMD:110316",
 "AMD:110845",
 "AMD:110846",
 "AMD:110847",
@@ -1209,6 +1210,7 @@
 "Amazon:10624127",
 "Amazon:10624202",
 "Amazon:10624826",
+"Amazon:10624848",
 "Amazon:10624851",
 "Amazon:10625265",
 "Amazon:10625291",
@@ -1232,6 +1234,8 @@
 "Amazon:10628058",
 "Amazon:10628256",
 "Amazon:10629157",
+"Amazon:10629931",
+"Amazon:10629933",
 "Ambient.ai:0a43c6a3-8f88-47a3-b45b-6d5b04430fe6",
 "Ambient.ai:0e41df72-b6c6-43c5-9601-8bf48226acc1",
 "Ambient.ai:16078dde-74dc-4fd9-a16f-d6d96b87eb4f",
@@ -1854,6 +1858,7 @@
 "Anthropic:5508560008",
 "Anthropic:5509366008",
 "Anthropic:5509744008",
+"Anthropic:5510796008",
 "Anthropic:5510980008",
 "Antier Solutions Pvt. Ltd.:5149736",
 "Anyscale:01aef589-e268-4b22-b513-d1f9f076210f",
@@ -2825,6 +2830,7 @@
 "Asana:8212172",
 "Asana:8226969",
 "Asana:8282422",
+"Asana:8304617",
 "Asana:8311577",
 "Asana:8326299",
 "Asana:8326314",
@@ -4826,6 +4832,7 @@
 "Checkout.com:043b9517-a1f9-43b4-92b0-d108b3ff7a5f",
 "Checkout.com:04739560-ba62-4c17-9c48-12444f0b40e7",
 "Checkout.com:09c6b5a8-7842-4b16-9073-39b0f54024e5",
+"Checkout.com:0d2870a0-2e7d-4674-8f55-39f63ff9f845",
 "Checkout.com:12cc4cc3-7b90-4fe7-b979-c226ebf373c9",
 "Checkout.com:13ea4a9b-cafd-4107-ab1d-b52cd5d6ad10",
 "Checkout.com:1fd8071b-5fe8-4b1a-83e7-a011a901ee2c",
@@ -5176,6 +5183,7 @@
 "Citi:261014229",
 "Citi:261014237",
 "Citi:261014283",
+"Citi:261014284",
 "Citi:261014305",
 "Citi:261014367",
 "Citi:261014496",
@@ -5906,6 +5914,7 @@
 "CoreWeave:4735607006",
 "CoreWeave:4735688006",
 "CoreWeave:4735873006",
+"CoreWeave:4736347006",
 "Coreshield Technologies:4874965",
 "Corgi:124589",
 "Cornelis Networks:4875979",
@@ -6033,6 +6042,7 @@
 "Coupang:8475682",
 "Courier Health:4437375",
 "Courier Health:4824834",
+"Courier Health:5315019",
 "Coursefinder.ai:4446050",
 "Coval:110904",
 "Coval:116078",
@@ -7270,6 +7280,7 @@
 "Databricks:8976821002",
 "Databricks:8978977002",
 "Databricks:8980004002",
+"Databricks:8982643002",
 "Databricks:8984329002",
 "Datadog:3851927",
 "Datadog:3851935",
@@ -7389,6 +7400,7 @@
 "Datadog:8443249",
 "Datadog:8443296",
 "Datadog:8463973",
+"Datadog:8469588",
 "Datadog:8473350",
 "Datadog:8485523",
 "Dataiku:6236320004",
@@ -7848,6 +7860,7 @@
 "Duffel:705b6c6c-47cf-433e-88e3-37e2f1a31e52",
 "Duffel:75115",
 "Duffel:8dcd4d74-fb6a-4a5a-be2a-a8476af3f657",
+"Duffel:debdd6f7-5fcf-4d64-be12-e54aa054138b",
 "Duffel:f39d2b59-d071-4bd7-8185-81fb8ef7d249",
 "Dumbl:4962656",
 "Duolingo:4856260",
@@ -8695,6 +8708,7 @@
 "Fireworks AI:e5a9746e-49ac-407f-b953-5cf3c08a7802",
 "Fireworks AI:ee05e8a5-a7b8-41bf-9e7b-fdb1dc6e6bcb",
 "Fireworks AI:ee35bd97-43f9-4574-8ab7-81debd5d3d1a",
+"Fireworks AI:ee80b2fd-acfd-49d6-b38e-2169c9b09e56",
 "Fireworks AI:f38678eb-77d3-42f4-90aa-f24da0a0e929",
 "Fireworks AI:fc3845e6-e8ba-4756-a03e-654f14ce605b",
 "Fireworks AI:fcf437ef-c3ca-459c-b620-e616480fd1f2",
@@ -9147,6 +9161,8 @@
 "GitHub:9351",
 "GitHub:9417",
 "GitHub:9516",
+"GitHub:9615",
+"GitHub:9648",
 "GitLab:8478405002",
 "GitLab:8615268002",
 "GitLab:8615319002",
@@ -9776,6 +9792,7 @@
 "Google:108230380426797766",
 "Google:108281679147082438",
 "Google:108293898429702854",
+"Google:108299702004261574",
 "Google:108333863100392134",
 "Google:108351460655145670",
 "Google:108376222215348934",
@@ -10763,6 +10780,7 @@
 "Google:136261764462322374",
 "Google:136279689776767686",
 "Google:136283340498969286",
+"Google:136299865117205190",
 "Google:136322646697484998",
 "Google:136396113455260358",
 "Google:136432595712778950",
@@ -11064,6 +11082,7 @@
 "Google:143568229950726854",
 "Google:143629723950293702",
 "Google:143632726132433606",
+"Google:143662194976793286",
 "Google:143689612974269126",
 "Google:143697701739864774",
 "Google:143710648918778566",
@@ -11112,6 +11131,7 @@
 "Google:72841586148287174",
 "Google:72847785933578950",
 "Google:72855872014820038",
+"Google:72862442241041094",
 "Google:72951961439085254",
 "Google:73001191159538374",
 "Google:73219865392882374",
@@ -12325,6 +12345,7 @@
 "Handshake AI:56bb7e39-5346-4e79-b922-c7db18c7f72b",
 "Handshake AI:577b66c6-16d5-43f7-b1c6-1cb0a1d3d218",
 "Handshake AI:593e9ac8-e9c9-4f95-9c34-fa674fcfbbad",
+"Handshake AI:5e0ad7cf-cea6-416d-a40c-64014f40886a",
 "Handshake AI:5fd7dcf2-d2a2-4d82-bc8a-82d701768b43",
 "Handshake AI:607e1d72-e7e8-4476-938f-b74dbe7ac9ef",
 "Handshake AI:685baba1-d855-4d54-8d1e-f0dde9dfc845",
@@ -16798,6 +16819,7 @@
 "Intuit:https://jobs.intuit.com/job/bengaluru/staff-software-engineer-sre-business-intelligence/27595/101619852720",
 "Intuit:https://jobs.intuit.com/job/bengaluru/staff-software-engineer/27595/101723529104",
 "Intuit:https://jobs.intuit.com/job/bengaluru/staff-software-engineer/27595/103413361280",
+"Intuit:https://jobs.intuit.com/job/karnataka/senior-staff-software-engineer/27595/103413361248",
 "Intuit:https://jobs.intuit.com/job/maharashtra/staff-software-engineer-front-end/27595/102888815824",
 "Invesco:5190420",
 "InviGrid:5130275",
@@ -21660,6 +21682,7 @@
 "Netflix:JR44024",
 "Netflix:JR44026",
 "Netflix:JR44027",
+"Netflix:JR44028",
 "Netflix:JR44031",
 "Netflix:JR44034",
 "Netflix:JR44054",
@@ -23380,6 +23403,8 @@
 "Oracle:349059",
 "Oracle:349079",
 "Oracle:349083",
+"Oracle:349084",
+"Oracle:349085",
 "Oracle:349123",
 "Oracle:349130",
 "Oracle:349135",
@@ -23687,6 +23712,7 @@
 "Oracle:353034",
 "Oracle:353035",
 "Oracle:353038",
+"Oracle:353059",
 "Oracle:353102",
 "Oracle:353105",
 "Oracle:353109",
@@ -23720,11 +23746,13 @@
 "Oracle:353655",
 "Oracle:353657",
 "Oracle:353658",
+"Oracle:353800",
 "Oracle:353803",
 "Oracle:353823",
 "Oracle:353825",
 "Oracle:353961",
 "Oracle:353964",
+"Oracle:354002",
 "Orangewood Labs:85857",
 "Orangewood Labs:98324",
 "OrbitShift:https://orbitshift.zohorecruit.in/jobs/Careers/235055000000403066/Senior-Software-Development-Engineer?source=CareerSite",
@@ -24775,6 +24803,7 @@
 "Paytm:364ccee8-163f-4950-8ff5-3181a9345809",
 "Paytm:36c5d486-c953-401f-a5eb-5689ad86f373",
 "Paytm:3ad2b446-028d-4e00-945d-2d9f6e0f988a",
+"Paytm:3b8bca27-382f-4750-8dee-fa79f1d0a9c6",
 "Paytm:3c041104-b2e8-4568-9f5e-cc039f24ebac",
 "Paytm:3c729acc-5905-4dfa-8362-75cba28b9f40",
 "Paytm:413bfb52-9529-42fb-a17a-033518f179f5",
@@ -25039,6 +25068,7 @@
 "PhysicsX:5035958101",
 "PhysicsX:5058261101",
 "PhysicsX:5079155101",
+"PhysicsX:5079748101",
 "Pika:3800dd06-4d34-4557-a038-b8cda5980b6c",
 "Pika:b075e6fb-df01-4eac-9437-1c1db97ea881",
 "Pika:fb9e43d7-36b8-46c7-93cd-2b7504e30363",
@@ -25948,6 +25978,8 @@
 "Red Hat:R-059796",
 "Red Hat:R-059908",
 "Red Hat:R-060607",
+"Red Hat:R-061138",
+"Red Hat:R-061139",
 "Reddit:4872520",
 "Reddit:4874870",
 "Reddit:4890832",
@@ -26704,6 +26736,7 @@
 "Roblox:8448432",
 "Roblox:8448466",
 "Roblox:8469702",
+"Roblox:8487851",
 "Rocket Lab:4935530",
 "Rocket Lawyer:5190210",
 "Rocket Money:4844729",
@@ -29756,6 +29789,7 @@
 "Tenstorrent:5317076007",
 "Tenstorrent:5319016007",
 "Tenstorrent:5324520007",
+"Tenstorrent:5324902007",
 "Terra API:61598",
 "Terra API:91600",
 "Terranox AI:129872",
@@ -30234,6 +30268,7 @@
 "Texas Instruments:25019710",
 "Texas Instruments:25019713",
 "Texas Instruments:25019715",
+"Texas Instruments:25019716",
 "Texas Instruments:25019725",
 "Texas Instruments:25019800",
 "Texas Instruments:25019810",
@@ -30328,6 +30363,7 @@
 "Texas Instruments:25020770",
 "Texas Instruments:25020788",
 "Texas Instruments:25020799",
+"Texas Instruments:25020803",
 "Texas Instruments:25020807",
 "Texas Instruments:25020827",
 "Texas Instruments:25020831",
@@ -31986,8 +32022,10 @@
 "Wells Fargo:R-591633",
 "Wells Fargo:R-591634",
 "Wells Fargo:R-592269",
+"Wells Fargo:R-592327",
 "Wells Fargo:R-592456",
 "Wells Fargo:R-592457",
+"Wells Fargo:R-592467",
 "WhatBytes:4235690",
 "Whatnot:5187015",
 "White Circle:1a5253d6-1ef1-4db8-9eb6-008be4d03bff",
@@ -35794,7 +35832,7 @@
 "jobs": []
 },
 "alloy-2": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Alloy",
@@ -35815,7 +35853,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5299934-technical-recruiter",
 "posted": "2026-12-10T21:11:41Z",
-"pay": "$88k \u2013 $103k",
+"pay": "$105k \u2013 $125k",
 "no_sponsor": false
 },
 {
@@ -37956,7 +37994,7 @@
 ]
 },
 "artian": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "artisight": {
@@ -38768,7 +38806,7 @@
 ]
 },
 "augury": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "auxoai-1": {
@@ -39448,7 +39486,7 @@
 ]
 },
 "betacrew-og": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "BotFriday AI",
@@ -41269,7 +41307,7 @@
 ]
 },
 "carbon-direct-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "casca-3": {
@@ -41293,7 +41331,7 @@
 "jobs": []
 },
 "certa-2": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Certa",
@@ -41423,7 +41461,7 @@
 "jobs": []
 },
 "checkhq": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Check",
@@ -44437,7 +44475,7 @@
 ]
 },
 "convex_dev": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Convex",
@@ -44457,7 +44495,7 @@
 "jobs": []
 },
 "coreshield-technologies": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Coreshield Technologies",
@@ -44698,7 +44736,7 @@
 ]
 },
 "cornelis-networks": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Cornelis Networks",
@@ -44804,8 +44842,19 @@
 "jobs": []
 },
 "courier-health": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Courier Health",
+"id": "5315019",
+"title": "Director of Product Management, Solutions",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5315019-director-of-product-management-solutions",
+"posted": "2026-12-14T21:22:35Z",
+"pay": "$225k \u2013 $260k",
+"no_sponsor": false
+},
 {
 "company": "Courier Health",
 "id": "5105898",
@@ -44848,17 +44897,6 @@
 "url": "https://wellfound.com/jobs/4869748-vp-sales-strategy-and-operations",
 "posted": "2026-10-20T20:23:41Z",
 "pay": "$250k \u2013 $280k",
-"no_sponsor": false
-},
-{
-"company": "Courier Health",
-"id": "4437375",
-"title": "Senior Software Engineer, Infrastructure",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4437375-senior-software-engineer-infrastructure",
-"posted": "2026-10-15T20:24:02Z",
-"pay": "$175k \u2013 $220k",
 "no_sponsor": false
 }
 ]
@@ -45829,7 +45867,7 @@
 ]
 },
 "current": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Current",
@@ -47775,7 +47813,7 @@
 ]
 },
 "doordash": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "DoorDash",
@@ -48000,7 +48038,7 @@
 ]
 },
 "dorsia_": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "doss-com": {
@@ -48101,7 +48139,7 @@
 "jobs": []
 },
 "dropbox": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Dropbox",
@@ -48950,7 +48988,7 @@
 "jobs": []
 },
 "embedding-vc": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Embedding VC",
@@ -49334,7 +49372,7 @@
 ]
 },
 "evonaireinc": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Evonaire",
@@ -49416,7 +49454,7 @@
 ]
 },
 "eyesatop-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "faire-wholesale": {
@@ -51222,7 +51260,7 @@
 ]
 },
 "fluxauto": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Flux Auto",
@@ -51410,7 +51448,7 @@
 "jobs": []
 },
 "foxo-2": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "FOXO",
@@ -51452,7 +51490,7 @@
 "jobs": []
 },
 "frequency-cx-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Frequency.cx",
@@ -55188,7 +55226,7 @@
 "jobs": []
 },
 "iterative-health": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "ivo-https-www-ivo-ai": {
@@ -55921,7 +55959,7 @@
 ]
 },
 "julius-ai": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Julius AI",
@@ -57915,7 +57953,7 @@
 "jobs": []
 },
 "leaflink": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "leantaas": {
@@ -58365,7 +58403,7 @@
 ]
 },
 "liquibase-2": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "livelyhsa": {
@@ -58373,7 +58411,7 @@
 "jobs": []
 },
 "liveramp": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "LiveRamp",
@@ -66152,7 +66190,7 @@
 ]
 },
 "pace-34": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Pace",
@@ -67469,7 +67507,7 @@
 ]
 },
 "perfect-venue": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Perfect Venue",
@@ -70507,7 +70545,7 @@
 ]
 },
 "reformation": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Reformation",
@@ -73345,8 +73383,19 @@
 ]
 },
 "shiftsmart": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Shiftsmart",
+"id": "5106122",
+"title": "Senior Security Engineer",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5106122-senior-security-engineer",
+"posted": "2026-12-07T17:45:31Z",
+"pay": "$155k \u2013 $220k",
+"no_sponsor": false
+},
 {
 "company": "Shiftsmart",
 "id": "2965683",
@@ -73367,17 +73416,6 @@
 "url": "https://wellfound.com/jobs/5135562-product-designer",
 "posted": "2026-11-24T00:24:40Z",
 "pay": "$135k \u2013 $175k",
-"no_sponsor": false
-},
-{
-"company": "Shiftsmart",
-"id": "5106122",
-"title": "Senior Security Engineer",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5106122-senior-security-engineer",
-"posted": "2026-11-20T00:24:40Z",
-"pay": "$155k \u2013 $220k",
 "no_sponsor": false
 },
 {
@@ -75612,7 +75650,7 @@
 ]
 },
 "stackguard": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "StackGuard",
@@ -75902,7 +75940,7 @@
 ]
 },
 "stealth-323": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Stealth",
@@ -76821,7 +76859,7 @@
 ]
 },
 "sunset-4": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Sunset",
@@ -77073,7 +77111,7 @@
 ]
 },
 "sweep360": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Sweep",
@@ -77379,7 +77417,7 @@
 ]
 },
 "sydecar-2": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Sydecar",
@@ -77974,7 +78012,7 @@
 ]
 },
 "tatari": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "tennr-2": {
@@ -79128,7 +79166,7 @@
 ]
 },
 "the-walt-disney-company": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Walt Disney",
@@ -81282,7 +81320,7 @@
 ]
 },
 "understood-org-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "unifize-1": {
@@ -84951,7 +84989,7 @@
 ]
 },
 "weknow-group": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "WeKnow Group",
@@ -85250,7 +85288,7 @@
 ]
 },
 "wonderschool": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Wonderschool",
