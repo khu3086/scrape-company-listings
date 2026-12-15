@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-15T06:44:24Z",
+"last_run": "2026-12-15T09:49:37Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -205,6 +205,7 @@
 "AMD:106125",
 "AMD:106620",
 "AMD:106621",
+"AMD:106820",
 "AMD:107544",
 "AMD:107545",
 "AMD:107743",
@@ -4859,6 +4860,8 @@
 "Checkr:5243406",
 "Checkr:5243407",
 "Checkr:5243408",
+"Checkr:5314994",
+"Checkr:5314995",
 "Checkr:5314996",
 "Chiacon Consulting:4829551",
 "Chroma:9ed3aee8-07dd-44e3-9ca1-dd1a3020fb6f",
@@ -7456,6 +7459,7 @@
 "Deccan AI:27619337-7fc7-422e-99ee-af4849bcf8c4",
 "Deccan AI:ba869f21-f4b1-46a2-a680-4d2d2f6208e2",
 "Deccan AI:f006d586-d860-40ea-a436-d7700945fd60",
+"Decentro:1113243",
 "Decentro:4980132",
 "Decentro:936512",
 "Deel:1946e291-2f42-4d70-9306-6582f6506b61",
@@ -7466,6 +7470,7 @@
 "DeepInfra:am9icG9zdDqCZFOb7YKPSVAclbSkDgAu",
 "DeepInfra:am9icG9zdDr1ES22rsFTFrb26lsA4uzu",
 "DeepIntent:5242800",
+"DeepJudge:ae97a494-0b42-45e5-a0e2-b2990b7770b1",
 "DeepL:0c9d3b11-a6d1-49d5-ac6b-41cb3f6f2a6c",
 "DeepL:22c4e48d-09ed-446d-bf74-4a546db31e8c",
 "DeepL:236d8651-c4c9-4bb8-a9ea-57d535cb76fb",
@@ -7906,6 +7911,7 @@
 "EPAM Systems:bltllqh7uicg573p604",
 "EPAM Systems:bltlpk5ueiong6skvam",
 "EPAM Systems:bltlqny0i6watpft9iw",
+"EPAM Systems:bltlucqifs81sghy8sh",
 "EPAM Systems:bltm2dpeggoi47py3it",
 "EPAM Systems:bltmbqr15b9q6qlel86",
 "EPAM Systems:bltmc4frvxjnl3y8h99",
@@ -9413,6 +9419,7 @@
 "Google DeepMind:93924217757541062",
 "Google DeepMind:94589918361068230",
 "Google DeepMind:95551382492193478",
+"Google DeepMind:95728972678996678",
 "Google DeepMind:95821221060321990",
 "Google DeepMind:96059303982441158",
 "Google DeepMind:96566779332960966",
@@ -10033,6 +10040,7 @@
 "Google:116765659412472518",
 "Google:116812563676570310",
 "Google:116850468910441158",
+"Google:116852790071829190",
 "Google:116901143887389382",
 "Google:116931824986268358",
 "Google:116959385791406790",
@@ -10045,6 +10053,7 @@
 "Google:117117492127507142",
 "Google:117123006865515206",
 "Google:117158999496762054",
+"Google:117189790385742534",
 "Google:117198872362525382",
 "Google:117279545806987974",
 "Google:117336198304670406",
@@ -10765,6 +10774,7 @@
 "Google:137910001111835334",
 "Google:137938199988052678",
 "Google:137945569078190790",
+"Google:137963413325128390",
 "Google:137984229957870278",
 "Google:138017861967717062",
 "Google:138021412563493574",
@@ -10906,6 +10916,7 @@
 "Google:141121654175474374",
 "Google:141163750492119750",
 "Google:141300826252419782",
+"Google:141343312068911814",
 "Google:141387972648805062",
 "Google:141397531467621062",
 "Google:141407787044217542",
@@ -11150,6 +11161,7 @@
 "Google:75726094774215366",
 "Google:75727153483653830",
 "Google:75734144348234438",
+"Google:75757443472073414",
 "Google:75790903683228358",
 "Google:75791736906883782",
 "Google:75815615582872262",
@@ -11379,6 +11391,7 @@
 "Google:81579039713567430",
 "Google:81593960429953734",
 "Google:81598080377332422",
+"Google:81602447285330630",
 "Google:81643561933513414",
 "Google:81662044251529926",
 "Google:81681952498688710",
@@ -11884,6 +11897,7 @@
 "Google:95657833256624838",
 "Google:95661198095065798",
 "Google:95717544844763846",
+"Google:95728972678996678",
 "Google:95785531123606214",
 "Google:95832903371367110",
 "Google:95853320572150470",
@@ -12007,6 +12021,7 @@
 "Google:99564707307758278",
 "Google:99617068059370182",
 "Google:99642940942361286",
+"Google:99718000864568006",
 "Google:99720795814535878",
 "Google:99782692735722182",
 "Google:99790896123257542",
@@ -12223,6 +12238,7 @@
 "HSBC:69809",
 "HSBC:69890",
 "HSBC:69892",
+"HSBC:69905",
 "HSBC:69957",
 "HSBC:69964",
 "HSBC:69993",
@@ -12681,6 +12697,7 @@
 "HoneyHive:https://careers.honeyhive.ai/38812",
 "Honeycomb.io:5229780",
 "HopeAI:5035104",
+"Horizon3.ai:0371c81c-9330-4202-af9f-38226cdb8c8c",
 "Horizon3.ai:0505d46e-a8fe-45c1-aa9b-f0dcf9146c3a",
 "Horizon3.ai:0f7fb1d7-3ef4-46ec-8716-e747faf51623",
 "Horizon3.ai:1dc00e9e-6c83-4351-b217-c557e341f55b",
@@ -12883,6 +12900,7 @@
 "IBM:0295fdcf79649179cf2fbe4d27f7e7622b16cafd28fa5628a92c2fb43f78d3d6",
 "IBM:02bdc9f2cc6ad2dc0e19625b1fb75f4aca07c39ca95f4f7105f419c16d91349e",
 "IBM:02d896385b3b18e96677c2bfe4a69f6ac8326b4b91dca6c6cf393ed08ef59917",
+"IBM:02eecfb1341449810a29b300804e448318dfd030c0b1833553a75bf28439b961",
 "IBM:032b35cf81f0b750eea581eb10ae2c68a79b2e1e98b4055fe69e549604888971",
 "IBM:034bb17fc7190e02aaaa0ba5efc3dddf379150c32ca8c82ffe5e0af882ab6b4f",
 "IBM:0359dd16f1d11300090507f95f6f9bb2289561ce47c91dcd3047f754ffc78e73",
@@ -12988,6 +13006,7 @@
 "IBM:0cf52510929a8337c96f7ef4223af1e2b0bffe375d3b164d7c80b998318e563f",
 "IBM:0d01c7e5dc2473b7167698e4347f192afca1112fa7c7771c4944ab81db0bd5b2",
 "IBM:0d1e4e7941f74c51275eb54cbbdf42c44c8f3942cf5f909ea9c9916727aab001",
+"IBM:0d302aeddd24eb7d1bc43355f426cf7f8cbedecf0332e8854ebc0d984e614796",
 "IBM:0d3c52e7008012400ef511609492b0720d278aaaa17048f8cfb6a2d21237b77b",
 "IBM:0d5ef37fc80dd2040decd9051b325ace262ca52c4f263873432a89b4757b39bb",
 "IBM:0d958b59b5c707537806e47dfab36734448e73c8587f2c997e62f20400a5a448",
@@ -13346,6 +13365,7 @@
 "IBM:2dcb1579d4466b59c50913368c90d274452c523e2be59627041a6734c07c7aff",
 "IBM:2dd22535bf8b569597d5ca84b20c8aa740a1ddcebc68388b3d652078a671c261",
 "IBM:2dde8362f4d0a1785bc40cd77347224c7b13b991439b8367f4026854df1f6268",
+"IBM:2deea235a944ab05e2c54c2bc91f6bd7439eec5f19b89153407f05374fc66a80",
 "IBM:2df58357a3fca1be5593a9dc0f6f77da919b6726a54008a942e7e8f717ca399a",
 "IBM:2e0a25a36bc490d9ebf5c1a8006521b4d63889c8c78fc4ccffd0be7576a199ab",
 "IBM:2e1db79caee0d960a610b7f83b0d7bd89fdb8657ae868ed7cacfafa481a7a657",
@@ -14375,6 +14395,7 @@
 "IBM:8a95d606b66958743553ad3580c7282a565df460e199aeb6de5b689bf61c4c0a",
 "IBM:8aa11f52a31e61ae30267ca0a34de14aedc66da7de824821d281b2813fa20518",
 "IBM:8aa26d91285904b51e38f84d452457015d48883586fd50e99c14ff77d572b6de",
+"IBM:8ab3dc23b62a215e358e56a58317d6684ba2ca6bb7d54591b23869960fa66dfe",
 "IBM:8acdbcbf56e0d0518f49e1242c89e74cee76451c0d0c5d24e9879056e86b3993",
 "IBM:8ad93cc217cacfc1f3bda2ed1c8421e096cd3a5c0e2a5364bf6b813bcd7731d2",
 "IBM:8ae2af99f5c49aa169108f16040b398beba1c877da237bdf342b07cedba9be2e",
@@ -15324,6 +15345,7 @@
 "IBM:df7aeccbbcc97fbb611db1d6c491ff3f155dc7b642934c9dac46c8edceaf89d7",
 "IBM:df8143a5708f6bbcfe896f5694bb53b7cabddf38b00c4b358495b90cceaf2072",
 "IBM:dfabf6ffdfb799f5dd4bb28ede13f49f4ddccf06c7f06328cf79a5dc35b3c24c",
+"IBM:dfb3c93a1b0fd76b7fb1f207e6c039b2919047e1bfc52b4db784a9608e6189d1",
 "IBM:dfc67f55c576befcb7188f80692010ca435e4cb48528ba52a16c305bccf3c261",
 "IBM:dff7ff7998cac73e6e8bcece786689e9cd81621304fa0acea03bef281588f539",
 "IBM:e000c41c82645b608665915b981b685509cf2a463ca080b0089a31ad306c81dc",
@@ -17114,6 +17136,7 @@
 "JPMorgan Chase:210809173",
 "JPMorgan Chase:210809193",
 "JPMorgan Chase:210809194",
+"JPMorgan Chase:210809302",
 "JPMorgan Chase:210809360",
 "JPMorgan Chase:210809529",
 "JPMorgan Chase:210809543",
@@ -17249,6 +17272,9 @@
 "JPMorgan Chase:210816473",
 "JPMorgan Chase:210816475",
 "JPMorgan Chase:210816523",
+"JPMorgan Chase:210816538",
+"JPMorgan Chase:210816539",
+"JPMorgan Chase:210816541",
 "JPMorgan Chase:210816550",
 "JPMorgan Chase:210816571",
 "JPMorgan Chase:210816605",
@@ -17972,6 +17998,7 @@
 "Legora:8b9abbb8-4cc8-423d-bfbe-7dba8e09750b",
 "Legora:9269dfa8-1e26-4373-9fb2-cb48f5ba70ed",
 "Legora:94ba8580-636d-4fe7-becd-fbfe44bb367d",
+"Legora:9c1f431c-12ca-46fc-bd48-72bb16b08229",
 "Legora:9ef312d9-defd-42a2-9cfb-6f1cbc507ea9",
 "Legora:a2f9459f-4a0e-4947-a6e3-9909ea0ad39d",
 "Legora:a465beed-5aac-4fdf-9a79-fca07c11fe3c",
@@ -18780,6 +18807,7 @@
 "Microsoft:200070415",
 "Microsoft:200070644",
 "Microsoft:200070680",
+"Microsoft:200071282",
 "Middesk:123589",
 "Midjourney:05a7ea0e-a274-4e54-aea8-d1256ec85fbc",
 "Midjourney:0a1545ef-505e-4648-940f-6d9ea675c68d",
@@ -25302,6 +25330,7 @@
 "Qualcomm:3093460",
 "Qualcomm:3093682",
 "Qualcomm:3093691",
+"Qualcomm:3093882",
 "Qualcomm:3093891",
 "Qualcomm:3094028",
 "Qualcomm:3094081",
@@ -25344,6 +25373,7 @@
 "Qualcomm:3095669",
 "Qualcomm:3095710",
 "Qualcomm:3095716",
+"Qualcomm:3095776",
 "Qualcomm:3095910",
 "Qualcomm:3095917",
 "Qualcomm:3095923",
@@ -25421,6 +25451,7 @@
 "Qualcomm:3098771",
 "Qualcomm:3098773",
 "Qualcomm:3098834",
+"Qualcomm:3098837",
 "Qualcomm:3098841",
 "Qualcomm:3098866",
 "Qualcomm:3098874",
@@ -25528,7 +25559,10 @@
 "Qualcomm:3100441",
 "Qualcomm:3100446",
 "Qualcomm:3100448",
+"Qualcomm:3100473",
 "Qualcomm:3100511",
+"Qualcomm:3100582",
+"Qualcomm:3100583",
 "Qualcomm:3100679",
 "Qualcomm:3100688",
 "Qualcomm:3100698",
@@ -26906,6 +26940,7 @@
 "Salesforce:JR364686",
 "Salesforce:JR364785",
 "Salesforce:JR364815",
+"Salesforce:JR365043",
 "Salesforce:JR365157",
 "Salesforce:JR365298",
 "Salesforce:JR365354",
@@ -26961,6 +26996,8 @@
 "Salesforce:JR372183",
 "Salesforce:JR372191",
 "Salesforce:JR372195",
+"Salesforce:JR372343",
+"Salesforce:JR372344",
 "Salus:110168",
 "Salus:95662",
 "Samara Aerospace:5105900",
@@ -29142,6 +29179,7 @@
 "Susquehanna (SIG):15182",
 "Susquehanna (SIG):15677",
 "Susquehanna (SIG):15710",
+"Susquehanna (SIG):15842",
 "Susquehanna (SIG):7065",
 "Susquehanna (SIG):7066",
 "Susquehanna (SIG):7825",
@@ -29213,6 +29251,8 @@
 "Swiggy:6000000001636516",
 "Swiggy:6000000001640114",
 "Swiggy:6000000001646034",
+"Swiggy:6000000001651628",
+"Swiggy:6000000001651674",
 "SwitchOn:4849739",
 "SwitchOn:4872308",
 "Swoop Technologies:4174920",
@@ -30610,6 +30650,7 @@
 "Twitch:8953490002",
 "Twitch:8971851002",
 "Twitch:8971865002",
+"TypeInPic:5314655",
 "Typesafe AI:3eddc681-cecb-40e9-8853-11943cef0bb3",
 "Typesafe AI:4537eb37-94a3-43d6-9760-6f41c125aba4",
 "Typesafe AI:76e200ea-a92a-4533-9f45-ac6c13b0ee59",
@@ -34221,7 +34262,7 @@
 ],
 "wellfound_companies": {
 "4catalyzer": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "6sense": {
@@ -34882,7 +34923,7 @@
 ]
 },
 "actioneer-hq": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Actioneer",
@@ -35262,53 +35303,8 @@
 ]
 },
 "ai-sales-2": {
-"fetched": "2026-12-13",
-"jobs": [
-{
-"company": "AI Sales",
-"id": "4844670",
-"title": "Interconnection & Load-Flow Study Engineer",
-"location": "Remote; San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4844670-interconnection-load-flow-study-engineer",
-"posted": "2026-10-14T15:54:15Z",
-"pay": "$60k \u2013 $80k",
-"no_sponsor": false
-},
-{
-"company": "AI Sales",
-"id": "4844669",
-"title": "Interconnection & Load-Flow Study Engineer",
-"location": "Remote; San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4844669-interconnection-load-flow-study-engineer",
-"posted": "2026-10-14T15:51:51Z",
-"pay": "$89k \u2013 $130k",
-"no_sponsor": false
-},
-{
-"company": "AI Sales",
-"id": "4844668",
-"title": "Principal Power Systems Engineer (Technical Lead)",
-"location": "Remote; San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4844668-principal-power-systems-engineer-technical-lead",
-"posted": "2026-10-14T15:50:13Z",
-"pay": "$120k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "AI Sales",
-"id": "4844665",
-"title": "Grid Software Product Lead / Program Director",
-"location": "Remote; San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4844665-grid-software-product-lead-program-director",
-"posted": "2026-10-14T15:44:40Z",
-"pay": "$110k \u2013 $170k",
-"no_sponsor": false
-}
-]
+"fetched": "2026-12-15",
+"jobs": []
 },
 "aios-tech": {
 "fetched": "2026-12-14",
@@ -36559,7 +36555,7 @@
 "jobs": []
 },
 "amazon": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Amazon",
@@ -38854,7 +38850,7 @@
 ]
 },
 "basis-36": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Basis AI",
@@ -39806,7 +39802,7 @@
 ]
 },
 "blend": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "blockstream": {
@@ -40044,7 +40040,7 @@
 ]
 },
 "botsync": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Botsync",
@@ -40142,17 +40138,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4778767-business-development-manager",
 "posted": "2026-10-16T15:40:36Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Botsync",
-"id": "4839947",
-"title": "Manager - Production & Quality Control",
-"location": "Bengaluru; Singapore",
-"remote": false,
-"url": "https://wellfound.com/jobs/4839947-manager-production-quality-control",
-"posted": "2026-10-14T04:07:41Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -41388,8 +41373,41 @@
 ]
 },
 "checkr": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Checkr",
+"id": "5314996",
+"title": "Senior Machine Learning Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314996-senior-machine-learning-engineer",
+"posted": "2026-12-14T21:05:52Z",
+"pay": "$207k \u2013 $244k",
+"no_sponsor": false
+},
+{
+"company": "Checkr",
+"id": "5314995",
+"title": "Senior IAM Automation Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314995-senior-iam-automation-engineer",
+"posted": "2026-12-14T21:05:51Z",
+"pay": "$137k \u2013 $161k",
+"no_sponsor": false
+},
+{
+"company": "Checkr",
+"id": "5314994",
+"title": "Senior Solutions Engineer",
+"location": "Remote (United States); Denver; San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5314994-senior-solutions-engineer",
+"posted": "2026-12-14T21:05:49Z",
+"pay": "$178k \u2013 $209k",
+"no_sponsor": false
+},
 {
 "company": "Checkr",
 "id": "5299823",
@@ -41421,28 +41439,6 @@
 "url": "https://wellfound.com/jobs/5243409-staff-workday-hris-technical-analyst",
 "posted": "2026-12-07T21:06:07Z",
 "pay": "$161k \u2013 $189k",
-"no_sponsor": false
-},
-{
-"company": "Checkr",
-"id": "5243407",
-"title": "Senior IAM Automation Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5243407-senior-iam-automation-engineer",
-"posted": "2026-12-07T21:06:04Z",
-"pay": "$137k \u2013 $161k",
-"no_sponsor": false
-},
-{
-"company": "Checkr",
-"id": "5243406",
-"title": "Senior Machine Learning Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5243406-senior-machine-learning-engineer",
-"posted": "2026-12-07T21:06:01Z",
-"pay": "$207k \u2013 $244k",
 "no_sponsor": false
 },
 {
@@ -41597,17 +41593,6 @@
 "url": "https://wellfound.com/jobs/5077922-head-of-pricing-strategy",
 "posted": "2026-11-14T11:05:52Z",
 "pay": "$247k \u2013 $320k",
-"no_sponsor": false
-},
-{
-"company": "Checkr",
-"id": "5067491",
-"title": "Senior Performance Marketing Manager",
-"location": "Denver; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5067491-senior-performance-marketing-manager",
-"posted": "2026-11-13T21:06:10Z",
-"pay": "$158k \u2013 $186k",
 "no_sponsor": false
 }
 ]
@@ -42342,7 +42327,7 @@
 ]
 },
 "cleardemandinc": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Clear Demand",
@@ -43473,7 +43458,7 @@
 "jobs": []
 },
 "coder-3": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Coder",
@@ -43483,7 +43468,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5302039-staff-ux-researcher",
 "posted": "2026-12-11T00:43:59Z",
-"pay": "$198k \u2013 $214k",
+"pay": "$192k \u2013 $268k",
 "no_sponsor": false
 },
 {
@@ -43505,7 +43490,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5302037-senior-design-engineer",
 "posted": "2026-12-11T00:43:54Z",
-"pay": "$165k \u2013 $178k",
+"pay": "$171k \u2013 $247k",
 "no_sponsor": false
 },
 {
@@ -43516,7 +43501,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5243646-enterprise-account-manager-emea",
 "posted": "2026-12-08T00:45:42Z",
-"pay": "\u00a391k \u2013 \u00a3123k",
+"pay": "\u00a3102k \u2013 \u00a3121k",
 "no_sponsor": false
 },
 {
@@ -43527,18 +43512,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5243644-director-of-sales-emea",
 "posted": "2026-12-08T00:45:40Z",
-"pay": "\u00a3152k \u2013 \u00a3152k",
-"no_sponsor": false
-},
-{
-"company": "Coder",
-"id": "5214857",
-"title": "Staff Solutions Engineer (EMEA)",
-"location": "Remote (United Kingdom); United Kingdom",
-"remote": true,
-"url": "https://wellfound.com/jobs/5214857-staff-solutions-engineer-emea",
-"posted": "2026-12-05T00:50:10Z",
-"pay": "\u00a3121k \u2013 \u00a3163k",
+"pay": "\u00a3145k \u2013 \u00a3171k",
 "no_sponsor": false
 },
 {
@@ -43549,18 +43523,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5137890-senior-sales-development-representative-australia",
 "posted": "2026-11-26T00:46:16Z",
-"pay": "$119k \u2013 $161k AUD",
-"no_sponsor": false
-},
-{
-"company": "Coder",
-"id": "5137521",
-"title": "Staff Solutions Engineer (US East)",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5137521-staff-solutions-engineer-us-east",
-"posted": "2026-11-25T00:44:01Z",
-"pay": "$175k \u2013 $264k",
+"pay": "$172k \u2013 $202k AUD",
 "no_sponsor": false
 },
 {
@@ -43571,7 +43534,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5137520-senior-forward-deployed-engineer-united-states",
 "posted": "2026-11-25T00:43:56Z",
-"pay": "$160k \u2013 $246k",
+"pay": "$191k \u2013 $247k",
 "no_sponsor": false
 },
 {
@@ -43582,7 +43545,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5135605-senior-platform-engineer",
 "posted": "2026-11-24T00:48:42Z",
-"pay": "$148k \u2013 $224k",
+"pay": "$144k \u2013 $215k",
 "no_sponsor": false
 },
 {
@@ -43593,7 +43556,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5127187-senior-forward-deployed-engineer-london",
 "posted": "2026-11-20T12:43:47Z",
-"pay": "$93k \u2013 $126k",
+"pay": "\u00a3133k \u2013 \u00a3157k",
 "no_sponsor": false
 },
 {
@@ -43604,7 +43567,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5127186-senior-forward-deployed-engineer-apac",
 "posted": "2026-11-20T12:43:45Z",
-"pay": "$170k \u2013 $230k",
+"pay": "$171k \u2013 $202k SGD",
 "no_sponsor": false
 },
 {
@@ -43626,7 +43589,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5106163-paid-media-manager",
 "posted": "2026-11-20T00:45:12Z",
-"pay": "$97k \u2013 $149k",
+"pay": "$125k \u2013 $166k",
 "no_sponsor": false
 },
 {
@@ -43637,7 +43600,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5106162-demand-generation-program-manager-emea",
 "posted": "2026-11-20T00:45:10Z",
-"pay": "\u00a359k \u2013 \u00a380k",
+"pay": "\u00a387k \u2013 \u00a3102k",
 "no_sponsor": false
 },
 {
@@ -43648,7 +43611,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4634498-senior-software-engineer-agentic-engineering-us",
 "posted": "2026-11-16T00:00:00Z",
-"pay": "$128k \u2013 $219k",
+"pay": "$160k \u2013 $215k",
 "no_sponsor": false
 },
 {
@@ -43659,7 +43622,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4718937-senior-account-executive-us-west",
 "posted": "2026-11-14T00:46:52Z",
-"pay": "$123k \u2013 $167k",
+"pay": "$166k \u2013 $197k",
 "no_sponsor": false
 },
 {
@@ -43670,7 +43633,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5045006-senior-product-designer",
 "posted": "2026-11-13T00:47:41Z",
-"pay": "$140k \u2013 $205k",
+"pay": "$162k \u2013 $228k",
 "no_sponsor": false
 },
 {
@@ -43681,7 +43644,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5027507-senior-manager-customer-success-emea-apac",
 "posted": "2026-11-10T00:51:04Z",
-"pay": "\u00a390k \u2013 \u00a3121k",
+"pay": "$158k \u2013 $185k",
 "no_sponsor": false
 },
 {
@@ -43692,7 +43655,29 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5015941-senior-regional-marketing-manager-apac",
 "posted": "2026-11-07T12:50:25Z",
-"pay": "$168k \u2013 $228k SGD",
+"pay": "$220k \u2013 $260k SGD",
+"no_sponsor": false
+},
+{
+"company": "Coder",
+"id": "5015940",
+"title": "Event Marketing Manager (EMEA)",
+"location": "Remote (United Kingdom); London",
+"remote": true,
+"url": "https://wellfound.com/jobs/5015940-event-marketing-manager-emea",
+"posted": "2026-11-07T12:50:21Z",
+"pay": "\u00a387k \u2013 \u00a3102k",
+"no_sponsor": false
+},
+{
+"company": "Coder",
+"id": "4867265",
+"title": "Software Engineering Manager (Agentic Engineering, US Eastern)",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/4867265-software-engineering-manager-agentic-engineering-us-eastern",
+"posted": "2026-10-19T23:51:39Z",
+"pay": "$206k \u2013 $275k",
 "no_sponsor": false
 }
 ]
@@ -43740,7 +43725,7 @@
 ]
 },
 "commercehub-2": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "concurrencehq": {
@@ -44747,7 +44732,7 @@
 ]
 },
 "credx-3": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "CredX",
@@ -44857,17 +44842,6 @@
 "url": "https://wellfound.com/jobs/4881168-business-development-intern",
 "posted": "2026-10-22T12:47:50Z",
 "pay": "\u20b91.2L \u2013 \u20b91.8L",
-"no_sponsor": false
-},
-{
-"company": "CredX",
-"id": "4842437",
-"title": "Motion Graphics Designer \u2013 Product & Brand",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/4842437-motion-graphics-designer-product-brand",
-"posted": "2026-10-14T09:11:25Z",
-"pay": "\u20b96L \u2013 \u20b910L",
 "no_sponsor": false
 }
 ]
@@ -48985,20 +48959,8 @@
 "jobs": []
 },
 "enigma-data": {
-"fetched": "2026-12-13",
-"jobs": [
-{
-"company": "Enigma Technologies",
-"id": "3239669",
-"title": "UX Engineer, API and Data Delivery Team",
-"location": "Los Angeles; New York; San Fransisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/3239669-ux-engineer-api-and-data-delivery-team",
-"posted": "2026-11-04T21:05:28Z",
-"pay": "$160k \u2013 $210k",
-"no_sponsor": false
-}
-]
+"fetched": "2026-12-15",
+"jobs": []
 },
 "enurgen": {
 "fetched": "2026-12-14",
@@ -49667,7 +49629,7 @@
 "jobs": []
 },
 "fieldguide": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Fieldguide",
@@ -50117,7 +50079,7 @@
 ]
 },
 "firecrawl": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Firecrawl",
@@ -51095,7 +51057,7 @@
 ]
 },
 "footprint-14": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Footprint",
@@ -52016,8 +51978,52 @@
 ]
 },
 "general-motors": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "General Motors",
+"id": "5313961",
+"title": "Job Posting Title Sr. Project Manager, Construction",
+"location": "Oshawa",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313961-job-posting-title-sr-project-manager-construction",
+"posted": "2026-12-08T17:27:06Z",
+"pay": "$76k \u2013 $146k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5313817",
+"title": "Assistant Manager, Service Strategy and Partnership",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313817-assistant-manager-service-strategy-and-partnership",
+"posted": "2026-12-09T23:25:57Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5313520",
+"title": "Facilities Maintenance Engineer (Mechtronics)",
+"location": "Oshawa",
+"remote": false,
+"url": "https://wellfound.com/jobs/5313520-facilities-maintenance-engineer-mechtronics",
+"posted": "2026-12-08T23:25:48Z",
+"pay": "$76k \u2013 $114k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5311351",
+"title": "NASCAR Tire Performance Engineer",
+"location": "Concord",
+"remote": false,
+"url": "https://wellfound.com/jobs/5311351-nascar-tire-performance-engineer",
+"posted": "2026-12-07T17:26:01Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "General Motors",
 "id": "5293203",
@@ -52193,50 +52199,6 @@
 "posted": "2026-12-01T00:00:00Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5263197",
-"title": "Graphic Designer",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5263197-graphic-designer",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5262573",
-"title": "Quality Engineer \u2014 Machining",
-"location": "Romulus",
-"remote": false,
-"url": "https://wellfound.com/jobs/5262573-quality-engineer-machining",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5261986",
-"title": "Staff Engineer, Platform Execution & Action Library",
-"location": "Remote (Mountain View, California); Detroit",
-"remote": true,
-"url": "https://wellfound.com/jobs/5261986-staff-engineer-platform-execution-action-library",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$189k \u2013 $290k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5261124",
-"title": "Staff Product Manager, AV Ecosystem",
-"location": "Remote (United States); Detroit",
-"remote": true,
-"url": "https://wellfound.com/jobs/5261124-staff-product-manager-av-ecosystem",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$134k \u2013 $245k",
-"no_sponsor": false
 }
 ]
 },
@@ -52290,7 +52252,7 @@
 ]
 },
 "getaleph": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Aleph",
@@ -55964,7 +55926,7 @@
 ]
 },
 "kaizen-labs-2": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Kaizen Labs",
@@ -56008,17 +55970,6 @@
 "url": "https://wellfound.com/jobs/4659057-senior-recruiter",
 "posted": "2026-12-02T17:31:08Z",
 "pay": "$140k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "Kaizen Labs",
-"id": "5044956",
-"title": "Executive Assistant",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5044956-executive-assistant",
-"posted": "2026-11-13T00:32:07Z",
-"pay": "$110k \u2013 $160k",
 "no_sponsor": false
 },
 {
@@ -56085,17 +56036,6 @@
 "url": "https://wellfound.com/jobs/4884762-recruiter",
 "posted": "2026-10-23T23:33:17Z",
 "pay": "$140k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "Kaizen Labs",
-"id": "4849902",
-"title": "Federal Growth Lead, Navy",
-"location": "Washington DC",
-"remote": false,
-"url": "https://wellfound.com/jobs/4849902-federal-growth-lead-navy",
-"posted": "2026-10-15T23:33:14Z",
-"pay": "$180k \u2013 $225k",
 "no_sponsor": false
 }
 ]
@@ -56227,7 +56167,7 @@
 ]
 },
 "kitab": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Kitab",
@@ -57732,7 +57672,7 @@
 "jobs": []
 },
 "leantaas": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "ledgy": {
@@ -58644,7 +58584,7 @@
 "jobs": []
 },
 "luna-24": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "LUNA",
@@ -58698,17 +58638,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4424597-firmware-engineer-wearables",
 "posted": "2026-10-27T13:36:13Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "LUNA",
-"id": "4844558",
-"title": "Senior Product Manager (Tier 1 & 5+ Years)",
-"location": "Delhi; Gurugram",
-"remote": false,
-"url": "https://wellfound.com/jobs/4844558-senior-product-manager-tier-1-5-years",
-"posted": "2026-10-14T10:14:30Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -61153,7 +61082,7 @@
 ]
 },
 "mintlify-2": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Mintlify",
@@ -61366,8 +61295,19 @@
 ]
 },
 "mixpanel": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Mixpanel",
+"id": "5310266",
+"title": "Renewals Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5310266-renewals-manager",
+"posted": "2026-12-09T15:06:46Z",
+"pay": "$134k \u2013 $158k",
+"no_sponsor": false
+},
 {
 "company": "Mixpanel",
 "id": "5269692",
@@ -63658,7 +63598,7 @@
 ]
 },
 "nextdoor": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Nextdoor",
@@ -67004,7 +66944,7 @@
 "jobs": []
 },
 "payhawk": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Payhawk",
@@ -67229,7 +67169,7 @@
 ]
 },
 "peloton": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "perchwell": {
@@ -67331,12 +67271,23 @@
 ]
 },
 "perfectserve-3": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "permitflow": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "PermitFlow",
+"id": "4070104",
+"title": "Implementation Specialist",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4070104-implementation-specialist",
+"posted": "2026-12-07T17:30:36Z",
+"pay": "$100k \u2013 $130k",
+"no_sponsor": false
+},
 {
 "company": "PermitFlow",
 "id": "5164873",
@@ -67489,17 +67440,6 @@
 "url": "https://wellfound.com/jobs/4869620-field-marketing-campaigns-manager",
 "posted": "2026-10-20T11:32:25Z",
 "pay": "$120k \u2013 $150k",
-"no_sponsor": false
-},
-{
-"company": "PermitFlow",
-"id": "3933981",
-"title": "Administrative Assistant (International)",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/3933981-administrative-assistant-international",
-"posted": "2026-10-15T16:30:36Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -67823,7 +67763,7 @@
 ]
 },
 "platform-science": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "plato-so": {
@@ -69736,7 +69676,7 @@
 ]
 },
 "realself": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "rec-8": {
@@ -72248,50 +72188,17 @@
 ]
 },
 "seekr-4": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Seekr",
-"id": "4875174",
-"title": "Solutions Architect, Public Sector",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4875174-solutions-architect-public-sector",
-"posted": "2026-12-07T21:21:04Z",
-"pay": "$185k \u2013 $240k",
-"no_sponsor": false
-},
-{
-"company": "Seekr",
-"id": "4875173",
-"title": "AI Engineer, Public Sector",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4875173-ai-engineer-public-sector",
-"posted": "2026-12-07T21:21:03Z",
-"pay": "$185k \u2013 $225k",
-"no_sponsor": false
-},
-{
-"company": "Seekr",
-"id": "4875172",
-"title": "Senior Software Engineer",
-"location": "Remote (United States); Reston",
-"remote": true,
-"url": "https://wellfound.com/jobs/4875172-senior-software-engineer",
-"posted": "2026-12-07T21:21:03Z",
-"pay": "$160k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "Seekr",
-"id": "4867163",
-"title": "Senior Hardware Engineer",
+"id": "5315023",
+"title": "Solutions Architect (Federal)",
 "location": "Reston",
 "remote": false,
-"url": "https://wellfound.com/jobs/4867163-senior-hardware-engineer",
-"posted": "2026-12-07T21:21:03Z",
-"pay": "$160k \u2013 $230k",
+"url": "https://wellfound.com/jobs/5315023-solutions-architect-federal",
+"posted": "2026-12-14T21:23:55Z",
+"pay": "",
 "no_sponsor": false
 },
 {
@@ -72522,7 +72429,7 @@
 ]
 },
 "sentilink": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "SentiLink",
@@ -73664,7 +73571,7 @@
 "jobs": []
 },
 "simplismart": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Simplismart",
@@ -73675,17 +73582,6 @@
 "url": "https://wellfound.com/jobs/3650842-machine-learning-engineer",
 "posted": "2026-12-11T12:43:33Z",
 "pay": "\u20b920L \u2013 \u20b930L",
-"no_sponsor": false
-},
-{
-"company": "Simplismart",
-"id": "4840019",
-"title": "Finance Controller",
-"location": "Bengaluru; Remote",
-"remote": false,
-"url": "https://wellfound.com/jobs/4840019-finance-controlle",
-"posted": "2026-12-11T12:34:42Z",
-"pay": "",
 "no_sponsor": false
 },
 {
@@ -73818,17 +73714,6 @@
 "url": "https://wellfound.com/jobs/3650832-lead-technical-support-engineer",
 "posted": "2026-10-22T06:12:56Z",
 "pay": "\u20b915L \u2013 \u20b920L",
-"no_sponsor": false
-},
-{
-"company": "Simplismart",
-"id": "4821668",
-"title": "Senior Product Designer",
-"location": "Bangalore Urban",
-"remote": false,
-"url": "https://wellfound.com/jobs/4821668-senior-product-designer",
-"posted": "2026-10-14T09:27:47Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -77050,7 +76935,7 @@
 ]
 },
 "swivl-ai": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "swivl",
@@ -77411,7 +77296,7 @@
 ]
 },
 "t-mobile": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "T-Mobile",
@@ -79303,7 +79188,7 @@
 ]
 },
 "thresh-consulting": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Thresh Consulting",
@@ -79396,7 +79281,7 @@
 ]
 },
 "tia-by-tabu-health": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "tiktok-7": {
@@ -82764,7 +82649,7 @@
 ]
 },
 "verizon": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Verizon",
@@ -85638,7 +85523,7 @@
 "jobs": []
 },
 "writer-ai": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Writer",
