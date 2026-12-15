@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-15T19:07:34Z",
+"last_run": "2026-12-15T22:14:05Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -227,6 +227,7 @@
 "AMD:111604",
 "AMD:111834",
 "AMD:112264",
+"AMD:113220",
 "AMD:71190",
 "AMD:71633",
 "AMD:79743",
@@ -1236,6 +1237,7 @@
 "Amazon:10629157",
 "Amazon:10629931",
 "Amazon:10629933",
+"Amazon:10630097",
 "Ambient.ai:0a43c6a3-8f88-47a3-b45b-6d5b04430fe6",
 "Ambient.ai:0e41df72-b6c6-43c5-9601-8bf48226acc1",
 "Ambient.ai:16078dde-74dc-4fd9-a16f-d6d96b87eb4f",
@@ -2190,6 +2192,8 @@
 "Apple:200698736",
 "Apple:200698980",
 "Apple:200698993",
+"Apple:200699236",
+"Apple:200699494",
 "Apple:200699498",
 "Apple:200699728",
 "Apple:200699730",
@@ -2765,6 +2769,7 @@
 "Arq:433d8cb9-5a19-4ca2-9218-940d4e008ed9",
 "Arq:4db15e30-dac3-44e5-8168-10538d12a4ef",
 "Arq:68edd7bc-79ec-473a-8124-4d1b384fd059",
+"Arq:995ad6af-71b2-43e3-959a-a8c79760f204",
 "Arq:9b53bbd7-98dc-477a-b215-09e8f635b00d",
 "Arq:b0393c4d-af0b-49ad-8ecc-8aaa579d3db0",
 "Arq:bbaf8b97-e7a0-4a1d-810d-abab04f45250",
@@ -3736,6 +3741,7 @@
 "Caltech:11265",
 "Caltech:11274",
 "Caltech:11275",
+"Caltech:11278",
 "Caltech:11285",
 "Camunda:5068058",
 "Canary Technologies:26a4979a-8e52-4e0b-8d81-bac4f05db2a9",
@@ -4527,6 +4533,7 @@
 "Capital One:R1007054",
 "Capital One:R1007058",
 "Capital One:R1007059",
+"Capital One:R1007060",
 "Capital One:R1007102",
 "Capital One:R1007109",
 "Capital One:R1007157",
@@ -4564,6 +4571,7 @@
 "Capital One:R1007602",
 "Capital One:R1007628",
 "Capital One:R1007637",
+"Capital One:R1007767",
 "Capital One:R221589",
 "Capital One:R225766",
 "Capital One:R225774",
@@ -6681,6 +6689,8 @@
 "DRW:8414528",
 "DRW:8417238",
 "DRW:8469580",
+"DRW:8477538",
+"DRW:8488767",
 "DV Trading:4856660",
 "Daloopa:4901352",
 "Daloopa:4901355",
@@ -7232,6 +7242,7 @@
 "Databricks:8923831002",
 "Databricks:8924868002",
 "Databricks:8925851002",
+"Databricks:8926037002",
 "Databricks:8926498002",
 "Databricks:8927179002",
 "Databricks:8927390002",
@@ -7402,6 +7413,7 @@
 "Datadog:8463973",
 "Datadog:8469588",
 "Datadog:8473350",
+"Datadog:8473393",
 "Datadog:8485523",
 "Dataiku:6236320004",
 "Dataiku:6236322004",
@@ -7625,6 +7637,7 @@
 "Discord:8950137002",
 "Discord:8953922002",
 "Discord:8958889002",
+"Discord:8987422002",
 "Discovered Materials:125909",
 "Distill:2595814",
 "Distyl AI:1a44c296-a732-4374-9f8c-a613b17ae37b",
@@ -8291,6 +8304,7 @@
 "Etched:a99318bd-b433-44b7-9600-2ee9533c90a1",
 "Etched:b03aad0f-6915-414c-a65e-9679df9fb1a0",
 "Etched:b065790b-3a5b-4bf2-b5d1-60253f57bf4f",
+"Etched:b3df12eb-21b0-4111-8c2b-983747fed89e",
 "Etched:b4ad6323-3d69-4881-a2db-e3967afbae65",
 "Etched:ba35dfd4-168a-46c9-884a-f02570ad8a99",
 "Etched:bab9e9c5-d0b0-4bac-b784-20a177a6fc3a",
@@ -9063,6 +9077,7 @@
 "Giga:ba9b543d-e85c-4bd1-978b-f838d7a4062f",
 "Giga:d9a89446-1f1a-49c1-8df4-ae67aafe39bb",
 "Giga:ea4abfde-77d8-4a80-878b-c5132163c7f0",
+"Gilgamesh:4779087",
 "GitHub:5285",
 "GitHub:5478",
 "GitHub:5480",
@@ -9160,6 +9175,7 @@
 "GitHub:9153",
 "GitHub:9351",
 "GitHub:9417",
+"GitHub:9450",
 "GitHub:9516",
 "GitHub:9615",
 "GitHub:9648",
@@ -10390,6 +10406,7 @@
 "Google:124491726204084934",
 "Google:124492734806270662",
 "Google:124501792892297926",
+"Google:124520247293027014",
 "Google:124531131008590534",
 "Google:124548522136478406",
 "Google:124581886784611014",
@@ -11041,6 +11058,7 @@
 "Google:142611399284007622",
 "Google:142651980282503878",
 "Google:142657966124737222",
+"Google:142721562779230918",
 "Google:142731402549306054",
 "Google:142743005671891654",
 "Google:142748173322855110",
@@ -12366,13 +12384,17 @@
 "Handshake AI:f632f0c3-0b9c-49a7-984b-de92e18e6d0b",
 "Handshake AI:fb47a304-2ea1-4971-81cd-5183619f9a81",
 "Handshake AI:fc042441-b093-4f16-a308-5c6e8baea669",
+"Handshake AI:fe9f2b1d-8d8f-49d9-bebc-9268f4d9b5da",
 "Happy Returns:4875310",
 "HappyRobot:019a38ba-756c-4c5c-8742-756f101b38c4",
+"HappyRobot:0ab29f7e-a0cb-4422-9a43-2598bd921005",
 "HappyRobot:224e1cd5-4299-483d-a6d6-70e34130ad94",
 "HappyRobot:4061af5c-c35d-4f59-851d-52854facfdb0",
 "HappyRobot:46cff020-a295-4464-a062-94639689654e",
 "HappyRobot:4768c3cb-9a60-40d9-8704-3fa8b5042553",
 "HappyRobot:5726534e-7958-4b4e-8e3c-553025d38cc2",
+"HappyRobot:59620a9a-4893-4fbf-bee9-c8496fe6e28e",
+"HappyRobot:5c4a3dce-db0d-42ff-b86b-adca9abaac99",
 "HappyRobot:6a77a204-ed77-47b5-9868-e2836db16077",
 "HappyRobot:7324dd6c-6c6c-4b05-871a-7da626824252",
 "HappyRobot:875c5335-97a5-4408-a9ae-9fdefdd3b768",
@@ -17509,7 +17531,11 @@
 "Jerry.ai:5215307",
 "Jerry.ai:5243695",
 "Jerry.ai:5243698",
+"Jerry.ai:5316386",
+"Jerry.ai:5316387",
 "Jerry.ai:5316391",
+"Jerry.ai:5316394",
+"Jerry.ai:5316396",
 "Jerry.ai:5316398",
 "Jerry:0081a0a9-e34a-4932-bf55-f6737a17b46a",
 "Jerry:116371de-dea9-4aca-9dc5-3cef99ab6ea8",
@@ -18660,6 +18686,7 @@
 "Mercury:6284031004",
 "Mercury:6289483004",
 "Mercury:6292158004",
+"Mercury:6293627004",
 "Merge:5101756",
 "Merge:5151107",
 "Meshy:20a6a5bc-5030-4102-bf80-64dd79e4526a",
@@ -18820,6 +18847,7 @@
 "Microsoft:200062548",
 "Microsoft:200062869",
 "Microsoft:200063217",
+"Microsoft:200063221",
 "Microsoft:200063228",
 "Microsoft:200063240",
 "Microsoft:200063249",
@@ -18922,6 +18950,7 @@
 "Microsoft:200070037",
 "Microsoft:200070052",
 "Microsoft:200070120",
+"Microsoft:200070279",
 "Microsoft:200070368",
 "Microsoft:200070393",
 "Microsoft:200070415",
@@ -21810,6 +21839,7 @@
 "Nex:5137820",
 "Nex:5177691",
 "Nex:5305557",
+"NextCode Group:5319127",
 "Nextdoor:4708012",
 "Nextdoor:4970246",
 "Nextdoor:5101893",
@@ -22574,6 +22604,7 @@
 "OpenAI:3254f6a7-6353-4a77-beec-f37b832c99ae",
 "OpenAI:329fe50f-7701-4f07-982d-a4e10cbec236",
 "OpenAI:32a314f3-17d6-4f94-ba1b-88076d9ac4f4",
+"OpenAI:3387b210-e788-4d36-b284-be9fa26b3080",
 "OpenAI:33acf0e2-5c11-46d7-9dc9-417f5537139b",
 "OpenAI:340c0c22-8d8f-4232-b17e-f642b64c25c3",
 "OpenAI:341a5ad4-9134-4bad-88e1-2ce0f70bf519",
@@ -23746,6 +23777,7 @@
 "Oracle:353655",
 "Oracle:353657",
 "Oracle:353658",
+"Oracle:353759",
 "Oracle:353800",
 "Oracle:353803",
 "Oracle:353823",
@@ -25170,6 +25202,7 @@
 "Pinterest:8258175",
 "Pinterest:8262940",
 "Pinterest:8267725",
+"Pinterest:8268923",
 "Pinterest:8269069",
 "Pinterest:8274384",
 "Pinterest:8274387",
@@ -25777,6 +25810,7 @@
 "Rad AI:5231375",
 "Rad AI:5241017",
 "Radical Numerics:5015943",
+"Radical Numerics:5316436",
 "Radical:130100",
 "Radical:130101",
 "Radimal:3909956",
@@ -26442,6 +26476,7 @@
 "Robinhood:8346036",
 "Robinhood:8346658",
 "Robinhood:8348038",
+"Robinhood:8348044",
 "Robinhood:8354333",
 "Robinhood:8355577",
 "Robinhood:8355584",
@@ -26709,6 +26744,7 @@
 "Roblox:8364312",
 "Roblox:8366921",
 "Roblox:8379556",
+"Roblox:8381857",
 "Roblox:8383958",
 "Roblox:8384186",
 "Roblox:8386818",
@@ -28322,6 +28358,7 @@
 "Snowflake:b67291f8-f05d-4c29-ac08-55b831f2861d",
 "Snowflake:b6fed204-3317-43ba-b87b-f045e4cf8d68",
 "Snowflake:b81e83f8-ad8e-420a-b8dd-2c4c919d8777",
+"Snowflake:b829a2ed-e034-4b0a-a9c2-138b1e577f5b",
 "Snowflake:b861ddac-1fc4-4e42-9cde-a81be6f00fe2",
 "Snowflake:b93dd7ef-bb2b-4cc5-aef6-19576a7157fb",
 "Snowflake:b99ba76c-0938-4a41-931b-d1fb2543126c",
@@ -28363,6 +28400,7 @@
 "Snowflake:e8b43774-6ade-4c0a-ab68-9d92fc4ace7b",
 "Snowflake:eb080f61-42f2-4bec-91d3-9c0466ea5918",
 "Snowflake:eb7a8f73-6b3d-4020-a9dd-c565109f5342",
+"Snowflake:ec3a2950-4e2d-4bc5-a4cf-361e44cfc333",
 "Snowflake:ecd08904-f188-4336-bf8c-f75f97df1a02",
 "Snowflake:ed2af114-3dd7-4f9d-8c26-24dd4b26a754",
 "Snowflake:ed704306-6585-4a76-ba8c-d23565ae6b9c",
@@ -30381,6 +30419,7 @@
 "Thatch:5461158008",
 "Thatch:5462155008",
 "Thatch:5501889008",
+"Thatch:5510284008",
 "The Agency Fund:5137893",
 "The Agency Fund:5269009",
 "The Agency Fund:5269010",
@@ -32021,11 +32060,13 @@
 "Wells Fargo:R-591627",
 "Wells Fargo:R-591633",
 "Wells Fargo:R-591634",
+"Wells Fargo:R-592195",
 "Wells Fargo:R-592269",
 "Wells Fargo:R-592327",
 "Wells Fargo:R-592456",
 "Wells Fargo:R-592457",
 "Wells Fargo:R-592467",
+"Wells Fargo:R-592687",
 "WhatBytes:4235690",
 "Whatnot:5187015",
 "White Circle:1a5253d6-1ef1-4db8-9eb6-008be4d03bff",
@@ -35446,7 +35487,7 @@
 ]
 },
 "agencyenterprise": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "AE Studio",
@@ -40603,11 +40644,11 @@
 "jobs": []
 },
 "brex": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "briidgeone": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Briidge.one",
@@ -41457,7 +41498,7 @@
 ]
 },
 "characterai": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "checkhq": {
@@ -43575,7 +43616,7 @@
 ]
 },
 "code-for-america": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Code for America",
@@ -43608,17 +43649,6 @@
 "url": "https://wellfound.com/jobs/4901398-director-product-marketing",
 "posted": "2026-10-28T10:10:34Z",
 "pay": "$144k \u2013 $176k",
-"no_sponsor": false
-},
-{
-"company": "Code for America",
-"id": "4846297",
-"title": "Associate Director, Government Partnerships",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4846297-associate-director-government-partnerships",
-"posted": "2026-10-15T08:11:21Z",
-"pay": "$109k \u2013 $133k",
 "no_sponsor": false
 }
 ]
@@ -43899,7 +43929,7 @@
 "jobs": []
 },
 "concurrencehq": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Concurrence",
@@ -44491,7 +44521,7 @@
 ]
 },
 "cookunity": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "coreshield-technologies": {
@@ -48534,7 +48564,7 @@
 ]
 },
 "elasticsearch": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Elastic",
@@ -50768,7 +50798,7 @@
 ]
 },
 "flexbase-6": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Flexbase",
@@ -50982,7 +51012,7 @@
 ]
 },
 "flipcx": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "flox-dev": {
@@ -53422,7 +53452,7 @@
 ]
 },
 "gradient-ai-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "gray-swan-ai": {
@@ -55619,226 +55649,226 @@
 ]
 },
 "jerry-ai-1": {
-"fetched": "2026-12-13",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Jerry.ai",
-"id": "5245666",
-"title": "Remote Sales Representative - Fintech",
-"location": "Remote (United States); Houston",
-"remote": true,
-"url": "https://wellfound.com/jobs/5245666-remote-sales-representative-fintech",
-"posted": "2026-12-09T00:57:52Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "4797252",
-"title": "Remote Inbound Sales Agent (Fintech)",
-"location": "Remote (United States); Tampa; Nashville",
-"remote": true,
-"url": "https://wellfound.com/jobs/4797252-remote-inbound-sales-agent-fintech",
-"posted": "2026-12-09T00:57:49Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5245665",
-"title": "Licensed Insurance Sales Agent | 100% Remote",
-"location": "Remote (United States); Las Vegas",
-"remote": true,
-"url": "https://wellfound.com/jobs/5245665-licensed-insurance-sales-agent-100-remote",
-"posted": "2026-12-09T00:57:46Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5245664",
-"title": "Customer Service Agent (Remote, Tech Startup)",
-"location": "Remote (United States); Augusta",
-"remote": true,
-"url": "https://wellfound.com/jobs/5245664-customer-service-agent-remote-tech-startup",
-"posted": "2026-12-09T00:57:37Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5245663",
-"title": "Customer Experience Advocate (Remote, Insurance Tech Startup)",
-"location": "Jacksonville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5245663-customer-experience-advocate-remote-insurance-tech-startup",
-"posted": "2026-12-09T00:57:34Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5245662",
-"title": "Customer Experience Advocate (Remote, Insurance Tech Startup)",
-"location": "Remote (United States); Augusta",
-"remote": true,
-"url": "https://wellfound.com/jobs/5245662-customer-experience-advocate-remote-insurance-tech-startup",
-"posted": "2026-12-09T00:57:32Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5245661",
-"title": "Customer Care Associate - Retail & Hospitality Backgrounds Welcome (Remote)",
-"location": "Remote (United States); Albany",
-"remote": true,
-"url": "https://wellfound.com/jobs/5245661-customer-care-associate-retail-hospitality-backgrounds-welcome-remote",
-"posted": "2026-12-09T00:57:28Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5243698",
+"id": "5316398",
 "title": "Staff Data Scientist (growth-stage startup)",
 "location": "Remote (United States); New York",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243698-staff-data-scientist-growth-stage-startup",
-"posted": "2026-12-08T00:54:35Z",
+"url": "https://wellfound.com/jobs/5316398-staff-data-scientist-growth-stage-startup",
+"posted": "2026-12-15T00:54:33Z",
 "pay": "$200k \u2013 $230k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243697",
+"id": "5316397",
+"title": "Sr. Talent Acquisition Partner",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316397-sr-talent-acquisition-partner",
+"posted": "2026-12-15T00:54:32Z",
+"pay": "$120k \u2013 $160k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316396",
+"title": "Senior Product Manager, Retention (5M to 50M users)",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316396-senior-product-manager-retention-5m-to-50m-users",
+"posted": "2026-12-15T00:54:30Z",
+"pay": "$160k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316395",
+"title": "Senior Product Manager, New Products (0-1)",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316395-senior-product-manager-new-products-0-1",
+"posted": "2026-12-15T00:54:28Z",
+"pay": "$160k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316394",
+"title": "Senior Product Manager (2x YC founder mentorship)",
+"location": "Remote (United States); Palo Alto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316394-senior-product-manager-2x-yc-founder-mentorship",
+"posted": "2026-12-15T00:54:26Z",
+"pay": "$160k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316393",
 "title": "Senior Manager, Business Operations (growth-stage startup)",
 "location": "Remote (United States); New York",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243697-senior-manager-business-operations-growth-stage-startup",
-"posted": "2026-12-08T00:54:32Z",
+"url": "https://wellfound.com/jobs/5316393-senior-manager-business-operations-growth-stage-startup",
+"posted": "2026-12-15T00:54:24Z",
 "pay": "$200k \u2013 $230k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243696",
+"id": "5316392",
 "title": "Senior Growth Copywriter",
 "location": "Remote (United States, Canada); United States",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243696-senior-growth-copywriter",
-"posted": "2026-12-08T00:54:30Z",
+"url": "https://wellfound.com/jobs/5316392-senior-growth-copywriter",
+"posted": "2026-12-15T00:54:22Z",
 "pay": "$120k \u2013 $165k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243695",
+"id": "5316391",
 "title": "Senior Data Scientist (growth-stage startup)",
 "location": "Remote (United States); New York",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243695-senior-data-scientist-growth-stage-startup",
-"posted": "2026-12-08T00:54:28Z",
+"url": "https://wellfound.com/jobs/5316391-senior-data-scientist-growth-stage-startup",
+"posted": "2026-12-15T00:54:20Z",
 "pay": "$160k \u2013 $190k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243694",
+"id": "5316390",
 "title": "Senior Conversion Copywriter, Growth",
 "location": "Remote (United States, Canada); United States",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243694-senior-conversion-copywriter-growth",
-"posted": "2026-12-08T00:54:25Z",
+"url": "https://wellfound.com/jobs/5316390-senior-conversion-copywriter-growth",
+"posted": "2026-12-15T00:54:18Z",
 "pay": "$120k \u2013 $165k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243693",
-"title": "Senior Compliance Lead, Insurance Operations",
-"location": "Remote (United States); Chicago",
-"remote": true,
-"url": "https://wellfound.com/jobs/5243693-senior-compliance-lead-insurance-operations",
-"posted": "2026-12-08T00:54:24Z",
-"pay": "$70k \u2013 $100k",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5243692",
+"id": "5316389",
 "title": "Senior Associate, Business Operations (growth-stage startup)",
 "location": "Remote (United States); New York",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243692-senior-associate-business-operations-growth-stage-startup",
-"posted": "2026-12-08T00:54:21Z",
+"url": "https://wellfound.com/jobs/5316389-senior-associate-business-operations-growth-stage-startup",
+"posted": "2026-12-15T00:54:16Z",
 "pay": "$140k \u2013 $160k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243691",
-"title": "Remote Sales Associate - Retail/Service Backgrounds Welcome!",
-"location": "Remote (United States); New York",
+"id": "5316388",
+"title": "Remote Insurance Agent, Sales or Service (Tech Startup)",
+"location": "Remote (United States); Augusta",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243691-remote-sales-associate-retail-service-backgrounds-welcome",
-"posted": "2026-12-08T00:54:19Z",
+"url": "https://wellfound.com/jobs/5316388-remote-insurance-agent-sales-or-service-tech-startup",
+"posted": "2026-12-15T00:54:13Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243690",
+"id": "5316387",
+"title": "Product Manager-in-Training (YC cofounder/CEO-led)",
+"location": "Remote (United States); Palo Alto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316387-product-manager-in-training-yc-cofounder-ceo-led",
+"posted": "2026-12-15T00:54:10Z",
+"pay": "$130k \u2013 $160k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316386",
+"title": "Product Manager (2x YC founder mentorship)",
+"location": "Remote (United States); Palo Alto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316386-product-manager-2x-yc-founder-mentorship",
+"posted": "2026-12-15T00:54:09Z",
+"pay": "$130k \u2013 $160k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316385",
 "title": "People Operations Generalist",
 "location": "Remote (United States, Canada); Palo Alto",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243690-people-operations-generalist",
-"posted": "2026-12-08T00:54:16Z",
+"url": "https://wellfound.com/jobs/5316385-people-operations-generalist",
+"posted": "2026-12-15T00:54:07Z",
 "pay": "$80k \u2013 $100k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243689",
+"id": "5316384",
 "title": "People Operations & Compliance Specialist",
 "location": "Remote (United States, Canada); Palo Alto",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243689-people-operations-compliance-specialist",
-"posted": "2026-12-08T00:54:15Z",
+"url": "https://wellfound.com/jobs/5316384-people-operations-compliance-specialist",
+"posted": "2026-12-15T00:54:06Z",
 "pay": "$80k \u2013 $100k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243688",
-"title": "Insurance Sales & Service Associate (Remote, Tech Startup)",
-"location": "Remote (United States); Phoenix",
+"id": "5316381",
+"title": "Insurtech Sales Advocate - Remote",
+"location": "Remote (United States); Fayetteville",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243688-insurance-sales-service-associate-remote-tech-startup",
-"posted": "2026-12-08T00:54:11Z",
+"url": "https://wellfound.com/jobs/5316381-insurtech-sales-advocate-remote",
+"posted": "2026-12-15T00:54:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243687",
-"title": "Insurance Compliance & Automation Lead (Remote)",
-"location": "Remote (United States); Austin; Tampa",
+"id": "5316379",
+"title": "HR Generalist",
+"location": "Remote (United States, Canada); Palo Alto",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243687-insurance-compliance-automation-lead-remote",
-"posted": "2026-12-08T00:54:08Z",
-"pay": "$70k \u2013 $100k",
+"url": "https://wellfound.com/jobs/5316379-hr-generalist",
+"posted": "2026-12-15T00:53:55Z",
+"pay": "$80k \u2013 $100k",
 "no_sponsor": false
 },
 {
 "company": "Jerry.ai",
-"id": "5243686",
-"title": "HR Generalist",
-"location": "Remote (United States, Canada); Palo Alto",
+"id": "5316378",
+"title": "Head of Creative",
+"location": "Remote (United States); New York",
 "remote": true,
-"url": "https://wellfound.com/jobs/5243686-hr-generalist",
-"posted": "2026-12-08T00:54:05Z",
-"pay": "$80k \u2013 $100k",
+"url": "https://wellfound.com/jobs/5316378-head-of-creative",
+"posted": "2026-12-15T00:53:53Z",
+"pay": "$180k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316376",
+"title": "Growth Copywriter",
+"location": "Remote (United States, Canada); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316376-growth-copywriter",
+"posted": "2026-12-15T00:53:50Z",
+"pay": "$100k \u2013 $145k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316374",
+"title": "Customer Service Agent (Remote, Tech Startup)",
+"location": "Remote (United States); Augusta",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316374-customer-service-agent-remote-tech-startup",
+"posted": "2026-12-15T00:53:47Z",
+"pay": "",
 "no_sponsor": false
 }
 ]
@@ -56421,7 +56451,7 @@
 ]
 },
 "karnival": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "kepler": {
@@ -56600,8 +56630,85 @@
 ]
 },
 "klaviyo": {
-"fetched": "2026-12-12",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Klaviyo",
+"id": "5319845",
+"title": "Manager, Secure Architecture and Development Operations",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5319845-manager-secure-architecture-and-development-operations",
+"posted": "2026-12-15T21:13:06Z",
+"pay": "$175k \u2013 $262k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5318624",
+"title": "Senior HR Business Partner, APAC",
+"location": "Sydney",
+"remote": false,
+"url": "https://wellfound.com/jobs/5318624-senior-hr-business-partner-apac",
+"posted": "2026-12-15T11:12:52Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5315003",
+"title": "Principal Engineer, Enterprise Scalability - Remote",
+"location": "Remote (United States); Chicago; Denver; New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5315003-principal-engineer-enterprise-scalability-remote",
+"posted": "2026-12-14T21:12:55Z",
+"pay": "$244k \u2013 $366k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5315002",
+"title": "Principal Engineer, Enterprise Scalability",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5315002-principal-engineer-enterprise-scalability",
+"posted": "2026-12-14T21:12:53Z",
+"pay": "$244k \u2013 $366k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5315001",
+"title": "Director, Professional Services, EMEA",
+"location": "Dublin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5315001-director-professional-services-emea",
+"posted": "2026-12-14T21:12:51Z",
+"pay": "\u20ac132k \u2013 \u20ac198k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5315000",
+"title": "Sr. Customer Success Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5315000-sr-customer-success-manager",
+"posted": "2026-12-14T21:12:50Z",
+"pay": "$94k \u2013 $141k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5314999",
+"title": "IT Specialist",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314999-it-specialist",
+"posted": "2026-12-14T21:12:48Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Klaviyo",
 "id": "5305506",
@@ -56725,17 +56832,6 @@
 },
 {
 "company": "Klaviyo",
-"id": "5177486",
-"title": "Head of Marketing, Asia",
-"location": "Boston; Denver; Singapore; San Francisco; London; Sydney; Dublin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5177486-head-of-marketing-asia",
-"posted": "2026-12-03T11:13:53Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
 "id": "5164808",
 "title": "Principal Engineer - Data Infrastructure",
 "location": "Boston",
@@ -56754,72 +56850,6 @@
 "url": "https://wellfound.com/jobs/5159335-customer-growth-account-executive-commercial",
 "posted": "2026-12-02T11:14:03Z",
 "pay": "$56k \u2013 $102k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5153977",
-"title": "Sales Open House! Customer Growth Account Executives - 12/17",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5153977-sales-open-house-customer-growth-account-executives-12-17",
-"posted": "2026-12-01T21:13:45Z",
-"pay": "$56k \u2013 $102k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5150961",
-"title": "Lead Analyst - Generalist",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150961-lead-analyst-generalist",
-"posted": "2026-11-30T21:15:13Z",
-"pay": "$140k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5143402",
-"title": "Lead Security Engineer, Cloud Infrastructure",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5143402-lead-security-engineer-cloud-infrastructure",
-"posted": "2026-11-27T21:12:32Z",
-"pay": "$175k \u2013 $262k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5138162",
-"title": "Commercial Account Executive, France",
-"location": "Dublin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5138162-commercial-account-executive-france",
-"posted": "2026-11-26T21:12:22Z",
-"pay": "\u20ac57k \u2013 \u20ac57k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5137805",
-"title": "Customer Growth Account Executive - France",
-"location": "Dublin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137805-customer-growth-account-executive-france",
-"posted": "2026-11-25T21:13:41Z",
-"pay": "\u20ac57k \u2013 \u20ac57k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5137804",
-"title": "Customer Growth Account Executive - Eastern Europe",
-"location": "Dublin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137804-customer-growth-account-executive-eastern-europe",
-"posted": "2026-11-25T21:13:40Z",
-"pay": "\u20ac57k \u2013 \u20ac57k",
 "no_sponsor": false
 }
 ]
@@ -57456,7 +57486,7 @@
 ]
 },
 "lapel": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Lapel",
@@ -57949,7 +57979,7 @@
 ]
 },
 "leading-bird-company": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "leaflink": {
@@ -58003,7 +58033,7 @@
 ]
 },
 "lightfield-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Lightfield",
@@ -60886,7 +60916,7 @@
 "jobs": []
 },
 "methodfi": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Method Financial",
@@ -60924,12 +60954,12 @@
 {
 "company": "Method Financial",
 "id": "5160344",
-"title": "Senior Technical Recruiter",
+"title": "Technical Recruiter",
 "location": "New York",
 "remote": false,
-"url": "https://wellfound.com/jobs/5160344-senior-technical-recruiter",
+"url": "https://wellfound.com/jobs/5160344-technical-recruiter",
 "posted": "2026-12-02T12:23:38Z",
-"pay": "$150k \u2013 $180k",
+"pay": "$130k \u2013 $180k",
 "no_sponsor": false
 },
 {
@@ -67214,7 +67244,7 @@
 "jobs": []
 },
 "pave-3": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "payhawk": {
@@ -68041,7 +68071,7 @@
 "jobs": []
 },
 "plato-so": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Plato.so",
@@ -69573,7 +69603,7 @@
 ]
 },
 "quora": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Quora",
@@ -70507,7 +70537,7 @@
 ]
 },
 "reflow-5": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Reflow",
@@ -72004,7 +72034,7 @@
 ]
 },
 "scale-ai": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "scan-com-3": {
@@ -72358,7 +72388,7 @@
 ]
 },
 "secfix": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Secfix",
@@ -73938,7 +73968,7 @@
 ]
 },
 "singlestore": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "siro-ai": {
@@ -76000,7 +76030,7 @@
 ]
 },
 "steinnlabspvtltd": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Steinn Labs",
@@ -76405,11 +76435,11 @@
 ]
 },
 "stockx": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "stripe": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Stripe",
@@ -76634,8 +76664,63 @@
 ]
 },
 "stuut-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Stuut",
+"id": "5316294",
+"title": "Field Readiness & Enablement Lead",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316294-field-readiness-enablement-lead",
+"posted": "2026-12-15T00:44:50Z",
+"pay": "$140k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4824281",
+"title": "Design Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4824281-design-engineer",
+"posted": "2026-12-15T00:44:48Z",
+"pay": "$190k \u2013 $240k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4903853",
+"title": "Enterprise Account Executive - London (German or French Speaking Preferred)",
+"location": "Dublin",
+"remote": false,
+"url": "https://wellfound.com/jobs/4903853-enterprise-account-executive-london-german-or-french-speaking-preferred",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$310k \u2013 $375k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4722457",
+"title": "Enterprise Account Executive",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4722457-enterprise-account-executive",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$300k \u2013 $400k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "3363320",
+"title": "Account Executive",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/3363320-account-executive",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$310k \u2013 $375k \u2022 0.1% \u2013 0.5%",
+"no_sponsor": false
+},
 {
 "company": "Stuut",
 "id": "4810148",
@@ -76667,17 +76752,6 @@
 "url": "https://wellfound.com/jobs/4718935-customer-success-director",
 "posted": "2026-12-11T12:45:22Z",
 "pay": "$220k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "3363320",
-"title": "Account Executive",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/3363320-account-executive",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$310k \u2013 $375k \u2022 0.1% \u2013 0.5%",
 "no_sponsor": false
 },
 {
@@ -76726,17 +76800,6 @@
 },
 {
 "company": "Stuut",
-"id": "4722457",
-"title": "Enterprise Account Executive",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4722457-enterprise-account-executive",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$300k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
 "id": "4995422",
 "title": "Head of Business Process Outsourcer (BPO) Partnerships",
 "location": "Remote (United States); New York City",
@@ -76781,17 +76844,6 @@
 },
 {
 "company": "Stuut",
-"id": "4903853",
-"title": "Enterprise Account Executive - London (German or French Speaking Preferred)",
-"location": "Dublin",
-"remote": false,
-"url": "https://wellfound.com/jobs/4903853-enterprise-account-executive-london-german-or-french-speaking-preferred",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "$310k \u2013 $375k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
 "id": "4664646",
 "title": "ISV & Marketplace Partnerships, Lead",
 "location": "New York City; San Francisco",
@@ -76832,28 +76884,6 @@
 "url": "https://wellfound.com/jobs/4995424-product-marketing-manager",
 "posted": "2026-11-06T00:47:54Z",
 "pay": "$200k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "3834594",
-"title": "Data Engineer",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/3834594-data-engineer",
-"posted": "2026-11-03T00:00:00Z",
-"pay": "$150k \u2013 $220k \u2022 0.01% \u2013 0.2%",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "2898971",
-"title": "Member of the Technical Staff \u2014 Applied AI, Fullstack",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/2898971-member-of-the-technical-staff-applied-ai-fullstack",
-"posted": "2026-11-03T00:00:00Z",
-"pay": "$150k \u2013 $220k \u2022 0.1% \u2013 0.5%",
 "no_sponsor": false
 }
 ]
@@ -78707,7 +78737,7 @@
 ]
 },
 "the-college-board": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "College Board",
@@ -79899,7 +79929,7 @@
 ]
 },
 "tonbo-imaging-pvt-ltd": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Tonbo Imaging Pvt.Ltd",
@@ -80381,7 +80411,7 @@
 ]
 },
 "travefy": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Travefy",
@@ -81324,7 +81354,7 @@
 "jobs": []
 },
 "unifize-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "unite-us": {
@@ -82007,7 +82037,7 @@
 ]
 },
 "vdart-7": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "VDart",
@@ -83702,7 +83732,7 @@
 ]
 },
 "vidoc-security-lab-1": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Vidoc Security Lab",
@@ -84715,8 +84745,19 @@
 ]
 },
 "waymo": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
+{
+"company": "Waymo",
+"id": "5316724",
+"title": "Staff Technical Lead Manager,Driver Refinement and Validation",
+"location": "Mountain View",
+"remote": false,
+"url": "https://wellfound.com/jobs/5316724-staff-technical-lead-manager-driver-refinement-and-validation",
+"posted": "2026-12-13T07:54:38Z",
+"pay": "$251k \u2013 $310k",
+"no_sponsor": false
+},
 {
 "company": "Waymo",
 "id": "5312231",
@@ -84925,17 +84966,6 @@
 "posted": "2026-12-11T06:16:26Z",
 "pay": "$213k \u2013 $263k",
 "no_sponsor": false
-},
-{
-"company": "Waymo",
-"id": "5184414",
-"title": "Machine Learning Engineer, DRV, Scenes",
-"location": "San Francisco; Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5184414-machine-learning-engineer-drv-scenes",
-"posted": "2026-12-01T17:09:06Z",
-"pay": "$175k \u2013 $215k",
-"no_sponsor": false
 }
 ]
 },
@@ -85059,7 +85089,7 @@
 ]
 },
 "withspotme": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "wolters-kluwer": {
@@ -85738,7 +85768,7 @@
 ]
 },
 "workhelix": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": []
 },
 "writer-ai": {
@@ -86060,7 +86090,7 @@
 ]
 },
 "xoxoday": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "Xoxoday",
@@ -86192,17 +86222,6 @@
 "url": "https://wellfound.com/jobs/4897444-finance-manager",
 "posted": "2026-10-27T06:37:30Z",
 "pay": "\u20b914L \u2013 \u20b925L",
-"no_sponsor": false
-},
-{
-"company": "Xoxoday",
-"id": "4289732",
-"title": "Hubspot CRM Manager",
-"location": "Bangalore Urban",
-"remote": false,
-"url": "https://wellfound.com/jobs/4289732-hubspot-crm-manager",
-"posted": "2026-10-15T05:32:02Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -86623,7 +86642,7 @@
 "jobs": []
 },
 "zentrades-3": {
-"fetched": "2026-12-14",
+"fetched": "2026-12-15",
 "jobs": [
 {
 "company": "ZenTrades",
@@ -86678,28 +86697,6 @@
 "url": "https://wellfound.com/jobs/4881312-account-executive-sales-ae",
 "posted": "2026-10-22T21:44:09Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "ZenTrades",
-"id": "4849777",
-"title": "Customer success- Account Manager",
-"location": "Pune",
-"remote": false,
-"url": "https://wellfound.com/jobs/4849777-customer-success-account-manager",
-"posted": "2026-10-15T15:50:51Z",
-"pay": "\u20b97L \u2013 \u20b910L",
-"no_sponsor": false
-},
-{
-"company": "ZenTrades",
-"id": "4849741",
-"title": "Customer Success - Account Manager",
-"location": "Pune",
-"remote": false,
-"url": "https://wellfound.com/jobs/4849741-customer-success-account-manager",
-"posted": "2026-10-15T12:30:36Z",
-"pay": "\u20b98L \u2013 \u20b910L",
 "no_sponsor": false
 }
 ]
