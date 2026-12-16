@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 696  |  Unresolved: 359
+# Resolved: 695  |  Unresolved: 356
 
 companies:
   1Password:
@@ -670,9 +670,6 @@ companies:
   Dataiku:
     ats: greenhouse
     slug: dataiku
-  Datree:
-    ats: yc
-    slug: datree
   David AI:
     ats: ashby
     slug: david-ai
@@ -2879,7 +2876,6 @@ unresolved:
 - One More Game
 - FRVR
 - PortalOne
-- Elodie Games
 - Audius
 - Virtually Human Studio
 - Playco
@@ -3000,7 +2996,6 @@ unresolved:
 - Prompt Security
 - Raven.io
 - RemoteThreat
-- Resonance Security
 - SplxAI
 - Vero Security
 - VibeSec
@@ -3030,7 +3025,6 @@ unresolved:
 - Wanderlog
 - Increase
 - Grep AI
-- Airtrain AI
 - Shepherd Robotics
 - Almond
 - Toma
@@ -3705,7 +3699,6 @@ stages:
   - BukuWarung
   - Clerk
   - CoinTracker
-  - Datree
   - Deed
   - Doppler
   - Duffel

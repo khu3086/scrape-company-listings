@@ -38,6 +38,7 @@ OUT = f"{HERE}/board.html"
 INTERVIEW = f"{HERE}/interview.json"
 WATCH = f"{HERE}/watchlist.json"
 LINKEDIN_JOBS = f"{HERE}/linkedin_jobs.json"  # roles the Mac-only LinkedIn run found (pushed by scrape.py)
+COMPANIES = f"{HERE}/companies.json"  # every tracked company: what they do, stage, last round, founders ("Companies" tab)
 NOJOB = f"{HERE}/nojob.json"   # companies with no scrapeable job board: LinkedIn page + stage ("No job board" tab)   # hand-picked startups (LinkedIn page + total raised) shown in the Recently funded tab   # interview question bank shown in the "Interview prep" tab
 PORT = 8765
 BLR_RE = re.compile(r"bengaluru|bangalore", re.I)
@@ -261,7 +262,9 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
         text = " ".join(str(c.get(k) or "") for k in ("company", "focus", "category"))
         c["fit"] = [label for label, rx in areas if rx.search(text)]
         c["funded"] = _last_event(c.get("stage_detail", ""))
-    data = json.dumps({"meta": meta, "jobs": rows, "funded": funded, "interview": interview, "nojob": nojob},
+    companies = company_rows(rows, nojob, areas)
+    data = json.dumps({"meta": meta, "jobs": rows, "funded": funded, "interview": interview, "nojob": nojob,
+                       "companies": companies},
                       separators=(",", ":"))
     page = TEMPLATE.replace("/*DATA*/null", data.replace("</", "<\\/"))
     page = page.replace("{{NAME}}", html.escape(meta["name"]))
@@ -269,6 +272,37 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
         f.write(page)
     print(f"Wrote {out}: {len(rows)} openings ({len(jobs)} postings), "
           f"{sum(1 for r in rows if r['score'] >= 50)} scoring 50+.", file=sys.stderr)
+
+
+def company_rows(rows, nojob, areas):
+    """Directory of every tracked company (companies.json), with live open-role counts and LinkedIn pages."""
+    try:
+        with open(COMPANIES) as f:
+            comps = json.load(f).get("companies", [])
+    except (OSError, ValueError):
+        return []
+    with open(scrape.COMPANIES_YAML) as f:
+        doc = yaml.safe_load(f) or {}
+    has_board = set(doc.get("companies") or {})
+    li_ids = doc.get("linkedin_ids") or {}
+    li = {c["company"]: c.get("linkedin") for c in nojob if c.get("linkedin")}
+    try:
+        with open(WATCH) as f:
+            li.update({c["company"]: c["linkedin"] for c in json.load(f).get("companies", []) if c.get("linkedin")})
+    except (OSError, ValueError):
+        pass
+    roles = {}
+    for g in rows:
+        roles[g["company"]] = roles.get(g["company"], 0) + 1
+    out = []
+    for c in comps:
+        n = c["name"]
+        c = dict(c, roles=roles.get(n, 0), board=n in has_board,
+                 linkedin=li.get(n) or (f"https://www.linkedin.com/company/{li_ids[n]}/" if n in li_ids else ""))
+        text = " ".join(str(c.get(k) or "") for k in ("name", "what", "sector"))
+        c["fit"] = [label for label, rx in areas if rx.search(text)]
+        out.append(c)
+    return out
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -391,6 +425,9 @@ input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);
 .row2{display:flex;gap:16px;align-items:center;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-bottom:10px}
 .row2 label{display:flex;gap:6px;align-items:center}
 .count{margin-left:auto}
+.chip.st{font-weight:600;background:var(--accent);color:var(--accent-ink)}.chip.st-saved{background:var(--chip);color:var(--ink);outline:1px solid var(--accent)}
+.card.done{box-shadow:inset 4px 0 var(--accent)}.card.done-saved{box-shadow:inset 4px 0 var(--line)}
+.card.done:not(.done-saved) .t a{color:var(--muted)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:start}
 .score{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;border:3px solid currentColor}
 .t{font-weight:600;font-size:15px}
@@ -413,6 +450,12 @@ input[type=search],select{font:inherit;color:var(--ink);background:var(--panel);
 .mode{font-size:12px;color:var(--muted)}
 .mode a{color:var(--accent)}
 .found{font-size:12px}
+.co{display:grid;grid-template-columns:1fr auto;gap:6px 18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.co p{margin:0;overflow-wrap:anywhere}.co-n{font-weight:600;font-size:15px}.co-n a{color:var(--ink)}.co-n span{font-weight:400;color:var(--muted);font-size:12.5px;margin-left:8px}
+.co-w{font-size:14px;margin-top:2px}.co-f{color:var(--muted);font-size:12.5px;margin-top:4px}.co-f a{color:var(--muted)}.co-f a:hover{color:var(--accent)}
+.co-side{text-align:right;font-size:13px;display:flex;flex-direction:column;gap:2px;align-items:flex-end}
+.co-l{display:flex;gap:10px;align-items:center;margin-top:6px}.co-l a{color:var(--muted);font-size:12.5px}.co-l a.btn{font-size:12.5px;padding:4px 10px;text-decoration:none}.co-l a.btn.primary{color:var(--accent-ink)}
+@media (max-width:640px){.co{grid-template-columns:1fr}.co-side{text-align:left;align-items:flex-start}}
 .iq-group h2{font-size:17px;margin:22px 0 8px;display:flex;gap:8px;align-items:baseline}
 .iq-group h2 span,.iq-h span{font-size:12px;color:var(--muted);font-weight:500}
 .iq{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:8px}
@@ -470,6 +513,14 @@ mark{background:var(--good-bg);color:inherit;border-radius:3px}
   <label>Company <select id="iqwho"><option value="">All companies</option></select></label>
   <span class="count" id="iqcount"></span>
 </div>
+<div class="row2" id="cobar" hidden>
+  <label>Stage <select id="costage"><option value="">All stages</option></select></label>
+  <label>Sector <select id="cosector"><option value="">All sectors</option></select></label>
+  <label>Sort <select id="cosort"><option value="stage">By stage</option><option value="recent">Last round (newest)</option><option value="roles">Most open roles</option><option value="name">Name A–Z</option></select></label>
+  <label><input type="checkbox" id="cohiring"> Hiring now</label>
+  <label><input type="checkbox" id="cofit"> Fits my areas</label>
+  <span class="count" id="cocount"></span>
+</div>
 <div class="row2" id="njbar" hidden>
   <label>Stage <select id="njstage"><option value="">All stages</option></select></label>
   <label>Experience fit <select id="njfit"><option value="">Any company</option><option value="*">Fits any of my areas</option></select></label>
@@ -487,10 +538,14 @@ const REGIONS = {contract:"Contract openings", india:"India & Remote", us_h1b:"U
 const STAGES = {research:"Research lab", public:"Public / big co", late:"Late stage", series_c:"Series C", series_b:"Series B", series_a:"Series A", seed:"Seed", pre_seed:"Pre-seed", contract:"Contract platform", other:"Other"};
 const STATUS = {saved:"Saved", applied:"Applied", interview:"Interviewing", offer:"Offer", rejected:"Rejected", hidden:"Hidden"};
 const KINDS = {engineering:"Engineering", fde:"Forward deployed", science:"Scientist", security:"Security", product:"Product management"};
-const TABS = [["review","To review"],["saved","Saved"],["applied","Applied"],["hidden","Hidden"],["funded","Recently funded"],["interview","Interview prep"],["nojob","No job board"]];
+const TABS = [["review","To review"],["saved","Saved"],["applied","Applied"],["hidden","Hidden"],["companies","Companies"],["funded","Recently funded"],["interview","Interview prep"],["nojob","No job board"]];
 const ROUND = {"pre-seed":"Pre-seed", seed:"Seed", "series a":"Series A", "series b":"Series B", "series c":"Series C", watch:"Watch list"};
 DATA.funded = DATA.funded || [];
 const NJ = DATA.nojob || [];
+const CO = DATA.companies || [];
+const CO_STAGES = [["public","Public"],["late","Late stage (Series D+)"],["series_c","Series C"],["series_b","Series B"],["series_a","Series A"],
+  ["seed","Seed"],["pre_seed","Pre-seed"],["bootstrapped","Bootstrapped / no VC"],["subsidiary","Part of a bigger company"],["acquired","Acquired"],
+  ["nonprofit_research","Research institutions & non-profits"],["unknown","Stage unknown"]];
 const NJ_STAGES = [["pre-seed","Pre-seed"],["seed","Seed"],["series a","Series A"],["series b","Series B"],["series c","Series C"],
   ["series d+","Series D and later"],["public","Public"],["private (no VC / bootstrapped)","Private, no VC (bootstrapped, funds, foundations)"],
   ["acquired","Acquired"],["shut down","Shut down"],["unknown","Stage unknown"]];
@@ -520,7 +575,7 @@ function setStatus(job, status, note) {
 }
 const st = j => (apps[j.key] || {}).status || "";
 const inTab = (j, t) => { const s = st(j);
-  return t === "review" ? (!s || s === "note") : t === "saved" ? s === "saved" : t === "hidden" ? s === "hidden" : ["applied","interview","offer","rejected"].includes(s); };
+  return t === "review" ? s !== "hidden" : t === "saved" ? s === "saved" : t === "hidden" ? s === "hidden" : ["applied","interview","offer","rejected"].includes(s); };
 // When the opening went up: the board's posting date if it gives one, else the day
 // it was first scraped.
 const when = j => Date.parse(j.posted || j.first_seen + "T00:00:00");
@@ -560,14 +615,16 @@ function fmtDate(d) {
 function card(j) {
   const s = st(j), a = apps[j.key] || {};
   const locs = j.locations.slice(0,3).join(" · ") + (j.locations.length > 3 ? ` +${j.locations.length-3} more` : "");
-  const chips = [isNew(j) ? '<span class="chip new">New</span>' : "",
+  const done = tab === "review" && s && s !== "note" ? s : "";
+  const chips = [done ? `<span class="chip st st-${done}">${done === "saved" ? "☆" : "✓"} ${esc(STATUS[done])}</span>` : "",
+    isNew(j) ? '<span class="chip new">New</span>' : "",
     j.kind !== "engineering" ? `<span class="chip new">${esc(KINDS[j.kind])}</span>` : "",
     `<span class="chip">${esc(REGIONS[j.region])}</span>`, `<span class="chip">${esc(STAGES[j.stage]||j.stage)}</span>`,
     j.pay ? `<span class="chip">${esc(j.pay)}</span>` : "",
     j.via ? `<span class="chip">via ${esc(j.via)}</span>` : "",
     ...j.why.map(w => `<span class="chip g">${esc(w)}</span>`), ...j.warn.map(w => `<span class="chip w">${esc(w)}</span>`)].join("");
   const opts = ['<option value="">Status…</option>', ...Object.entries(STATUS).map(([k,v]) => `<option value="${k}"${s===k?" selected":""}>${v}</option>`)].join("");
-  return `<article class="card" data-key="${esc(j.key)}">
+  return `<article class="card${done ? " done done-" + done : ""}" data-key="${esc(j.key)}">
     <div class="score" style="color:${color(j.score)}" title="Match score">${j.score}</div>
     <div><div class="t"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></div>
       <div class="sub">${esc(j.company)}${locs ? " — " + esc(locs) : ""}</div>
@@ -644,17 +701,19 @@ const fobj = f => ({key: f.key, company: f.company, title: f.watch ? "Watch list
 
 function render(keep) {
   if (!keep) shown = PAGE;
-  const funded = tab === "funded", iq = tab === "interview", nj = tab === "nojob", other = funded || iq || nj;
-  $("tabs").innerHTML = TABS.map(([k,v]) => `<button class="tab${tab===k?" on":""}" data-tab="${k}">${v}<b>${k === "funded" ? DATA.funded.filter(fopen).length : k === "interview" ? IQ.questions.length : k === "nojob" ? NJ.length : DATA.jobs.filter(j => inTab(j,k)).length}</b></button>`).join("");
+  const funded = tab === "funded", iq = tab === "interview", nj = tab === "nojob", co = tab === "companies", other = funded || iq || nj || co;
+  $("tabs").innerHTML = TABS.map(([k,v]) => `<button class="tab${tab===k?" on":""}" data-tab="${k}">${v}<b>${k === "funded" ? DATA.funded.filter(fopen).length : k === "interview" ? IQ.questions.length : k === "nojob" ? NJ.length : k === "companies" ? CO.length : DATA.jobs.filter(j => inTab(j,k)).length}</b></button>`).join("");
   ["kinds","regions"].forEach(id => $(id).hidden = other);
-  document.querySelector(".row2:not(#fundbar):not(#iqbar):not(#njbar)").hidden = other;
+  document.querySelector(".row2:not(#fundbar):not(#iqbar):not(#njbar):not(#cobar)").hidden = other;
   $("njbar").hidden = !nj;
+  $("cobar").hidden = !co;
   $("fundbar").hidden = !funded;
   $("iqbar").hidden = !iq;
   ["stage","sort"].forEach(id => $(id).hidden = other);
-  $("q").placeholder = nj ? "Search companies…" : iq ? "Search questions, companies, topics…" : funded ? "Search startups…" : "Search title, company, location…";
+  $("q").placeholder = co ? "Search company, what they do, founder…" : nj ? "Search companies…" : iq ? "Search questions, companies, topics…" : funded ? "Search startups…" : "Search title, company, location…";
   if (iq) { renderIQ(); return; }
   if (nj) { renderNJ(); return; }
+  if (co) { renderCO(); return; }
   if (funded) {
     const rows = fundedRows(), fs = $("fsort").value;
     if (fs === "fit") rows.sort((a,b) => b.fit.length - a.fit.length || b.date.localeCompare(a.date));
@@ -680,6 +739,44 @@ function render(keep) {
   $("list").innerHTML = rows.length ? rows.slice(0, shown).map(card).join("") : '<p class="empty">Nothing here with these filters.</p>';
   $("more").hidden = rows.length <= shown;
 }
+
+// --- Companies: every tracked company by funding stage (companies.json) ---
+// Open roles per company, counted the way "To review" shows them (senior / off-profile roles hidden when that box is ticked).
+function coRoles() { const hs = $("hidesenior").checked, m = {};
+  DATA.jobs.forEach(j => { if (!hs || !j.warn.some(w => SENIOR_WARN.has(w))) m[j.company] = (m[j.company] || 0) + 1; }); return m; }
+function renderCO() {
+  const RC = coRoles(); CO.forEach(c => c.roles = RC[c.name] || 0);
+  const q = $("q").value.trim().toLowerCase(), stg = $("costage").value, sec = $("cosector").value, srt = $("cosort").value,
+        hiring = $("cohiring").checked, fit = $("cofit").checked;
+  const rows = CO.filter(c => (!stg || c.stage === stg) && (!sec || c.sector === sec) && (!hiring || c.roles > 0)
+    && (!fit || (c.fit || []).length) && (!q || [c.name, c.what, c.sector, c.hq, (c.founders || []).join(" "), c.last_round].join(" ").toLowerCase().includes(q)));
+  rows.sort(srt === "roles" ? (a, b) => b.roles - a.roles || a.name.localeCompare(b.name)
+    : srt === "name" ? (a, b) => a.name.localeCompare(b.name)
+    : (a, b) => (b.last_round_date || "").localeCompare(a.last_round_date || "") || a.name.localeCompare(b.name));
+  const fmtD = d => { if (!d) return ""; const [y, m] = d.split("-"); return m ? new Date(+y, +m - 1).toLocaleString("en", {month: "short", year: "numeric"}) : y; };
+  $("cocount").textContent = `${rows.length} of ${CO.length} companies`;
+  const card = c => { const n = encodeURIComponent(c.name);
+    const founders = (c.founders || []).map(f => `<a href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(f + " " + c.name)}" target="_blank" rel="noopener">${esc(f)}</a>`).join(", ");
+    const round = [c.last_round, fmtD(c.last_round_date)].filter(Boolean).join(" · ");
+    return `<div class="co"><div class="co-main">
+        <p class="co-n">${c.website ? `<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(c.name)}</a>` : esc(c.name)}${c.hq ? `<span>${esc(c.hq)}</span>` : ""}</p>
+        <p class="co-w">${esc(c.what || "")}${c.sector ? ` <span class="chip">${esc(c.sector)}</span>` : ""}</p>
+        ${founders ? `<p class="co-f">Founders: ${founders}</p>` : ""}</div>
+      <div class="co-side">
+        ${round ? `<p><b>${esc(round)}</b></p>` : ""}${c.total_raised ? `<p class="co-f">${esc(c.total_raised)} raised in total</p>` : ""}
+        <p class="co-l">${c.roles ? `<a class="btn primary" href="#" data-co="${esc(c.name)}">${c.roles} open role${c.roles === 1 ? "" : "s"}</a>`
+          : `<span class="co-f">${c.board ? "No matching roles now" : "No job board"}</span>`}
+          ${c.linkedin ? `<a href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`
+            : `<a href="https://www.linkedin.com/search/results/companies/?keywords=${n}" target="_blank" rel="noopener">LinkedIn</a>`}</p></div></div>`; };
+  const groups = srt === "stage" ? CO_STAGES : [["*", ""]];
+  $("list").innerHTML = groups.map(([k, v]) => { const g = k === "*" ? rows : rows.filter(c => c.stage === k); if (!g.length) return "";
+    return `<div class="iq-group">${v ? `<h2>${esc(v)}<span>${g.length}</span></h2>` : ""}${g.map(card).join("")}</div>`; }).join("")
+    || '<p class="empty">No companies match.</p>';
+  $("more").hidden = true;
+}
+$("costage").innerHTML += CO_STAGES.filter(([k]) => CO.some(c => c.stage === k)).map(([k, v]) => `<option value="${k}">${esc(v)} (${CO.filter(c => c.stage === k).length})</option>`).join("");
+{ const secs = [...new Set(CO.map(c => c.sector).filter(Boolean))].sort();
+  $("cosector").innerHTML += secs.map(s => `<option value="${esc(s)}">${esc(s)} (${CO.filter(c => c.sector === s).length})</option>`).join(""); }
 
 // --- No job board: companies to reach through LinkedIn, grouped by stage (nojob.json) ---
 function renderNJ() {
@@ -753,6 +850,8 @@ function renderIQ() {
 const byKey = new Map(DATA.jobs.map(j => [j.key, j]));
 const byFKey = new Map(DATA.funded.map(f => [f.key, fobj(f)]));
 $("list").addEventListener("click", e => {
+  const co = e.target.closest("[data-co]");
+  if (co) { e.preventDefault(); tab = "review"; region = ""; kind = ""; $("q").value = co.dataset.co; render(); scrollTo(0, 0); return; }
   const el = e.target.closest("[data-act]"); if (!el) return;
   const fc = el.closest("[data-fkey]");
   if (fc) { const f = byFKey.get(fc.dataset.fkey), act = el.dataset.act;
@@ -773,7 +872,7 @@ $("list").addEventListener("change", e => {
 });
 $("tabs").addEventListener("click", e => { const b = e.target.closest("[data-tab]"); if (b) { tab = b.dataset.tab; render(); } });
 $("regions").addEventListener("click", e => { const b = e.target.closest("[data-region]"); if (b) { region = b.dataset.region; render(); } });
-["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat","iqcat","iqwho","njstage","njli","njfit","njage","njsort"].forEach(id => $(id).addEventListener("input", () => render()));
+["q","stage","sort","newonly","age","hidesenior","ffit","fsort","fround","findia","fage","fstat","iqcat","iqwho","njstage","njli","njfit","njage","njsort","costage","cosector","cosort","cohiring","cofit"].forEach(id => $(id).addEventListener("input", () => render()));
 $("min").addEventListener("input", () => { $("minv").textContent = $("min").value; render(); });
 $("kinds").addEventListener("click", e => { const b = e.target.closest("[data-kind]"); if (b) { kind = b.dataset.kind; render(); } });
 $("export").addEventListener("click", e => { e.preventDefault();
