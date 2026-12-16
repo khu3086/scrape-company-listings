@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 696  |  Unresolved: 362
+# Resolved: 697  |  Unresolved: 362
 
 companies:
   1Password:
@@ -1240,6 +1240,11 @@ companies:
     url: https://jobs.intuit.com/search-jobs/India/27595/2/1269750/22/79/50/2?p={page}
     pages: 6
     link: /job/[^/]+/[^/]+/27595/\d+
+  Irregular:
+    ats: ashby
+    slug: irregular   # frontier AI security lab (formerly Pattern Labs), Tel Aviv
+    any_location: true   # all roles are in Tel Aviv; shown under Abroad
+    include_titles: \bresearcher\b
   Isomorphic Labs:
     ats: greenhouse
     slug: isomorphiclabs
@@ -3343,6 +3348,7 @@ lab_watch:
 stages:
   research:
   - Embo
+  - Irregular
   - Epoch AI
   - Epochal
   - Harmonic
