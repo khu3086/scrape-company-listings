@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Board · {{NAME}}</title>
+<!-- Built by board.py: it replaces the DATA placeholder below with the jobs, companies, funding
+     rounds and interview questions. Tracking (saved / applied / notes) lives in the browser, or
+     in applications.json when board.py serves the page locally (/api/status). -->
+<style>
+:root{--bg:#f6f7f9;--panel:#fff;--ink:#0f172a;--ink2:#334155;--mute:#64748b;--faint:#94a3b8;--line:#e5e7eb;--soft:#f1f5f9;--side:#fff;
+--acc:#1d4ed8;--acc2:#3b82f6;--accs:#eff4ff;--accink:#fff;--good:#15803d;--goods:#ecfdf3;--warn:#b45309;--warns:#fff7ed;--bad:#be123c;--bads:#fff1f2;--shadow:0 1px 2px rgba(15,23,42,.05)}
+:root[data-theme=dark]{--bg:#0b1020;--panel:#121a2e;--ink:#e2e8f0;--ink2:#cbd5e1;--mute:#94a3b8;--faint:#64748b;--line:#1f2a44;--soft:#172036;--side:#0e1528;
+--acc:#60a5fa;--acc2:#3b82f6;--accs:#172554;--accink:#0b1020;--good:#4ade80;--goods:#052e16;--warn:#fbbf24;--warns:#2a1d05;--bad:#fb7185;--bads:#3a0a17;--shadow:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1020;--panel:#121a2e;--ink:#e2e8f0;--ink2:#cbd5e1;--mute:#94a3b8;--faint:#64748b;--line:#1f2a44;--soft:#172036;--side:#0e1528;
+--acc:#60a5fa;--acc2:#3b82f6;--accs:#172554;--accink:#0b1020;--good:#4ade80;--goods:#052e16;--warn:#fbbf24;--warns:#2a1d05;--bad:#fb7185;--bads:#3a0a17;--shadow:none}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.45 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}
+.app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.side{background:var(--side);border-right:1px solid var(--line);padding:16px 12px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column}
+.me{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:8px}
+.av{width:36px;height:36px;border-radius:50%;background:var(--acc2);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px;flex:none}
+.me b{display:block;font-size:14px}.me span{color:var(--mute);font-size:12px}
+.sec{font-size:11px;font-weight:600;letter-spacing:.06em;color:var(--faint);text-transform:uppercase;margin:14px 10px 6px}
+.nav a{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;color:var(--ink2);font-weight:500;cursor:pointer;margin-bottom:1px}
+.nav a:hover{background:var(--soft)}.nav a.on{background:var(--accs);color:var(--acc)}
+.nav svg{width:17px;height:17px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav .n{margin-left:auto;font-size:11.5px;font-weight:600;color:var(--mute);background:var(--soft);border-radius:999px;padding:1px 8px}
+.nav a.on .n{background:var(--acc);color:var(--accink)}
+.side .foot{margin-top:auto;padding:12px 10px 0;border-top:1px solid var(--line);color:var(--mute);font-size:12px;display:flex;flex-direction:column;gap:7px}
+.side .foot a{color:var(--acc);cursor:pointer}.side .foot select{border:1px solid var(--line);background:var(--panel);border-radius:7px;padding:3px 6px;font-size:12px}
+main{min-width:0;padding:22px 28px 60px}
+.head{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px;flex-wrap:wrap}
+.head h1{margin:0;font-size:24px;letter-spacing:-.01em}.head p{margin:3px 0 0;color:var(--mute)}
+.head .tools{margin-left:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 12px;display:flex;gap:8px;align-items:center;color:var(--ink2);font-weight:500;box-shadow:var(--shadow);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--good)}
+.search{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:7px 12px;display:flex;gap:8px;align-items:center;min-width:280px;box-shadow:var(--shadow)}
+.search input{border:0;outline:0;background:none;flex:1;min-width:0}.search svg{width:16px;height:16px;stroke:var(--faint);fill:none;stroke-width:2;flex:none}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:14px}
+.kpi{padding:16px 18px;cursor:pointer}.kpi:hover{border-color:var(--acc2)}
+.kpi .l{color:var(--mute);font-size:13px}.kpi .v{font-size:28px;font-weight:700;letter-spacing:-.02em;margin:4px 0 2px}
+.kpi .d{font-size:12.5px;color:var(--good)}.kpi .d.m{color:var(--mute)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.ch{padding:16px 18px;min-width:0}.ch h3{margin:0;font-size:15px}.ch .sub{color:var(--mute);font-size:12.5px;margin:2px 0 12px}
+.ch .hd{display:flex;align-items:flex-start;gap:10px}.ch .hd .seg{margin-left:auto}
+.seg{display:inline-flex;background:var(--soft);border-radius:8px;padding:2px}
+.seg button{border:0;background:none;padding:4px 10px;border-radius:6px;cursor:pointer;color:var(--mute);font-size:12.5px;font-weight:500}
+.seg button.on{background:var(--panel);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+svg.chart{width:100%;display:block}
+.hbar{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:5px 0;cursor:pointer}
+.hbar:hover .bar i{background:var(--acc)}
+.hbar .nm{color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hbar .bar{background:var(--soft);border-radius:5px;height:10px;overflow:hidden}
+.hbar .bar i{display:block;height:100%;background:var(--acc2);border-radius:5px}.hbar .ct{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute);font-size:13px}
+.mini{display:grid;grid-template-columns:40px 1fr auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
+.mini:first-of-type{border-top:0}.mini .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mini .m{color:var(--mute);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc{font-weight:700;font-size:13px;border-radius:7px;text-align:center;padding:3px 0;font-variant-numeric:tabular-nums}
+.sc.h{background:var(--goods);color:var(--good)}.sc.md{background:var(--warns);color:var(--warn)}.sc.lo{background:var(--soft);color:var(--mute)}
+.lp{display:grid;grid-template-columns:250px 1fr;gap:16px;align-items:start}
+.filters{padding:6px 0;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+.fg{border-top:1px solid var(--line);padding:10px 14px}.fg:first-child{border-top:0}
+.fg>summary{list-style:none;cursor:pointer;display:flex;align-items:center;font-weight:600;font-size:13px;padding:2px 0}
+.fg>summary::-webkit-details-marker{display:none}.fg>summary:after{content:"▾";margin-left:auto;color:var(--faint);font-size:11px}
+.fg:not([open])>summary:after{content:"▸"}.fg.fixed>summary{cursor:default}.fg.fixed>summary:after{content:""}
+.fg>summary .on{font-size:11px;background:var(--acc);color:var(--accink);border-radius:999px;padding:0 7px;margin-left:6px}
+.fg>summary .val{margin-left:auto;color:var(--acc);font-weight:700}
+.opt{display:flex;align-items:center;gap:8px;padding:3px 2px;cursor:pointer;color:var(--ink2);font-size:13px;border-radius:6px}
+.opt:hover{background:var(--soft)}.opt input{accent-color:var(--acc2);margin:0}.opt span{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.opt em{font-style:normal;color:var(--faint);font-size:12px;font-variant-numeric:tabular-nums}.opt.zero{opacity:.45}
+.fg input[type=range]{width:100%;accent-color:var(--acc2)}.presets{display:flex;gap:4px;margin-top:6px}
+.presets button{flex:1;border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:3px 0;font-size:12px;cursor:pointer}
+.presets button.on{background:var(--accs);border-color:var(--acc2);color:var(--acc);font-weight:600}
+.fsearch{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:7px;padding:5px 8px;font-size:12.5px;margin:6px 0 4px}
+.more{border:0;background:none;color:var(--acc);font-size:12.5px;cursor:pointer;padding:2px}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:12px 14px;border-bottom:1px solid var(--line)}
+.toolbar .search{min-width:220px;flex:1;box-shadow:none;background:var(--bg)}
+.sel{border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:7px 10px;font-size:13px}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:7px 12px;font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap;display:inline-block}
+.btn:hover{background:var(--soft)}.btn.pri{background:var(--acc2);border-color:var(--acc2);color:#fff}.btn.pri:hover{filter:brightness(1.07)}
+.btn.on{background:var(--accs);border-color:var(--acc2);color:var(--acc)}
+.btn.sm{padding:4px 10px;font-size:12.5px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
+.chips:empty{display:none}
+.fchip{display:inline-flex;align-items:center;gap:6px;background:var(--accs);color:var(--acc);border-radius:999px;padding:3px 6px 3px 10px;font-size:12.5px;font-weight:500}
+.fchip button{border:0;background:none;color:inherit;cursor:pointer;font-size:14px;line-height:1;padding:0 3px;opacity:.7}
+.clear{border:0;background:none;color:var(--mute);cursor:pointer;font-size:12.5px;text-decoration:underline}
+.views{display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line);align-items:center}
+.views b{font-size:12px;color:var(--mute);font-weight:500;margin-right:2px}
+.view{border:1px dashed var(--line);background:none;border-radius:8px;padding:3px 10px;font-size:12.5px;cursor:pointer;color:var(--ink2)}.view:hover{border-color:var(--acc2);color:var(--acc)}
+.count{color:var(--mute);font-size:13px;margin-left:auto;white-space:nowrap}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--faint);font-weight:600;padding:9px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr.r{cursor:pointer}tr.r:hover td{background:var(--soft)}
+tr.r.done td:first-child{box-shadow:inset 3px 0 var(--acc2)}tr.r.done .tt{color:var(--mute)}
+tr.r.saved td:first-child{box-shadow:inset 3px 0 var(--faint)}
+.tt{font-weight:600;overflow-wrap:anywhere}.tc{color:var(--mute);font-size:12.5px}.tc b{color:var(--ink2);font-weight:500}
+.tc a{text-decoration:underline;text-decoration-color:var(--line)}.tc a:hover{color:var(--acc)}
+.why{display:inline-block;font-size:11.5px;color:var(--good);background:var(--goods);border-radius:5px;padding:0 6px;margin-left:6px;font-weight:500}
+.tag{display:inline-block;font-size:12px;border-radius:6px;padding:1px 8px;background:var(--soft);color:var(--ink2);white-space:nowrap;margin:1px 0}
+.tag.done{background:var(--acc2);color:#fff}.tag.saved{background:var(--accs);color:var(--acc)}.tag.new{background:var(--goods);color:var(--good)}
+.tag.warn{background:var(--warns);color:var(--warn)}.tag.bad{background:var(--bads);color:var(--bad)}
+.acts{display:flex;gap:2px;justify-content:flex-end;white-space:nowrap;align-items:center}
+.ib{border:0;background:none;border-radius:7px;width:30px;height:30px;cursor:pointer;color:var(--faint);font-size:15px}.ib:hover{background:var(--line);color:var(--ink)}
+.ib.on{color:var(--acc)}
+.apply{border:0;background:var(--acc2);color:#fff;border-radius:7px;padding:5px 11px;font-size:12.5px;font-weight:600;cursor:pointer;margin-left:4px}
+.foot2{padding:12px;text-align:center}
+.empty{padding:40px;text-align:center;color:var(--mute)}
+.drawer{position:fixed;top:0;right:0;height:100vh;width:460px;max-width:100vw;background:var(--panel);border-left:1px solid var(--line);box-shadow:-12px 0 30px rgba(15,23,42,.14);transform:translateX(105%);transition:transform .2s ease;z-index:20;overflow:auto;padding:22px}
+.drawer.open{transform:none}.drawer h2{margin:8px 0 2px;font-size:19px;line-height:1.3;padding-right:30px}
+.drawer .x{position:absolute;right:14px;top:14px;border:1px solid var(--line);background:var(--panel);border-radius:9px;width:32px;height:32px;cursor:pointer}
+.kv{display:grid;grid-template-columns:100px 1fr;gap:8px;margin:16px 0;font-size:13.5px}.kv dt{color:var(--mute)}.kv dd{margin:0;overflow-wrap:anywhere}
+.kv a{color:var(--acc)}
+.checks{list-style:none;padding:0;margin:6px 0 14px}.checks li{padding:3px 0}.checks li:before{content:"✓  ";color:var(--good);font-weight:700}
+.checks.w li:before{content:"!  ";color:var(--warn)}
+.drawer textarea{width:100%;min-height:80px;border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:8px;margin-top:6px}
+.dact{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.lbl{font-weight:600;margin-top:14px;display:block}
+.links{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+/* interview prep */
+.iq-group h2{font-size:16px;margin:20px 0 8px;display:flex;gap:8px;align-items:baseline}.iq-group h2 span,.iq-h span{font-size:12px;color:var(--mute);font-weight:500}
+.iq{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:8px}
+.iq p{margin:0;overflow-wrap:anywhere}.iq .qt{font-weight:500}.iq .qn{color:var(--mute);font-size:13px;margin-top:4px}
+.iq .src{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin-top:6px;font-size:12px}.iq .src a{color:var(--mute)}.iq .src a:hover{color:var(--acc)}
+.iq-h{font-size:18px;margin:28px 0 6px}
+.iq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.iq-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;min-width:0}
+.iq-card summary{cursor:pointer;font-weight:600}.iq-card summary span{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.iq-card ol,.iq-card ul{margin:8px 0 6px;padding-left:20px;font-size:13px}.iq-card li{margin:3px 0}
+.iq-card .qn{color:var(--mute);font-size:13px;margin:6px 0}.iq-card a{color:var(--acc);font-size:13px}
+.iq-tips li{margin:4px 0}
+mark{background:var(--goods);color:inherit;border-radius:3px}
+@media (max-width:1100px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.lp{grid-template-columns:1fr}.filters{position:static;max-height:none}}
+@media (max-width:760px){.app{grid-template-columns:1fr}.side{position:static;height:auto}main{padding:16px}.hide-s{display:none}.search{min-width:0;flex:1}.head .tools{margin-left:0;width:100%}}
+</style></head><body>
+<div class="app">
+<aside class="side">
+  <div class="me"><div class="av" id="av"></div><div><b id="myname"></b><span id="mysub"></span></div></div>
+  <div class="sec">Overview</div>
+  <nav class="nav"><a data-p="dash"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Dashboard</a></nav>
+  <div class="sec">Jobs</div>
+  <nav class="nav">
+    <a data-p="jobs" data-s="review"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>To review<span class="n" id="n-review"></span></a>
+    <a data-p="jobs" data-s="saved"><svg viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Saved<span class="n" id="n-saved"></span></a>
+    <a data-p="jobs" data-s="applied"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Applied<span class="n" id="n-applied"></span></a>
+    <a data-p="jobs" data-s="contract"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Contracts<span class="n" id="n-contract"></span></a>
+    <a data-p="jobs" data-s="hidden"><svg viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 10.6a2 2 0 002.8 2.8M9.9 5.1A10 10 0 0121 12a17 17 0 01-2.2 3.2M6.6 6.6A17 17 0 003 12a10 10 0 0013.4 5.4"/></svg>Hidden<span class="n" id="n-hidden"></span></a>
+  </nav>
+  <div class="sec">Companies</div>
+  <nav class="nav">
+    <a data-p="cos"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4M9 10h.01M15 10h.01M9 14h.01M15 14h.01"/></svg>All companies<span class="n" id="n-cos"></span></a>
+    <a data-p="fund"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>Recently funded<span class="n" id="n-fund"></span></a>
+  </nav>
+  <div class="sec">Prep</div>
+  <nav class="nav"><a data-p="iq"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 012-2h12v16H6a2 2 0 00-2 2zm0 0a2 2 0 002 2h12"/></svg>Interview prep<span class="n" id="n-iq"></span></a></nav>
+  <div class="foot"><span id="built"></span><span id="mode"></span>
+    <span><a id="export">Export tracking</a> · <a id="import">Import</a><input type="file" id="importf" accept=".json,application/json" hidden></span>
+    <label>Theme <select id="theme"><option value="">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label></div>
+</aside>
+<main id="main"></main>
+</div>
+<div class="drawer" id="drawer"></div>
+<script>
+const DATA = /*DATA*/null;
+const $=id=>document.getElementById(id), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>Number(n).toLocaleString("en-US");
+const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}}, lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const REG={india:"India & Remote",us_h1b:"US · H-1B sponsors",us_hub:"SF / CA / NYC startups",london:"Europe",abroad:"Abroad",academic:"Academic",contract:"Contract"};
+const KIND={engineering:"Engineering",fde:"Forward deployed",science:"Scientist",security:"Security",product:"Product management"};
+const STG={research:"Research lab",public:"Public / big co",late:"Late stage",series_c:"Series C",series_b:"Series B",series_a:"Series A",seed:"Seed",pre_seed:"Pre-seed",contract:"Contract platform",other:"Other"};
+const CSTG={public:"Public",late:"Late stage (Series D+)",series_c:"Series C",series_b:"Series B",series_a:"Series A",seed:"Seed",pre_seed:"Pre-seed",bootstrapped:"Bootstrapped / no VC",subsidiary:"Part of a bigger company",acquired:"Acquired",nonprofit_research:"Research / non-profit",unknown:"Unknown"};
+const ROUND={"pre-seed":"Pre-seed",seed:"Seed","series a":"Series A","series b":"Series B","series c":"Series C",watch:"Watch list"};
+const JSTATUS={saved:"Saved",applied:"Applied",interview:"Interviewing",offer:"Offer",rejected:"Rejected",hidden:"Hidden"};
+const FSTATUS={messaged:"Messaged",replied:"Replied",hidden:"Hidden"};
+const DONE=new Set(["applied","interview","offer","rejected"]);
+const SENIOR=new Set(["Senior (often 5+ yrs)","Too senior","Lead role","Architect (often senior)","Non-eng / support","Hardware","Intern","Needs another language","Security ops"]);
+const DAY=864e5, TODAY=DATA.meta.today, tnum=d=>Date.parse(String(d).slice(0,10)+"T00:00:00");
+const J=DATA.jobs, F=DATA.funded||[], CO=DATA.companies||[], IQ=Object.assign({cats:[],questions:[],loops:[],prep:[],tips:[]},DATA.interview||{});
+const COBY={};CO.forEach(c=>COBY[c.name]=c);
+const CITY=[["Bengaluru",/bengal|bangalore|\bblr\b/i],["Hyderabad",/hyderabad/i],["Pune",/\bpune/i],["Mumbai",/mumbai|bombay/i],["Delhi NCR",/delhi|gurgaon|gurugram|noida/i],["Chennai",/chennai/i],
+ ["Remote",/remote|anywhere|home based/i],["SF Bay Area",/san francisco|\bsf\b|palo alto|mountain view|sunnyvale|san jose|menlo park|redwood|bay area|santa clara|san mateo|cupertino/i],["New York",/new york|\bnyc\b|brooklyn/i],
+ ["Seattle",/seattle|bellevue|redmond|kirkland/i],["London",/london/i],["Berlin / Munich",/berlin|munich|münchen/i],["Paris",/paris/i],["Amsterdam",/amsterdam/i],["Zurich",/z[uü]rich/i],["Dublin",/dublin/i]];
+J.forEach(j=>{const L=j.locations.join(" ");j.cy=CITY.filter(([,rx])=>rx.test(L)).map(([c])=>c);if(!j.cy.length)j.cy=["Other"];j.sc=(COBY[j.company]||{}).sector||"Not classified"});
+const JBY=new Map(J.map(j=>[j.key,j])), FBY=new Map(F.map(f=>[f.key,f]));
+/* ---------- tracking: browser storage, or applications.json via board.py's local server ---------- */
+let apps={}, server=false;
+async function loadApps(){try{const r=await fetch("/api/status");if(r.ok){apps=await r.json();server=true}}catch(e){}
+ if(!server){try{apps=JSON.parse(lsGet("board-apps")||"{}")}catch(e){apps={}}}
+ $("mode").textContent=server?"Tracking saved to applications.json":"Tracking saved in this browser"}
+function setStatus(o,status,note){const cur=apps[o.key]||{};if(note===undefined)note=cur.note||"";
+ if(!status&&!note)delete apps[o.key];else apps[o.key]={status:status||"",note,updated:TODAY,company:o.company,title:o.title,url:o.url};
+ const body={key:o.key,status:status||(note?"note":""),note,company:o.company,title:o.title,url:o.url};
+ if(server)fetch("/api/status",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});else lsSet("board-apps",JSON.stringify(apps))}
+const stOf=k=>{const s=(apps[k]||{}).status||"";return s==="note"?"":s}, noteOf=k=>(apps[k]||{}).note||"";
+const when=j=>Date.parse(j.posted||j.first_seen+"T00:00:00");
+const isNew=j=>j.first_seen>DATA.meta.first_build&&j.first_seen===TODAY;
+const scCls=s=>s>=65?"h":s>=45?"md":"lo";
+function fmtDate(d){const x=new Date(String(d).slice(0,10)+"T00:00:00");return isNaN(x)?d:x.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
+function ago(d){if(!d)return"";if(String(d).length===10){const n=Math.round((tnum(new Date().toISOString())-tnum(d))/DAY);return n<=0?"today":n===1?"yesterday":n<31?n+" days ago":"on "+fmtDate(d)}
+ const h=(Date.now()-Date.parse(d))/36e5;if(h<1)return"under an hour ago";if(h<24)return Math.floor(h)+"h ago";const n=Math.floor(h/24);return n<31?(n===1?"1 day ago":n+" days ago"):"on "+fmtDate(d)}
+// "Posted" when the board gives a posting date, else "Scraped" (when the watcher first saw it).
+const dateLbl=j=>j.posted?`Posted ${ago(j.posted)}`:`Scraped ${ago(j.first_seen)}`;
+const dateShort=j=>`<span title="${j.posted?"Posting date from the job board":"No posting date on this board; when the watcher first found it"}">${j.posted?"Posted":"Scraped"}<br><b>${ago(j.posted||j.first_seen)}</b></span>`;
+const meta=DATA.meta, initials=(meta.name||"Me").split(/\s+/).map(w=>w[0]).slice(0,2).join("").toUpperCase();
+$("av").textContent=initials;$("myname").textContent=meta.name||"My job board";$("mysub").textContent=(meta.summary||"").split(/\.\s/)[0].slice(0,40);
+$("built").textContent="Updated "+meta.built;
+/* ---------- faceted filtering ---------- */
+function facetCounts(items,facets,sel){const out={};facets.forEach(f=>{const m={};items.forEach(it=>{if(!passFacets(it,facets,sel,f.key))return;f.vals(it).forEach(v=>m[v]=(m[v]||0)+1)});out[f.key]=m});return out}
+function passFacets(it,facets,sel,skip){for(const f of facets){if(f.key===skip)continue;const s=sel[f.key];if(s&&s.size&&!f.vals(it).some(v=>s.has(v)))return false}return true}
+function facetHTML(f,counts,sel,open){const s=sel[f.key],m=counts[f.key]||{};
+ let opts=f.order?f.order.filter(v=>m[v]||s.has(v)):Object.keys(m).sort((a,b)=>m[b]-m[a]||a.localeCompare(b));
+ const q=(f.q||"").toLowerCase();if(q)opts=opts.filter(v=>(f.lab?f.lab(v):v).toLowerCase().includes(q));
+ const lim=f.expanded?opts.length:(f.limit||8),shown=opts.slice(0,lim);s.forEach(v=>{if(!shown.includes(v)&&opts.includes(v))shown.push(v)});
+ return `<details class="fg" data-f="${f.key}"${open?" open":""}><summary>${esc(f.label)}${s.size?`<span class="on">${s.size}</span>`:""}</summary>
+ ${f.searchable?`<input class="fsearch" data-fs="${f.key}" placeholder="Find ${esc(f.label.toLowerCase())}…" value="${esc(f.q||"")}">`:""}
+ ${shown.map(v=>`<label class="opt${m[v]?"":" zero"}"><input type="checkbox" data-fv="${f.key}" value="${esc(v)}"${s.has(v)?" checked":""}><span>${esc(f.lab?f.lab(v):v)}</span><em>${fmt(m[v]||0)}</em></label>`).join("")}
+ ${opts.length>lim?`<button class="more" data-fm="${f.key}">Show all ${opts.length}</button>`:""}${!opts.length?`<div class="tc">None</div>`:""}</details>`}
+const mkSel=fs=>{const o={};fs.forEach(f=>o[f.key]=new Set());return o};
+const searchBox=(id,ph,v)=>`<label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="${id}" placeholder="${esc(ph)}" value="${esc(v)}"></label>`;
+const chipBar=(chips,clearId)=>`<div class="chips">${chips.map((c,i)=>`<span class="fchip">${esc(c[0])}<button data-rm="${i}" title="Remove">×</button></span>`).join("")}${chips.length?`<button class="clear" id="${clearId}">Clear all</button>`:""}</div>`;
+let CHIPS=[];
+/* ---------- JOBS ---------- */
+const JF=[
+ {key:"region",label:"Region",vals:j=>[j.region],order:Object.keys(REG),lab:v=>REG[v]},
+ {key:"city",label:"City",vals:j=>j.cy,order:CITY.map(c=>c[0]).concat(["Other"])},
+ {key:"kind",label:"Role type",vals:j=>[j.kind],order:Object.keys(KIND),lab:v=>KIND[v]},
+ {key:"stage",label:"Company stage",vals:j=>[j.stage],order:Object.keys(STG),lab:v=>STG[v]},
+ {key:"sector",label:"Sector",vals:j=>[j.sc],limit:7},
+ {key:"status",label:"My status",vals:j=>[stOf(j.key)||"none"],order:["none","saved","applied","interview","offer","rejected"],lab:v=>v==="none"?"Not acted on":JSTATUS[v]},
+ {key:"why",label:"Matches my skills in",vals:j=>j.why,limit:7},
+ {key:"company",label:"Company",vals:j=>[j.company],searchable:true,limit:6}];
+let JS={status:"review",q:"",sort:"match",min:0,posted:0,hideSenior:true,pay:false,fresh:false,linkedin:false,f:mkSel(JF),shown:50};
+let openJF=new Set(["region","city","kind","stage"]);
+function jobBase(j){const s=stOf(j.key);
+ if(JS.status==="contract"){if(j.region!=="contract"||s==="hidden")return false}
+ else if(JS.status==="review"){if(s==="hidden"||j.region==="contract")return false}
+ else if(JS.status==="saved"){if(s!=="saved")return false}
+ else if(JS.status==="applied"){if(!DONE.has(s))return false}
+ else if(JS.status==="hidden"){if(s!=="hidden")return false}
+ if(JS.min&&j.score<JS.min)return false;
+ if(JS.posted&&when(j)<Date.now()-JS.posted*DAY)return false;
+ if(JS.hideSenior&&JS.status!=="saved"&&JS.status!=="applied"&&j.warn.some(w=>SENIOR.has(w)))return false;
+ if(JS.pay&&!j.pay)return false;if(JS.fresh&&!isNew(j))return false;if(JS.linkedin&&j.via!=="LinkedIn")return false;
+ if(JS.q){const q=JS.q.toLowerCase();if(!(j.title+" "+j.company+" "+j.locations.join(" ")).toLowerCase().includes(q))return false}
+ return true}
+const VIEWS=[["Bengaluru · 65+",{city:["Bengaluru"],min:65}],["India ML / AI startups",{region:["india"],stage:["seed","series_a","series_b","series_c"],min:50}],
+ ["Remote · this week",{city:["Remote"],posted:7}],["Europe · 50+",{region:["london"],min:50}],["Forward deployed",{kind:["fde"]}],["US H-1B · AI infra",{region:["us_h1b"],sector:["AI infra & compute"]}],["From LinkedIn",{linkedin:true}]];
+function applyView(v){JF.forEach(f=>JS.f[f.key]=new Set(v[f.key]||[]));Object.assign(JS,{min:v.min||0,posted:v.posted||0,linkedin:!!v.linkedin,pay:false,fresh:false,q:"",shown:50});renderJobs()}
+function jobRow(j){const s=stOf(j.key),d=DONE.has(s);
+ const w=j.warn.find(x=>SENIOR.has(x))||j.warn[0];
+ return `<tr class="r${d?" done":s==="saved"?" saved":""}" data-k="${esc(j.key)}">
+ <td><div class="sc ${scCls(j.score)}" title="Match score">${j.score}</div></td>
+ <td><div class="tt">${esc(j.title)}</div><div class="tc"><b>${esc(j.company)}</b>${j.why[0]?`<span class="why">${esc(j.why[0])}</span>`:""}</div>
+  <div>${s?`<span class="tag ${d?"done":s==="saved"?"saved":"bad"}">${s==="saved"?"☆":d?"✓":""} ${esc(JSTATUS[s])}</span> `:""}${isNew(j)?`<span class="tag new">New</span> `:""}${j.kind!=="engineering"?`<span class="tag">${esc(KIND[j.kind])}</span> `:""}${w?`<span class="tag warn">${esc(w)}</span> `:""}${j.via?`<span class="tag">via ${esc(j.via)}</span>`:""}${noteOf(j.key)?` <span class="tag" title="${esc(noteOf(j.key))}">📝 Note</span>`:""}</div></td>
+ <td class="hide-s tc" style="max-width:220px">${esc(j.locations[0]||"")}${j.locations.length>1?` +${j.locations.length-1}`:""}${j.pay?`<div><b>${esc(j.pay)}</b></div>`:""}</td>
+ <td class="hide-s"><span class="tag">${esc(STG[j.stage]||j.stage)}</span><div class="tc">${esc(REG[j.region])}</div></td>
+ <td class="hide-s tc" style="white-space:nowrap">${dateShort(j)}</td>
+ <td><div class="acts"><button class="ib${s==="saved"?" on":""}" data-a="saved" title="Save">☆</button><button class="ib${d?" on":""}" data-a="applied" title="Mark applied">✓</button><button class="ib" data-a="hidden" title="Hide">✕</button><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener" data-a="go">Apply</a></div></td></tr>`}
+function renderJobs(){
+ const base=J.filter(jobBase),rows=base.filter(j=>passFacets(j,JF,JS.f)),counts=facetCounts(base,JF,JS.f);
+ const s=JS.sort;rows.sort(s==="new"?(a,b)=>when(b)-when(a)||b.score-a.score:s==="company"?(a,b)=>a.company.localeCompare(b.company)||b.score-a.score:s==="updated"?(a,b)=>((apps[b.key]||{}).updated||"").localeCompare((apps[a.key]||{}).updated||""):(a,b)=>b.score-a.score||when(b)-when(a));
+ const title={review:"To review",saved:"Saved",applied:"Applied",hidden:"Hidden",contract:"Contract openings"}[JS.status];
+ const sub={review:"Everything except hidden roles; saved and applied ones are tagged",saved:"Roles you saved to apply to",applied:"Applied, interviewing, offers and rejections",hidden:"Roles you hid",contract:"Remote contract work on AI-training platforms"}[JS.status];
+ CHIPS=[];JF.forEach(f=>JS.f[f.key].forEach(v=>CHIPS.push([f.label+": "+(f.lab?f.lab(v):v),()=>JS.f[f.key].delete(v)])));
+ if(JS.min)CHIPS.push([`Match ${JS.min}+`,()=>JS.min=0]);if(JS.posted)CHIPS.push([`Last ${JS.posted} day${JS.posted>1?"s":""}`,()=>JS.posted=0]);
+ if(JS.pay)CHIPS.push(["Pay listed",()=>JS.pay=false]);if(JS.fresh)CHIPS.push(["New since last build",()=>JS.fresh=false]);if(JS.linkedin)CHIPS.push(["From LinkedIn",()=>JS.linkedin=false]);
+ if(JS.q)CHIPS.push([`“${JS.q}”`,()=>JS.q=""]);
+ $("main").innerHTML=`<div class="head"><div><h1>${title}</h1><p>${sub} · ${fmt(rows.length)} roles · ${fmt(rows.filter(j=>j.score>=65).length)} strong (65+)</p></div>
+  <div class="tools"><div class="pill"><span class="dot"></span>${esc(meta.built)}</div></div></div>
+ <div class="lp"><aside class="card filters">
+  <div class="fg fixed"><summary>Match score<span class="val">${JS.min?JS.min+"+":"Any"}</span></summary><input type="range" min="0" max="95" step="5" value="${JS.min}" id="jmin">
+   <div class="presets">${[0,50,65,80].map(v=>`<button data-min="${v}" class="${JS.min===v?"on":""}">${v?v+"+":"Any"}</button>`).join("")}</div></div>
+  <div class="fg fixed"><summary>Posted or found</summary><div class="presets">${[[0,"Any"],[1,"24h"],[3,"3d"],[7,"7d"],[30,"30d"]].map(([v,l])=>`<button data-posted="${v}" class="${JS.posted===v?"on":""}">${l}</button>`).join("")}</div></div>
+  ${JF.map(f=>facetHTML(f,counts,JS.f,openJF.has(f.key))).join("")}
+  <div class="fg fixed"><summary>Options</summary>
+   <label class="opt" title="Hides roles flagged Senior, Too senior, Lead, Architect, support / test, hardware, intern or another language"><input type="checkbox" id="jsen"${JS.hideSenior?" checked":""}><span>Hide senior & off-profile</span></label>
+   <label class="opt"><input type="checkbox" id="jpay"${JS.pay?" checked":""}><span>Pay listed</span></label>
+   <label class="opt"><input type="checkbox" id="jfresh"${JS.fresh?" checked":""}><span>New since last build</span></label>
+   <label class="opt"><input type="checkbox" id="jli"${JS.linkedin?" checked":""}><span>From LinkedIn</span></label></div>
+ </aside>
+ <section class="card" style="overflow:hidden;min-width:0">
+  <div class="toolbar">${searchBox("jq","Search title, company, city…",JS.q)}
+   <select class="sel" id="jsort"><option value="match">Sort: best match</option><option value="new">Sort: newest</option><option value="company">Sort: company A–Z</option><option value="updated">Sort: recently updated status</option></select>
+   <span class="count">${fmt(rows.length)} of ${fmt(base.length)}</span></div>
+  <div class="views"><b>Quick views</b>${VIEWS.map((v,i)=>`<button class="view" data-view="${i}">${esc(v[0])}</button>`).join("")}</div>
+  ${chipBar(CHIPS,"jclear")}
+  ${rows.length?`<table><thead><tr><th style="width:60px">Match</th><th>Role</th><th class="hide-s">Location</th><th class="hide-s">Stage</th><th class="hide-s">Date</th><th style="text-align:right">Actions</th></tr></thead><tbody>
+  ${rows.slice(0,JS.shown).map(jobRow).join("")}</tbody></table>
+  ${rows.length>JS.shown?`<div class="foot2"><button class="btn" id="jmore">Show 50 more (${fmt(rows.length-JS.shown)} left)</button></div>`:""}`:`<div class="empty">No roles match. Try removing a filter.</div>`}
+ </section></div>`;
+ $("jsort").value=JS.sort}
+function openJob(j){const s=stOf(j.key),c=COBY[j.company]||{};
+ $("drawer").innerHTML=`<button class="x" data-dx="1">✕</button><div class="sc ${scCls(j.score)}" style="display:inline-block;padding:3px 10px">${j.score} match</div>
+ <h2>${esc(j.title)}</h2><div class="tc"><b>${esc(j.company)}</b> · ${esc(STG[j.stage]||j.stage)}${c.what?" · "+esc(c.what):""}</div>
+ <div class="dact"><a class="btn pri" href="${esc(j.url)}" target="_blank" rel="noopener" data-da="go">Apply ↗</a>${Object.entries(JSTATUS).map(([k,v])=>`<button class="btn sm${s===k?" on":""}" data-da="${k}">${v}</button>`).join("")}</div>
+ <dl class="kv"><dt>Location</dt><dd>${esc(j.locations.join(" · "))}</dd><dt>Region</dt><dd>${esc(REG[j.region])}</dd>
+ <dt>${j.posted?"Posted":"Scraped"}</dt><dd>${esc(ago(j.posted||j.first_seen))}${j.posted?"":` <span class="tc">(board gives no posting date; first found by the watcher)</span>`}</dd>
+ ${j.pay?`<dt>Pay</dt><dd>${esc(j.pay)}</dd>`:""}${j.via?`<dt>Source</dt><dd>via ${esc(j.via)}</dd>`:""}
+ ${c.last_round?`<dt>Last round</dt><dd>${esc(c.last_round)}${c.last_round_date?" · "+esc(c.last_round_date):""}</dd>`:""}
+ ${(c.founders||[]).length?`<dt>Founders</dt><dd>${c.founders.map(f=>`<a href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(f+" "+j.company)}" target="_blank" rel="noopener">${esc(f)}</a>`).join(", ")}</dd>`:""}</dl>
+ <span class="lbl">Why it fits you</span><ul class="checks">${j.why.map(w=>`<li>${esc(w)}</li>`).join("")||"<li>General engineering role</li>"}</ul>
+ ${j.warn.length?`<span class="lbl">Watch out</span><ul class="checks w">${j.warn.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>`:""}
+ <span class="lbl">Notes</span><textarea data-note="${esc(j.key)}" data-nk="job" placeholder="Referral, contact, date applied…">${esc(noteOf(j.key))}</textarea>`;
+ openDrawer({kind:"job",key:j.key})}
+/* ---------- COMPANIES ---------- */
+const hqReg=c=>{const h=(c.hq||"").toLowerCase();return /india|bengal|bangalore|mumbai|delhi|gurgaon|gurugram|hyderabad|pune|chennai|noida/.test(h)?"India":/, us\b|usa|united states|san francisco|new york|seattle|boston|palo alto|california|texas|austin|\bca\b|\bny\b/.test(h)?"United States":/\buk\b|london|germany|berlin|paris|france|munich|zurich|switzerland|amsterdam|netherlands|stockholm|europe|ireland|dublin|spain|madrid|denmark|prague|czech|poland|sweden|finland|helsinki|estonia|cambridge, uk|oxford/.test(h)?"Europe":/israel|tel aviv/.test(h)?"Israel":h?"Other":"Unknown"};
+const lastAge=d=>{if(!d)return"Date unknown";const[y,m]=d.split("-");const mo=(+TODAY.slice(0,4)-+y)*12+(+TODAY.slice(5,7)-(m?+m:6));return mo<=6?"Past 6 months":mo<=12?"6–12 months ago":mo<=24?"1–2 years ago":"Over 2 years ago"};
+const coKey=c=>"co|"+c.name;
+const CF=[{key:"stage",label:"Funding stage",vals:c=>[c.stage],order:Object.keys(CSTG),lab:v=>CSTG[v]},
+ {key:"sector",label:"Sector",vals:c=>[c.sector||"Other"],limit:10},
+ {key:"hq",label:"Headquarters",vals:c=>[hqReg(c)],order:["India","United States","Europe","Israel","Other","Unknown"]},
+ {key:"age",label:"Last round",vals:c=>[lastAge(c.last_round_date)],order:["Past 6 months","6–12 months ago","1–2 years ago","Over 2 years ago","Date unknown"]},
+ {key:"hiring",label:"Hiring",vals:c=>[c.roles>0?"Has matching roles":"No matching roles now"],order:["Has matching roles","No matching roles now"]},
+ {key:"board",label:"Job board",vals:c=>[c.board?"Has a job board":"No job board (LinkedIn only)"],order:["Has a job board","No job board (LinkedIn only)"]},
+ {key:"li",label:"LinkedIn page",vals:c=>[c.linkedin?"Has LinkedIn page":"No LinkedIn page saved"],order:["Has LinkedIn page","No LinkedIn page saved"]},
+ {key:"fit",label:"Fits my areas",vals:c=>(c.fit&&c.fit.length?c.fit:["No match"]),limit:8},
+ {key:"src",label:"Source",vals:c=>[c.from_funding?"From recently funded":"My tracked list"],order:["My tracked list","From recently funded"]}];
+let CS={q:"",sort:"recent",f:mkSel(CF),shown:60};
+function coRoles(){const m={};J.forEach(j=>{if(j.region!=="contract"&&stOf(j.key)!=="hidden"&&!j.warn.some(w=>SENIOR.has(w)))m[j.company]=(m[j.company]||0)+1});CO.forEach(c=>c.roles=m[c.name]||0)}
+function renderCos(){coRoles();
+ const q=CS.q.toLowerCase(),base=CO.filter(c=>!q||[c.name,c.what,c.sector,c.hq,(c.founders||[]).join(" "),c.last_round,noteOf(coKey(c))].join(" ").toLowerCase().includes(q));
+ const rows=base.filter(c=>passFacets(c,CF,CS.f)),counts=facetCounts(base,CF,CS.f);
+ rows.sort(CS.sort==="roles"?(a,b)=>b.roles-a.roles||a.name.localeCompare(b.name):CS.sort==="name"?(a,b)=>a.name.localeCompare(b.name):(a,b)=>(b.last_round_date||"").localeCompare(a.last_round_date||"")||a.name.localeCompare(b.name));
+ CHIPS=[];CF.forEach(f=>CS.f[f.key].forEach(v=>CHIPS.push([f.label+": "+(f.lab?f.lab(v):v),()=>CS.f[f.key].delete(v)])));if(CS.q)CHIPS.push([`“${CS.q}”`,()=>CS.q=""]);
+ const fd=d=>{if(!d)return"";const[y,m]=d.split("-");return m?new Date(+y,+m-1).toLocaleString("en",{month:"short",year:"numeric"}):y};
+ $("main").innerHTML=`<div class="head"><div><h1>Companies</h1><p>Every company you track · ${fmt(CO.filter(c=>c.roles>0).length)} with matching roles now · ${fmt(CO.filter(c=>!c.board).length)} reachable only through LinkedIn</p></div></div>
+ <div class="lp"><aside class="card filters">${CF.map(f=>facetHTML(f,counts,CS.f,!["li","fit"].includes(f.key))).join("")}</aside>
+ <section class="card" style="overflow:hidden;min-width:0">
+  <div class="toolbar">${searchBox("cq","Search company, what they do, founder, notes…",CS.q)}
+   <select class="sel" id="csort"><option value="recent">Sort: latest round</option><option value="roles">Sort: most matching roles</option><option value="name">Sort: A–Z</option></select><span class="count">${fmt(rows.length)} of ${fmt(CO.length)}</span></div>
+  ${chipBar(CHIPS,"cclear")}
+  ${rows.length?`<table><thead><tr><th>Company</th><th>Stage</th><th>Last round</th><th class="hide-s">Founders</th><th style="text-align:right">Links</th></tr></thead><tbody>
+  ${rows.slice(0,CS.shown).map(c=>{const n=encodeURIComponent(c.name);return `<tr class="r" data-co="${esc(c.name)}"><td style="max-width:380px"><div class="tt">${esc(c.name)} <span class="tc" style="font-weight:400">${esc(c.hq||"")}</span></div><div class="tc">${esc(c.what||"")}</div>${c.from_funding?`<span class="tag new" title="Added automatically: a fresh round that fits your resume or is in security">From recently funded</span>`:""}
+    ${noteOf(coKey(c))?`<div class="tc">📝 ${esc(noteOf(coKey(c)))}</div>`:""}</td>
+   <td><span class="tag">${esc(CSTG[c.stage]||c.stage)}</span><div class="tc" style="margin-top:3px">${esc(c.sector||"")}</div></td>
+   <td style="white-space:nowrap"><div>${esc(c.last_round||"—")}</div><div class="tc">${fd(c.last_round_date)}${c.total_raised?` · ${esc(c.total_raised)} total`:""}</div></td>
+   <td class="hide-s tc" style="max-width:220px">${(c.founders||[]).map(f=>`<a href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(f+" "+c.name)}" target="_blank" rel="noopener">${esc(f)}</a>`).join(", ")||"—"}</td>
+   <td><div class="acts">${c.roles?`<button class="btn sm" data-cojobs="${esc(c.name)}">${c.roles} roles →</button>`:c.board?`<span class="tc">no matches now</span>`:`<span class="tag">No job board</span>`}
+    <a class="btn sm" href="${esc(c.linkedin||"https://www.linkedin.com/search/results/companies/?keywords="+n)}" target="_blank" rel="noopener" title="${c.linkedin?"Company LinkedIn page":"Search LinkedIn"}">in${c.linkedin?"":"?"}</a></div></td></tr>`}).join("")}</tbody></table>
+  ${rows.length>CS.shown?`<div class="foot2"><button class="btn" id="cmore">Show 60 more</button></div>`:""}`:`<div class="empty">No companies match.</div>`}</section></div>`;
+ $("csort").value=CS.sort}
+function openCo(c){const n=encodeURIComponent(c.name),k=coKey(c);
+ $("drawer").innerHTML=`<button class="x" data-dx="1">✕</button><span class="tag">${esc(CSTG[c.stage]||c.stage)}</span> <span class="tag">${esc(c.sector||"")}</span>
+ <h2>${esc(c.name)}</h2><div class="tc">${esc(c.what||"")}</div>
+ <div class="links">${c.roles?`<button class="btn pri" data-cojobs="${esc(c.name)}">${c.roles} matching roles →</button>`:""}
+  ${c.website?`<a class="btn" href="${esc(c.website)}" target="_blank" rel="noopener">Website ↗</a>`:""}
+  <a class="btn" href="${esc(c.linkedin||"https://www.linkedin.com/search/results/companies/?keywords="+n)}" target="_blank" rel="noopener">${c.linkedin?"LinkedIn page ↗":"Find on LinkedIn ↗"}</a>
+  <a class="btn" href="https://www.linkedin.com/search/results/people/?keywords=${n}%20founder" target="_blank" rel="noopener">Founders on LinkedIn ↗</a>
+  <a class="btn" href="https://x.com/search?q=${n}%20founder&f=user" target="_blank" rel="noopener">Founders on X ↗</a></div>
+ <dl class="kv"><dt>HQ</dt><dd>${esc(c.hq||"—")}</dd><dt>Last round</dt><dd>${esc(c.last_round||"—")}${c.last_round_date?" · "+esc(c.last_round_date):""}</dd>
+ <dt>Total raised</dt><dd>${esc(c.total_raised||"—")}</dd><dt>Founders</dt><dd>${(c.founders||[]).map(f=>`<a href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(f+" "+c.name)}" target="_blank" rel="noopener">${esc(f)}</a> · <a href="https://x.com/search?q=${encodeURIComponent(f)}&f=user" target="_blank" rel="noopener">X</a>`).join("<br>")||"—"}</dd>
+ <dt>Job board</dt><dd>${c.board?"Tracked":"None (reach out on LinkedIn)"}</dd>${(c.fit||[]).length?`<dt>Fits</dt><dd>${c.fit.map(esc).join(", ")}</dd>`:""}
+ <dt>Data</dt><dd class="tc">${c.from_funding?"Added from a recent funding round (fits your resume or is in security); not researched yet":"Researched Dec 2026 · confidence "+esc(c.confidence||"low")}</dd></dl>
+ <span class="lbl">Notes</span><textarea data-note="${esc(k)}" data-nk="co" data-co-note="${esc(c.name)}" placeholder="Who you know there, outreach, referral…">${esc(noteOf(k))}</textarea>`;
+ openDrawer({kind:"co",key:k})}
+/* ---------- RECENTLY FUNDED ---------- */
+const FF=[{key:"status",label:"Outreach",vals:f=>[stOf(f.key)||"todo"],order:["todo","messaged","replied","hidden"],lab:v=>v==="todo"?"To contact":FSTATUS[v]},
+ {key:"round",label:"Round",vals:f=>[f.watch?"watch":f.round],order:Object.keys(ROUND),lab:v=>ROUND[v]},
+ {key:"sector",label:"Sector",vals:f=>[f.sector||"Other"],limit:10},
+ {key:"where",label:"Where",vals:f=>[f.india?"India":"Rest of world"],order:["India","Rest of world"]},
+ {key:"when",label:"Announced",vals:f=>{if(f.watch)return["Watch list (no date)"];const n=(tnum(TODAY)-tnum(f.date))/DAY;return[n<=1?"Past 24 hours":n<=7?"Past week":n<=30?"Past month":n<=90?"Past 3 months":"Older"]},order:["Past 24 hours","Past week","Past month","Past 3 months","Older","Watch list (no date)"]},
+ {key:"fit",label:"Fits my areas",vals:f=>(f.fit&&f.fit.length?f.fit:["No match"]),limit:8}];
+let FS={q:"",sort:"new",f:mkSel(FF),shown:60};FS.f.status.add("todo");
+function renderFund(){const q=FS.q.toLowerCase();const base=F.filter(f=>!q||[f.company,f.headline,f.category||"",(f.founders||[]).join(" "),noteOf(f.key)].join(" ").toLowerCase().includes(q));
+ const rows=base.filter(f=>passFacets(f,FF,FS.f)),counts=facetCounts(base,FF,FS.f);
+ rows.sort(FS.sort==="amount"?(a,b)=>(b.amount_m||0)-(a.amount_m||0)||(b.date||"").localeCompare(a.date||""):FS.sort==="fit"?(a,b)=>(b.fit||[]).length-(a.fit||[]).length||(b.date||"").localeCompare(a.date||""):(a,b)=>(b.date||"").localeCompare(a.date||""));
+ CHIPS=[];FF.forEach(f=>FS.f[f.key].forEach(v=>CHIPS.push([f.label+": "+(f.lab?f.lab(v):v),()=>FS.f[f.key].delete(v)])));if(FS.q)CHIPS.push([`“${FS.q}”`,()=>FS.q=""]);
+ $("main").innerHTML=`<div class="head"><div><h1>Recently funded</h1><p>Fresh pre-seed to Series C rounds, plus your watch list · message founders early</p></div></div>
+ <div class="lp"><aside class="card filters">${FF.map(f=>facetHTML(f,counts,FS.f,true)).join("")}</aside>
+ <section class="card" style="overflow:hidden;min-width:0"><div class="toolbar">${searchBox("fq","Search startups, headlines, founders, notes…",FS.q)}
+  <select class="sel" id="fsort"><option value="new">Sort: newest</option><option value="fit">Sort: best fit</option><option value="amount">Sort: biggest round</option></select><span class="count">${fmt(rows.length)} of ${fmt(F.length)}</span></div>
+  ${chipBar(CHIPS,"fclear")}
+  ${rows.length?`<table><thead><tr><th>Startup</th><th>Round</th><th class="hide-s">Announced</th><th style="text-align:right">Reach out</th></tr></thead><tbody>
+  ${rows.slice(0,FS.shown).map(f=>{const s=stOf(f.key),L=f.links||{},amt=f.amount_m?`$${f.amount_m>=1?f.amount_m:f.amount_m.toFixed(2)}M`:"";return `<tr class="r${s==="replied"?" done":s==="messaged"?" saved":""}" data-f="${esc(f.key)}">
+   <td style="max-width:480px"><div class="tt">${esc(f.company)} ${f.india?`<span class="tag">India</span>`:""} ${s?`<span class="tag ${s==="hidden"?"bad":"done"}">${esc(FSTATUS[s])}</span>`:""}</div>
+    <div class="tc">${esc(f.headline||"")}</div><div class="tc">${esc(f.sector||"")}${(f.fit||[]).length?` · <span style="color:var(--good)">fits ${esc(f.fit.join(", "))}</span>`:""}${noteOf(f.key)?` · 📝 ${esc(noteOf(f.key))}`:""}</div></td>
+   <td style="white-space:nowrap"><span class="tag">${esc(f.watch?"Watch list":(ROUND[f.round]||f.round)+(f.round_guessed?" (est.)":""))}</span><div class="tc">${esc(f.watch?(f.total_text?f.total_text+" raised":""):amt)}</div></td>
+   <td class="hide-s tc" style="white-space:nowrap">${f.watch?esc(f.latest||"—"):`${fmtDate(f.date)}<br>${esc(ago(f.date))}`}</td>
+   <td><div class="acts"><a class="btn sm" href="${esc(L.linkedin||"#")}" target="_blank" rel="noopener" title="Founders on LinkedIn">in</a><a class="btn sm" href="${esc(L.x||"#")}" target="_blank" rel="noopener" title="Founders on X">X</a>
+    <button class="ib${s==="messaged"?" on":""}" data-fa="messaged" title="Messaged">✉</button><button class="ib${s==="replied"?" on":""}" data-fa="replied" title="Replied">↩</button><button class="ib" data-fa="hidden" title="Hide">✕</button></div></td></tr>`}).join("")}</tbody></table>
+  ${rows.length>FS.shown?`<div class="foot2"><button class="btn" id="fmore">Show 60 more</button></div>`:""}`:`<div class="empty">Nothing here with these filters.</div>`}</section></div>`;
+ $("fsort").value=FS.sort}
+function openFund(f){const s=stOf(f.key),L=f.links||{},src=(f.sources||[])[0];
+ $("drawer").innerHTML=`<button class="x" data-dx="1">✕</button><span class="tag">${esc(f.watch?"Watch list":ROUND[f.round]||f.round)}</span> ${f.sector?`<span class="tag">${esc(f.sector)}</span>`:""}
+ <h2>${esc(f.company)}</h2><div class="tc">${esc(f.headline||"")}</div>
+ <div class="dact">${Object.entries(FSTATUS).map(([k,v])=>`<button class="btn sm${s===k?" on":""}" data-fda="${k}">${v}</button>`).join("")}</div>
+ <div class="links">${src?`<a class="btn" href="${esc(src)}" target="_blank" rel="noopener">${f.watch?"Source":"News article"} ↗</a>`:""}
+  ${L.company_linkedin?`<a class="btn" href="${esc(L.company_linkedin)}" target="_blank" rel="noopener">Company LinkedIn ↗</a>`:""}
+  <a class="btn" href="${esc(L.linkedin||"#")}" target="_blank" rel="noopener">Founders on LinkedIn ↗</a><a class="btn" href="${esc(L.x||"#")}" target="_blank" rel="noopener">Founders on X ↗</a>
+  ${L.web?`<a class="btn" href="${esc(L.web)}" target="_blank" rel="noopener">Website ↗</a>`:""}${f.board?`<a class="btn" href="${esc(f.board.url)}" target="_blank" rel="noopener">Job board (${f.board.jobs}) ↗</a>`:""}</div>
+ <dl class="kv">${f.watch?`<dt>Total raised</dt><dd>${esc(f.total_text||"unknown")}</dd>${f.latest?`<dt>Latest</dt><dd>${esc(f.latest)}</dd>`:""}`:`<dt>${f.round_guessed?"Filed":"Announced"}</dt><dd>${fmtDate(f.date)} (${esc(ago(f.date))})${f.source?" · "+esc(f.source):""}</dd>${f.amount_m?`<dt>Amount</dt><dd>$${f.amount_m}M</dd>`:""}`}
+ ${(f.founders||[]).length?`<dt>Founders</dt><dd>${f.founders.map(esc).join(", ")}</dd>`:""}${(f.fit||[]).length?`<dt>Fits</dt><dd>${f.fit.map(esc).join(", ")}</dd>`:""}${f.india?`<dt>Where</dt><dd>India</dd>`:""}</dl>
+ <span class="lbl">Notes</span><textarea data-note="${esc(f.key)}" data-nk="fund" placeholder="Who you messaged, when, reply…">${esc(noteOf(f.key))}</textarea>`;
+ openDrawer({kind:"fund",key:f.key})}
+/* ---------- INTERVIEW PREP ---------- */
+const QF=[{key:"cat",label:"Topic",vals:x=>[x.c],order:IQ.cats.map(c=>c.k),lab:v=>(IQ.cats.find(c=>c.k===v)||{}).name||v},
+ {key:"who",label:"Company",vals:x=>[x.who],searchable:true,limit:10}];
+let QS={q:"",f:mkSel(QF)};
+function renderIQ(){const q=QS.q.toLowerCase();
+ const hl=s=>{const t=esc(s);if(!q)return t;return t.replace(new RegExp("("+esc(q).replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi"),"<mark>$1</mark>")};
+ const short=u=>u.replace(/^https:\/\/(www\.)?/,"").replace(/^leetcode\.com\/discuss\/post\/(\d+).*/,"leetcode discuss #$1").replace(/^x\.com\/([^/]+)\/status\/\d+/,"x.com/$1");
+ const base=IQ.questions.filter(x=>!q||[x.q,x.who,x.note||""].join(" ").toLowerCase().includes(q)),rows=base.filter(x=>passFacets(x,QF,QS.f)),counts=facetCounts(base,QF,QS.f);
+ CHIPS=[];QF.forEach(f=>QS.f[f.key].forEach(v=>CHIPS.push([f.label+": "+(f.lab?f.lab(v):v),()=>QS.f[f.key].delete(v)])));if(QS.q)CHIPS.push([`“${QS.q}”`,()=>QS.q=""]);
+ let out=IQ.cats.map(cat=>{const g=rows.filter(x=>x.c===cat.k);if(!g.length)return"";
+  return `<div class="iq-group"><h2>${esc(cat.name)}<span>${g.length}</span></h2>`+g.map(x=>`<div class="iq"><p class="qt">${hl(x.q)}</p>${x.note?`<p class="qn">${hl(x.note)}</p>`:""}
+  <div class="src"><span class="tag new">${hl(x.who)}</span>${x.link?`<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(short(x.link))} ↗</a>`:""}</div></div>`).join("")+`</div>`}).join("")||`<div class="empty">No questions match.</div>`;
+ if(!q&&!CHIPS.length){
+  out+=`<h2 class="iq-h">Interview loops <span>${IQ.loops.length}</span></h2><div class="iq-grid">`+IQ.loops.map(l=>`<details class="iq-card"><summary>${esc(l.co)}<span>${esc(l.meta)} · ${l.rounds.length} rounds</span></summary>
+   <ol>${l.rounds.map(r=>`<li>${esc(r)}</li>`).join("")}</ol>${l.out?`<p class="qn">${esc(l.out)}</p>`:""}${l.link?`<a href="${esc(l.link)}" target="_blank" rel="noopener">Full write-up ↗</a>`:""}</details>`).join("")+`</div>`;
+  out+=`<h2 class="iq-h">Prep checklists <span>${IQ.prep.length}</span></h2><div class="iq-grid">`+IQ.prep.map(p=>`<div class="iq-card"><b>${esc(p.t)}</b><ul>${p.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+   ${p.link?`<a href="${esc(p.link)}" target="_blank" rel="noopener">${esc(short(p.link))} ↗</a>`:""}</div>`).join("")+`</div>`;
+  if(IQ.tips.length)out+=`<h2 class="iq-h">Tips</h2><ol class="iq-tips">${IQ.tips.map(t=>`<li>${esc(t)}</li>`).join("")}</ol>`}
+ $("main").innerHTML=`<div class="head"><div><h1>Interview prep</h1><p>${IQ.questions.length} questions from your notes, plus loops and checklists</p></div></div>
+ <div class="lp"><aside class="card filters">${QF.map(f=>facetHTML(f,counts,QS.f,true)).join("")}</aside>
+ <section style="min-width:0"><div class="card" style="overflow:hidden;margin-bottom:6px"><div class="toolbar">${searchBox("qq","Search questions, companies, topics…",QS.q)}<span class="count">${fmt(rows.length)} of ${fmt(IQ.questions.length)}</span></div>${chipBar(CHIPS,"qclear")}</div>${out}</section></div>`}
+/* ---------- DASHBOARD ---------- */
+function areaChart(series,labels,w=820,h=230){const pad={l:40,r:12,t:12,b:26},max=Math.max(...series.flat(),1),step=Math.pow(10,Math.floor(Math.log10(max/4)))||1,nice=Math.ceil(max/4/step)*step*4;
+ const X=i=>pad.l+i*(w-pad.l-pad.r)/Math.max(labels.length-1,1),Y=v=>pad.t+(h-pad.t-pad.b)*(1-v/nice);
+ let g=`<defs><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3b82f6" stop-opacity=".28"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient></defs>`;
+ for(let k=0;k<=4;k++){const v=nice*k/4;g+=`<line x1="${pad.l}" x2="${w-pad.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-dasharray="${k?"3 4":""}"/><text x="${pad.l-8}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--faint)">${v>=1000?(v/1000).toFixed(1)+"k":Math.round(v)}</text>`}
+ labels.forEach((l,i)=>{if(labels.length<=14||i%2===0)g+=`<text x="${X(i)}" y="${h-6}" text-anchor="middle" font-size="11" fill="var(--faint)">${l}</text>`});
+ const cols=["var(--acc2)","var(--good)"];
+ series.forEach((s,si)=>{const pts=s.map((v,i)=>[X(i),Y(v)]);let d=`M${pts[0][0]},${pts[0][1]}`;for(let i=1;i<pts.length;i++){const[x0,y0]=pts[i-1],[x1,y1]=pts[i],cx=(x0+x1)/2;d+=` C${cx},${y0} ${cx},${y1} ${x1},${y1}`}
+  if(si===0)g+=`<path d="${d} L${X(s.length-1)},${Y(0)} L${X(0)},${Y(0)} Z" fill="url(#ga)"/>`;
+  g+=`<path d="${d}" fill="none" stroke="${cols[si]}" stroke-width="2.2"/>`;pts.forEach(([x,y],i)=>g+=`<circle cx="${x}" cy="${y}" r="3" fill="${cols[si]}"><title>${labels[i]}: ${s[i]}</title></circle>`)});
+ return `<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="New roles per day">${g}</svg>`}
+let DS={range:21};
+function renderDash(){
+ const live=J.filter(j=>j.region!=="contract"&&stOf(j.key)!=="hidden"&&!j.warn.some(w=>SENIOR.has(w)));
+ const prev=new Date(tnum(TODAY)-DAY).toISOString().slice(0,10),nToday=live.filter(isNew).length,nPrev=live.filter(j=>j.first_seen===prev).length;
+ const strong=live.filter(j=>j.score>=65).length,strongToday=live.filter(j=>j.score>=65&&isNew(j)).length;
+ const vals=Object.values(apps),applied=vals.filter(a=>DONE.has(a.status)).length,inter=vals.filter(a=>a.status==="interview"||a.status==="offer").length,saved=vals.filter(a=>a.status==="saved").length;
+ const fundWeek=F.filter(f=>!f.watch&&(tnum(TODAY)-tnum(f.date))/DAY<=7).length;
+ const days=[...Array(DS.range)].map((_,i)=>new Date(tnum(TODAY)-(DS.range-1-i)*DAY).toISOString().slice(0,10)),fb=meta.first_build;
+ const all=days.map(d=>d<=fb?0:live.filter(j=>j.first_seen===d).length),hi=days.map(d=>d<=fb?0:live.filter(j=>j.first_seen===d&&j.score>=65).length);
+ const lab=days.map(d=>new Date(tnum(d)).toLocaleDateString("en-GB",{day:"numeric",month:"short"}));
+ const reg={};live.forEach(j=>reg[j.region]=(reg[j.region]||0)+1);const regMax=Math.max(1,...Object.values(reg));
+ const sec={};live.filter(j=>j.score>=50).forEach(j=>sec[j.sc]=(sec[j.sc]||0)+1);const secTop=Object.entries(sec).sort((a,b)=>b[1]-a[1]).slice(0,7),secMax=secTop[0]?secTop[0][1]:1;
+ const best=live.filter(j=>j.score>=65&&!stOf(j.key)).sort((a,b)=>b.first_seen.localeCompare(a.first_seen)||b.score-a.score).slice(0,7);
+ const fund=F.filter(f=>!f.watch&&!stOf(f.key)).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,7);
+ coRoles();
+ $("main").innerHTML=`<div class="head"><div><h1>Dashboard</h1><p>Your job search at a glance</p></div>
+  <div class="tools"><div class="pill"><span class="dot"></span>Updated ${esc(meta.built)}</div>${searchBox("gq","Search all jobs…","")}</div></div>
+ <div class="kpis">
+  <div class="card kpi" data-go="new"><div class="l">New roles today</div><div class="v">${fmt(nToday)}</div><div class="d${nToday>=nPrev?"":" m"}">${nToday>=nPrev?"+":""}${fmt(nToday-nPrev)} vs yesterday</div></div>
+  <div class="card kpi" data-go="strong"><div class="l">Strong matches (65+)</div><div class="v">${fmt(strong)}</div><div class="d">+${fmt(strongToday)} new today</div></div>
+  <div class="card kpi" data-go="applied"><div class="l">Applied</div><div class="v">${fmt(applied)}</div><div class="d m">${fmt(inter)} interviewing / offer · ${fmt(saved)} saved</div></div>
+  <div class="card kpi" data-go="fund"><div class="l">Startups funded this week</div><div class="v">${fmt(fundWeek)}</div><div class="d m">${fmt(CO.filter(c=>c.roles>0).length)} tracked companies hiring</div></div></div>
+ <div class="card ch"><div class="hd"><div><h3>New roles per day</h3><div class="sub">Roles first found each day · <span style="color:var(--acc2)">●</span> all · <span style="color:var(--good)">●</span> strong matches (65+)</div></div>
+  <div class="seg">${[[14,"14d"],[21,"21d"],[30,"30d"]].map(([v,l])=>`<button data-range="${v}" class="${DS.range===v?"on":""}">${l}</button>`).join("")}</div></div>${areaChart([all,hi],lab)}</div>
+ <div class="grid2">
+  <div class="card ch"><h3>Where the roles are</h3><div class="sub">Open roles by region · click to filter</div>
+   ${Object.keys(REG).filter(k=>reg[k]).map(k=>`<div class="hbar" data-reg="${k}"><span class="nm">${REG[k]}</span><span class="bar"><i style="width:${reg[k]/regMax*100}%"></i></span><span class="ct">${fmt(reg[k])}</span></div>`).join("")}</div>
+  <div class="card ch"><h3>Best new matches</h3><div class="sub">Strong fits you haven't acted on, newest first</div>
+   ${best.map(j=>`<div class="mini" data-k="${esc(j.key)}"><div class="sc ${scCls(j.score)}">${j.score}</div><div style="min-width:0"><div class="t">${esc(j.title)}</div><div class="m">${esc(j.company)} · ${esc(j.locations[0]||"")}</div></div><span class="tc">${esc(ago(j.posted||j.first_seen))}</span></div>`).join("")||`<div class="tc">Nothing new yet.</div>`}</div>
+  <div class="card ch"><h3>Good matches by sector</h3><div class="sub">Roles scoring 50+ · click to filter</div>
+   ${secTop.map(([s,n])=>`<div class="hbar" data-sec="${esc(s)}"><span class="nm">${esc(s)}</span><span class="bar"><i style="width:${n/secMax*100}%"></i></span><span class="ct">${fmt(n)}</span></div>`).join("")}</div>
+  <div class="card ch"><h3>Just funded</h3><div class="sub">Latest rounds · founders are often hiring</div>
+   ${fund.map(f=>`<div class="mini" data-fk="${esc(f.key)}"><div class="sc lo" style="font-size:11px">${esc((ROUND[f.round]||f.round).replace("Series ","S"))}</div><div style="min-width:0"><div class="t">${esc(f.company)}${f.amount_m?` · $${f.amount_m}M`:""}</div><div class="m">${esc(f.headline||"")}</div></div><span class="tc">${esc(ago(f.date))}</span></div>`).join("")}</div>
+ </div>`}
+/* ---------- routing, drawer, events ---------- */
+let page="dash",drawerFor=null;
+function counts(){const c={review:0,saved:0,applied:0,hidden:0,contract:0};J.forEach(j=>{const s=stOf(j.key);if(j.region==="contract"){if(s!=="hidden")c.contract++}else if(s!=="hidden")c.review++;if(s==="saved")c.saved++;if(DONE.has(s))c.applied++;if(s==="hidden")c.hidden++});
+ Object.entries(c).forEach(([k,v])=>$("n-"+k).textContent=fmt(v));$("n-cos").textContent=fmt(CO.length);$("n-fund").textContent=fmt(F.filter(f=>!stOf(f.key)).length);$("n-iq").textContent=fmt(IQ.questions.length)}
+const RENDER={dash:renderDash,jobs:renderJobs,cos:renderCos,fund:renderFund,iq:renderIQ};
+function route(){counts();document.querySelectorAll(".nav a").forEach(a=>a.classList.toggle("on",a.dataset.p===page&&(page!=="jobs"||a.dataset.s===JS.status)));RENDER[page]()}
+function go(p,s){page=p;if(s)JS.status=s;JS.shown=50;closeDrawer();route();scrollTo(0,0);lsSet("board-page",JSON.stringify([p,JS.status]))}
+function openDrawer(d){drawerFor=d;$("drawer").classList.add("open")}
+function closeDrawer(){drawerFor=null;$("drawer").classList.remove("open")}
+function refreshDrawer(){if(!drawerFor)return;if(drawerFor.kind==="job")openJob(JBY.get(drawerFor.key));else if(drawerFor.kind==="fund")openFund(FBY.get(drawerFor.key));else openCo(COBY[drawerFor.key.slice(3)])}
+const STATE=()=>page==="jobs"?[JF,JS.f]:page==="cos"?[CF,CS.f]:page==="fund"?[FF,FS.f]:[QF,QS.f];
+const jobObj=j=>({key:j.key,company:j.company,title:j.title,url:j.url});
+const fundObj=f=>({key:f.key,company:f.company,title:f.watch?"Watch list":`${ROUND[f.round]||f.round} round`,url:(f.sources||[])[0]||(f.links||{}).web||""});
+function toggleJob(k,s){const j=JBY.get(k);setStatus(jobObj(j),stOf(k)===s?"":s)}
+document.querySelector(".side").addEventListener("click",e=>{const a=e.target.closest("[data-p]");if(a)go(a.dataset.p,a.dataset.s)});
+$("drawer").addEventListener("click",e=>{const t=e.target;if(t.closest("[data-dx]"))return closeDrawer();
+ const da=t.closest("[data-da]");if(da&&drawerFor){const k=drawerFor.key;if(da.dataset.da==="go"){if(!stOf(k))setStatus(jobObj(JBY.get(k)),"saved");setTimeout(()=>{counts();refreshDrawer();if(page==="jobs")renderJobs()},250);return}
+  toggleJob(k,da.dataset.da);counts();refreshDrawer();if(page==="jobs")renderJobs();return}
+ const fd=t.closest("[data-fda]");if(fd&&drawerFor){const f=FBY.get(drawerFor.key);setStatus(fundObj(f),stOf(f.key)===fd.dataset.fda?"":fd.dataset.fda);counts();refreshDrawer();if(page==="fund")renderFund();return}
+ const cj=t.closest("[data-cojobs]");if(cj){showCompanyJobs(cj.dataset.cojobs)}});
+$("drawer").addEventListener("change",e=>{const t=e.target;if(!t.dataset.note)return;const k=t.dataset.note;
+ const nk=t.dataset.nk,o=nk==="job"?jobObj(JBY.get(k)):nk==="fund"?fundObj(FBY.get(k)):{key:k,company:t.dataset.coNote,title:"Company note",url:""};
+ setStatus(o,(apps[k]||{}).status||(t.value?"note":""),t.value);if(page!=="dash")RENDER[page]()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDrawer()});
+function showCompanyJobs(name){JF.forEach(f=>JS.f[f.key].clear());Object.assign(JS,{min:0,posted:0,fresh:false,linkedin:false,pay:false,q:""});JS.f.company.add(name);go("jobs","review")}
+$("main").addEventListener("click",e=>{const t=e.target;
+ const fm=t.closest("[data-fm]");if(fm){const[Fs]=STATE();Fs.find(f=>f.key===fm.dataset.fm).expanded=true;return RENDER[page]()}
+ const rm=t.closest("[data-rm]");if(rm){CHIPS[+rm.dataset.rm][1]();return RENDER[page]()}
+ if(t.id==="jclear"){JF.forEach(f=>JS.f[f.key].clear());Object.assign(JS,{min:0,posted:0,pay:false,fresh:false,linkedin:false,q:""});return renderJobs()}
+ if(t.id==="cclear"){CF.forEach(f=>CS.f[f.key].clear());CS.q="";return renderCos()}
+ if(t.id==="fclear"){FF.forEach(f=>FS.f[f.key].clear());FS.q="";return renderFund()}
+ if(t.id==="qclear"){QF.forEach(f=>QS.f[f.key].clear());QS.q="";return renderIQ()}
+ if(t.id==="jmore"){JS.shown+=50;return renderJobs()}if(t.id==="cmore"){CS.shown+=60;return renderCos()}if(t.id==="fmore"){FS.shown+=60;return renderFund()}
+ const pm=t.closest("[data-min]");if(pm){JS.min=+pm.dataset.min;JS.shown=50;return renderJobs()}
+ const pp=t.closest("[data-posted]");if(pp){JS.posted=+pp.dataset.posted;JS.shown=50;return renderJobs()}
+ const vw=t.closest("[data-view]");if(vw)return applyView(VIEWS[+vw.dataset.view][1]);
+ const a=t.closest("[data-a]");if(a){const k=a.closest("tr").dataset.k;if(a.dataset.a==="go"){if(!stOf(k))setStatus(jobObj(JBY.get(k)),"saved");setTimeout(()=>{counts();renderJobs()},250);return}toggleJob(k,a.dataset.a);counts();return renderJobs()}
+ const fa=t.closest("[data-fa]");if(fa){const f=FBY.get(fa.closest("tr").dataset.f);setStatus(fundObj(f),stOf(f.key)===fa.dataset.fa?"":fa.dataset.fa);counts();return renderFund()}
+ const cj=t.closest("[data-cojobs]");if(cj)return showCompanyJobs(cj.dataset.cojobs);
+ if(t.closest("a"))return;
+ const r=t.closest("tr.r[data-k], .mini[data-k]");if(r)return openJob(JBY.get(r.dataset.k));
+ const rf=t.closest("tr.r[data-f], .mini[data-fk]");if(rf)return openFund(FBY.get(rf.dataset.f||rf.dataset.fk));
+ const rc=t.closest("tr.r[data-co]");if(rc)return openCo(COBY[rc.dataset.co]);
+ const rg=t.closest("[data-reg]");if(rg){JF.forEach(f=>JS.f[f.key].clear());Object.assign(JS,{min:0,posted:0,fresh:false,q:""});JS.f.region.add(rg.dataset.reg);return go("jobs","review")}
+ const sc=t.closest("[data-sec]");if(sc){JF.forEach(f=>JS.f[f.key].clear());Object.assign(JS,{min:50,posted:0,fresh:false,q:""});JS.f.sector.add(sc.dataset.sec);return go("jobs","review")}
+ const rn=t.closest("[data-range]");if(rn){DS.range=+rn.dataset.range;return renderDash()}
+ const kp=t.closest("[data-go]");if(kp){const g=kp.dataset.go;JF.forEach(f=>JS.f[f.key].clear());Object.assign(JS,{min:0,posted:0,fresh:false,q:""});
+  if(g==="new"){JS.fresh=true;return go("jobs","review")}if(g==="strong"){JS.min=65;return go("jobs","review")}if(g==="applied")return go("jobs","applied");if(g==="fund")return go("fund")}});
+$("main").addEventListener("toggle",e=>{const d=e.target;if(d.matches&&d.matches("details[data-f]")&&page==="jobs"){d.open?openJF.add(d.dataset.f):openJF.delete(d.dataset.f)}},true);
+$("main").addEventListener("change",e=>{const t=e.target;
+ if(t.dataset.fv){const[,S]=STATE(),s=S[t.dataset.fv];t.checked?s.add(t.value):s.delete(t.value);JS.shown=50;CS.shown=60;FS.shown=60;return RENDER[page]()}
+ const m={jsen:"hideSenior",jpay:"pay",jfresh:"fresh",jli:"linkedin"}[t.id];if(m){JS[m]=t.checked;JS.shown=50;return renderJobs()}
+ if(t.id==="jsort"){JS.sort=t.value;return renderJobs()}if(t.id==="csort"){CS.sort=t.value;return renderCos()}if(t.id==="fsort"){FS.sort=t.value;return renderFund()}});
+let deb;$("main").addEventListener("input",e=>{const t=e.target;
+ if(t.id==="jmin"){JS.min=+t.value;clearTimeout(deb);deb=setTimeout(()=>{JS.shown=50;renderJobs()},120);return}
+ const refocus=(sel,pos)=>{const el=document.querySelector(sel);if(el){el.focus();el.setSelectionRange(pos,pos)}};
+ if(t.dataset.fs){const key=t.dataset.fs,[Fs]=STATE();Fs.find(f=>f.key===key).q=t.value;const p=t.selectionStart;RENDER[page]();refocus(`[data-fs="${key}"]`,p);return}
+ const qmap={jq:JS,cq:CS,fq:FS,qq:QS}[t.id];
+ if(qmap){clearTimeout(deb);const p=t.selectionStart,id=t.id;deb=setTimeout(()=>{qmap.q=t.value;JS.shown=50;RENDER[page]();refocus("#"+id,p)},180);return}
+ if(t.id==="gq"){clearTimeout(deb);deb=setTimeout(()=>{JF.forEach(f=>JS.f[f.key].clear());JS.q=t.value;go("jobs","review");refocus("#jq",t.value.length)},400)}});
+$("export").addEventListener("click",()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(apps,null,1)],{type:"application/json"}));a.download="applications.json";a.click()});
+$("import").addEventListener("click",()=>$("importf").click());
+$("importf").addEventListener("change",async()=>{const f=$("importf").files[0];if(!f)return;let got;try{got=JSON.parse(await f.text())}catch(e){alert("Not a valid applications.json");return}
+ Object.entries(got).forEach(([k,v])=>{if(!v||typeof v!=="object")return;apps[k]=v;if(server)fetch("/api/status",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({key:k,...v})})});
+ if(!server)lsSet("board-apps",JSON.stringify(apps));$("importf").value="";route()});
+$("theme").addEventListener("change",()=>{const v=$("theme").value;v?document.documentElement.dataset.theme=v:delete document.documentElement.dataset.theme;lsSet("board-theme",v);if(page==="dash")renderDash()});
+{const th=lsGet("board-theme");if(th){$("theme").value=th;document.documentElement.dataset.theme=th}}
+{try{const p=JSON.parse(lsGet("board-page")||"null");if(p&&RENDER[p[0]]){page=p[0];if(p[1])JS.status=p[1]}}catch(e){}}
+loadApps().then(route);
+</script></body></html>

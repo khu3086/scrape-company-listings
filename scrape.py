@@ -234,6 +234,19 @@ EUROPE_RE = re.compile(
     re.I)
 
 
+# Roles whose board-given posting date is more than ~6 months old are dropped everywhere
+# (email, board). Boards without a posting date can't be aged, so those stay; a year before
+# 2000 (e.g. 1970 from a bad timestamp) counts as no date.
+MAX_AGE_DAYS = 183
+
+
+def too_old(job):
+    p = str(job.get("posted") or "")[:10]
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", p) or p < "2000":
+        return False
+    return p < (dt.date.today() - dt.timedelta(days=MAX_AGE_DAYS)).isoformat()
+
+
 def is_london(job):
     """Europe (incl. London). Name kept for the board's stable "london" section key."""
     loc = job.get("location") or ""
@@ -966,6 +979,11 @@ def main():
         matches.extend(li_found)
         print(f"Total matched: {len(matches)}.", file=sys.stderr)
 
+    stale = sum(1 for j in matches if too_old(j))
+    if stale:
+        matches = [j for j in matches if not too_old(j)]
+        print(f"Dropped {stale} roles posted more than {MAX_AGE_DAYS} days ago.", file=sys.stderr)
+
     seen = load_state(args.state)
     company_seeded = load_company_seeded(args.state, seen)  # before any backlog is added below
     fresh_state = len(seen) == 0
@@ -1051,6 +1069,7 @@ def main():
             print(f"Seeding {len(backlog)} existing contract openings for {len(new_platforms)} newly "
                   f"tracked platform(s) without emailing.", file=sys.stderr)
         contract_seeded |= set(answered)
+    contract_jobs = [j for j in contract_jobs if not too_old(j)]
     new_contracts = [j for j in contract_jobs if contract_key(j) not in seen]
     # The Mac run's finds (LinkedIn, micro1) never reach CI's board on their own: push them.
     if (li_found is not None or only) and not args.dry_run:
