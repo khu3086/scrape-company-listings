@@ -192,6 +192,8 @@ function setStatus(o,status,note){const cur=apps[o.key]||{};if(note===undefined)
  if(server)fetch("/api/status",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});else lsSet("board-apps",JSON.stringify(apps))}
 const stOf=k=>{const s=(apps[k]||{}).status||"";return s==="note"?"":s}, noteOf=k=>(apps[k]||{}).note||"";
 const when=j=>Date.parse(j.posted||j.first_seen+"T00:00:00");
+// best match + recent: profile score minus 0.6 pts per day old (capped at 60 days)
+const blend=j=>{const d=(Date.now()-when(j))/864e5;return j.score-0.6*Math.min(Math.max(isNaN(d)?60:d,0),60)};
 const isNew=j=>j.first_seen>DATA.meta.first_build&&j.first_seen===TODAY;
 const scCls=s=>s>=65?"h":s>=45?"md":"lo";
 function fmtDate(d){const x=new Date(String(d).slice(0,10)+"T00:00:00");return isNaN(x)?d:x.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
@@ -228,7 +230,7 @@ const JF=[
  {key:"status",label:"My status",vals:j=>[stOf(j.key)||"none"],order:["none","saved","applied","interview","offer","rejected"],lab:v=>v==="none"?"Not acted on":JSTATUS[v]},
  {key:"why",label:"Matches my skills in",vals:j=>j.why,limit:7},
  {key:"company",label:"Company",vals:j=>[j.company],searchable:true,limit:6}];
-let JS={status:"review",q:"",sort:"match",min:0,posted:0,hideSenior:false,pay:false,fresh:false,linkedin:false,f:mkSel(JF),shown:50};
+let JS={status:"review",q:"",sort:"blend",min:0,posted:0,hideSenior:false,pay:false,fresh:false,linkedin:false,f:mkSel(JF),shown:50};
 let openJF=new Set(["region","city","kind","stage"]);
 function jobBase(j){const s=stOf(j.key);
  if(JS.status==="contract"){if(j.region!=="contract"||s==="hidden")return false}
@@ -257,7 +259,7 @@ function jobRow(j){const s=stOf(j.key),d=DONE.has(s);
  <td><div class="acts"><button class="ib${s==="saved"?" on":""}" data-a="saved" title="Save">☆</button><button class="ib${d?" on":""}" data-a="applied" title="Mark applied">✓</button><button class="ib" data-a="hidden" title="Hide">✕</button><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener" data-a="go">Apply</a></div></td></tr>`}
 function renderJobs(){
  const base=J.filter(jobBase),rows=base.filter(j=>passFacets(j,JF,JS.f)),counts=facetCounts(base,JF,JS.f);
- const s=JS.sort;rows.sort(s==="new"?(a,b)=>when(b)-when(a)||b.score-a.score:s==="company"?(a,b)=>a.company.localeCompare(b.company)||b.score-a.score:s==="updated"?(a,b)=>((apps[b.key]||{}).updated||"").localeCompare((apps[a.key]||{}).updated||""):(a,b)=>b.score-a.score||when(b)-when(a));
+ const s=JS.sort;rows.sort(s==="new"?(a,b)=>when(b)-when(a)||b.score-a.score:s==="company"?(a,b)=>a.company.localeCompare(b.company)||b.score-a.score:s==="updated"?(a,b)=>((apps[b.key]||{}).updated||"").localeCompare((apps[a.key]||{}).updated||""):s==="blend"?(a,b)=>blend(b)-blend(a)||b.score-a.score:(a,b)=>b.score-a.score||when(b)-when(a));
  const title={review:"To review",saved:"Saved",applied:"Applied",hidden:"Hidden",contract:"Contract openings"}[JS.status];
  const sub={review:"Everything except hidden roles; saved and applied ones are tagged",saved:"Roles you saved to apply to",applied:"Applied, interviewing, offers and rejections",hidden:"Roles you hid",contract:"Remote contract work on AI-training platforms"}[JS.status];
  CHIPS=[];JF.forEach(f=>JS.f[f.key].forEach(v=>CHIPS.push([f.label+": "+(f.lab?f.lab(v):v),()=>JS.f[f.key].delete(v)])));
@@ -279,7 +281,7 @@ function renderJobs(){
  </aside>
  <section class="card" style="overflow:hidden;min-width:0">
   <div class="toolbar">${searchBox("jq","Search title, company, city…",JS.q)}
-   <select class="sel" id="jsort"><option value="match">Sort: best match</option><option value="new">Sort: newest</option><option value="company">Sort: company A–Z</option><option value="updated">Sort: recently updated status</option></select>
+   <select class="sel" id="jsort"><option value="blend">Sort: best match + recent</option><option value="match">Sort: best match</option><option value="new">Sort: newest</option><option value="company">Sort: company A–Z</option><option value="updated">Sort: recently updated status</option></select>
    <span class="count">${fmt(rows.length)} of ${fmt(base.length)}</span></div>
   <div class="views"><b>Quick views</b>${VIEWS.map((v,i)=>`<button class="view" data-view="${i}">${esc(v[0])}</button>`).join("")}</div>
   ${chipBar(CHIPS,"jclear")}
