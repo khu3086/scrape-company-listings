@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 669  |  Unresolved: 350
+# Resolved: 696  |  Unresolved: 359
 
 companies:
   1Password:
@@ -109,6 +109,9 @@ companies:
   Allium:
     ats: ashby
     slug: allium
+  Alljoined:
+    ats: ashby
+    slug: alljoined
   Alltius:
     ats: page
     url: https://www.alltius.ai/company/careers
@@ -180,6 +183,9 @@ companies:
   Apex Space:
     ats: ashby
     slug: apex-technology-inc
+  Apify:
+    ats: ashby
+    slug: apify
   Apollo:
     ats: greenhouse
     slug: apolloio
@@ -207,6 +213,9 @@ companies:
     render: true
     heading: engineer|developer|scientist|research|programmer|architect|devops|sre|ml|ai |designer|intern|lead|manager|analyst|head of
     default_location: London, UK / Montreal, Canada
+  Architect Labs:
+    ats: ashby
+    slug: architect
   Arena:
     ats: ashby
     slug: arena
@@ -272,6 +281,12 @@ companies:
   Atoms:
     ats: greenhouse
     slug: atoms
+  Attio:
+    ats: ashby
+    slug: attio
+  Axiom Math:
+    ats: ashby
+    slug: axiommath
   Baba:
     ats: ashby
     slug: baba
@@ -319,6 +334,9 @@ companies:
     tenant: blackrock
     dc: wd1
     site: BlackRock_Professional
+  Blacksmith:
+    ats: ashby
+    slug: blacksmith
   Blackstone:
     ats: workday
     tenant: blackstone
@@ -718,6 +736,12 @@ companies:
   DocVita:
     ats: yc
     slug: docvita
+  Dodo Payments:
+    ats: page
+    url: https://dodopayments.com/careers
+    render: true
+    heading: engineer|developer|scientist|research|architect|devops|sre|ml|ai |designer|intern|lead|manager|analyst|head of
+    default_location: Bengaluru, India
   DoorDash:
     ats: greenhouse
     slug: doordashusa
@@ -767,6 +791,9 @@ companies:
   ElevenLabs:
     ats: ashby
     slug: elevenlabs
+  Elorian AI:
+    ats: ashby
+    slug: elorian-ai-inc
   Ema:
     ats: ashby
     slug: ema
@@ -782,6 +809,9 @@ companies:
   Encord:
     ats: ashby
     slug: encord
+  Engine:
+    ats: greenhouse
+    slug: engine   # Engine (business travel, formerly Hotel Engine)
   Entropik:
     ats: smartrecruiters
     slug: entropik
@@ -941,6 +971,9 @@ companies:
     ats: feed
     url: https://feed.homerun.co/ghost
     location: Remote
+  Ghost AI:
+    ats: ashby
+    slug: ghost   # personal AI computer (not Ghost the blogging platform)
   Giga:
     ats: ashby
     slug: gigaml
@@ -1000,6 +1033,9 @@ companies:
   Gray Swan:
     ats: ashby
     slug: 'Gray Swan AI'
+  Greptile:
+    ats: ashby
+    slug: greptile
   GreyLabs AI:
     ats: page
     url: https://careers.kula.ai/greylabs
@@ -1352,6 +1388,9 @@ companies:
   LiteLLM:
     ats: ashby
     slug: litellm
+  LiveKit:
+    ats: ashby
+    slug: livekit
   LlamaIndex:
     ats: ashby
     slug: llamaindex
@@ -1502,6 +1541,12 @@ companies:
   Mintlify:
     ats: ashby
     slug: mintlify
+  Mirage:
+    ats: ashby
+    slug: mirage   # formerly Captions
+  Mirelo AI:
+    ats: ashby
+    slug: mirelo
   Mirendil:
     ats: ashby
     slug: mirendil
@@ -1559,6 +1604,9 @@ companies:
   Nabis:
     ats: greenhouse
     slug: nabis
+  Namespace Labs:
+    ats: ashby
+    slug: namespace
   NanoNets:
     ats: ashby
     slug: nanonets
@@ -1587,6 +1635,14 @@ companies:
   Neysa:
     ats: greenhouse
     slug: neysanetwork
+  Nimble:
+    ats: json   # Comeet API
+    url: https://www.comeet.co/careers-api/2.0/company/09.00F/positions?token=90F365A5187121E2D4B121E1B2D90F365A365A
+    items: ''
+    id: uid
+    title: name
+    location: location.name
+    link: url_comeet_hosted_page
   Niramai:
     ats: page
     url: https://niramai.com/careers/
@@ -1608,6 +1664,9 @@ companies:
   Nourish:
     ats: greenhouse
     slug: usenourish
+  Novig:
+    ats: ashby
+    slug: novig
   Nowadays:
     ats: ashby
     slug: nowadays
@@ -1629,6 +1688,9 @@ companies:
   Observe.AI:
     ats: greenhouse
     slug: observeai
+  Odyssey:
+    ats: ashby
+    slug: odysseyml
   OkCredit:
     ats: yc
     slug: okcredit
@@ -1683,6 +1745,9 @@ companies:
     wait_ms: 5000
     link: zohorecruit\.in/jobs/Careers/\d+
     default_location: Bengaluru, India
+  Orion Sleep:
+    ats: ashby
+    slug: orionsleep
   Otter.ai:
     ats: greenhouse
     slug: otterai
@@ -1704,6 +1769,9 @@ companies:
   Panic:
     ats: breezy
     slug: panic
+  Paradev:
+    ats: yc
+    slug: paradev
   Paradigm:
     ats: ashby
     slug: paradigm
@@ -1772,6 +1840,9 @@ companies:
   Plaid:
     ats: ashby
     slug: plaid
+  PlanetScale:
+    ats: greenhouse
+    slug: planetscale
   PLAUD:
     ats: ashby
     slug: plaud
@@ -1898,6 +1969,9 @@ companies:
   Recursive Intelligence:
     ats: ashby
     slug: Ricursive Intelligence
+  Recursive Superintelligence:
+    ats: ashby
+    slug: recursive-superintelligence
   Red Hat:
     ats: workday
     tenant: redhat
@@ -1983,6 +2057,9 @@ companies:
   Roblox:
     ats: greenhouse
     slug: roblox
+  Robocurve:
+    ats: yc
+    slug: robocurve
   Rogo:
     ats: ashby
     slug: rogo
@@ -2113,6 +2190,11 @@ companies:
   Sieve:
     ats: ashby
     slug: sieve
+  Silicon Data:
+    ats: page
+    url: https://www.silicondata.com/careers
+    link: silicondata\.com/careers/[a-z0-9-]+$|^/careers/[a-z0-9-]+$
+    default_location: New York, NY
   Simile:
     ats: ashby
     slug: simile
@@ -2196,6 +2278,9 @@ companies:
   SpaceX:
     ats: greenhouse
     slug: spacex
+  SpAItial:
+    ats: ashby
+    slug: spaitial
   Spark Studio:
     ats: yc
     slug: spark-studio
@@ -2228,6 +2313,11 @@ companies:
   Stownest:
     ats: yc
     slug: stownest
+  Straiker AI:
+    ats: page
+    url: https://www.straiker.ai/careers
+    render: true
+    heading: engineer|developer|scientist|research|architect|devops|sre|ml|ai |designer|intern|lead|manager|analyst|head of
   Stripe:
     ats: greenhouse
     slug: stripe
@@ -2348,6 +2438,9 @@ companies:
   Tower Research Capital:
     ats: greenhouse
     slug: towerresearchcapital
+  Town AI:
+    ats: ashby
+    slug: town
   Trail of Bits:
     ats: workable
     slug: trailofbits
@@ -2941,6 +3034,15 @@ unresolved:
 - Shepherd Robotics
 - Almond
 - Toma
+- HeyReach
+- Marathon Fusion
+- Aina
+- Supertake
+- BioComputing Co
+- Ambi
+- Nuance AI
+- PrismML
+- TinyFish
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
