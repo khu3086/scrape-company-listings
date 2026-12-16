@@ -534,7 +534,7 @@ mark{background:var(--good-bg);color:inherit;border-radius:3px}
 </div>
 <script>
 const DATA = /*DATA*/null;
-const REGIONS = {contract:"Contract openings", india:"India & Remote", us_h1b:"US · H-1B sponsors", us_hub:"SF / CA / NYC startups", london:"London", abroad:"Abroad", academic:"Academic"};
+const REGIONS = {contract:"Contract openings", india:"India & Remote", us_h1b:"US · H-1B sponsors", us_hub:"SF / CA / NYC startups", london:"Europe", abroad:"Abroad", academic:"Academic"};
 const STAGES = {research:"Research lab", public:"Public / big co", late:"Late stage", series_c:"Series C", series_b:"Series B", series_a:"Series A", seed:"Seed", pre_seed:"Pre-seed", contract:"Contract platform", other:"Other"};
 const STATUS = {saved:"Saved", applied:"Applied", interview:"Interviewing", offer:"Offer", rejected:"Rejected", hidden:"Hidden"};
 const KINDS = {engineering:"Engineering", fde:"Forward deployed", science:"Scientist", security:"Security", product:"Product management"};

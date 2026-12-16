@@ -212,13 +212,32 @@ US_HUB_RE = re.compile(
     re.I)
 
 
-# London roles go on the job board (own section) but are not emailed.
-# Not London, Ontario or New London, CT.
+# Europe roles (UK + EU + EFTA) get their own board section and email section. The flag is still called "london" (the section started as London only) so
+# first-seen dates and seen-state carry over.
+# Not London, Ontario / New London, CT; US towns named after European cities
+# ("Paris, TX", "Cambridge, MA", "Dublin, CA/OH") are excluded by the state suffix.
 LONDON_RE = re.compile(r"(?<!new )\blondon\b(?!,?\s*(on\b|ontario|canada|ky\b|kentucky|oh\b|ohio))", re.I)
+EUROPE_RE = re.compile(
+    r"\b(united kingdom|\buk\b|u\.k\.|england|scotland|wales|ireland|europe|\beu\b|emea|"
+    r"germany|deutschland|france|netherlands|holland|switzerland|spain|portugal|italy|austria|belgium|"
+    r"sweden|denmark|norway|finland|poland|czechia|czech republic|estonia|lithuania|latvia|romania|"
+    r"hungary|greece|croatia|bulgaria|serbia|slovakia|slovenia|luxembourg|iceland|cyprus|malta|"
+    r"cambridge|oxford|edinburgh|manchester|bristol|glasgow|belfast|leeds|"
+    r"dublin|cork|galway|berlin|munich|münchen|hamburg|frankfurt|cologne|köln|stuttgart|heidelberg|"
+    r"tübingen|tubingen|darmstadt|karlsruhe|dresden|leipzig|paris|lyon|grenoble|toulouse|"
+    r"amsterdam|rotterdam|eindhoven|delft|utrecht|the hague|zurich|zürich|geneva|genève|lausanne|"
+    r"basel|bern|zug|madrid|barcelona|valencia|lisbon|lisboa|porto|milan|milano|rome|turin|torino|"
+    r"vienna|wien|brussels|leuven|antwerp|stockholm|gothenburg|malmö|malmo|copenhagen|aarhus|oslo|"
+    r"helsinki|espoo|warsaw|kraków|krakow|wrocław|wroclaw|gdańsk|gdansk|prague|brno|tallinn|vilnius|"
+    r"riga|bucharest|cluj|budapest|athens|zagreb|sofia|belgrade|bratislava|ljubljana|reykjavik)\b"
+    r"(?!,?\s*(ma|massachusetts|tx|texas|ca|california|oh|ohio|ky|ga|ontario|on|nh|me|ny)\b)",
+    re.I)
 
 
 def is_london(job):
-    return bool(LONDON_RE.search(job.get("location") or ""))
+    """Europe (incl. London). Name kept for the board's stable "london" section key."""
+    loc = job.get("location") or ""
+    return bool(LONDON_RE.search(loc) or EUROPE_RE.search(loc))
 
 
 def is_us_hub(job):
@@ -302,13 +321,15 @@ def load_contract_seeded(path):
 
 
 def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contract_seeded=None,
-               role_seeded=ROLE_TYPES, company_seeded=None):
+               role_seeded=ROLE_TYPES, company_seeded=None, europe_seeded=False):
     # last_run: the workflow's hourly gate reads it to keep real scrapes ~3 hours apart.
     data = {"last_run": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "seen": sorted(seen), "us_seeded": sorted(us_seeded),
             "us_seed_version": US_SEED_VERSION, "role_seeded": sorted(role_seeded)}
     if hub_seeded is not None:
         data["hub_seeded"] = sorted(hub_seeded)
+    if europe_seeded:
+        data["europe_seeded"] = True
     if contract_seeded is not None:
         data["contract_seeded"] = sorted(contract_seeded)
     if company_seeded is not None:
@@ -556,7 +577,7 @@ def gather_matches(registry, workers=12, h1b_sponsors=(), hub_companies=()):
                 if is_india_or_remote(j):
                     matches.append(j)
                 elif is_london(j):
-                    j["london"] = True  # board only, not emailed
+                    j["london"] = True  # Europe
                     matches.append(j)
                 elif anywhere:
                     # e.g. CERN: roles abroad that Indian nationals are eligible for
@@ -651,7 +672,8 @@ def render_email(new_jobs, lab_updates=(), contract_jobs=(), funded=()):
     academic_names = load_academic()
     academic = [j for j in new_jobs if j["company"] in academic_names]
     rest = [j for j in new_jobs if j["company"] not in academic_names]
-    india = [j for j in rest if not (j.get("us_h1b") or j.get("us_hub") or j.get("abroad"))]
+    india = [j for j in rest if not (j.get("us_h1b") or j.get("us_hub") or j.get("abroad") or j.get("london"))]
+    europe = [j for j in rest if j.get("london")]
     us = [j for j in rest if j.get("us_h1b")]
     hub = [j for j in rest if j.get("us_hub")]
     abroad = [j for j in rest if j.get("abroad")]
@@ -683,6 +705,9 @@ def render_email(new_jobs, lab_updates=(), contract_jobs=(), funded=()):
         lines += [f"{len(hub)} new startup listing(s) in SF / California / NYC "
                   f"(no H-1B history; check sponsorship):", ""]
         lines += _render_by_stage(hub, stages)
+    if europe:
+        lines += [f"{len(europe)} new listing(s) in Europe (UK + EU; check visa sponsorship):", ""]
+        lines += _render_by_stage(europe, stages)
     if abroad:
         lines += [f"{len(abroad)} new listing(s) abroad (visa-sponsoring / open to Indian nationals):", ""]
         lines += _render_section(abroad)
@@ -970,6 +995,14 @@ def main():
         seen.update(job_key(j["company"], j) for j in backlog)
         print(f"Seeding {len(backlog)} existing {'/'.join(sorted(role_new))} roles without emailing.",
               file=sys.stderr)
+    # Europe roles were board-only until 2026-12 (London only before that). The first run that
+    # emails them records the roles already open silently, so only new postings get emailed.
+    europe_seeded = bool(_read_state(args.state).get("europe_seeded"))
+    if not europe_seeded and not fresh_state and not args.no_ats:
+        backlog = [j for j in matches if j.get("london")]
+        seen.update(job_key(j["company"], j) for j in backlog)
+        print(f"Seeding {len(backlog)} existing Europe roles without emailing.", file=sys.stderr)
+    europe_seeded = europe_seeded or not args.no_ats
     # Companies newly added to companies.yaml: absorb their current roles silently too,
     # so adding a big board (Amazon, Oracle, ...) doesn't email hundreds of old listings.
     if not args.no_ats:
@@ -1003,7 +1036,7 @@ def main():
         old = (dt.datetime.now(dt.timezone.utc)
                - dt.timedelta(days=WELLFOUND_EMAIL_DAYS)).strftime("%Y-%m-%d")
         seen.update(job_key(j["company"], j) for j in wf_jobs if (j.get("posted") or "")[:10] < old)
-    new_jobs = [j for j in matches if job_key(j["company"], j) not in seen and not j.get("london")]
+    new_jobs = [j for j in matches if job_key(j["company"], j) not in seen]
 
     # Contract platforms (Mercor, micro1, ...): absorb each one's current listings
     # silently the first time it answers, then email only new postings.
@@ -1104,7 +1137,7 @@ def main():
         lab_state = _read_state(args.state).get("lab_watch")
     save_state(seen, args.state, us_seeded, lab_state,
                hub_seeded if not args.no_ats else load_hub_seeded(args.state), contract_seeded,
-               company_seeded=company_seeded)
+               company_seeded=company_seeded, europe_seeded=europe_seeded)
     print(f"State now tracks {len(seen)} job ids.", file=sys.stderr)
     if email_failed:
         sys.exit(1)
