@@ -228,7 +228,7 @@ const JF=[
  {key:"status",label:"My status",vals:j=>[stOf(j.key)||"none"],order:["none","saved","applied","interview","offer","rejected"],lab:v=>v==="none"?"Not acted on":JSTATUS[v]},
  {key:"why",label:"Matches my skills in",vals:j=>j.why,limit:7},
  {key:"company",label:"Company",vals:j=>[j.company],searchable:true,limit:6}];
-let JS={status:"review",q:"",sort:"match",min:0,posted:0,hideSenior:true,pay:false,fresh:false,linkedin:false,f:mkSel(JF),shown:50};
+let JS={status:"review",q:"",sort:"match",min:0,posted:0,hideSenior:false,pay:false,fresh:false,linkedin:false,f:mkSel(JF),shown:50};
 let openJF=new Set(["region","city","kind","stage"]);
 function jobBase(j){const s=stOf(j.key);
  if(JS.status==="contract"){if(j.region!=="contract"||s==="hidden")return false}
@@ -315,7 +315,7 @@ const CF=[{key:"stage",label:"Funding stage",vals:c=>[c.stage],order:Object.keys
  {key:"fit",label:"Fits my areas",vals:c=>(c.fit&&c.fit.length?c.fit:["No match"]),limit:8},
  {key:"src",label:"Source",vals:c=>[c.from_funding?"From recently funded":"My tracked list"],order:["My tracked list","From recently funded"]}];
 let CS={q:"",sort:"recent",f:mkSel(CF),shown:60};
-function coRoles(){const m={};J.forEach(j=>{if(j.region!=="contract"&&stOf(j.key)!=="hidden"&&!j.warn.some(w=>SENIOR.has(w)))m[j.company]=(m[j.company]||0)+1});CO.forEach(c=>c.roles=m[c.name]||0)}
+function coRoles(){const m={};J.forEach(j=>{if(j.region!=="contract"&&stOf(j.key)!=="hidden"&&!(JS.hideSenior&&j.warn.some(w=>SENIOR.has(w))))m[j.company]=(m[j.company]||0)+1});CO.forEach(c=>c.roles=m[c.name]||0)}
 function renderCos(){coRoles();
  const q=CS.q.toLowerCase(),base=CO.filter(c=>!q||[c.name,c.what,c.sector,c.hq,(c.founders||[]).join(" "),c.last_round,noteOf(coKey(c))].join(" ").toLowerCase().includes(q));
  const rows=base.filter(c=>passFacets(c,CF,CS.f)),counts=facetCounts(base,CF,CS.f);
@@ -425,7 +425,7 @@ function areaChart(series,labels,w=820,h=230){const pad={l:40,r:12,t:12,b:26},ma
  return `<svg class="chart" viewBox="0 0 ${w} ${h}" role="img" aria-label="New roles per day">${g}</svg>`}
 let DS={range:21};
 function renderDash(){
- const live=J.filter(j=>j.region!=="contract"&&stOf(j.key)!=="hidden"&&!j.warn.some(w=>SENIOR.has(w)));
+ const live=J.filter(j=>j.region!=="contract"&&stOf(j.key)!=="hidden"&&!(JS.hideSenior&&j.warn.some(w=>SENIOR.has(w))));
  const prev=new Date(tnum(TODAY)-DAY).toISOString().slice(0,10),nToday=live.filter(isNew).length,nPrev=live.filter(j=>j.first_seen===prev).length;
  const strong=live.filter(j=>j.score>=65).length,strongToday=live.filter(j=>j.score>=65&&isNew(j)).length;
  const vals=Object.values(apps),applied=vals.filter(a=>DONE.has(a.status)).length,inter=vals.filter(a=>a.status==="interview"||a.status==="offer").length,saved=vals.filter(a=>a.status==="saved").length;

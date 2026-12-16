@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 695  |  Unresolved: 356
+# Resolved: 695  |  Unresolved: 362
 
 companies:
   1Password:
@@ -3037,6 +3037,12 @@ unresolved:
 - Nuance AI
 - PrismML
 - TinyFish
+- Ati Robotics
+- xTerra Robotics
+- Perceptyne
+- Arborum Labs
+- Neocambrian AI
+- Panoculon Labs
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
