@@ -10,7 +10,7 @@
 #                  eightfold_pcsx (host, domain, location, max: Microsoft/Qualcomm/Citi),
 #                  ibm (country or query: IBM, HashiCorp), goldman (no fields);
 #                  page also takes embedded: a regex with id/title/loc/url groups over JSON in the HTML (Deel)
-# Resolved: 695  |  Unresolved: 362
+# Resolved: 696  |  Unresolved: 362
 
 companies:
   1Password:
@@ -824,6 +824,10 @@ companies:
   Epic Games:
     ats: greenhouse
     slug: epicgames
+  Epoch AI:
+    ats: lever
+    slug: epoch-ai   # AI research institute (trends, compute, FrontierMath)
+    include_titles: \bresearcher\b
   Epochal:
     ats: ashby
     slug: epochal
@@ -3339,6 +3343,7 @@ lab_watch:
 stages:
   research:
   - Embo
+  - Epoch AI
   - Epochal
   - Harmonic
   - VMax
