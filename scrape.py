@@ -87,6 +87,9 @@ GLOBAL_RE = re.compile(
 
 
 HOME_BASED_RE = re.compile(r"\bhome[- ]based\b|\bwork from home\b|\bwfh\b", re.I)
+REMOTE_FILLER_RE = re.compile(
+    r"\b(and|or|office|offices|based|hybrid|flexible|first|friendly|optional|ok|"
+    r"possible|eligible)\b", re.I)
 
 
 def is_engineering(title):
@@ -161,8 +164,11 @@ def is_india_or_remote(job):
     # Remote with no location, or explicitly global/anywhere -> keep.
     if not loc or GLOBAL_RE.search(low):
         return True
-    # Remote, but the only text is "remote" (no country) -> keep.
-    if not re.sub(r"[^a-z]", "", HOME_BASED_RE.sub("", low.replace("remote", ""))):
+    # Remote, but the only text is "remote" (no country) -> keep. Qualifiers that name
+    # no place ("Remote and/or Office based", "Remote-first", "Hybrid / Remote") don't
+    # scope it to a country; a named city or country is left over and still drops it.
+    rest = REMOTE_FILLER_RE.sub("", HOME_BASED_RE.sub("", low.replace("remote", "")))
+    if not re.sub(r"[^a-z]", "", rest):
         return True
     # Remote, but scoped to a specific (non-India) location -> drop. This covers
     # named foreign geographies ("Remote - USA") and city offices flagged
