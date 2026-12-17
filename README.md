@@ -193,30 +193,6 @@ the same engineering + India/Remote filters.
 A good pattern: run the reliable ATS-only scrape in the cloud cron, and
 occasionally run `scrape.py --linkedin` by hand on your Mac for extra coverage.
 
-## LinkedIn hiring posts (Monid keyword search)
-`hiring_posts.py` finds "we're hiring" **posts** on LinkedIn: from founders, engineers and
-company pages, often before the role reaches an ATS. It runs keyword searches
-through the [Monid](https://monid.ai) API (`scrapecreators /linkedin/search-posts`), one
-set per resume in `RESUMES` (Khushi: MLE, SWE; Abhinav: security engineer, systems &
-embedded), and keeps India / remote roles that fit at least one resume. The digest is
-grouped by resume.
-Only roles for 1-5 years of experience are kept (no 6+ yr / senior bands, leads,
-managers, interns or fresher-only roles). It aggressively drops staffing agencies,
-third-party recruiters and job-sharing accounts ("Client:", "notice period", "immediate
-joiners", C2H / contract, "Company: X" templates, "follow for more", named staffing
-firms; see `AGENCY_RE`), plus posts already seen. Tune filters for free with
-`--save-raw raw.json` once, then `--replay raw.json`. New posts are emailed as a separate
-"[hiring posts]" digest. Posts are tagged when a company from `companies.yaml` is the one hiring.
-
-```bash
-.venv/bin/python hiring_posts.py --force --dry-run --show-dropped   # preview + why posts were dropped
-```
-- Needs `MONID_API_KEY` (in `.env` and as a GitHub Actions secret). Monid is **prepaid**:
-  each run makes 26 calls (13 searches x 2 pages, ~$0.05; ~$1.50/month). It runs at most once per 20h (`--gap-hours`), in CI after the scrape.
-  With no key it skips; on a Monid error (e.g. empty wallet) it exits without touching state.
-- State: `hiring_posts_state.json` (seen post ids). `hiring_posts.json` keeps the last 30
-  days of kept posts for the board.
-
 ## Schedule it (runs when your laptop is off)
 This repo includes a **GitHub Actions** cron (`.github/workflows/scrape.yml`)
 that runs every 3 hours in GitHub's cloud and commits `state.json` back to the

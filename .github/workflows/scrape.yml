@@ -96,17 +96,6 @@ jobs:
             python scrape.py --dump-matches matches.json
           fi
 
-      # LinkedIn "we're hiring" posts via Monid keyword search. Gated inside the script
-      # to once per ~20h (it costs money per call); skips quietly without MONID_API_KEY.
-      - name: LinkedIn hiring posts
-        continue-on-error: true
-        env:
-          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
-          SENDER_GMAIL: ${{ secrets.SENDER_GMAIL }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          RECIPIENT: ${{ secrets.RECIPIENT }}
-        run: python hiring_posts.py
-
       # Personal job board (board.py), published to GitHub Pages below.
       - name: Build job board
         if: hashFiles('matches.json') != ''
@@ -117,15 +106,13 @@ jobs:
 
       - name: Persist state
         run: |
-          if [[ -n "$(git status --porcelain state.json site_seen.json funding.json email_queue.json hiring_posts_state.json hiring_posts.json)" ]]; then
+          if [[ -n "$(git status --porcelain state.json site_seen.json funding.json email_queue.json)" ]]; then
             git config user.name "job-watcher"
             git config user.email "actions@github.com"
             git add state.json
             [[ -f funding.json ]] && git add funding.json
             [[ -f site_seen.json ]] && git add site_seen.json
             [[ -f email_queue.json ]] && git add email_queue.json
-            [[ -f hiring_posts_state.json ]] && git add hiring_posts_state.json
-            [[ -f hiring_posts.json ]] && git add hiring_posts.json
             git commit -m "Update seen-jobs state [skip ci]"
             # Code may have been pushed while the scan ran; rebase the state commit onto it.
             # If another run's state commit landed meanwhile, the state files conflict:

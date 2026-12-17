@@ -11,8 +11,7 @@ import json
 import subprocess
 import sys
 
-STATE = {"state.json", "site_seen.json", "funding.json", "email_queue.json",
-         "hiring_posts_state.json", "hiring_posts.json"}
+STATE = {"state.json", "site_seen.json", "funding.json", "email_queue.json"}
 
 
 def show(stage, path):
