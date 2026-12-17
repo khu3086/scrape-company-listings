@@ -1,65 +1,94 @@
-# Profile used by board.py to rank openings (built from Khushi's MLE and SWE resumes, 2026-11).
-# Each rule is a regex matched against the job title (case-insensitive) with a
-# weight. Score = core skills (your specialty, capped at core_cap) + general software
-# skills (capped at general_cap) + a boost for engineering roles at focus_companies,
-# plus seniority / off-profile penalties and the location bonus, clamped to 0-100.
-# The two caps keep a generic "Software Engineer III, Cloud" (general only) below an
-# "ML Engineer, Inference" (core + general). Edit freely and rerun
-# `python board.py --no-scan` to re-rank without re-scanning.
+# Profile used by board.py to rank openings (built from Khushi's MLE and SWE resumes,
+# Documents/Resumes_2026, re-tuned 2026-12-17). Each rule is a regex matched against
+# the job title (case-insensitive) with a weight.
+#
+# Score = core skills (stacked, capped at core_cap) + general skills (stacked, capped at
+#   general_cap) + company boost (focus_companies / research labs, or the company's
+#   sector in companies.json) + seniority / off-profile adjustments + location bonus,
+#   clamped to 0-100.
+# Stacking: the strongest matching rule counts in full and each further match counts
+# stack_factor of its weight, so "ML Engineer, LLM Inference" beats "AI Engineer" without
+# every AI-ish title piling up to the cap.
+# Edit freely and rerun `python board.py --no-scan` to re-rank without re-scanning.
 
 name: Khushi Nigam
 summary: >-
-  ~3.5 yrs. MLE: AI agent governance (UiPath), ML inference / GPU serving with
-  TensorRT + Triton (Oracle), LLM / speech products (Konverz AI). SWE: agentic
-  e-invoice processing (UiPath, Office of the CFO), OCI control-plane microservices
-  (Oracle), Azure backend (Microsoft). vLLM / llm-d contributor.
+  ~3.5 yrs. MLE resume: AI agent governance / ISO 42001 compliance (UiPath), GPU
+  inference with TensorRT + Triton (Oracle), production RAG (OCASA), LLM + Whisper
+  fine-tuning and multimodal pipelines (Konverz AI). SWE resume: agentic e-invoice
+  processing (UiPath, Office of the CFO), OCI / Kubernetes control-plane microservices
+  (Oracle), Azure backend APIs (Microsoft). vLLM / llm-d contributor.
 years_experience: 3.5
-core_cap: 55      # your specialty: inference, LLMs, agents, MLOps, applied AI, evals, governance
-general_cap: 30   # any software role: backend, SWE, data, languages
-focus_boost: 15   # engineering / science role at a company in your field (focus_companies)
+stack_factor: 0.4  # weight of each extra matching rule after the strongest one
+core_cap: 55       # your specialty: inference, LLMs, agents, governance, RAG, MLOps
+general_cap: 25    # any software role: backend, SWE, data, languages
+focus_boost: 12    # engineering / science role at a focus company or research lab
+# Engineering role at a company whose researched sector (companies.json) fits your
+# resumes. The larger of this and focus_boost applies, never both.
+sector_boost:
+  AI infra & compute: 10   # Oracle inference / Triton work, vLLM
+  AI labs & models: 10
+  AI apps & agents: 8      # UiPath agents, Konverz
+  Dev tools: 5
+  Data & databases: 5
+  Fintech & payments: 5    # UiPath e-invoicing (SWE resume)
+  Security: 5              # AI governance / compliance
+  Enterprise software: 3
 
 skills:
-  # Core: what the resume is strongest in (capped at core_cap)
+  # Core: what the resumes are strongest in (stacked, capped at core_cap)
+  # MLE resume, Oracle: TensorRT FP16, Triton multi-stream batching, GPU utilisation
+  - {label: Inference / serving, weight: 35, re: 'inference|serving|model server|vllm|triton|tensorrt|onnx|kv.?cache|throughput|edge ai|on.?device|quantiz|model optimi[sz]'}
+  # Both resumes, UiPath: agent governance (LangGraph) / agentic e-invoicing; MCP project
+  - {label: AI agents, weight: 32, re: '\bagent(s|ic)?\b|agentic|autonomous ai|langgraph|langchain|\bmcp\b|tool.?(use|calling)|multi.?agent'}
+  # Konverz: LLM interviewer, Whisper LoRA fine-tuning
   - {label: LLM / GenAI, weight: 30, re: '\bllms?\b|gen ?ai|generative|large language|foundation model|fine.?tun|post.?training|lora|rlhf'}
-  - {label: AI agents, weight: 30, re: '\bagent(s|ic)?\b|agentic|autonomous ai'}
-  - {label: Inference / serving, weight: 30, re: 'inference|serving|model server|vllm|triton|tensorrt|onnx|kv.?cache|throughput|edge ai|on.?device'}
-  - {label: ML platform / MLOps, weight: 30, re: 'ml ?ops|llm ?ops|ml platform|ml infra|ai infra|machine learning (platform|infra)|model (platform|deployment)'}
-  - {label: AI / ML engineer, weight: 35, re: '\b(ai|ml|llm|genai|gen ai)\b.{0,20}engineer|machine learning|applied (ai|ml)|\bai\b|\bml\b'}
-  - {label: AI safety / governance, weight: 25, re: 'governance|guardrail|safety|trust|responsible ai|policy|privacy|\bpii\b|(ai|model|data|llm) compliance|compliance (engineer|automation|platform)|\bgrc\b|iso 27001|iso 42001|(ai|llm|model|agent) security|prompt injection'}
-  - {label: Evals, weight: 20, re: '\bevals?\b|evaluation|benchmark'}
-  - {label: GPU / performance, weight: 20, re: '\bgpu\b|cuda|performance|optimi[sz]ation|kernel|accelerat'}
+  # UiPath: ISO 42001 / 27001 compliance packs, policy drift reporting
+  - {label: AI safety / governance, weight: 30, re: 'governance|guardrail|safety|trust|responsible ai|policy|privacy|\bpii\b|(ai|model|data|llm) compliance|compliance (engineer|automation|platform)|\bgrc\b|iso 27001|iso 42001|(ai|llm|model|agent) security|prompt injection'}
+  - {label: ML platform / MLOps, weight: 30, re: 'ml ?ops|llm ?ops|ml platform|ml infra|ai infra|machine learning (platform|infra)|model (platform|deployment)|ml systems'}
+  - {label: AI / ML engineer, weight: 30, re: '\b(ai|ml|llm|genai|gen ai)\b.{0,20}engineer|machine learning|applied (ai|ml)|\bai\b|\bml\b'}
+  - {label: Forward deployed engineer, weight: 30, re: 'forward[- ]?deployed|\bfde\b|deployment engineer|deployed (ai|ml) engineer'}
+  # Oracle OCASA (production RAG)
+  - {label: RAG / NLP / search, weight: 25, re: '\brag\b|retrieval|\bnlp\b|(?<!re)search|ranking|recommend|vector'}
+  # Oracle YOLO / TensorRT; Konverz Whisper ASR + multimodal ingestion
   - {label: Vision / speech / multimodal, weight: 25, re: 'computer vision|\bvision\b|perception|video|multimodal|multi-modal|speech|\basr\b|audio|voice'}
-  - {label: RAG / NLP / search, weight: 25, re: '\brag\b|retrieval|\bnlp\b|(?<!re)search|ranking|recommend'}
-  - {label: Product manager, weight: 25, re: 'product (manager|management|owner|lead)|\bapm\b'}
-  - {label: AI product, weight: 15, re: 'product.{0,40}\b(ai|ml|llm|genai|agents?|platform|developer|infra)|(ai|ml|llm|agent|platform|developer).{0,30}product'}
-  - {label: Scientist, weight: 20, re: 'scientist|deployment strategist'}
-  - {label: Forward deployed engineer, weight: 35, re: 'forward[- ]?deployed|\bfde\b|deployment engineer|deployed (ai|ml) engineer'}
-  - {label: Research eng / MTS, weight: 25, re: 'research engineer|member of technical staff|\bmts\b'}
+  - {label: GPU / performance, weight: 22, re: '\bgpu\b|cuda|performance|optimi[sz]ation|kernel|accelerat|latency'}
+  - {label: Research eng / MTS, weight: 22, re: 'research engineer|member of technical staff|\bmts\b'}
+  - {label: Evals, weight: 20, re: '\bevals?\b|evaluation|benchmark'}
+  # Neither resume has PM or research-scientist work, so these sit lower.
+  - {label: Scientist, weight: 12, re: 'scientist|deployment strategist'}
+  - {label: Product manager, weight: 12, re: 'product (manager|management|owner|lead)|\bapm\b'}
+  - {label: AI product, weight: 10, re: 'product.{0,40}\b(ai|ml|llm|genai|agents?|platform|developer|infra)|(ai|ml|llm|agent|platform|developer).{0,30}product'}
 
 general_skills:
-  # Any software role (capped at general_cap, so these alone never outrank your specialty)
-  - {label: Backend / distributed, weight: 15, re: 'backend|back-end|distributed|infrastructure|\binfra\b|platform|systems|cloud|kubernetes|devops|\bsre\b|reliability|control plane|micro.?services?|\bapis?\b|multi.?tenant|server.?side'}
-  - {label: Software engineer, weight: 15, re: 'software (development )?engineer|\bsde\b|\bswe\b|developer|full.?stack'}
-  - {label: Engineer (any), weight: 8, re: 'engineer'}
-  - {label: Data / pipelines, weight: 12, re: 'data engineer|data platform|pipeline|\betl\b'}
-  - {label: Python / Go / TS / Java, weight: 10, re: 'python|golang|\bgo\b|typescript|node|java(?!script)|spring|\bc#|\.net|c\+\+'}
-  # SWE resume: agentic e-invoice / finance automation at UiPath (Office of the CFO)
-  - {label: Fintech / finance automation, weight: 10, re: 'fintech|payments?|invoic|billing|finance|financial|accounting|procure|\berp\b|treasury|banking|tax\b'}
+  # Any software role (stacked, capped at general_cap, so these alone never outrank your specialty)
+  # SWE resume, Oracle: ECPRT control plane, multi-tenant provisioning on OCI / Kubernetes
+  - {label: Backend / distributed, weight: 18, re: 'backend|back-end|distributed|infrastructure|\binfra\b|platform|systems|cloud|kubernetes|devops|\bsre\b|reliability|control plane|micro.?services?|\bapis?\b|multi.?tenant|server.?side'}
+  - {label: Software engineer, weight: 15, re: 'software (development )?engineer|\bsde\b|\bswe\b|developer(?! (experience|relations|advocate))|full.?stack'}
+  # SWE resume, UiPath Office of the CFO: e-invoice parsing (UBL, Peppol, KSeF), Coupa / SAP hand-off
+  - {label: Fintech / finance automation, weight: 12, re: 'fintech|payments?|e-?invoic|invoic|billing|finance|financial|accounting|procure|accounts payable|\berp\b|treasury|banking|tax\b'}
+  - {label: Data / pipelines, weight: 12, re: 'data engineer|data platform|pipeline|\betl\b|ingestion'}
   - {label: Workflow / enterprise automation, weight: 10, re: 'automation|\brpa\b|workflow|orchestrat|integration'}
+  # Nova Residency EIR; startup-heavy tracking list
+  - {label: Founding engineer, weight: 10, re: 'founding'}
+  - {label: Python / Go / TS / Java, weight: 8, re: 'python|golang|\bgo\b|typescript|node|java(?!script)|spring|\bc#|\.net|c\+\+'}
+  - {label: Engineer (any), weight: 6, re: 'engineer'}
 
 seniority:
   # Target: roles for 1 to 3.5 years of experience.
-  - {label: 1-3.5 yrs level, weight: 15, re: '\b(ii|iii|2|3)\b|sde ?(2|ii)|\bmid\b|associate product|\bapm\b|\bassociate\b|early.career'}
-  - {label: Junior / early career, weight: 15, re: '\bjunior\b|\bjr\.?\b|entry.level|early.career|\b(i|1)\b'}
-  - {label: Senior (often 5+ yrs), weight: -12, re: '\bsenior\b|\bsr\.?\b|\b(iv|v|4|5)\b'}
+  - {label: 1-3.5 yrs level, weight: 12, re: '\b(ii|iii|2|3)\b|sde ?(2|ii)|\bmid\b|associate product|\bapm\b|\bassociate\b|early.career'}
+  - {label: Junior / early career, weight: 5, re: '\bjunior\b|\bjr\.?\b|entry.level|early.career|\b(i|1)\b'}
+  - {label: Senior (often 5+ yrs), weight: -8, re: '\bsenior\b|\bsr\.?\b|\b(iv|v|4|5)\b'}
   - {label: Too senior, weight: -55, re: '(?<!technical )(?<!member of )\bstaff\b|principal|distinguished|director|head of|\bvp\b|vice president|\bfellow\b|(?<!product )(?<!program )manager|group product'}
   - {label: Architect (often senior), weight: -30, re: 'architect'}
-  - {label: Lead role, weight: -15, re: '\blead\b|tech lead'}
+  - {label: Lead role, weight: -12, re: '\blead\b|tech lead'}
   - {label: New grad (0 yrs), weight: -15, re: 'new grad|college grad|graduate|fresher|campus|university grad'}
   - {label: Needs PhD, weight: -30, re: '\bph\.?d\b'}
   - {label: Intern, weight: -60, re: '\bintern\b|internship|trainee|apprentice'}
 
 off_profile:
+  # Neither resume has product-management work: PM titles stay visible but rank below engineering roles.
+  - {label: PM role (not on resumes), weight: -15, re: 'product (manager|management|owner)|\bapm\b'}
   - {label: Mobile, weight: -30, re: '\bios\b|android|mobile|flutter|react native'}
   - {label: Frontend-only, weight: -20, re: 'front.?end|\bui\b|web developer|design engineer'}
   - {label: Hardware, weight: -45, re: 'hardware|embedded|firmware|fpga|asic|\brtl\b|verification|analog|silicon|physical design|electrical|mechanical|layout|\bdft\b|\bsoc\b|circuit|thermal|manufactur'}
@@ -77,14 +106,14 @@ focus_companies: [Anyscale, Arcfront, Fireworks AI, Baseten, Modal Labs, Togethe
 
 # Bonus by where the role is (visa effort).
 location_bonus:
-  india: 15        # India or remote: no visa needed
-  bengaluru: 5     # extra on top of india for Bengaluru
+  india: 10        # India or remote: no visa needed
+  bengaluru: 4     # extra on top of india for Bengaluru
   us_h1b: 0        # US company with an H-1B track record
   academic: 0
   abroad: 0
-  london: 0        # Europe (UK + EU): UK Skilled Worker / EU Blue Card; most large tech firms sponsor
+  london: 5        # Europe (UK + EU): UK Skilled Worker / EU Blue Card; most large tech firms sponsor
   us_hub: -5       # startup with no H-1B history; sponsorship uncertain
-  contract: 15     # remote contract on an AI-training platform; no visa needed
+  contract: 5      # remote contract on an AI-training platform; no visa needed
 
 # "Recently funded" tab: which areas of your experience a startup's announcement
 # touches (matched against the company name + headline). Board-only filter;

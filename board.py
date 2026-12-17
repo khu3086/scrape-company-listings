@@ -65,33 +65,50 @@ def _rules(profile, section):
             for r in profile.get(section) or []]
 
 
-def score(title, region, locations, profile, rules, focus=False):
-    """Core skills (capped at core_cap) + general skills (capped at general_cap) + focus
-    boost + seniority / off-profile adjustments + location bonus, clamped to 0-100.
-    Profiles without general_skills fall back to one cap (skill_cap)."""
-    core, general, adj, why, warn = 0, 0, 0, [], []
+def score(title, region, locations, profile, rules, focus=False, sector=""):
+    """Profile fit from the job title, 0-100.
+
+    Core skills and general skills each stack with diminishing returns (the strongest
+    match counts in full, every further match counts stack_factor of its weight) and
+    are capped at core_cap / general_cap. Then a company boost (focus_boost for
+    focus_companies / research labs, or sector_boost for the company's sector in
+    companies.json; the larger one, only for roles that matched a skill), seniority and
+    off-profile adjustments, and the location bonus. Clamped to 0-100."""
+    hits = {"skills": [], "general_skills": []}
+    adj, why, warn = 0, [], []
     for section, items in rules.items():
         for label, w, rx in items:
             if not rx.search(title):
                 continue
-            if section == "skills":
-                core += w
-                why.append(label)
-            elif section == "general_skills":
-                general += w
+            if section in hits:
+                hits[section].append(w)
                 why.append(label)
             else:
                 adj += w
                 if w < 0:
                     warn.append(label)
+    k = float(profile.get("stack_factor", 1.0))
+
+    def stacked(ws):
+        ws = sorted(ws, reverse=True)
+        return round(ws[0] + k * sum(ws[1:])) if ws else 0
+
+    core, general = stacked(hits["skills"]), stacked(hits["general_skills"])
     if "general_skills" in rules:
         pts = min(core, int(profile.get("core_cap", 55))) + min(general, int(profile.get("general_cap", 30)))
     else:
         pts = min(core, int(profile.get("skill_cap", 100)))
     # Engineering / science roles at companies in the profile's field.
-    if focus and (core or general) and not any(w in warn for w in ("Non-eng / support", "Hardware")):
-        pts += int(profile.get("focus_boost", 0))
-        why.append("Company in your field")
+    if (core or general) and not any(w in warn for w in ("Non-eng / support", "Hardware")):
+        boost, reason = 0, ""
+        if focus:
+            boost, reason = int(profile.get("focus_boost", 0)), "Company in your field"
+        sb = int((profile.get("sector_boost") or {}).get(sector, 0))
+        if sb > boost:
+            boost, reason = sb, f"Company sector: {sector}"
+        if boost:
+            pts += boost
+            why.append(reason)
     pts += adj
     bonus = profile.get("location_bonus") or {}
     pts += int(bonus.get(region, 0))
@@ -185,6 +202,11 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
     focus |= {c.lower() for c, st in scrape.load_stages().items() if st == "research"}
     stages = scrape.load_stages()
     academic = set(scrape.load_academic())
+    try:  # researched sector per company (companies.json) for profile.yaml sector_boost
+        with open(COMPANIES) as f:
+            sectors = {c["name"].lower(): c.get("sector") or "" for c in json.load(f)}
+    except (OSError, ValueError, KeyError, TypeError):
+        sectors = {}
 
     # LinkedIn is scraped only from the Mac (scrape.py --linkedin), which pushes what it finds to
     # linkedin_jobs.json; fold those roles in unless the same posting is already here.
@@ -235,7 +257,8 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
         g["first_seen"] = min(d for d in (known.get(key), by_stable.get(_stable_key(key)), today) if d)
         known[key] = g["first_seen"]
         g["score"], g["why"], g["warn"] = score(g["title"], g["region"], g["locations"],
-                                                profile, rules, g["company"].lower() in focus)
+                                                profile, rules, g["company"].lower() in focus,
+                                                sectors.get(g["company"].lower(), ""))
     with open(seen_path, "w") as f:
         stable = {}
         for k in groups:
