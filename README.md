@@ -200,8 +200,12 @@ through the [Monid](https://monid.ai) API (`scrapecreators /linkedin/search-post
 set per resume in `RESUMES` (Khushi: MLE, SWE; Abhinav: security engineer, systems &
 embedded), and keeps India / remote roles that fit at least one resume. The digest is
 grouped by resume.
-It drops recruiters, agencies, job-alert accounts, roles asking 7+ yrs and leadership
-titles, plus posts already seen. New posts are emailed as a separate
+Only roles for 1-5 years of experience are kept (no 6+ yr / senior bands, leads,
+managers, interns or fresher-only roles). It aggressively drops staffing agencies,
+third-party recruiters and job-sharing accounts ("Client:", "notice period", "immediate
+joiners", C2H / contract, "Company: X" templates, "follow for more", named staffing
+firms; see `AGENCY_RE`), plus posts already seen. Tune filters for free with
+`--save-raw raw.json` once, then `--replay raw.json`. New posts are emailed as a separate
 "[hiring posts]" digest. Posts are tagged when a company from `companies.yaml` is the one hiring.
 
 ```bash

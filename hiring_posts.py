@@ -108,7 +108,8 @@ HIRING_RE = re.compile(
 # Recruiters, job boards, alert accounts, training institutes.
 NOISE_AUTHOR_RE = re.compile(
     r"job|careers?\b|recruit|staffing|placements?\b|consult|talent|\bhr\b|manpower|"
-    r"freshers?\b|academy|institute|training|hiring",
+    r"freshers?\b|academy|institute|training|hiring|infosol|\bglobal\b|services?\b|"
+    r"world solutions|fastorial|\bhunt\b",
     re.I)
 NOISE_TEXT_RE = re.compile(
     r"\bjob alert\b|\bfreshers?\b|\b20(2[0-9]) batch\b|\bcourse\b|\bcertification\b|"
@@ -120,15 +121,43 @@ NOISE_TEXT_RE = re.compile(
     r"\bcompanies (?:that are )?(?:actively )?hiring\b",
     re.I)
 
-# Above the 1-3.5 yrs target: "7+ yrs", "8-12 years", and leadership titles.
-SENIOR_YEARS_RE = re.compile(r"\b(\d{1,2})\s*\+?\s*(?:-|–|to)?\s*\d{0,2}\s*\+?\s*(?:yrs?|years?)\b", re.I)
+# Staffing agencies, third-party recruiters and job-sharing accounts. An in-house post
+# reads "we're hiring for my team"; these read like a requisition forwarded for a client.
+AGENCY_RE = re.compile(
+    r"\bnotice period\b|\bimmediate(?:ly)? (?:joiners?|joining|hiring|to \d+ days)\b|"
+    r"\bserving (?:their |your )?notice\b|\bjoin immediately\b|"
+    r"\bclient\s*:|\bclient (?:location|deployment|site|place|requirement)|\bc2h\b|\bcontract(?:ual)?(?: to hire| w2| duration| position| role|"
+    r" opportunity| basis)\b|employment type:?\s*contract|#contract\b|\bw2\b|\b1099\b|"
+    r"\bbudget\b|face[- ]to[- ]face interview|interview drive|\bwalk[- ]?in\b|"
+    r"\bdear connections\b|\bhello connections\b|\bmega hiring\b|"
+    r"\bcompany\s*:\s*\S|follow (?:\S+ ){0,3}for more|comment (?:below|\"?interested)|"
+    r"apply link (?:is )?in (?:the )?(?:first )?comment|whatsapp (?:channel|group)|"
+    r"download on (?:android|ios)|listing opportunities|\$\d+\s*[–-]\s*\$?\d+\s*/\s*h(?:ou)?r|"
+    r"\bthey(?:'|’)?re looking for\b|\bthey are looking for\b|"
+    r"\b(?:at|for|with) an? (?:leading|reputed|well[- ]known|fast[- ]growing|well[- ]funded|"
+    r"product[- ]based|top|global|mnc|startup)\b|"
+    r"\bhiring for an? (?:amazing|exciting|great)\b|"
+    r"\binterested\? dm\b|\bshared by\b|"
+    r"\b(?:aditi consulting|teksystems|randstad|adecco|quess|teamlease|xpheno|careernet|"
+    r"collabera|allegis|kelly services|michael page|antal|ciel hr|people ?prime|"
+    r"tech and grow)\b",
+    re.I)
+
+# Target: 1-5 years of experience. "N+ yrs" / "N-M years" / "YOE: N".
+YEARS_RE = re.compile(
+    r"\b(\d{1,2})\s*\+?\s*(?:(?:-|–|to)\s*(\d{1,2})\s*\+?\s*)?(?:yrs?|years?|yoe)\b"
+    r"|\byoe\s*[:\-]?\s*(\d{1,2})\b",
+    re.I)
+NEW_GRAD_RE = re.compile(
+    r"\bintern(?:ship)?s?\b|\bgraduates? only\b|\b20\d\d (?:and 20\d\d )?(?:grads?|graduates|"
+    r"pass[- ]?outs?|batch)\b|\bfreshers?\b|\bentry[- ]level\b", re.I)
 SENIOR_TITLE_RE = re.compile(
     r"\b(engineering managers?|director|vp|vice president|head of|principal|staff engineer|"
-    r"architect|cto|lead engineer|tech lead)\b", re.I)
+    r"architect|cto|lead(?! generation))\b", re.I)
 # Remote, but on another region's clock / hiring there only.
 FOREIGN_EXTRA_RE = re.compile(
     r"\b(european|us hours|est|pst|cet|eu time ?zones?|(?:us|uk|eu)[- ]based candidates)\b", re.I)
-MAX_MIN_YEARS = 6
+MIN_YEARS_OK, MAX_YEARS_OK = 1, 5
 
 
 # scrape.US_RE minus the bare word "us" (fine for a location field, but in post
@@ -141,13 +170,30 @@ def norm_text(t: str) -> str:
     return re.sub(r"\s+", " ", t or "").strip()
 
 
-def min_years(text: str) -> int | None:
-    """Years asked for: the first "N+ yrs" / "N-M years" in the post (the
-    requirement line usually comes before any "...for 2 years" story)."""
-    for m in SENIOR_YEARS_RE.finditer(text):
-        n = int(m.group(1))
-        if n <= 20:   # "35 years of excellence" is the company, not the role
-            return n
+def years_range(text: str) -> tuple[int, int | None] | None:
+    """(min, max) years asked for: the first "N+ yrs" / "N-M years" / "YOE: N" in
+    the post (the requirement line usually comes before any "...for 2 years" story).
+    max is None for "N+"."""
+    for m in YEARS_RE.finditer(text):
+        lo = int(m.group(1) or m.group(3))
+        hi = int(m.group(2)) if m.group(2) else None
+        if lo <= 20:   # "35 years of excellence" is the company, not the role
+            return lo, hi
+    return None
+
+
+def years_reason(text: str) -> str | None:
+    """Drop roles outside 1-5 yrs: asks more than 5 ("6+", "6-8"), is a senior band
+    starting at 5 ("5-12"), or is for freshers / interns ("0-1 years")."""
+    yr = years_range(text)
+    if yr:
+        lo, hi = yr
+        if lo > MAX_YEARS_OK or (lo == MAX_YEARS_OK and hi is not None and hi >= 8):
+            return f"needs {lo}+ yrs"
+        if hi is not None and hi < MIN_YEARS_OK:
+            return "fresher role"
+    if NEW_GRAD_RE.search(text[:300]):
+        return "intern / fresher role"
     return None
 
 
@@ -188,6 +234,8 @@ def classify(post: dict) -> tuple[str | None, list[str]]:
         return "recruiter / job-board author", []
     if NOISE_TEXT_RE.search(text):
         return "agency / alert / course text", []
+    if AGENCY_RE.search(text):
+        return "agency / staffing / job-share", []
     # The role title sits near the top; deeper down, "engineering" / "platform" show
     # up in every GTM or founder's-office post too.
     matched = fits(text[:250])
@@ -195,9 +243,9 @@ def classify(post: dict) -> tuple[str | None, list[str]]:
         return "fits no resume", []
     if not location_ok(text):
         return "not India / remote", matched
-    yrs = min_years(text)
-    if yrs is not None and yrs > MAX_MIN_YEARS:
-        return f"needs {yrs}+ yrs", matched
+    why = years_reason(text)
+    if why:
+        return why, matched
     # Leadership title near the hiring phrase (first 200 chars), not anywhere in the post.
     if SENIOR_TITLE_RE.search(text[:200]):
         return "leadership role", matched
@@ -348,11 +396,17 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true", help="no email, no state/file writes")
     ap.add_argument("--no-email", action="store_true", help="update state but don't email")
     ap.add_argument("--show-dropped", action="store_true", help="print each dropped post and why")
+    ap.add_argument("--save-raw", metavar="FILE", help="also write the fetched posts to FILE")
+    ap.add_argument("--replay", metavar="FILE",
+                    help="filter posts saved with --save-raw instead of calling Monid "
+                         "(free; implies --dry-run --force)")
     args = ap.parse_args()
 
+    if args.replay:
+        args.dry_run = args.force = True
     scrape.load_dotenv()
     key = os.environ.get("MONID_API_KEY", "").strip()
-    if not key:
+    if not key and not args.replay:
         print("MONID_API_KEY not set; skipping hiring-posts search.", file=sys.stderr)
         return 0
 
@@ -372,7 +426,7 @@ def main() -> int:
     cost = 0.0
     calls = 0
     try:
-        for q in QUERIES:
+        for q in ([] if args.replay else QUERIES):
             cursor = None
             for _ in range(args.pages):
                 res = search(key, q, cursor)
@@ -387,6 +441,11 @@ def main() -> int:
     except MonidError as e:
         print(f"ERROR: Monid search failed after {calls} call(s): {e}", file=sys.stderr)
         return 1
+    if args.replay:
+        raw = load_json(args.replay, {})
+    if args.save_raw:
+        with open(args.save_raw, "w") as f:
+            json.dump(raw, f)
 
     names = load_company_names()
     kept, drops = [], {}
@@ -429,7 +488,7 @@ def main() -> int:
               f"{k['text'][:140]}\n      {k['url']}")
 
     if args.dry_run:
-        bal = balance(key)
+        bal = balance(key) if key else None
         if bal is not None:
             print(f"Monid balance: ${bal:.4f}", file=sys.stderr)
         return 0
