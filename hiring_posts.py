@@ -2,15 +2,17 @@
 
 Many startups (and their founders / engineers) announce openings in LinkedIn posts
 before, or instead of, an ATS listing. This runs a handful of keyword searches over
-public LinkedIn posts, keeps engineering roles in India / remote, drops recruiter
-and job-alert noise, and emails the posts not seen before.
+public LinkedIn posts for each resume in RESUMES (Khushi: MLE / SWE; Abhinav:
+security / embedded systems), keeps roles in India / remote that fit at least one
+resume, drops recruiter and job-alert noise, and emails the posts not seen before,
+grouped by resume.
 
     MONID_API_KEY=monid_live_... python hiring_posts.py            # gated: at most once per --gap-hours
     python hiring_posts.py --force --dry-run --show-dropped         # see what it would keep, no email/state
 
 Endpoint: scrapecreators /linkedin/search-posts via Monid (~$0.00188 per call, 10
-posts per page). Default: len(QUERIES) x --pages calls per run, once a day
-(~$0.02/day). Monid is prepaid: when the wallet is empty, calls fail and this
+posts per page). Default: len(QUERIES) x --pages calls per run (13 x 2 = 26),
+once a day (~$0.05/day). Monid is prepaid: when the wallet is empty, calls fail and this
 script exits non-zero without touching state.
 
 Files:
@@ -40,16 +42,54 @@ POSTS_JSON = os.path.join(HERE, "hiring_posts.json")
 API = "https://api.monid.ai/v1"
 PROVIDER, ENDPOINT = "scrapecreators", "/linkedin/search-posts"
 
-# Each query is one search; edit freely. Phrased the way people actually write
-# hiring posts, aimed at the MLE / SWE profile in profile.yaml.
-QUERIES = [
-    "we're hiring ML engineer India",
-    "hiring AI engineer Bengaluru",
-    "hiring founding engineer Bangalore",
-    "we're hiring LLM engineer",
-    "hiring backend engineer startup Bangalore",
-    "we're hiring software engineer remote India",
+# One entry per resume. `queries` are the searches run for it (phrased the way people
+# write hiring posts); `role` is matched against the top of each post (where the role
+# title sits) to decide which resumes a post fits. A post found by one resume's query
+# can fit another. Edit freely.
+RESUMES = [
+    {
+        "key": "khushi-mle", "label": "Khushi — MLE resume",
+        "queries": ["we're hiring ML engineer India", "hiring AI engineer Bengaluru",
+                    "we're hiring LLM engineer", "hiring MLOps engineer India"],
+        # ML / LLM / inference roles (TensorRT, Triton, RAG, Whisper fine-tuning, agents)
+        "role": re.compile(
+            r"\b(ml|machine learning|ai|genai|gen ?ai|llms?|mlops|deep learning|inference|"
+            r"nlp|computer vision|applied scientist|data scientist|agentic)\b", re.I),
+        "needs_eng": True,
+    },
+    {
+        "key": "khushi-swe", "label": "Khushi — SWE resume",
+        "queries": ["hiring founding engineer Bangalore", "hiring backend engineer startup Bangalore",
+                    "we're hiring software engineer remote India"],
+        # Backend / full-stack / platform / agents (FastAPI, Spring, OCI/K8s control plane)
+        "role": re.compile(
+            r"\b(software|backend|back[- ]end|full[- ]?stack|sde|swe|platform|founding|"
+            r"forward[- ]deployed|ai engineer|agents?|cloud|microservices?|python|java|golang|go)\b",
+            re.I),
+        "needs_eng": True,
+        "exclude": re.compile(
+            r"\b(qa|sdet|test engineer|embedded|firmware|hardware|pcb|vlsi|mechanical|civil)\b", re.I),
+    },
+    {
+        "key": "abhinav-security", "label": "Abhinav — Security engineer resume",
+        "queries": ["we're hiring security engineer Bangalore", "hiring product security engineer India",
+                    "hiring offensive security engineer India"],
+        # Platform / product / network / offensive security, VAPT, reverse engineering
+        "role": scrape.SECURITY_RE,
+        "exclude": scrape.NOT_SECURITY_RE,
+    },
+    {
+        "key": "abhinav-systems", "label": "Abhinav — Systems & embedded resume",
+        "queries": ["hiring embedded Linux engineer Bangalore", "hiring firmware security engineer India",
+                    "hiring systems software engineer Bangalore"],
+        # Embedded Linux / Yocto / kernel / Secure Boot / OTA / edge devices
+        "role": re.compile(
+            r"\b(embedded|firmware|linux|kernel|yocto|bsp|device drivers?|systems? software|"
+            r"platform security|secure boot|iot|edge devices?|ota)\b", re.I),
+        "needs_eng": True,
+    },
 ]
+QUERIES = list(dict.fromkeys(q for r in RESUMES for q in r["queries"]))
 DATE_WINDOW = "last-week"   # Google-indexed date filter; dedup handles the overlap
 KEEP_DAYS = 30              # hiring_posts.json window
 SEEN_TTL_DAYS = 60          # forget seen ids after this (posts older than the window anyway)
@@ -61,7 +101,8 @@ HIRING_RE = re.compile(
     r"(we(?:'|’)?re|we are|is|are|now|currently|actively) (?:#)?hiring|#hiring\b|"
     r"\bhiring (?:a|an|for|our|\d+)\b|join (?:our|the|my) team|open (?:roles?|positions?)|"
     r"(?:we(?:'|’)?re|we are) looking for (?:a|an)\b|looking to hire|job opening|"
-    r"come build with us|apply (?:now|here|today)",
+    r"come build with us|apply (?:now|here|today)|"
+    r"^\W*(?:now )?hiring\b|\bhiring\s*[:|!–-]",   # "🚀 Hiring: Embedded Engineer"
     re.I)
 
 # Recruiters, job boards, alert accounts, training institutes.
@@ -122,29 +163,45 @@ def location_ok(text: str) -> bool:
     return bool(scrape.GLOBAL_RE.search(text)) or not scrape.FOREIGN_RE.search(text)
 
 
-def classify(post: dict) -> str | None:
-    """Return a drop reason, or None to keep."""
+def fits(head: str) -> list[str]:
+    """Keys of the resumes whose role pattern matches the post's opening text."""
+    out = []
+    for r in RESUMES:
+        if not r["role"].search(head):
+            continue
+        if r.get("needs_eng") and not (scrape.ENGINEERING_RE.search(head)
+                                       or re.search(r"scientist", head, re.I)):
+            continue
+        if r.get("exclude") and r["exclude"].search(head):
+            continue
+        out.append(r["key"])
+    return out
+
+
+def classify(post: dict) -> tuple[str | None, list[str]]:
+    """Return (drop reason or None to keep, keys of the resumes the post fits)."""
     text = norm_text(post.get("description"))
     author = (post.get("author") or {}).get("name") or ""
     if not HIRING_RE.search(text):
-        return "not a hiring post"
+        return "not a hiring post", []
     if NOISE_AUTHOR_RE.search(author):
-        return "recruiter / job-board author"
+        return "recruiter / job-board author", []
     if NOISE_TEXT_RE.search(text):
-        return "agency / alert / course text"
+        return "agency / alert / course text", []
     # The role title sits near the top; deeper down, "engineering" / "platform" show
     # up in every GTM or founder's-office post too.
-    if not scrape.ENGINEERING_RE.search(text[:250]):
-        return "not engineering"
+    matched = fits(text[:250])
+    if not matched:
+        return "fits no resume", []
     if not location_ok(text):
-        return "not India / remote"
+        return "not India / remote", matched
     yrs = min_years(text)
     if yrs is not None and yrs > MAX_MIN_YEARS:
-        return f"needs {yrs}+ yrs"
+        return f"needs {yrs}+ yrs", matched
     # Leadership title near the hiring phrase (first 200 chars), not anywhere in the post.
     if SENIOR_TITLE_RE.search(text[:200]):
-        return "leadership role"
-    return None
+        return "leadership role", matched
+    return None, matched
 
 
 def known_company(post: dict, names: list[tuple[str, re.Pattern]]) -> str | None:
@@ -257,15 +314,25 @@ def text_key(post: dict) -> str:
 
 
 def render_email(posts: list[dict]) -> str:
-    lines = [f"{len(posts)} new LinkedIn hiring post(s) for engineering roles in India / remote.", ""]
-    for p in posts:
-        tag = f"  [tracked: {p['company']}]" if p.get("company") else ""
-        lines += [
-            f"* {p['author']} — {p['date']}{tag}",
-            f"  {p['text'][:400]}{'…' if len(p['text']) > 400 else ''}",
-            f"  {p['url']}",
-            "",
-        ]
+    """One section per resume; a post that fits several resumes is listed under the
+    first and marked "also fits" the others."""
+    labels = {r["key"]: r["label"] for r in RESUMES}
+    lines = [f"{len(posts)} new LinkedIn hiring post(s), India / remote, grouped by resume.", ""]
+    for r in RESUMES:
+        section = [p for p in posts if p["for"] and p["for"][0] == r["key"]]
+        if not section:
+            continue
+        lines += [f"=== {r['label']} ({len(section)}) ===", ""]
+        for p in section:
+            tag = f"  [tracked: {p['company']}]" if p.get("company") else ""
+            also = [labels[k] for k in p["for"][1:]]
+            lines += [
+                f"* {p['author']} — {p['date']}{tag}",
+                f"  {p['text'][:400]}{'…' if len(p['text']) > 400 else ''}",
+                *([f"  also fits: {', '.join(also)}"] if also else []),
+                f"  {p['url']}",
+                "",
+            ]
     lines.append("Found by keyword search (hiring_posts.py). Edit QUERIES there to change what's searched.")
     return "\n".join(lines)
 
@@ -325,7 +392,7 @@ def main() -> int:
     kept, drops = [], {}
     run_texts = set()
     for pid, p in raw.items():
-        reason = classify(p)
+        reason, matched = classify(p)
         tk = text_key(p)
         if reason is None and (tk in run_texts):
             reason = "duplicate text"
@@ -345,6 +412,7 @@ def main() -> int:
             "text": norm_text(p.get("description")),
             "url": p.get("url") or "",
             "company": known_company(p, names),
+            "for": matched,
         })
 
     new = [k for k in kept if k["id"] not in seen and k["text_key"] not in seen_text]
@@ -357,7 +425,8 @@ def main() -> int:
           file=sys.stderr)
     for k in new:
         tag = f" [tracked: {k['company']}]" if k["company"] else ""
-        print(f"  NEW {k['date']} {k['author']}{tag}: {k['text'][:140]}\n      {k['url']}")
+        print(f"  NEW {k['date']} [{','.join(k['for'])}] {k['author']}{tag}: "
+              f"{k['text'][:140]}\n      {k['url']}")
 
     if args.dry_run:
         bal = balance(key)
