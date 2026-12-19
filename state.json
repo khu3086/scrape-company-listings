@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-19T07:47:12Z",
+"last_run": "2026-12-19T10:53:44Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -3926,6 +3926,7 @@
 "Braze:5236222",
 "Braze:5299884",
 "Braze:5299885",
+"Braze:5376564",
 "Bree:f33dd42a-6a68-495d-baa6-2830ca9e5834",
 "Brellium:1b369ab1-adff-43ca-a992-43181efe5b84",
 "Brellium:3b05346b-38c2-4ffb-af3e-997d2bd6f896",
@@ -9824,6 +9825,7 @@
 "Flexbase:5208128",
 "Flexbase:5212007",
 "Flexbase:5360420",
+"Flexbase:5373959",
 "FloMobility:5061270",
 "FloMobility:5105960",
 "Flock Homes:4745234005",
@@ -24690,6 +24692,7 @@
 "Okta:8242317",
 "Okta:8242386",
 "Okta:8242443",
+"Okta:8242449",
 "Okta:8242557",
 "Okta:8242975",
 "Okta:8242984",
@@ -26326,6 +26329,7 @@
 "Oscar Health:5238470",
 "Oscar Health:5239001",
 "Oscar Health:5239323",
+"Oscar Health:5368929",
 "Otter.ai:4104396003",
 "Otter.ai:5693892003",
 "Otter.ai:5871635003",
@@ -27937,6 +27941,7 @@
 "Point72 Asset Management L.P.:5194943",
 "Point72 Asset Management L.P.:5239394",
 "Point72 Asset Management L.P.:5355602",
+"Point72 Asset Management L.P.:5374655",
 "PointOne:18352be9-a049-49e0-819c-bf4b40b8db2b",
 "PointOne:834a8648-5581-4d69-80cb-41382928d220",
 "PointOne:af882748-1b47-47c7-8ef2-98d14bc36fb2",
@@ -38721,7 +38726,7 @@
 ]
 },
 "actioneer-hq": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Actioneer",
@@ -39445,7 +39450,7 @@
 ]
 },
 "alloy": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": []
 },
 "alloy-2": {
@@ -41299,7 +41304,7 @@
 "jobs": []
 },
 "ariveguru-technology-solutions": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Ariveguru Technology Solutions",
@@ -43147,8 +43152,19 @@
 ]
 },
 "big-leap-health": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Big Leap Health",
+"id": "5374981",
+"title": "Technical Implementation Manager",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374981-technical-implementation-manager",
+"posted": "2026-12-18T00:47:42Z",
+"pay": "$120k \u2013 $140k",
+"no_sponsor": false
+},
 {
 "company": "Big Leap Health",
 "id": "3917644",
@@ -43300,8 +43316,19 @@
 ]
 },
 "bitwarden": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Bitwarden",
+"id": "5375988",
+"title": "Senior Software Engineer (Autofill Coverage)",
+"location": "Noida",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375988-senior-software-engineer-autofill-coverage",
+"posted": "2026-12-18T11:12:37Z",
+"pay": "$42k \u2013 $42k",
+"no_sponsor": false
+},
 {
 "company": "Bitwarden",
 "id": "4735283",
@@ -43465,17 +43492,6 @@
 "url": "https://wellfound.com/jobs/5034799-senior-customer-marketing-manager",
 "posted": "2026-11-10T21:14:39Z",
 "pay": "$185k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "Bitwarden",
-"id": "4630063",
-"title": "Implementation Engineer, Customer Support (APAC)",
-"location": "Remote; Apac",
-"remote": true,
-"url": "https://wellfound.com/jobs/4630063-implementation-engineer-customer-support-apac",
-"posted": "2026-11-09T21:13:32Z",
-"pay": "$140k \u2013 $140k",
 "no_sponsor": false
 },
 {
@@ -43912,8 +43928,74 @@
 ]
 },
 "braze": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Braze",
+"id": "5376565",
+"title": "Account Executive, Strategic Enterprise",
+"location": "Berlin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376565-account-executive-strategic-enterprise",
+"posted": "2026-12-18T21:08:26Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5376564",
+"title": "Application Security Intern",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376564-application-security-intern",
+"posted": "2026-12-18T21:08:25Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5375981",
+"title": "Sales Director, Scale - General Business",
+"location": "London",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375981-sales-director-scale-general-business",
+"posted": "2026-12-18T11:08:34Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5374259",
+"title": "Field Marketing Manager",
+"location": "S\u00e3o Paulo",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374259-field-marketing-manager",
+"posted": "2026-12-17T21:08:52Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5374257",
+"title": "Customer Success Manager I, Scale",
+"location": "Bucharest",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374257-customer-success-manager-i-scale",
+"posted": "2026-12-17T21:08:49Z",
+"pay": "Lei134k \u2013 Lei191k",
+"no_sponsor": false
+},
+{
+"company": "Braze",
+"id": "5373040",
+"title": "Associate Support Representative",
+"location": "London",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373040-associate-support-representative",
+"posted": "2026-12-17T11:08:52Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Braze",
 "id": "5363412",
@@ -44066,72 +44148,6 @@
 "url": "https://wellfound.com/jobs/5308153-lead-ux-researcher",
 "posted": "2026-12-12T11:08:50Z",
 "pay": "$156k \u2013 $222k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5305490",
-"title": "Manager, Technical Account Management",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5305490-manager-technical-account-management",
-"posted": "2026-12-11T21:08:33Z",
-"pay": "$104k \u2013 $164k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5305489",
-"title": "Manager, Technical Account Management",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5305489-manager-technical-account-management",
-"posted": "2026-12-11T21:08:31Z",
-"pay": "$116k \u2013 $183k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5305488",
-"title": "Field Marketing Manager",
-"location": "Paris",
-"remote": false,
-"url": "https://wellfound.com/jobs/5305488-field-marketing-manager",
-"posted": "2026-12-11T21:08:30Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5305487",
-"title": "Manager, Technical Account Management",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5305487-manager-technical-account-management",
-"posted": "2026-12-11T21:08:25Z",
-"pay": "$111k \u2013 $174k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5305486",
-"title": "Account Executive, Strategic Enterprise",
-"location": "London",
-"remote": false,
-"url": "https://wellfound.com/jobs/5305486-account-executive-strategic-enterprise",
-"posted": "2026-12-11T21:08:21Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "4756880",
-"title": "Senior Software Engineer I, Product Partnerships",
-"location": "Toronto",
-"remote": false,
-"url": "https://wellfound.com/jobs/4756880-senior-software-engineer-i-product-partnerships",
-"posted": "2026-12-11T21:07:46Z",
-"pay": "$168k \u2013 $277k CAD",
 "no_sponsor": false
 }
 ]
@@ -45107,7 +45123,7 @@
 "jobs": []
 },
 "casca-3": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Casca",
@@ -47803,7 +47819,7 @@
 ]
 },
 "coinbag-1": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": []
 },
 "commercehub-2": {
@@ -48365,7 +48381,7 @@
 ]
 },
 "convex_dev": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Convex",
@@ -48750,7 +48766,7 @@
 ]
 },
 "coupang-2": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": []
 },
 "courier-health": {
@@ -50399,8 +50415,85 @@
 ]
 },
 "datadog": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Datadog",
+"id": "5372537",
+"title": "Partner Marketing Manager - Technology Partnerships",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372537-partner-marketing-manager-technology-partnerships",
+"posted": "2026-12-15T06:42:47Z",
+"pay": "$96k \u2013 $128k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5371800",
+"title": "Senior Enterprise Customer Success Manager",
+"location": "Chicago; Denver",
+"remote": false,
+"url": "https://wellfound.com/jobs/5371800-senior-enterprise-customer-success-manager",
+"posted": "2026-12-16T09:11:11Z",
+"pay": "$110k \u2013 $130k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5371678",
+"title": "Commercial Sales Engineer",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5371678-commercial-sales-engineer",
+"posted": "2026-12-15T15:05:26Z",
+"pay": "$80k \u2013 $106k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5371603",
+"title": "Enterprise Sales Engineer - NYC",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5371603-enterprise-sales-engineer-nyc",
+"posted": "2026-12-15T05:20:04Z",
+"pay": "$118k \u2013 $157k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5370993",
+"title": "Director, Commercial Sales - LATAM (Portuguese-Speaking)",
+"location": "Denver; S\u00e3o Paulo",
+"remote": false,
+"url": "https://wellfound.com/jobs/5370993-director-commercial-sales-latam-portuguese-speaking",
+"posted": "2026-12-15T14:50:53Z",
+"pay": "$116k \u2013 $155k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5365245",
+"title": "Enterprise Sales Engineer",
+"location": "Remote (Indiana, United States, Kentucky, United States, Michigan, United States, Ohio, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5365245-enterprise-sales-engineer",
+"posted": "2026-12-15T11:55:36Z",
+"pay": "$80k \u2013 $106k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5364956",
+"title": "Enterprise Customer Success Manager",
+"location": "Remote (Chicago, Illinois); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5364956-enterprise-customer-success-manager",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$90k \u2013 $120k",
+"no_sponsor": false
+},
 {
 "company": "Datadog",
 "id": "5355404",
@@ -50540,83 +50633,6 @@
 "location": "Tennessee",
 "remote": false,
 "url": "https://wellfound.com/jobs/5263829-senior-sales-engineer-majors-central",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$149k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5263629",
-"title": "Strategic Account Executive",
-"location": "Denver",
-"remote": false,
-"url": "https://wellfound.com/jobs/5263629-strategic-account-executive",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$135k \u2013 $150k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5262360",
-"title": "Senior Sales Engineer - Majors (Central)",
-"location": "Missouri",
-"remote": false,
-"url": "https://wellfound.com/jobs/5262360-senior-sales-engineer-majors-central",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$149k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5259419",
-"title": "Regional Manager, Sales Engineering - Key Accounts (East)",
-"location": "Georgia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5259419-regional-manager-sales-engineering-key-accounts-east",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$150k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5256537",
-"title": "Senior Sales Engineer - Majors (Central)",
-"location": "Iowa",
-"remote": false,
-"url": "https://wellfound.com/jobs/5256537-senior-sales-engineer-majors-central",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$149k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5256350",
-"title": "Regional Manager, Sales Engineering - Key Accounts (East)",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5256350-regional-manager-sales-engineering-key-accounts-east",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$150k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5255727",
-"title": "Regional Manager, Sales Engineering - Key Accounts (East)",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/5255727-regional-manager-sales-engineering-key-accounts-east",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$150k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5252778",
-"title": "Senior Sales Engineer - Majors (Central)",
-"location": "Minnesota",
-"remote": false,
-"url": "https://wellfound.com/jobs/5252778-senior-sales-engineer-majors-central",
 "posted": "2026-12-04T00:00:00Z",
 "pay": "$149k \u2013 $198k",
 "no_sponsor": false
@@ -51276,15 +51292,26 @@
 ]
 },
 "digital-factory-inc": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Digital Factory Inc.",
-"id": "5317207",
-"title": "Vice President of Human Resources - REMOTE",
+"id": "5358820",
+"title": "Chief People & Culture Officer (CPCO) - REMOTE",
 "location": "Remote (United States); Remote",
 "remote": true,
-"url": "https://wellfound.com/jobs/5317207-vice-president-of-human-resources-remote",
+"url": "https://wellfound.com/jobs/5358820-chief-people-culture-officer-cpco-remote",
+"posted": "2026-12-16T17:25:37Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Digital Factory Inc.",
+"id": "5317207",
+"title": "Vice President, People & Culture - REMOTE",
+"location": "Remote (United States); Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5317207-vice-president-people-culture-remote",
 "posted": "2026-12-15T03:39:08Z",
 "pay": "",
 "no_sponsor": false
@@ -51396,28 +51423,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4872285-talent-acquisition-partner-remote",
 "posted": "2026-10-21T01:48:17Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Digital Factory Inc.",
-"id": "4866654",
-"title": "Vice President, Software Engineering - REMOTE",
-"location": "Remote (United States); Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4866654-vice-president-software-engineering-remote",
-"posted": "2026-10-19T02:53:27Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Digital Factory Inc.",
-"id": "4866652",
-"title": "Mobile & Web Engineering Lead - REMOTE",
-"location": "Remote (United States); Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4866652-mobile-web-engineering-lead-remote",
-"posted": "2026-10-19T02:42:13Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -52397,7 +52402,7 @@
 ]
 },
 "eightsleep": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Eight Sleep",
@@ -54704,7 +54709,7 @@
 ]
 },
 "first-gen-financial": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "First Gen Financial",
@@ -54782,22 +54787,11 @@
 "posted": "2026-10-21T16:30:40Z",
 "pay": "$80k \u2013 $80k",
 "no_sponsor": false
-},
-{
-"company": "First Gen Financial",
-"id": "4867109",
-"title": "Controller",
-"location": "Remote (United States); McLean",
-"remote": true,
-"url": "https://wellfound.com/jobs/4867109-controller",
-"posted": "2026-10-19T18:43:51Z",
-"pay": "$130k \u2013 $160k",
-"no_sponsor": false
 }
 ]
 },
 "fixd-automotive": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "FIXD",
@@ -55070,8 +55064,41 @@
 ]
 },
 "flexbase-6": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Flexbase",
+"id": "5373959",
+"title": "Software Engineer, Security",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5373959-software-engineer-security",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$170k \u2013 $350k",
+"no_sponsor": false
+},
+{
+"company": "Flexbase",
+"id": "5360827",
+"title": "Senior Account Executive",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5360827-senior-account-executive",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$65k \u2013 $100k",
+"no_sponsor": false
+},
+{
+"company": "Flexbase",
+"id": "5360420",
+"title": "Software Engineer, Stablecoin Payments",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5360420-software-engineer-stablecoin-payments",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$170k \u2013 $280k",
+"no_sponsor": false
+},
 {
 "company": "Flexbase",
 "id": "5332977",
@@ -55257,39 +55284,6 @@
 "url": "https://wellfound.com/jobs/5186990-staff-software-engineer-ios",
 "posted": "2026-12-01T00:00:00Z",
 "pay": "$185k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Flexbase",
-"id": "5186802",
-"title": "Staff Software Engineer, Android",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5186802-staff-software-engineer-android",
-"posted": "2026-12-03T18:51:59Z",
-"pay": "$185k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Flexbase",
-"id": "5186794",
-"title": "Staff Software Engineer, Android",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5186794-staff-software-engineer-android",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$185k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Flexbase",
-"id": "5173456",
-"title": "Finance Analyst",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5173456-finance-analyst",
-"posted": "2026-11-24T00:00:00Z",
-"pay": "$80k \u2013 $100k",
 "no_sponsor": false
 }
 ]
@@ -55697,8 +55691,19 @@
 "jobs": []
 },
 "forushq": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Forus",
+"id": "5374915",
+"title": "Strategic Finance Business Partner - GTM",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374915-strategic-finance-business-partner-gtm",
+"posted": "2026-12-18T00:32:57Z",
+"pay": "$170k \u2013 $270k",
+"no_sponsor": false
+},
 {
 "company": "Forus",
 "id": "5095005",
@@ -55724,12 +55729,12 @@
 {
 "company": "Forus",
 "id": "5198726",
-"title": "Financial Planning & Analysis Analyst",
+"title": "FP&A Analyst",
 "location": "New York",
 "remote": false,
-"url": "https://wellfound.com/jobs/5198726-financial-planning-analysis-analyst",
+"url": "https://wellfound.com/jobs/5198726-fp-a-analyst",
 "posted": "2026-12-04T00:38:08Z",
-"pay": "$120k \u2013 $200k",
+"pay": "$120k \u2013 $160k",
 "no_sponsor": false
 },
 {
@@ -57009,7 +57014,7 @@
 ]
 },
 "getnametag": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Nametag",
@@ -57715,7 +57720,7 @@
 "jobs": []
 },
 "gomotive": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": []
 },
 "google": {
@@ -58402,7 +58407,7 @@
 ]
 },
 "green-usd": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Green",
@@ -60057,7 +60062,7 @@
 "jobs": []
 },
 "ironclad": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Ironclad",
@@ -63750,7 +63755,7 @@
 ]
 },
 "logicmonitor": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": []
 },
 "lowe-s": {
@@ -66375,8 +66380,30 @@
 ]
 },
 "methodfi": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Method Financial",
+"id": "5373353",
+"title": "Head of Customer Success",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373353-head-of-customer-success",
+"posted": "2026-12-17T12:23:24Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Method Financial",
+"id": "5373350",
+"title": "Associate Customer Success Manager",
+"location": "Austin; New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373350-associate-customer-success-manager",
+"posted": "2026-12-17T12:23:20Z",
+"pay": "$115k \u2013 $135k",
+"no_sponsor": false
+},
 {
 "company": "Method Financial",
 "id": "5322914",
@@ -67201,7 +67228,7 @@
 ]
 },
 "miralabsai": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Mira Labs Ai",
@@ -68036,7 +68063,7 @@
 ]
 },
 "mozee": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": []
 },
 "naijaluxemart": {
@@ -71701,8 +71728,30 @@
 ]
 },
 "oscar-insurance": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Oscar Health",
+"id": "5373095",
+"title": "Associate, Configuration Process Improvement",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373095-associate-configuration-process-improvement",
+"posted": "2026-12-15T19:05:27Z",
+"pay": "$89k \u2013 $112k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5368929",
+"title": "Technical Product Manager Intern",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5368929-technical-product-manager-intern",
+"posted": "2026-12-15T15:47:41Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Oscar Health",
 "id": "5322348",
@@ -71888,28 +71937,6 @@
 "url": "https://wellfound.com/jobs/5189656-senior-manager-network-optimization",
 "posted": "2026-11-17T00:00:00Z",
 "pay": "$138k \u2013 $181k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5185747",
-"title": "Group Product Manager, Lucie Platform",
-"location": "Los Angeles",
-"remote": false,
-"url": "https://wellfound.com/jobs/5185747-group-product-manager-lucie-platform",
-"posted": "2026-12-01T13:38:56Z",
-"pay": "$180k \u2013 $236k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5185305",
-"title": "Behavioral Health Care Manager - VUC (5x8) 11a-7p",
-"location": "Remote (Arizona, United States, Arkansas, United States, California, United States, Colorado, United States, District of Columbia, United States, Florida, United States, Georgia, United States, Illinois, United States, Massachusetts, United States, Michigan, United States, Nevada, United States, New Hampshire, United States, New Jersey, United States, New York City, New York, North Carolina, United States, Ohio, United States, Pennsylvania, United States, Tennessee, United States, Texas, United States, Virginia, United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5185305-behavioral-health-care-manager-vuc-5x8-11a-7p",
-"posted": "2026-12-01T11:03:15Z",
-"pay": "$74k \u2013 $95k",
 "no_sponsor": false
 }
 ]
@@ -72921,8 +72948,19 @@
 "jobs": []
 },
 "payhawk": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Payhawk",
+"id": "5374288",
+"title": "Talent Acquisition Partner",
+"location": "Paris",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374288-talent-acquisition-partner",
+"posted": "2026-12-17T21:14:56Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Payhawk",
 "id": "5319874",
@@ -73130,17 +73168,6 @@
 "url": "https://wellfound.com/jobs/5245350-isv-partnerships-lead",
 "posted": "2026-12-08T11:13:24Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Payhawk",
-"id": "2684153",
-"title": "Business Development Representative",
-"location": "Amsterdam",
-"remote": false,
-"url": "https://wellfound.com/jobs/2684153-business-development-representative",
-"posted": "2026-12-07T11:13:20Z",
-"pay": "\u20ac45k \u2013 \u20ac50k",
 "no_sponsor": false
 }
 ]
@@ -73422,8 +73449,52 @@
 ]
 },
 "pinion1": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "PINION",
+"id": "2550031",
+"title": "Customer Outreach Manager - Government and NGO Relations - PINION - The Civic Engagement Platform",
+"location": "Remote (United States); North America; United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/2550031-customer-outreach-manager-government-and-ngo-relations-pinion-the-civic-engagement-platform",
+"posted": "2026-12-17T23:47:57Z",
+"pay": "1.0% \u2013 10.0%",
+"no_sponsor": false
+},
+{
+"company": "PINION",
+"id": "3135739",
+"title": "Social Media Manager & Content Creator - PINION - The Civic Engagement Platform",
+"location": "Remote (Canada, North America, United States); North America; United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/3135739-social-media-manager-content-creator-pinion-the-civic-engagement-platform",
+"posted": "2026-12-17T23:47:31Z",
+"pay": "1.0% \u2013 10.0%",
+"no_sponsor": false
+},
+{
+"company": "PINION",
+"id": "3005635",
+"title": "Senior Marketing Manager / 2iC to CMO - PINION - The Civic Engagement Platform",
+"location": "Remote (North America, United States); North America; United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/3005635-senior-marketing-manager-2ic-to-cmo-pinion-the-civic-engagement-platform",
+"posted": "2026-12-17T23:47:10Z",
+"pay": "1.0% \u2013 10.0%",
+"no_sponsor": false
+},
+{
+"company": "PINION",
+"id": "2212689",
+"title": "Analytics Product Manager - PINION - The Civic Engagement Platform",
+"location": "Remote (North America, South America, Central America); North America; South America; United States; Central America",
+"remote": true,
+"url": "https://wellfound.com/jobs/2212689-analytics-product-manager-pinion-the-civic-engagement-platform",
+"posted": "2026-12-17T23:46:46Z",
+"pay": "1.0% \u2013 10.0%",
+"no_sponsor": false
+},
 {
 "company": "PINION",
 "id": "3544360",
@@ -73846,8 +73917,30 @@
 ]
 },
 "point72-asset-management-l-p-1": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Point72 Asset Management L.P.",
+"id": "5375825",
+"title": "Product Strategy Associate",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375825-product-strategy-associate",
+"posted": "2026-12-16T16:24:15Z",
+"pay": "$135k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Point72 Asset Management L.P.",
+"id": "5374655",
+"title": "Product Strategist",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374655-product-strategist",
+"posted": "2026-12-16T15:17:47Z",
+"pay": "$200k \u2013 $250k",
+"no_sponsor": false
+},
 {
 "company": "Point72 Asset Management L.P.",
 "id": "5355602",
@@ -74044,17 +74137,6 @@
 "url": "https://wellfound.com/jobs/4943817-systems-engineer-collaboration-technology",
 "posted": "2026-10-29T16:35:52Z",
 "pay": "$185k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "Point72 Asset Management L.P.",
-"id": "4867555",
-"title": "2028 Point72 Academy Investment Analyst Summer Internship Program - US",
-"location": "United States",
-"remote": false,
-"url": "https://wellfound.com/jobs/4867555-2028-point72-academy-investment-analyst-summer-internship-program-us",
-"posted": "2026-10-19T12:01:48Z",
-"pay": "$120k \u2013 $140k",
 "no_sponsor": false
 }
 ]
@@ -74816,7 +74898,7 @@
 ]
 },
 "programmable-1": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Programmable",
@@ -74920,8 +75002,30 @@
 ]
 },
 "prospyr": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Prospyr",
+"id": "5366565",
+"title": "Customer Training Specialist",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5366565-customer-training-specialist",
+"posted": "2026-12-17T00:24:40Z",
+"pay": "$70k \u2013 $75k",
+"no_sponsor": false
+},
+{
+"company": "Prospyr",
+"id": "5366564",
+"title": "Customer Success Analyst",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5366564-customer-success-analyst",
+"posted": "2026-12-17T00:24:39Z",
+"pay": "$48k \u2013 $68k",
+"no_sponsor": false
+},
 {
 "company": "Prospyr",
 "id": "5322940",
@@ -74930,7 +75034,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5322940-enterprise-customer-experience-manager-cxm",
 "posted": "2026-12-16T00:23:34Z",
-"pay": "",
+"pay": "$90k \u2013 $130k",
 "no_sponsor": false
 },
 {
@@ -76335,7 +76439,7 @@
 ]
 },
 "reflow-5": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Reflow",
@@ -76357,17 +76461,6 @@
 "url": "https://wellfound.com/jobs/5008768-founding-product-marketer",
 "posted": "2026-11-07T00:54:10Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Reflow",
-"id": "3736251",
-"title": "Founding Enterprise Account Executive",
-"location": "Remote (United States, Canada); Toronto",
-"remote": true,
-"url": "https://wellfound.com/jobs/3736251-founding-enterprise-account-executive",
-"posted": "2026-10-19T16:30:33Z",
-"pay": "$140k \u2013 $220k \u2022 0.0% \u2013 0.4%",
 "no_sponsor": false
 }
 ]
@@ -77368,7 +77461,7 @@
 ]
 },
 "safetykit-1": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": []
 },
 "salesforce": {
@@ -82303,7 +82396,7 @@
 ]
 },
 "stock68": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Stock68",
@@ -83391,7 +83484,7 @@
 ]
 },
 "symmetric-health-solutions": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Symmetric Health Solutions",
@@ -88223,7 +88316,7 @@
 ]
 },
 "venturseed": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Venturseed",
@@ -88323,23 +88416,34 @@
 "posted": "2026-10-23T14:28:20Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "Venturseed",
-"id": "4860590",
-"title": "Founding CEO / Co-Founder \u2014 Portfolio Sales & Marketing Company (Equity Initially)",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/4860590-founding-ceo-co-founder-portfolio-sales-marketing-company-equity-initially",
-"posted": "2026-10-18T15:26:45Z",
-"pay": "",
-"no_sponsor": false
 }
 ]
 },
 "vercel-4": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
+{
+"company": "Vercel",
+"id": "5375421",
+"title": "Software Engineer, Full-Stack",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375421-software-engineer-full-stack",
+"posted": "2026-12-16T12:00:59Z",
+"pay": "$196k \u2013 $294k",
+"no_sponsor": false
+},
+{
+"company": "Vercel",
+"id": "5368674",
+"title": "Business Development Representative, Commercial",
+"location": "Remote (New York City, New York); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5368674-business-development-representative-commercial",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Vercel",
 "id": "5357103",
@@ -88536,28 +88640,6 @@
 "url": "https://wellfound.com/jobs/4973435-software-engineer-compute",
 "posted": "2026-11-02T12:26:43Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vercel",
-"id": "4956084",
-"title": "Technical Business Development Representative",
-"location": "Austin; New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4956084-technical-business-development-representative",
-"posted": "2026-10-30T13:20:44Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vercel",
-"id": "4914105",
-"title": "Sales Strategy & Operations, Enterprise",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4914105-sales-strategy-operations-enterprise",
-"posted": "2026-10-27T16:26:48Z",
-"pay": "$175k \u2013 $210k",
 "no_sponsor": false
 }
 ]
@@ -89670,7 +89752,7 @@
 ]
 },
 "voicera-io": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Voicera.io",
@@ -89747,17 +89829,6 @@
 "url": "https://wellfound.com/jobs/2824554-chief-growth-officer",
 "posted": "2026-10-21T16:30:38Z",
 "pay": "$1k \u2013 $1k \u2022 2.0% \u2013 4.0%",
-"no_sponsor": false
-},
-{
-"company": "Voicera.io",
-"id": "4867124",
-"title": "Chief Commercial Officer",
-"location": "Remote; Austin; Louisville; Seattle; Sofia",
-"remote": true,
-"url": "https://wellfound.com/jobs/4867124-chief-growth-officer-clone",
-"posted": "2026-10-19T19:39:00Z",
-"pay": "$1k \u2013 $1k \u2022 1.0% \u2013 2.0%",
 "no_sponsor": false
 }
 ]
@@ -91356,7 +91427,7 @@
 ]
 },
 "workhelix": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": []
 },
 "writer-ai": {
@@ -92166,7 +92237,7 @@
 ]
 },
 "zaniaai": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-19",
 "jobs": [
 {
 "company": "Zania",
