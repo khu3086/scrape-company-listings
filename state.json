@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-20T05:31:58Z",
+"last_run": "2026-12-20T08:38:15Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -14,6 +14,7 @@
 "(Accenture):5297872",
 "(Accenture):5361357",
 "(Accenture):5362941",
+"(Accenture):5365846",
 "0x:4874872",
 "10a Labs:4895847",
 "15Five:5186570",
@@ -91,6 +92,7 @@
 "1X Technologies:c98f6de2-33f6-495c-8ae2-f10af1fb6cfd",
 "1X Technologies:ca083dc6-e167-4fed-af2f-d68afd3b98d9",
 "1X Technologies:cb73fb94-2975-4685-a350-ed41d6ca21c4",
+"1X Technologies:cb95cb1a-ad9a-4446-bb32-c35d7acc1896",
 "1X Technologies:ce273020-4054-44ba-a436-5f43438e374a",
 "1X Technologies:cecfbda7-3180-49eb-8df0-d08348714e3a",
 "1X Technologies:d017fa5e-61d8-43e9-aa37-70067cc33f29",
@@ -10149,6 +10151,7 @@
 "General Motors:5277664",
 "General Motors:5327027",
 "General Motors:5335593",
+"General Motors:5365838",
 "General Reasoning:https://gr.inc/careers/mts-infrastructure",
 "General Reasoning:https://gr.inc/careers/mts-research-scientist",
 "General Translation:05d33170-2b35-4597-849c-6efbb612fa9b",
@@ -17630,6 +17633,7 @@
 "Intel:JR0285709",
 "Intel:JR0285722",
 "Intel:JR0285739",
+"Intel:JR0285750",
 "Intel:JR0285752",
 "Intel:JR0285854",
 "Intel:JR0285859",
@@ -18294,6 +18298,7 @@
 "Intel:JR0289435",
 "Intel:JR0289436",
 "Intel:JR0289460",
+"Intel:JR0289481",
 "Intel:JR0289539",
 "Intel:JR0289558",
 "Intel:JR0289571",
@@ -18327,6 +18332,7 @@
 "Intel:JR0289831",
 "Intel:JR0289833",
 "Intel:JR0289840",
+"Intel:JR0289841",
 "Intel:JR0289849",
 "Intel:JR0289850",
 "Intel:JR0289855",
@@ -18334,6 +18340,8 @@
 "Intel:JR0289863",
 "Intel:JR0289865",
 "Intel:JR0289866",
+"Intel:JR0289868",
+"Intel:JR0289873",
 "Intel:JR0289877",
 "Intel:JR0289878",
 "Intel:JR0289883",
@@ -18372,8 +18380,11 @@
 "Intel:JR0289990",
 "Intel:JR0289991",
 "Intel:JR0289992",
+"Intel:JR0289993",
 "Intel:JR0289994",
+"Intel:JR0289995",
 "Intel:JR0289996",
+"Intel:JR0289998",
 "Intel:JR0290000",
 "Intel:JR0290001",
 "Intel:JR0290004",
@@ -18383,6 +18394,7 @@
 "Intel:JR0290020",
 "Intel:JR0290030",
 "Intel:JR0290031",
+"Intel:JR0290034",
 "Intel:JR0290036",
 "Intel:JR0290041",
 "Intel:JR0290056",
@@ -18390,14 +18402,24 @@
 "Intel:JR0290059",
 "Intel:JR0290063",
 "Intel:JR0290066",
+"Intel:JR0290072",
 "Intel:JR0290073",
+"Intel:JR0290083",
 "Intel:JR0290092",
 "Intel:JR0290108",
+"Intel:JR0290120",
 "Intel:JR0290123",
 "Intel:JR0290126",
 "Intel:JR0290161",
+"Intel:JR0290167",
+"Intel:JR0290168",
+"Intel:JR0290170",
+"Intel:JR0290172",
 "Intel:JR0290232",
 "Intel:JR0290233",
+"Intel:JR0290258",
+"Intel:JR0290282",
+"Intel:JR0290287",
 "Intel:Spotlight Job",
 "Intelligence Factory:100368",
 "Intelliswift Software:4851710",
@@ -19175,6 +19197,7 @@
 "JPMorgan Chase:210816636",
 "JPMorgan Chase:210816638",
 "JPMorgan Chase:210816787",
+"JPMorgan Chase:210816834",
 "JPMorgan Chase:210816918",
 "JPMorgan Chase:210816982",
 "JPMorgan Chase:210817290",
@@ -19193,6 +19216,7 @@
 "JPMorgan Chase:210818232",
 "Jacobs Engineering Group:4952790",
 "Jacobs Engineering Group:5054180",
+"Jais Brandworks:5374269",
 "Jane Street:4274288002",
 "Jane Street:4274814002",
 "Jane Street:4275921002",
@@ -31956,6 +31980,7 @@
 "Sprinto:6317f326-3e05-4e5f-8f49-80ef4b5ffe34",
 "Sprinto:782a8e02-54ef-4f99-999c-661123b30eb9",
 "Sprinto:7e89750a-4013-4da8-9fa8-3e3112d9f46c",
+"Sprinto:87917894-f1b7-4921-93aa-d28129783a63",
 "Sprinto:96239caa-e8c8-4d04-a734-49fd6a12eb0f",
 "Sprinto:a5f26631-6667-4de5-b5d6-944959deeabf",
 "Sprinto:cc9fc7a2-b2c7-4181-a9cf-4e00d64927d5",
@@ -35618,6 +35643,7 @@
 "Workday:JR-0107620",
 "Workday:JR-0107858",
 "Workday:JR-0108647",
+"Workday:JR-0108696",
 "Workday:JR-0108936",
 "Workday:JR-0108937",
 "Workday:JR-0109125",
@@ -38586,8 +38612,217 @@
 ]
 },
 "accenture-13": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "(Accenture)",
+"id": "5373782",
+"title": "Industrial Cybersecurity Sales Executive",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373782-industrial-cybersecurity-sales-executive",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$116k \u2013 $194k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5373544",
+"title": "Customer Service Associate - Other Health Insurance (OHI)",
+"location": "Remote (San Antonio, Texas); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5373544-customer-service-associate-other-health-insurance-ohi",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5373397",
+"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
+"location": "Detroit",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373397-full-stack-forward-deployed-engineer-manager-sr-manager",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$80k \u2013 $316k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5372948",
+"title": "Cybersecurity Business Operations & Sales Support Lead",
+"location": "Remote (Chicago, Illinois); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5372948-cybersecurity-business-operations-sales-support-lead",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$122k \u2013 $271k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5372219",
+"title": "Sales Development Rep Analyst",
+"location": "Remote (Atlanta, Georgia); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5372219-sales-development-rep-analyst",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5372052",
+"title": "Inside Ads Sales Manager",
+"location": "Atlanta",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372052-inside-ads-sales-manager",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$70k \u2013 $156k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5372028",
+"title": "Accenture Construct \u2013 Assistant Project Manager, ANS",
+"location": "Remote (Cheyenne, Wyoming); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5372028-accenture-construct-assistant-project-manager-ans",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$70k \u2013 $90k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5371304",
+"title": "Open AI Ecosystem Business Development Associate Director",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5371304-open-ai-ecosystem-business-development-associate-director",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$204k \u2013 $509k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5370143",
+"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
+"location": "Raleigh",
+"remote": false,
+"url": "https://wellfound.com/jobs/5370143-full-stack-forward-deployed-engineer-manager-sr-manager",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$87k \u2013 $316k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5369643",
+"title": "Oracle Tech/OCI Solution Architect",
+"location": "Redmond",
+"remote": false,
+"url": "https://wellfound.com/jobs/5369643-oracle-tech-oci-solution-architect",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$141k \u2013 $311k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5369342",
+"title": "Microsoft Dynamics CRM Tester 6574867",
+"location": "Remote (New York City, New York); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5369342-microsoft-dynamics-crm-tester-6574867",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5368393",
+"title": "Salesforce Commerce Cloud B2C Architect",
+"location": "Remote (Chicago, Illinois); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5368393-salesforce-commerce-cloud-b2c-architect",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$122k \u2013 $302k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5367402",
+"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5367402-full-stack-forward-deployed-engineer-manager-sr-manager",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$87k \u2013 $316k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5367368",
+"title": "Ecosystem Business Development Associate Director (Dell)",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5367368-ecosystem-business-development-associate-director-dell",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$204k \u2013 $439k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5366717",
+"title": "Clinical Supply Chain Planning & AI Transformation Manager",
+"location": "Remote (Chicago, Illinois); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5366717-clinical-supply-chain-planning-ai-transformation-manager",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$87k \u2013 $293k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5365904",
+"title": "Designer",
+"location": "Remote (Albany, New York); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5365904-designer",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5365846",
+"title": "Knowledge Engineer / Semantic Expert for AI Sr Manager",
+"location": "Mountain View",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365846-knowledge-engineer-semantic-expert-for-ai-sr-manager",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$132k \u2013 $338k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5365319",
+"title": "SAP ISU - CCS Lead",
+"location": "Remote (Houston, Texas); Dublin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5365319-sap-isu-ccs-lead",
+"posted": "2026-12-05T00:00:00Z",
+"pay": "$94k \u2013 $266k",
+"no_sponsor": false
+},
+{
+"company": "(Accenture)",
+"id": "5365315",
+"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365315-full-stack-forward-deployed-engineer-manager-sr-manager",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$80k \u2013 $316k",
+"no_sponsor": false
+},
 {
 "company": "(Accenture)",
 "id": "5364795",
@@ -38597,215 +38832,6 @@
 "url": "https://wellfound.com/jobs/5364795-api-engineer-java-6642992-hybrid-columbus-oh",
 "posted": "2026-12-07T00:00:00Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5362941",
-"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5362941-full-stack-forward-deployed-engineer-manager-sr-manager",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$94k \u2013 $316k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5362919",
-"title": "Finance Transformation Sr Manager - Resources Industry",
-"location": "Remote (Albany, New York); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5362919-finance-transformation-sr-manager-resources-industry",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$122k \u2013 $338k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5361938",
-"title": "Application Developer Springboot Java 6616263",
-"location": "Remote (Virginia, United States); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5361938-application-developer-springboot-java-6616263",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5361377",
-"title": "Public Service Industry & Function AI Decision Science Manager",
-"location": "Remote (Albany, New York); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5361377-public-service-industry-function-ai-decision-science-manager",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$87k \u2013 $293k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5361357",
-"title": "Accenture Construct - Engineering Project Manager - EPM2, ANS",
-"location": "Remote (Pomona, Los Angeles County); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5361357-accenture-construct-engineering-project-manager-epm2-ans",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$130k \u2013 $160k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5360000",
-"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5360000-full-stack-forward-deployed-engineer-manager-sr-manager",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$87k \u2013 $316k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5359958",
-"title": "Senior AI Solutions Architect",
-"location": "Remote (Chicago, Illinois); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5359958-senior-ai-solutions-architect",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$87k \u2013 $253k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5359489",
-"title": "ServiceNow Technical Architect - GRC/IRM and Security Operations",
-"location": "Remote (New Jersey, United States); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5359489-servicenow-technical-architect-grc-irm-and-security-operations",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$100k \u2013 $293k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5358922",
-"title": "Dynamics 365 Customer Engagement 6649207",
-"location": "Remote (Walnut Creek, California); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5358922-dynamics-365-customer-engagement-6649207",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5358835",
-"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
-"location": "Redmond",
-"remote": false,
-"url": "https://wellfound.com/jobs/5358835-full-stack-forward-deployed-engineer-manager-sr-manager",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$80k \u2013 $316k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5358010",
-"title": "Junior Data Analyst (Crystal City, VA)",
-"location": "Arlington",
-"remote": false,
-"url": "https://wellfound.com/jobs/5358010-junior-data-analyst-crystal-city-va",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$65k \u2013 $124k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5356991",
-"title": "LearnVantage Mid-Mkt Sales Account Exec Manager - D&E (WR)",
-"location": "Remote (New York City, New York); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5356991-learnvantage-mid-mkt-sales-account-exec-manager-d-e-wr",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$87k \u2013 $140k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5356330",
-"title": "Senior Cloud Architect",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5356330-senior-cloud-architect",
-"posted": "2026-12-14T13:32:19Z",
-"pay": "$116k \u2013 $243k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5356302",
-"title": "Accenture Construct - Senior Project Manager",
-"location": "Remote (Philadelphia, Pennsylvania); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5356302-accenture-construct-senior-project-manager",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$120k \u2013 $170k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5356248",
-"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
-"location": "Philadelphia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5356248-full-stack-forward-deployed-engineer-manager-sr-manager",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$80k \u2013 $316k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5352706",
-"title": "AI ML Engineer 6656195",
-"location": "Remote (Irving, Texas); Dublin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5352706-ai-ml-engineer-6656195",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5352622",
-"title": "Sales Director - Financial Services - Banking & Capital Markets",
-"location": "Philadelphia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5352622-sales-director-financial-services-banking-capital-markets",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$136k \u2013 $237k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5352334",
-"title": "Ecosystem BDD (Sailpoint/Security /US)",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5352334-ecosystem-bdd-sailpoint-security-us",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$122k \u2013 $302k",
-"no_sponsor": false
-},
-{
-"company": "(Accenture)",
-"id": "5352108",
-"title": "Full Stack Forward Deployed Engineer Manager/Sr Manager",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5352108-full-stack-forward-deployed-engineer-manager-sr-manager",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$94k \u2013 $291k",
 "no_sponsor": false
 }
 ]
@@ -39989,8 +40015,30 @@
 ]
 },
 "alpaca-health-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Alpaca Health",
+"id": "4683426",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Las Animas",
+"remote": false,
+"url": "https://wellfound.com/jobs/4683426-registered-behavior-technician-rbt",
+"posted": "2026-12-19T12:55:13Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "4787387",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Converse",
+"remote": false,
+"url": "https://wellfound.com/jobs/4787387-registered-behavior-technician-rbt",
+"posted": "2026-12-19T00:58:21Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Alpaca Health",
 "id": "4766941",
@@ -40187,28 +40235,6 @@
 "url": "https://wellfound.com/jobs/5323697-registered-behavior-technician-rbt",
 "posted": "2026-12-16T00:55:50Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5323696",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Milford",
-"remote": false,
-"url": "https://wellfound.com/jobs/5323696-registered-behavior-technician-rbt",
-"posted": "2026-12-16T00:55:49Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5318838",
-"title": "Design Engineer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5318838-design-engineer",
-"posted": "2026-12-15T12:54:47Z",
-"pay": "$160k \u2013 $200k",
 "no_sponsor": false
 }
 ]
@@ -40788,7 +40814,7 @@
 ]
 },
 "amplemarket": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Amplemarket",
@@ -42700,15 +42726,15 @@
 ]
 },
 "basis-36": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Basis AI",
 "id": "5269176",
-"title": "Founding Sales Solutions Architect",
+"title": "Founding Solutions Architect - AI Accounting",
 "location": "New York",
 "remote": false,
-"url": "https://wellfound.com/jobs/5269176-founding-sales-solutions-architect",
+"url": "https://wellfound.com/jobs/5269176-founding-solutions-architect-ai-accounting",
 "posted": "2026-12-10T00:34:09Z",
 "pay": "$120k \u2013 $220k",
 "no_sponsor": false
@@ -49129,8 +49155,19 @@
 ]
 },
 "crosby-3": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Crosby",
+"id": "5376700",
+"title": "Operations Lead, Training & Enablement",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376700-operations-lead-training-enablement",
+"posted": "2026-12-19T00:47:36Z",
+"pay": "$140k \u2013 $185k",
+"no_sponsor": false
+},
 {
 "company": "Crosby",
 "id": "5302042",
@@ -49908,7 +49945,7 @@
 ]
 },
 "current": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Current",
@@ -53484,7 +53521,7 @@
 ]
 },
 "endor-labs": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "enigma-data": {
@@ -53496,7 +53533,7 @@
 "jobs": []
 },
 "ethos": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Ethos",
@@ -55871,7 +55908,7 @@
 ]
 },
 "forma-ai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "forushq": {
@@ -56798,8 +56835,129 @@
 ]
 },
 "general-motors": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "General Motors",
+"id": "5375347",
+"title": "Senior/Data Scientist",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375347-senior-data-scientist",
+"posted": "2026-12-11T23:26:52Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5374147",
+"title": "Design Release Engineer - Steering Wheel and Driver Airbag",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374147-design-release-engineer-steering-wheel-and-driver-airbag",
+"posted": "2026-12-15T17:28:40Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5373681",
+"title": "Principal Platform Engineer, Cloud Platform",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373681-principal-platform-engineer-cloud-platform",
+"posted": "2026-12-15T11:25:57Z",
+"pay": "$222k \u2013 $463k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5373182",
+"title": "Facilities Electrical Engineer",
+"location": "Lansing",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373182-facilities-electrical-engineer",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5372794",
+"title": "Senior Hardware Engineer",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372794-senior-hardware-engineer",
+"posted": "2026-12-10T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5372673",
+"title": "Manufacturing Engineer",
+"location": "Arlington",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372673-manufacturing-engineer",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5371953",
+"title": "Senior/AI/ML Engineer",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5371953-senior-ai-ml-engineer",
+"posted": "2026-12-11T23:26:52Z",
+"pay": "$114k \u2013 $293k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5368883",
+"title": "Senior Infrastructure Safety & LIN Systems Engineer",
+"location": "Milford",
+"remote": false,
+"url": "https://wellfound.com/jobs/5368883-senior-infrastructure-safety-lin-systems-engineer",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5368270",
+"title": "2027 Co-op \u2013 Mechanical Engineer",
+"location": "Buffalo",
+"remote": false,
+"url": "https://wellfound.com/jobs/5368270-2027-co-op-mechanical-engineer",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5365838",
+"title": "Staff Software Systems Engineer - Autonomous Vehicles Validation Confidence",
+"location": "Sunnyvale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365838-staff-software-systems-engineer-autonomous-vehicles-validation-confidence",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$189k \u2013 $290k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5365504",
+"title": "Senior Infrastructure Safety & LIN Systems Engineer",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365504-senior-infrastructure-safety-lin-systems-engineer",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "General Motors",
 "id": "5358392",
@@ -56897,127 +57055,6 @@
 "url": "https://wellfound.com/jobs/5340999-manufacturing-engineer-lockport",
 "posted": "2026-12-07T00:00:00Z",
 "pay": "$80k \u2013 $125k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5338346",
-"title": "Senior Lead Supply Chain Manager - Customer Care & Aftersales",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5338346-senior-lead-supply-chain-manager-customer-care-aftersales",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5337205",
-"title": "Staff Technology Manager - Transmissions",
-"location": "Remote (Milford, Connecticut); Detroit",
-"remote": true,
-"url": "https://wellfound.com/jobs/5337205-staff-technology-manager-transmissions",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5335593",
-"title": "Staff Engineer, Developer Tools",
-"location": "Sunnyvale",
-"remote": false,
-"url": "https://wellfound.com/jobs/5335593-staff-engineer-developer-tools",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$180k \u2013 $284k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5335203",
-"title": "Staff Systems Engineer, Autonomy",
-"location": "Remote (Aberdeen Proving Ground, Harford County); Detroit",
-"remote": true,
-"url": "https://wellfound.com/jobs/5335203-staff-systems-engineer-autonomy",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$189k \u2013 $290k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5334957",
-"title": "Design Manager - Chevrolet Performance exteriors",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5334957-design-manager-chevrolet-performance-exteriors",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5331314",
-"title": "Robotics Software Engineer - Systems Integration, Secondary Driving System",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5331314-robotics-software-engineer-systems-integration-secondary-driving-system",
-"posted": "2026-12-11T23:26:52Z",
-"pay": "$138k \u2013 $211k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5330040",
-"title": "Principal Security Software Engineer, PKI and Secrets Management",
-"location": "Remote (United States); Detroit",
-"remote": true,
-"url": "https://wellfound.com/jobs/5330040-principal-security-software-engineer-pki-and-secrets-management",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$201k \u2013 $309k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5329546",
-"title": "Quality Engineering Manager - Arlington Assembly",
-"location": "Arlington",
-"remote": false,
-"url": "https://wellfound.com/jobs/5329546-quality-engineering-manager-arlington-assembly",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5327353",
-"title": "Senior Design Release Engineer / Technical Specialist - Transmission Hydraulic Controls",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5327353-senior-design-release-engineer-technical-specialist-transmission-hydraulic-controls",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5327027",
-"title": "Staff Systems Engineer, Autonomy",
-"location": "Sunnyvale",
-"remote": false,
-"url": "https://wellfound.com/jobs/5327027-staff-systems-engineer-autonomy",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$189k \u2013 $290k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5326819",
-"title": "Staff Engineer, Developer Tools",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5326819-staff-engineer-developer-tools",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$180k \u2013 $284k",
 "no_sponsor": false
 }
 ]
@@ -57908,7 +57945,7 @@
 "jobs": []
 },
 "google": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Google",
@@ -58164,8 +58201,96 @@
 "jobs": []
 },
 "grafana-labs-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Grafana Labs",
+"id": "5376500",
+"title": "Senior Engineering Manager, Grafana AI | Canada | Remote",
+"location": "Remote (Canada); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376500-senior-engineering-manager-grafana-ai-canada-remote",
+"posted": "2026-12-16T16:48:35Z",
+"pay": "$218k \u2013 $262k",
+"no_sponsor": false
+},
+{
+"company": "Grafana Labs",
+"id": "5376052",
+"title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376052-staff-machine-learning-engineer-ai-models-grafana-ai-ml-usa-remote",
+"posted": "2026-12-16T17:09:35Z",
+"pay": "$189k \u2013 $236k",
+"no_sponsor": false
+},
+{
+"company": "Grafana Labs",
+"id": "5375265",
+"title": "Senior Engineering Manager, Grafana AI | USA | Remote",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5375265-senior-engineering-manager-grafana-ai-usa-remote",
+"posted": "2026-12-16T16:48:33Z",
+"pay": "$214k \u2013 $257k",
+"no_sponsor": false
+},
+{
+"company": "Grafana Labs",
+"id": "5374980",
+"title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote",
+"location": "Remote (Canada); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5374980-staff-machine-learning-engineer-ai-models-grafana-ai-ml-canada-remote",
+"posted": "2026-12-16T17:10:43Z",
+"pay": "$192k \u2013 $231k",
+"no_sponsor": false
+},
+{
+"company": "Grafana Labs",
+"id": "5372957",
+"title": "Regional Sales Director, Enterprise Acquisition | NYC | Remote",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5372957-regional-sales-director-enterprise-acquisition-nyc-remote",
+"posted": "2026-12-14T10:25:25Z",
+"pay": "$400k \u2013 $450k",
+"no_sponsor": false
+},
+{
+"company": "Grafana Labs",
+"id": "5372785",
+"title": "Regional Sales Director, Enterprise Acquisition | Mid Atlantic | Remote",
+"location": "Remote (Penfield, Monroe County); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5372785-regional-sales-director-enterprise-acquisition-mid-atlantic-remote",
+"posted": "2026-12-14T14:49:02Z",
+"pay": "$400k \u2013 $450k",
+"no_sponsor": false
+},
+{
+"company": "Grafana Labs",
+"id": "5371878",
+"title": "Strategic Account Executive, Growth | Bay Area | Remote |",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5371878-strategic-account-executive-growth-bay-area-remote",
+"posted": "2026-12-15T11:24:34Z",
+"pay": "$320k \u2013 $340k",
+"no_sponsor": false
+},
+{
+"company": "Grafana Labs",
+"id": "5370664",
+"title": "Strategic Account Executive, Growth | Central | Remote",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5370664-strategic-account-executive-growth-central-remote",
+"posted": "2026-12-15T19:03:38Z",
+"pay": "$300k \u2013 $350k",
+"no_sponsor": false
+},
 {
 "company": "Grafana Labs",
 "id": "5350157",
@@ -58297,99 +58422,11 @@
 "posted": "2026-11-20T08:53:38Z",
 "pay": "$189k \u2013 $227k",
 "no_sponsor": false
-},
-{
-"company": "Grafana Labs",
-"id": "5132220",
-"title": "Engineering Manager - Grafana Infrastructure (Remote, Canada)",
-"location": "Remote (Canada); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5132220-engineering-manager-grafana-infrastructure-remote-canada",
-"posted": "2026-11-20T08:53:36Z",
-"pay": "$192k \u2013 $231k",
-"no_sponsor": false
-},
-{
-"company": "Grafana Labs",
-"id": "5129636",
-"title": "Senior Commercial Account Executive, Acquisition | CA | Remote",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5129636-senior-commercial-account-executive-acquisition-ca-remote",
-"posted": "2026-11-19T10:58:12Z",
-"pay": "$200k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "Grafana Labs",
-"id": "5129205",
-"title": "Senior Engineering Manager, Grafana Data Visualization | USA | Remote",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5129205-senior-engineering-manager-grafana-data-visualization-usa-remote",
-"posted": "2026-11-19T13:48:01Z",
-"pay": "$214k \u2013 $257k",
-"no_sponsor": false
-},
-{
-"company": "Grafana Labs",
-"id": "5129182",
-"title": "Senior Product Partnership Manager | United States | Remote",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5129182-senior-product-partnership-manager-united-states-remote",
-"posted": "2026-11-18T13:55:22Z",
-"pay": "$183k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "Grafana Labs",
-"id": "5129029",
-"title": "Senior Engineering Manager, Grafana Data Visualization | Canada | Remote",
-"location": "Remote (Canada); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5129029-senior-engineering-manager-grafana-data-visualization-canada-remote",
-"posted": "2026-11-19T13:49:39Z",
-"pay": "$218k \u2013 $262k",
-"no_sponsor": false
-},
-{
-"company": "Grafana Labs",
-"id": "5128644",
-"title": "Senior Commercial Account Executive, Growth | CA | Remote",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5128644-senior-commercial-account-executive-growth-ca-remote",
-"posted": "2026-11-19T10:54:50Z",
-"pay": "$200k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "Grafana Labs",
-"id": "5120417",
-"title": "Manager, Solutions Engineering | East Coast | Remote",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5120417-manager-solutions-engineering-east-coast-remote",
-"posted": "2026-11-12T00:00:00Z",
-"pay": "$234k \u2013 $278k",
-"no_sponsor": false
-},
-{
-"company": "Grafana Labs",
-"id": "5115790",
-"title": "Senior Full Stack Engineer | Experimentation - Product Analytics | NASA | Remote",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5115790-senior-full-stack-engineer-experimentation-product-analytics-nasa-remote",
-"posted": "2026-11-13T00:00:00Z",
-"pay": "$167k \u2013 $209k",
-"no_sponsor": false
 }
 ]
 },
 "gray-swan-ai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Gray Swan AI",
@@ -59262,7 +59299,7 @@
 "jobs": []
 },
 "horizon3-ai-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Horizon3.ai",
@@ -65261,7 +65298,7 @@
 ]
 },
 "mastercard": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Mastercard",
@@ -65471,17 +65508,6 @@
 "posted": "2026-10-29T00:00:00Z",
 "pay": "$122k \u2013 $207k",
 "no_sponsor": false
-},
-{
-"company": "Mastercard",
-"id": "4941574",
-"title": "Sales Manager, Public Sector and Healthcare Services",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/4941574-sales-manager-public-sector-and-healthcare-services",
-"posted": "2026-10-20T20:52:14Z",
-"pay": "",
-"no_sponsor": false
 }
 ]
 },
@@ -65490,8 +65516,19 @@
 "jobs": []
 },
 "maybern": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Maybern",
+"id": "5137493",
+"title": "Office Manager",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5137493-office-manager",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$95k \u2013 $120k",
+"no_sponsor": false
+},
 {
 "company": "Maybern",
 "id": "4855342",
@@ -65545,17 +65582,6 @@
 "url": "https://wellfound.com/jobs/5137494-senior-account-manager",
 "posted": "2026-11-25T00:25:05Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Maybern",
-"id": "5137493",
-"title": "Office Manager",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137493-office-manager",
-"posted": "2026-11-25T00:25:03Z",
-"pay": "$95k \u2013 $120k",
 "no_sponsor": false
 },
 {
@@ -66351,7 +66377,7 @@
 ]
 },
 "metabase": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Metabase",
@@ -67648,7 +67674,7 @@
 ]
 },
 "moab-3": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "mochi-health": {
@@ -67820,7 +67846,7 @@
 "jobs": []
 },
 "mongodb": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "MongoDB",
@@ -70017,7 +70043,7 @@
 ]
 },
 "niuro": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Niuro",
@@ -72318,8 +72344,30 @@
 ]
 },
 "palantir-technologies": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Palantir Technologies",
+"id": "5373041",
+"title": "Support Specialist",
+"location": "Washington DC",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373041-support-specialist",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$52k \u2013 $64k",
+"no_sponsor": false
+},
+{
+"company": "Palantir Technologies",
+"id": "5369089",
+"title": "Full Stack Software Engineer - Sovereign AI Platform",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5369089-full-stack-software-engineer-sovereign-ai-platform",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$145k \u2013 $200k",
+"no_sponsor": false
+},
 {
 "company": "Palantir Technologies",
 "id": "5361606",
@@ -72516,28 +72564,6 @@
 "url": "https://wellfound.com/jobs/4917953-forward-deployed-software-engineer-germany-forward-deployed",
 "posted": "2026-10-28T00:00:00Z",
 "pay": "$135k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Palantir Technologies",
-"id": "4886333",
-"title": "Forward Deployed Software Engineer, New Grad - Warp Speed",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4886333-forward-deployed-software-engineer-new-grad-warp-speed",
-"posted": "2026-10-22T00:00:00Z",
-"pay": "$135k \u2013 $145k",
-"no_sponsor": false
-},
-{
-"company": "Palantir Technologies",
-"id": "4886166",
-"title": "Forward Deployed Software Engineer, Internship - Warp Speed",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4886166-forward-deployed-software-engineer-internship-warp-speed",
-"posted": "2026-10-22T00:00:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -75876,7 +75902,7 @@
 ]
 },
 "quora": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Quora",
@@ -75920,17 +75946,6 @@
 "url": "https://wellfound.com/jobs/4881337-staff-machine-learning-engineer-recommendation-systems-quora-remote",
 "posted": "2026-10-22T23:25:43Z",
 "pay": "$211k \u2013 $304k",
-"no_sponsor": false
-},
-{
-"company": "Quora",
-"id": "4869794",
-"title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
-"location": "Remote (United States, Canada); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4869794-full-stack-software-engineer-new-grad-quora-remote",
-"posted": "2026-10-20T23:25:45Z",
-"pay": "$98k \u2013 $139k",
 "no_sponsor": false
 }
 ]
@@ -76235,17 +76250,17 @@
 "jobs": []
 },
 "rec-8": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Rec",
 "id": "5008783",
-"title": "Marketing Account-Based Demand Lead",
+"title": "Demand Generation Manager",
 "location": "San Francisco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5008783-marketing-account-based-demand-lead",
+"url": "https://wellfound.com/jobs/5008783-demand-generation-manager",
 "posted": "2026-12-09T01:06:19Z",
-"pay": "$160k \u2013 $220k",
+"pay": "$150k \u2013 $180k",
 "no_sponsor": false
 },
 {
@@ -76284,7 +76299,7 @@
 ]
 },
 "recargapay": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "RecargaPay",
@@ -76404,17 +76419,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4903643-sr-cyber-security-analyst",
 "posted": "2026-10-29T22:21:06Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "RecargaPay",
-"id": "4869774",
-"title": "Sr Software Engineer (Financial Products)",
-"location": "Remote (Brazil)",
-"remote": true,
-"url": "https://wellfound.com/jobs/4869774-sr-software-engineer-financial-products",
-"posted": "2026-10-20T22:21:26Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -78629,7 +78633,7 @@
 ]
 },
 "scope-labs": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Scope Labs",
@@ -79433,7 +79437,7 @@
 ]
 },
 "sftwbtq": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Health-Tech Software Boutique",
@@ -79794,8 +79798,74 @@
 ]
 },
 "siemens-healthcare": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Siemens Healthineers",
+"id": "5373173",
+"title": "Automation Chemistry & Immunoassay Sales Executive (ACISE) - Central PA / Philadelphia",
+"location": "Remote (Pennsylvania, United States); Forchheim",
+"remote": true,
+"url": "https://wellfound.com/jobs/5373173-automation-chemistry-immunoassay-sales-executive-acise-central-pa-philadelphia",
+"posted": "2026-12-12T00:00:00Z",
+"pay": "$107k \u2013 $147k",
+"no_sponsor": false
+},
+{
+"company": "Siemens Healthineers",
+"id": "5371003",
+"title": "Installation Engineer - Linear Accelerators - Southern US",
+"location": "Cary",
+"remote": false,
+"url": "https://wellfound.com/jobs/5371003-installation-engineer-linear-accelerators-southern-us",
+"posted": "2026-12-12T00:00:00Z",
+"pay": "$52k \u2013 $72k",
+"no_sponsor": false
+},
+{
+"company": "Siemens Healthineers",
+"id": "5366007",
+"title": "Manager, Product Marketing Varian Americas",
+"location": "Atlanta",
+"remote": false,
+"url": "https://wellfound.com/jobs/5366007-manager-product-marketing-varian-americas",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$148k \u2013 $203k",
+"no_sponsor": false
+},
+{
+"company": "Siemens Healthineers",
+"id": "5365419",
+"title": "Clinical Training Specialist (Clinical Science Liaison \u2013 CSL) Washington DC & N. Virginia",
+"location": "Remote (Washington DC, District of Columbia); Forchheim",
+"remote": true,
+"url": "https://wellfound.com/jobs/5365419-clinical-training-specialist-clinical-science-liaison-csl-washington-dc-n-virginia",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$110k \u2013 $151k",
+"no_sponsor": false
+},
+{
+"company": "Siemens Healthineers",
+"id": "5365317",
+"title": "Hemostasis Sales Specialist - Northern California Region",
+"location": "Bakersfield",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365317-hemostasis-sales-specialist-northern-california-region",
+"posted": "2026-12-12T00:00:00Z",
+"pay": "$99k \u2013 $136k",
+"no_sponsor": false
+},
+{
+"company": "Siemens Healthineers",
+"id": "5365212",
+"title": "Automation Chemistry & Immunoassay Sales Executive (ACISE) Rocky Mountains",
+"location": "Remote (Colorado Springs, Colorado); Forchheim",
+"remote": true,
+"url": "https://wellfound.com/jobs/5365212-automation-chemistry-immunoassay-sales-executive-acise-rocky-mountains",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$107k \u2013 $147k",
+"no_sponsor": false
+},
 {
 "company": "Siemens Healthineers",
 "id": "5364000",
@@ -79949,72 +80019,6 @@
 "posted": "2026-12-12T00:00:00Z",
 "pay": "$115k \u2013 $159k",
 "no_sponsor": false
-},
-{
-"company": "Siemens Healthineers",
-"id": "5350436",
-"title": "Sr. ServiceNow Solution Architect",
-"location": "Remote (Cary, North Carolina); Forchheim",
-"remote": true,
-"url": "https://wellfound.com/jobs/5350436-sr-servicenow-solution-architect",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$170k \u2013 $192k",
-"no_sponsor": false
-},
-{
-"company": "Siemens Healthineers",
-"id": "5349734",
-"title": "Installation Engineer - Linear Accelerators - Western Region - Field/Travel",
-"location": "Wichita",
-"remote": false,
-"url": "https://wellfound.com/jobs/5349734-installation-engineer-linear-accelerators-western-region-field-travel",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$52k \u2013 $72k",
-"no_sponsor": false
-},
-{
-"company": "Siemens Healthineers",
-"id": "5346391",
-"title": "Healthcare IT Specialist - Las Vegas / Southern California Regions",
-"location": "Remote (San Diego, San Diego County); Forchheim",
-"remote": true,
-"url": "https://wellfound.com/jobs/5346391-healthcare-it-specialist-las-vegas-southern-california-regions",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$107k \u2013 $147k",
-"no_sponsor": false
-},
-{
-"company": "Siemens Healthineers",
-"id": "5345272",
-"title": "IMMULITE Sales Specialist - North Central",
-"location": "Remote (Ann Arbor, Michigan); Forchheim",
-"remote": true,
-"url": "https://wellfound.com/jobs/5345272-immulite-sales-specialist-north-central",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$85k \u2013 $117k",
-"no_sponsor": false
-},
-{
-"company": "Siemens Healthineers",
-"id": "5343800",
-"title": "Commercial Project Analyst - Finance",
-"location": "Cary",
-"remote": false,
-"url": "https://wellfound.com/jobs/5343800-commercial-project-analyst-finance",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$83k \u2013 $115k",
-"no_sponsor": false
-},
-{
-"company": "Siemens Healthineers",
-"id": "5343119",
-"title": "Installation Engineer - Linear Accelerators - Western Region - Field/Travel",
-"location": "El Paso",
-"remote": false,
-"url": "https://wellfound.com/jobs/5343119-installation-engineer-linear-accelerators-western-region-field-travel",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$52k \u2013 $72k",
-"no_sponsor": false
 }
 ]
 },
@@ -80099,8 +80103,19 @@
 "jobs": []
 },
 "signifyd": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Signifyd",
+"id": "5373034",
+"title": "Demand Generation Manager",
+"location": "Remote (United States)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5373034-demand-generation-manager",
+"posted": "2026-12-17T11:06:17Z",
+"pay": "$80k \u2013 $125k",
+"no_sponsor": false
+},
 {
 "company": "Signifyd",
 "id": "4785390",
@@ -82592,7 +82607,7 @@
 ]
 },
 "stepful-3": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Stepful",
@@ -82821,7 +82836,7 @@
 ]
 },
 "stockx": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "stripe": {
@@ -83050,8 +83065,19 @@
 ]
 },
 "stuut-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Stuut",
+"id": "5376697",
+"title": "Implementation Manager",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376697-implementation-manager",
+"posted": "2026-12-19T00:44:46Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Stuut",
 "id": "5374955",
@@ -83072,6 +83098,17 @@
 "url": "https://wellfound.com/jobs/4722457-enterprise-account-executive",
 "posted": "2026-12-18T00:43:48Z",
 "pay": "$300k \u2013 $400k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4810148",
+"title": "Business Development Representative (BDR)- SF",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4810148-business-development-representative-bdr-sf",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "",
 "no_sponsor": false
 },
 {
@@ -83116,17 +83153,6 @@
 "url": "https://wellfound.com/jobs/4903853-enterprise-account-executive-london-german-or-french-speaking-preferred",
 "posted": "2026-12-14T00:00:00Z",
 "pay": "$310k \u2013 $375k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "4810148",
-"title": "Business Development Representative (BDR)- SF",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4810148-business-development-representative-bdr-sf",
-"posted": "2026-12-12T00:44:22Z",
-"pay": "",
 "no_sponsor": false
 },
 {
@@ -83215,17 +83241,6 @@
 "url": "https://wellfound.com/jobs/4995423-content-lead",
 "posted": "2026-11-18T01:04:25Z",
 "pay": "$150k \u2013 $170k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "4664646",
-"title": "ISV & Marketplace Partnerships, Lead",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4664646-isv-marketplace-partnerships-lead",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "$210k \u2013 $310k",
 "no_sponsor": false
 },
 {
@@ -83532,7 +83547,7 @@
 ]
 },
 "switchon": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "SwitchOn",
@@ -83811,7 +83826,7 @@
 ]
 },
 "sydecar-2": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Sydecar",
@@ -84465,8 +84480,30 @@
 "jobs": []
 },
 "telnyx": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Telnyx",
+"id": "5373330",
+"title": "Technical Product Manager, Messaging",
+"location": "Remote (United States); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5373330-technical-product-manager-messaging",
+"posted": "2026-12-14T12:36:35Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Telnyx",
+"id": "5372410",
+"title": "Product Manager, Wireless",
+"location": "Remote (United States); Dublin; London",
+"remote": true,
+"url": "https://wellfound.com/jobs/5372410-product-manager-wireless",
+"posted": "2026-12-15T17:40:41Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Telnyx",
 "id": "5312768",
@@ -86288,7 +86325,7 @@
 ]
 },
 "toggleglobal": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Toggle",
@@ -87757,7 +87794,7 @@
 "jobs": []
 },
 "unifize-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "unite-us": {
@@ -89795,7 +89832,7 @@
 ]
 },
 "vibe-co-2": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Vibe.co",
@@ -91115,7 +91152,7 @@
 ]
 },
 "weave-26": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Weave",
@@ -92619,8 +92656,19 @@
 ]
 },
 "yuzuhealth": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Yuzu Health",
+"id": "5374958",
+"title": "Operations, Account Management \u2013 Senior Associate",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374958-operations-account-management-senior-associate",
+"posted": "2026-12-18T00:46:12Z",
+"pay": "$80k \u2013 $110k",
+"no_sponsor": false
+},
 {
 "company": "Yuzu Health",
 "id": "5095036",
@@ -92809,7 +92857,7 @@
 "jobs": []
 },
 "zentrades-3": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "ZenTrades",
