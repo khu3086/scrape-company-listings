@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-20T18:08:12Z",
+"last_run": "2026-12-20T21:15:28Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -8708,6 +8708,7 @@
 "Doss:4170478",
 "Doss:4463656",
 "Doss:4855341",
+"Dot Media:5376022",
 "Dow Jones:4492840",
 "Doximity:5131931",
 "Dracoe:4897674",
@@ -8914,6 +8915,8 @@
 "EarnIn:5348051",
 "EarnIn:5363436",
 "EarnIn:5376566",
+"EarnIn:5376567",
+"EarnIn:5376568",
 "EarnIn:5376569",
 "Earnest:5044708",
 "Earnest:5067490",
@@ -9250,6 +9253,7 @@
 "Enigma Technologies:3239669",
 "Ennovision Technology Solutions:4791921",
 "Entangl:121173",
+"Entrop.ai:5369841",
 "Entropik:90975162",
 "Entropik:90975178",
 "Entrupy:3264404",
@@ -20194,6 +20198,7 @@
 "LiveRamp:5334653",
 "LiveRamp:5344589",
 "LiveRamp:5358802",
+"LiveRamp:5374508",
 "LiveReach AI:2828839",
 "LiveReach AI:5269876",
 "LlamaIndex:0f8bdc04-5d1d-4db1-a888-3f367cb4469e",
@@ -21662,6 +21667,7 @@
 "Morgan Stanley:PT-JR047657",
 "Morgan Stanley:PT-JR047661",
 "Morgan Stanley:PT-JR047780",
+"Morgan Stanley:PT-JR047808",
 "Moring AI:5086190",
 "Morphle Labs:67506",
 "MorphoAI:121169",
@@ -35584,6 +35590,7 @@
 "Wells Fargo:R-593317",
 "Wells Fargo:R-593328",
 "Wells Fargo:R-593331",
+"Wells Fargo:R-593412",
 "Wells Fargo:R-593677",
 "Wells Fargo:R-593678",
 "Wells Fargo:R-593679",
@@ -36512,6 +36519,7 @@
 "eBay:R0077961",
 "eBay:R0078082",
 "edxso:4572801",
+"endurace.pro:5373909",
 "endurace.pro:5373930",
 "evaluLabs:5245403",
 "evervault:03f7b763-83b0-4075-a90c-9f70a3940527",
@@ -39164,7 +39172,7 @@
 "jobs": []
 },
 "agave-api": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Agave API",
@@ -40722,7 +40730,7 @@
 ]
 },
 "ambient-ai-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Ambient.ai",
@@ -43297,7 +43305,7 @@
 ]
 },
 "big-leap-health": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Big Leap Health",
@@ -44309,7 +44317,7 @@
 ]
 },
 "breezeway": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "brex": {
@@ -44611,7 +44619,7 @@
 "jobs": []
 },
 "caci-international": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "CACI International",
@@ -46569,7 +46577,7 @@
 ]
 },
 "citizenapp": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Citizen",
@@ -47749,7 +47757,7 @@
 "jobs": []
 },
 "coder-3": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Coder",
@@ -47770,7 +47778,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4718937-senior-account-executive-us-west",
 "posted": "2026-12-17T00:00:00Z",
-"pay": "",
+"pay": "$166k \u2013 $185k",
 "no_sponsor": false
 },
 {
@@ -50592,7 +50600,7 @@
 ]
 },
 "datadog": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Datadog",
@@ -52050,7 +52058,7 @@
 ]
 },
 "dorsia_": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "doss-com": {
@@ -52354,8 +52362,52 @@
 ]
 },
 "earnin": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "EarnIn",
+"id": "5376569",
+"title": "Senior Software Engineer",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376569-senior-software-engineer",
+"posted": "2026-12-18T21:08:49Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "EarnIn",
+"id": "5376568",
+"title": "Senior Product Manager",
+"location": "Mountain View",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376568-senior-product-manager",
+"posted": "2026-12-18T21:08:48Z",
+"pay": "$229k \u2013 $280k",
+"no_sponsor": false
+},
+{
+"company": "EarnIn",
+"id": "5376567",
+"title": "Marketing Engineer Contractor",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376567-marketing-engineer-contractor",
+"posted": "2026-12-18T21:08:47Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "EarnIn",
+"id": "5376566",
+"title": "Senior Applied AI Engineer",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376566-senior-applied-ai-engineer",
+"posted": "2026-12-18T21:08:45Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "EarnIn",
 "id": "5374262",
@@ -52738,7 +52790,7 @@
 ]
 },
 "elasticsearch": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Elastic",
@@ -56281,7 +56333,7 @@
 ]
 },
 "fx31-labs-ahmedabad-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Fx31 Labs Ahmedabad",
@@ -59892,7 +59944,7 @@
 ]
 },
 "in-all-media": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "In All Media",
@@ -61705,7 +61757,7 @@
 ]
 },
 "karat-io": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "karbonhq": {
@@ -61766,7 +61818,7 @@
 "jobs": []
 },
 "kepler": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Kepler",
@@ -62588,7 +62640,7 @@
 ]
 },
 "lambdalabs": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Lambda",
@@ -63768,8 +63820,41 @@
 "jobs": []
 },
 "liveramp": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "LiveRamp",
+"id": "5375089",
+"title": "Director, Business Development",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375089-director-business-development",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$235k \u2013 $277k",
+"no_sponsor": false
+},
+{
+"company": "LiveRamp",
+"id": "5374512",
+"title": "Sales Development Manager",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374512-sales-development-manager",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$120k \u2013 $236k",
+"no_sponsor": false
+},
+{
+"company": "LiveRamp",
+"id": "5374508",
+"title": "Staff Tech Lead Engineer and Manager - Marketplace",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374508-staff-tech-lead-engineer-and-manager-marketplace",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$156k \u2013 $235k",
+"no_sponsor": false
+},
 {
 "company": "LiveRamp",
 "id": "5359564",
@@ -63955,39 +64040,6 @@
 "url": "https://wellfound.com/jobs/5211558-sr-engagement-manager",
 "posted": "2026-11-07T00:00:00Z",
 "pay": "$97k \u2013 $144k",
-"no_sponsor": false
-},
-{
-"company": "LiveRamp",
-"id": "5209545",
-"title": "Sr. Engagement Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5209545-sr-engagement-manager",
-"posted": "2026-11-07T00:00:00Z",
-"pay": "$97k \u2013 $144k",
-"no_sponsor": false
-},
-{
-"company": "LiveRamp",
-"id": "5191719",
-"title": "Senior Fullstack Software Engineer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5191719-senior-fullstack-software-engineer",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "$130k \u2013 $196k",
-"no_sponsor": false
-},
-{
-"company": "LiveRamp",
-"id": "5190319",
-"title": "Senior Fullstack Software Engineer",
-"location": "Remote (Little Rock, Arkansas); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5190319-senior-fullstack-software-engineer",
-"posted": "2026-11-18T00:00:00Z",
-"pay": "$130k \u2013 $196k",
 "no_sponsor": false
 }
 ]
@@ -64793,7 +64845,7 @@
 ]
 },
 "manufex": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Manufex",
@@ -65495,7 +65547,7 @@
 ]
 },
 "mavenclinic": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "maybern": {
@@ -65806,7 +65858,7 @@
 ]
 },
 "medidata-solutions": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Medidata Solutions",
@@ -65876,17 +65928,6 @@
 },
 {
 "company": "Medidata Solutions",
-"id": "4888352",
-"title": "Lead AI & Data Engineer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4888352-lead-ai-data-engineer",
-"posted": "2026-10-20T16:00:07Z",
-"pay": "$135k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "Medidata Solutions",
 "id": "4883672",
 "title": "Senior Staff Systems Architect",
 "location": "New York City",
@@ -65894,17 +65935,6 @@
 "url": "https://wellfound.com/jobs/4883672-senior-staff-systems-architect",
 "posted": "2026-10-21T12:13:06Z",
 "pay": "$157k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Medidata Solutions",
-"id": "4872405",
-"title": "Senior SDET",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4872405-senior-sdet",
-"posted": "2026-10-20T16:00:07Z",
-"pay": "$96k \u2013 $128k",
 "no_sponsor": false
 }
 ]
@@ -69225,7 +69255,7 @@
 ]
 },
 "netskope": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Netskope",
@@ -71938,7 +71968,7 @@
 ]
 },
 "orchard-robotics": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Orchard Robotics",
@@ -71992,7 +72022,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5302035-senior-product-engineer-ai-internal-tooling",
 "posted": "2026-12-11T00:42:54Z",
-"pay": "$180k \u2013 $250k",
+"pay": "$150k \u2013 $220k",
 "no_sponsor": false
 },
 {
@@ -72278,7 +72308,7 @@
 ]
 },
 "pace-34": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Pace",
@@ -75633,7 +75663,7 @@
 ]
 },
 "quixta": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Quixta",
@@ -76408,8 +76438,30 @@
 ]
 },
 "recidiviz": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Recidiviz",
+"id": "5376846",
+"title": "Director of Market Expansion",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376846-director-of-market-expansion",
+"posted": "2026-12-19T11:17:07Z",
+"pay": "$150k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Recidiviz",
+"id": "5376845",
+"title": "Senior Manager, Government Contracts & Capture",
+"location": "Remote (United States)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376845-senior-manager-government-contracts-capture",
+"posted": "2026-12-19T11:17:04Z",
+"pay": "$131k \u2013 $131k",
+"no_sponsor": false
+},
 {
 "company": "Recidiviz",
 "id": "5269134",
@@ -76753,7 +76805,7 @@
 ]
 },
 "reflow-5": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Reflow",
@@ -77647,7 +77699,7 @@
 "jobs": []
 },
 "salesforce": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Salesforce",
@@ -77899,7 +77951,7 @@
 ]
 },
 "san-francisco-compute-company": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "San Francisco Compute Company",
@@ -80199,7 +80251,7 @@
 ]
 },
 "singlestore": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "siro-ai": {
@@ -80328,7 +80380,7 @@
 ]
 },
 "skylight-9": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Skylight",
@@ -80383,17 +80435,6 @@
 "url": "https://wellfound.com/jobs/4884735-logistics-manager",
 "posted": "2026-10-23T22:29:18Z",
 "pay": "$110k \u2013 $130k",
-"no_sponsor": false
-},
-{
-"company": "Skylight",
-"id": "4869776",
-"title": "Director of Performance Marketing, Calendar",
-"location": "Remote (United States)",
-"remote": true,
-"url": "https://wellfound.com/jobs/4869776-director-of-performance-marketing-calendar",
-"posted": "2026-10-20T22:29:53Z",
-"pay": "$180k \u2013 $210k",
 "no_sponsor": false
 }
 ]
@@ -82321,7 +82362,7 @@
 ]
 },
 "steinnlabspvtltd": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Steinn Labs",
@@ -84956,7 +84997,7 @@
 ]
 },
 "tesla-motors": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Tesla",
@@ -86888,7 +86929,7 @@
 ]
 },
 "tremendous": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Tremendous",
@@ -87352,7 +87393,7 @@
 ]
 },
 "tulip-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Tulip Interfaces",
@@ -87581,7 +87622,7 @@
 "jobs": []
 },
 "uglycash-best-friend-finance": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "UGLYCASH - BEST FRIEND FINANCE",
@@ -87630,7 +87671,7 @@
 ]
 },
 "understood-org-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "unifize-1": {
@@ -88150,7 +88191,7 @@
 ]
 },
 "valthos": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "vannevar-labs": {
@@ -89222,7 +89263,7 @@
 ]
 },
 "verizon-5g-labs": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Verizon 5G Labs",
@@ -92282,7 +92323,7 @@
 ]
 },
 "yipitdata": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "YipitData",
@@ -92704,7 +92745,7 @@
 ]
 },
 "zenefits": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "zentrades-3": {
