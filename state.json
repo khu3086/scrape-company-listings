@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-20T08:38:15Z",
+"last_run": "2026-12-20T11:45:14Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -13596,6 +13596,9 @@
 "Gusto:5277083",
 "Gusto:5296554",
 "Gusto:5312075",
+"Gusto:5368366",
+"Gusto:5372808",
+"Gusto:5375508",
 "Gyrus.AI:447840",
 "HSBC:41313",
 "HSBC:54196",
@@ -20324,6 +20327,9 @@
 "Manthhan Software:4965415",
 "Mantra Softech:3495491",
 "Mantra Softech:5137630",
+"Manual 2 AI:5376357",
+"Manual 2 AI:5376363",
+"Manual 2 AI:5376365",
 "Manufex:5199904",
 "Manufex:5199927",
 "Manufex:5199943",
@@ -32501,6 +32507,8 @@
 "Super:5107780",
 "Super:5319640",
 "Super:5371050",
+"SuperApp:5376606",
+"SuperApp:5376612",
 "SuperKalam:64552",
 "SuperKalam:66031",
 "SuperKalam:67538",
@@ -38908,7 +38916,7 @@
 ]
 },
 "activelyai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "affirm": {
@@ -41186,7 +41194,7 @@
 ]
 },
 "aquent": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Aquent",
@@ -41938,7 +41946,7 @@
 "jobs": []
 },
 "ashbyhq": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Ashby",
@@ -41964,17 +41972,6 @@
 },
 {
 "company": "Ashby",
-"id": "5316120",
-"title": "Manager of Startup Customer Success - EMEA",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/5316120-manager-of-startup-customer-success-emea",
-"posted": "2026-12-15T00:21:15Z",
-"pay": "\u00a375k \u2013 \u00a3121k",
-"no_sponsor": false
-},
-{
-"company": "Ashby",
 "id": "5306118",
 "title": "Manager of Implementations, High Touch - EMEA",
 "location": "Remote (United Kingdom, Germany, Ireland, Spain)",
@@ -41982,17 +41979,6 @@
 "url": "https://wellfound.com/jobs/5306118-manager-of-implementations-high-touch-emea",
 "posted": "2026-12-12T00:21:11Z",
 "pay": "\u20ac94k \u2013 \u20ac174k",
-"no_sponsor": false
-},
-{
-"company": "Ashby",
-"id": "4943341",
-"title": "Director of Knowledge Management - NAMER",
-"location": "Remote (Canada, United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4943341-director-of-knowledge-management-namer",
-"posted": "2026-12-11T00:20:38Z",
-"pay": "$160k \u2013 $218k",
 "no_sponsor": false
 },
 {
@@ -42015,17 +42001,6 @@
 "url": "https://wellfound.com/jobs/3535175-3-senior-strategic-implementation-specialist-americas-est",
 "posted": "2026-12-10T00:21:32Z",
 "pay": "$150k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Ashby",
-"id": "5245541",
-"title": "Technical Support Engineer - APAC",
-"location": "Remote (New Zealand, Singapore, South Korea, Japan, Australia); Sydney",
-"remote": true,
-"url": "https://wellfound.com/jobs/5245541-technical-support-engineer-apac",
-"posted": "2026-12-09T00:21:15Z",
-"pay": "\u00a511950k \u2013 \u00a513750k",
 "no_sponsor": false
 },
 {
@@ -42158,6 +42133,39 @@
 "url": "https://wellfound.com/jobs/5086279-mid-market-customer-success-manager-emea-german-speaking",
 "posted": "2026-11-17T00:21:14Z",
 "pay": "\u20ac45k \u2013 \u20ac105k",
+"no_sponsor": false
+},
+{
+"company": "Ashby",
+"id": "2466444",
+"title": "Sales Leader, Enterprise - Americas",
+"location": "Remote (United States, Canada); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/2466444-sales-leader-enterprise-americas",
+"posted": "2026-11-16T00:21:03Z",
+"pay": "$320k \u2013 $407k",
+"no_sponsor": false
+},
+{
+"company": "Ashby",
+"id": "5067552",
+"title": "Senior Security Platform Engineer - Secure Delivery",
+"location": "Remote (Canada, United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5067552-senior-security-platform-engineer-secure-delivery",
+"posted": "2026-11-14T00:21:11Z",
+"pay": "$178k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Ashby",
+"id": "5067551",
+"title": "Senior Security Platform Engineer - Secure Delivery",
+"location": "Remote (United Kingdom)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5067551-senior-security-platform-engineer-secure-delivery",
+"posted": "2026-11-14T00:21:08Z",
+"pay": "\u20ac108k \u2013 \u20ac145k",
 "no_sponsor": false
 }
 ]
@@ -44846,8 +44854,118 @@
 ]
 },
 "capgemini": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Capgemini",
+"id": "5374559",
+"title": "Salesforce Service Cloud Architect",
+"location": "Remote (Chicago, Illinois); Paris",
+"remote": true,
+"url": "https://wellfound.com/jobs/5374559-salesforce-service-cloud-architect",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "$101k \u2013 $182k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5373541",
+"title": "Collibra Solution Architect - Governance & AI Intelligence Platform",
+"location": "Remote (Atlanta, Georgia); Paris",
+"remote": true,
+"url": "https://wellfound.com/jobs/5373541-collibra-solution-architect-governance-ai-intelligence-platform",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$83k \u2013 $192k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5372702",
+"title": "Salesforce Project Manager",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372702-salesforce-project-manager",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$101k \u2013 $182k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5372682",
+"title": "Capgemini Invent - Finance Transformation- Order to Cash - Senior Manager",
+"location": "Syracuse",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372682-capgemini-invent-finance-transformation-order-to-cash-senior-manager",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$121k \u2013 $237k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5369720",
+"title": "NX Line Designer / Tecnomatix Plant Simulation Specialist - Engineering Twin",
+"location": "Remote (Dallas, Texas); Paris",
+"remote": true,
+"url": "https://wellfound.com/jobs/5369720-nx-line-designer-tecnomatix-plant-simulation-specialist-engineering-twin",
+"posted": "2026-12-10T00:00:00Z",
+"pay": "$101k \u2013 $182k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5369445",
+"title": "Salesforce Order Management Architect",
+"location": "Remote (Chicago, Illinois); Paris",
+"remote": true,
+"url": "https://wellfound.com/jobs/5369445-salesforce-order-management-architect",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$101k \u2013 $182k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5368908",
+"title": "Integration Engineer - Manufacturing Operational Twin",
+"location": "Remote (Dallas, Texas); Paris",
+"remote": true,
+"url": "https://wellfound.com/jobs/5368908-integration-engineer-manufacturing-operational-twin",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$82k \u2013 $193k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5366131",
+"title": "Outcome Deployed Engineer II-(ODE)- Senior Software Engineer",
+"location": "Atlanta",
+"remote": false,
+"url": "https://wellfound.com/jobs/5366131-outcome-deployed-engineer-ii-ode-senior-software-engineer",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$82k \u2013 $193k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5365335",
+"title": "Data & AI GTM Leader - Life Sciences (MALS)",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365335-data-ai-gtm-leader-life-sciences-mals",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$117k \u2013 $225k",
+"no_sponsor": false
+},
+{
+"company": "Capgemini",
+"id": "5364275",
+"title": "ODE- Outcome Deployed Engineer I",
+"location": "Remote (Atlanta, Georgia); Paris",
+"remote": true,
+"url": "https://wellfound.com/jobs/5364275-ode-outcome-deployed-engineer-i",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$73k \u2013 $174k",
+"no_sponsor": false
+},
 {
 "company": "Capgemini",
 "id": "5363445",
@@ -44956,116 +45074,6 @@
 "url": "https://wellfound.com/jobs/5353208-platform-forward-deployed-engineer-ii-senior-software-engineer",
 "posted": "2026-12-09T00:00:00Z",
 "pay": "$82k \u2013 $193k",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5352151",
-"title": "Databricks Solution Architect",
-"location": "Remote (Houston, Texas); Paris",
-"remote": true,
-"url": "https://wellfound.com/jobs/5352151-databricks-solution-architect",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$102k \u2013 $183k",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5351537",
-"title": "Managing Platform Forward Deployed Engineer (FDE) -Lead Software Engineer",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5351537-managing-platform-forward-deployed-engineer-fde-lead-software-engineer",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5349907",
-"title": "Senior Business Analyst",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5349907-senior-business-analyst",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$87k \u2013 $96k",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5348524",
-"title": "Java Platform Architect (contract)",
-"location": "Alpharetta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5348524-java-platform-architect-contract",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5348420",
-"title": "Python Engineer",
-"location": "Remote (Dallas, Texas); Paris",
-"remote": true,
-"url": "https://wellfound.com/jobs/5348420-python-engineer",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$81k \u2013 $128k",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5347489",
-"title": "Senior Software Engineer",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5347489-senior-software-engineer",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$89k \u2013 $166k",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5347423",
-"title": "Salesforce (OMS) -Order Management - Technical Architect",
-"location": "Remote (Chicago, Illinois); Paris",
-"remote": true,
-"url": "https://wellfound.com/jobs/5347423-salesforce-oms-order-management-technical-architect",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$109k \u2013 $197k",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5347258",
-"title": "SAP PP/PP-DS Solution Architect - Lead Application Business Architect",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5347258-sap-pp-pp-ds-solution-architect-lead-application-business-architect",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$98k \u2013 $233k",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5346399",
-"title": "Collibra Data Intelligence Platform Administrator",
-"location": "Remote (Atlanta, Georgia); Paris",
-"remote": true,
-"url": "https://wellfound.com/jobs/5346399-collibra-data-intelligence-platform-administrator",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$76k \u2013 $187k",
-"no_sponsor": false
-},
-{
-"company": "Capgemini",
-"id": "5345700",
-"title": "Application Support Analyst / SQL & Integration Support Engineer",
-"location": "Irving",
-"remote": false,
-"url": "https://wellfound.com/jobs/5345700-application-support-analyst-sql-integration-support-engineer",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$73k \u2013 $174k",
 "no_sponsor": false
 }
 ]
@@ -46771,7 +46779,7 @@
 ]
 },
 "clever": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "clio-cloud-based-legal-technology": {
@@ -47778,7 +47786,7 @@
 ]
 },
 "codepath-org": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "coder-3": {
@@ -50962,7 +50970,7 @@
 ]
 },
 "dealpath": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "dearhiringmanager-io": {
@@ -51880,8 +51888,206 @@
 ]
 },
 "doordash": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "DoorDash",
+"id": "5376093",
+"title": "Corporate Infrastructure Engineer lll",
+"location": "Atlanta; Austin; Baltimore; Chicago; Denver; Miami; Philadelphia; Tempe; New Haven; Hartford",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376093-corporate-infrastructure-engineer-lll",
+"posted": "2026-12-16T08:46:18Z",
+"pay": "$137k \u2013 $202k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5375628",
+"title": "Growth Merchant Lead",
+"location": "Oklahoma City; Bismarck; Pierre",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375628-growth-merchant-lead",
+"posted": "2026-12-17T08:19:06Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5375399",
+"title": "Enterprise Account Executive, DoorDash for Business",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5375399-enterprise-account-executive-doordash-for-business",
+"posted": "2026-12-16T15:57:37Z",
+"pay": "$79k \u2013 $117k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5375272",
+"title": "Team Lead, Vendor \u2013 Emerging Bets",
+"location": "Atlanta; Phoenix; Tempe",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375272-team-lead-vendor-emerging-bets",
+"posted": "2026-12-16T13:50:57Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5375268",
+"title": "Franchise Account Manager, Enterprise Ad Sales",
+"location": "Atlanta; Chicago; Los Angeles; New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375268-franchise-account-manager-enterprise-ad-sales",
+"posted": "2026-12-17T07:50:10Z",
+"pay": "$91k \u2013 $134k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5375222",
+"title": "SMB Business Development Executive I",
+"location": "Remote (Atlanta, Georgia, Chicago, Illinois, Denver, Colorado, Los Angeles, Los Angeles County, Miami, Florida, Portland, Oregon, Salt Lake City, Utah, Seattle, Washington, Washington DC, District of Columbia); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5375222-smb-business-development-executive-i",
+"posted": "2026-12-16T10:40:58Z",
+"pay": "$76k \u2013 $112k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5375038",
+"title": "Franchise Account Executive, Ad Sales",
+"location": "Atlanta; Chicago; Los Angeles; New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375038-franchise-account-executive-ad-sales",
+"posted": "2026-12-17T08:42:23Z",
+"pay": "$94k \u2013 $138k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5374879",
+"title": "Team Lead, Vendor \u2013 Business Growth",
+"location": "Atlanta; Phoenix; Tempe",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374879-team-lead-vendor-business-growth",
+"posted": "2026-12-16T13:34:19Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5373931",
+"title": "Copy of Senior Customer Success Manager",
+"location": "Austin; Dallas; Houston; Los Angeles; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373931-copy-of-senior-customer-success-manager",
+"posted": "2026-12-15T03:52:11Z",
+"pay": "$81k \u2013 $120k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5373733",
+"title": "Account Executive, CPG",
+"location": "Atlanta; Chicago; Los Angeles; New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373733-account-executive-cpg",
+"posted": "2026-12-16T04:46:15Z",
+"pay": "$113k \u2013 $166k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5373477",
+"title": "Copy of Associate Manager, Customer Success",
+"location": "Los Angeles; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373477-copy-of-associate-manager-customer-success",
+"posted": "2026-12-15T03:48:44Z",
+"pay": "$97k \u2013 $144k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5372664",
+"title": "Sales Development Representative",
+"location": "Tempe",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372664-sales-development-representative",
+"posted": "2026-12-16T07:09:15Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5372647",
+"title": "Enterprise Account Executive, Ad Sales",
+"location": "Atlanta; Chicago; Los Angeles; New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372647-enterprise-account-executive-ad-sales",
+"posted": "2026-12-16T05:27:44Z",
+"pay": "$113k \u2013 $166k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5372033",
+"title": "Senior Associate, Sales Strategy & Operations",
+"location": "Remote (Remote); Atlanta; Austin; Boston; Chicago; Denver; Los Angeles; New York City; Phoenix; Seattle; Washington DC; San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5372033-senior-associate-sales-strategy-operations",
+"posted": "2026-12-16T00:07:32Z",
+"pay": "$88k \u2013 $130k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5371264",
+"title": "Account Executive",
+"location": "Remote (Buffalo, New York); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5371264-account-executive",
+"posted": "2026-12-02T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5368521",
+"title": "Sales Engineer, SMB Ads Sales",
+"location": "Raleigh",
+"remote": false,
+"url": "https://wellfound.com/jobs/5368521-sales-engineer-smb-ads-sales",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$91k \u2013 $134k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5366932",
+"title": "Account Manager, CPG",
+"location": "Atlanta; Chicago; Los Angeles; New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5366932-account-manager-cpg",
+"posted": "2026-12-15T14:30:16Z",
+"pay": "$110k \u2013 $161k",
+"no_sponsor": false
+},
+{
+"company": "DoorDash",
+"id": "5365274",
+"title": "Associate Strategic Account Development Executive - Platform",
+"location": "Phoenix",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365274-associate-strategic-account-development-executive-platform",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$80k \u2013 $118k",
+"no_sponsor": false
+},
 {
 "company": "DoorDash",
 "id": "5360440",
@@ -51902,204 +52108,6 @@
 "url": "https://wellfound.com/jobs/5360016-sales-engineer-smb-ads-sales",
 "posted": "2026-12-09T00:00:00Z",
 "pay": "$91k \u2013 $134k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5351302",
-"title": "Engineering Manager,  Data Lakehouse & Orchestration",
-"location": "New York City; Seattle; San Francisco; Sunnyvale",
-"remote": false,
-"url": "https://wellfound.com/jobs/5351302-engineering-manager-data-lakehouse-orchestration",
-"posted": "2026-12-14T09:47:33Z",
-"pay": "$193k \u2013 $285k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5346970",
-"title": "Sales Engineer, SMB Ads Sales",
-"location": "Remote (Phoenix, Arizona); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5346970-sales-engineer-smb-ads-sales",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$91k \u2013 $134k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5345255",
-"title": "Senior Software Engineer, Proactive Security - Platform",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5345255-senior-software-engineer-proactive-security-platform",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$159k \u2013 $235k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5343574",
-"title": "Associate Strategic Account Development Executive - Platform",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5343574-associate-strategic-account-development-executive-platform",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$80k \u2013 $118k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5341799",
-"title": "Manager, Strategic Account Development - Platform",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5341799-manager-strategic-account-development-platform",
-"posted": "2026-12-14T13:33:46Z",
-"pay": "$151k \u2013 $222k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5337914",
-"title": "Sales Engineer, SMB Ads Sales",
-"location": "Salt Lake City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5337914-sales-engineer-smb-ads-sales",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$91k \u2013 $134k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5335672",
-"title": "Sales Engineer, SMB Ads Sales",
-"location": "Portland",
-"remote": false,
-"url": "https://wellfound.com/jobs/5335672-sales-engineer-smb-ads-sales",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$91k \u2013 $134k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5322412",
-"title": "Associate Manager, Customer Experience S&O",
-"location": "Remote (Phoenix, Arizona); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5322412-associate-manager-customer-experience-s-o",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$95k \u2013 $140k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5318079",
-"title": "Manager, SMB Business Development - New Bets",
-"location": "Atlanta; Chicago; Denver; Los Angeles; Miami; New York City; Portland; Seattle; Washington DC; San Francisco; Salt Lake City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5318079-manager-smb-business-development-new-bets",
-"posted": "2026-12-14T06:25:51Z",
-"pay": "$144k \u2013 $212k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5315579",
-"title": "Representative, Voice Ordering Accessibility - Tempe, AZ",
-"location": "Tempe",
-"remote": false,
-"url": "https://wellfound.com/jobs/5315579-representative-voice-ordering-accessibility-tempe-az",
-"posted": "2026-12-14T03:05:59Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5314295",
-"title": "Manager, Outside Account Development",
-"location": "Atlanta; Austin; Chicago; Denver; Miami; San Diego; Tempe",
-"remote": false,
-"url": "https://wellfound.com/jobs/5314295-manager-outside-account-development",
-"posted": "2026-12-09T15:09:25Z",
-"pay": "$144k \u2013 $212k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5314175",
-"title": "Senior Manager, ENT Business Development",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5314175-senior-manager-ent-business-development",
-"posted": "2026-12-11T05:58:24Z",
-"pay": "$129k \u2013 $190k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5314017",
-"title": "Technical Specialist, MXO New Verticals CPG Ads",
-"location": "Tempe",
-"remote": false,
-"url": "https://wellfound.com/jobs/5314017-technical-specialist-mxo-new-verticals-cpg-ads",
-"posted": "2026-12-11T01:20:08Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5313688",
-"title": "Strategic Account Development Executive, SMB Ads Sales",
-"location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; Miami; New York City; Portland; Seattle; San Francisco; San Jose; Tampa",
-"remote": false,
-"url": "https://wellfound.com/jobs/5313688-strategic-account-development-executive-smb-ads-sales",
-"posted": "2026-12-11T01:31:32Z",
-"pay": "$93k \u2013 $138k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5313528",
-"title": "Manager, Local Markets Growth",
-"location": "Boston; New York City; Philadelphia; Washington DC",
-"remote": false,
-"url": "https://wellfound.com/jobs/5313528-manager-local-markets-growth",
-"posted": "2026-12-11T15:18:48Z",
-"pay": "$136k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5312341",
-"title": "Senior Manager, Account Management",
-"location": "Atlanta; Austin; Boston; Chicago; Dallas; Miami; New York City; Philadelphia; Charlotte",
-"remote": false,
-"url": "https://wellfound.com/jobs/5312341-senior-manager-account-management",
-"posted": "2026-12-08T15:50:25Z",
-"pay": "$138k \u2013 $204k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5312160",
-"title": "Principal Engineer, Data Platform",
-"location": "Seattle; San Francisco; Sunnyvale",
-"remote": false,
-"url": "https://wellfound.com/jobs/5312160-principal-engineer-data-platform",
-"posted": "2026-12-11T02:30:35Z",
-"pay": "$268k \u2013 $395k",
-"no_sponsor": false
-},
-{
-"company": "DoorDash",
-"id": "5311427",
-"title": "Supervisor, MXO  Drive Support (Mid Shift)",
-"location": "Tempe",
-"remote": false,
-"url": "https://wellfound.com/jobs/5311427-supervisor-mxo-drive-support-mid-shift",
-"posted": "2026-12-11T14:42:51Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -53765,7 +53773,7 @@
 "jobs": []
 },
 "fairwai-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "FairwAI",
@@ -54383,7 +54391,7 @@
 ]
 },
 "fictiv": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "fieldguide": {
@@ -55510,7 +55518,7 @@
 ]
 },
 "flipcx": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "flox-dev": {
@@ -58197,7 +58205,7 @@
 ]
 },
 "gradient-ai-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "grafana-labs-1": {
@@ -58732,8 +58740,52 @@
 ]
 },
 "gustohq": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Gusto",
+"id": "5375508",
+"title": "Senior Security Engineer, Endpoint & IT Security",
+"location": "Denver; New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375508-senior-security-engineer-endpoint-it-security",
+"posted": "2026-12-16T14:24:56Z",
+"pay": "$175k \u2013 $260k",
+"no_sponsor": false
+},
+{
+"company": "Gusto",
+"id": "5372808",
+"title": "GTM Platform Builder - GTM Systems & Tooling",
+"location": "Denver; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5372808-gtm-platform-builder-gtm-systems-tooling",
+"posted": "2026-12-15T12:39:57Z",
+"pay": "$153k \u2013 $213k",
+"no_sponsor": false
+},
+{
+"company": "Gusto",
+"id": "5368366",
+"title": "Senior Software Engineer, AI Security (Enterprise Security)",
+"location": "Denver; New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5368366-senior-software-engineer-ai-security-enterprise-security",
+"posted": "2026-12-15T18:36:37Z",
+"pay": "$175k \u2013 $260k",
+"no_sponsor": false
+},
+{
+"company": "Gusto",
+"id": "5365778",
+"title": "Head of Indirect GTM Operations",
+"location": "Denver; New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365778-head-of-indirect-gtm-operations",
+"posted": "2026-12-14T12:17:16Z",
+"pay": "$177k \u2013 $250k",
+"no_sponsor": false
+},
 {
 "company": "Gusto",
 "id": "5355625",
@@ -58908,50 +58960,6 @@
 "url": "https://wellfound.com/jobs/5244440-senior-recruiting-manager-product-design-data",
 "posted": "2026-12-07T00:15:15Z",
 "pay": "$201k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5240269",
-"title": "Staff Software Engineer, Unified Service Platform",
-"location": "Denver; New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5240269-staff-software-engineer-unified-service-platform",
-"posted": "2026-12-03T12:51:00Z",
-"pay": "$180k \u2013 $268k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5238919",
-"title": "Content Strategy Leader",
-"location": "Remote (Toronto, Ontario); Atlanta; Denver; New York City; San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5238919-content-strategy-leader",
-"posted": "2026-12-04T17:59:47Z",
-"pay": "$204k \u2013 $292k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5223811",
-"title": "Head of Gusto PEO",
-"location": "Denver; New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5223811-head-of-gusto-peo",
-"posted": "2026-12-02T14:37:57Z",
-"pay": "$230k \u2013 $330k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5222642",
-"title": "Staff Software Engineer, Compliance Intelligence",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5222642-staff-software-engineer-compliance-intelligence",
-"posted": "2026-12-02T15:19:34Z",
-"pay": "$212k \u2013 $269k",
 "no_sponsor": false
 }
 ]
@@ -59186,7 +59194,7 @@
 "jobs": []
 },
 "hexmodal-technologies-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Hexmodal Technologies",
@@ -59218,7 +59226,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4825000-enterprise-events-associate",
 "posted": "2026-12-10T01:13:54Z",
-"pay": "$72k \u2013 $80k",
+"pay": "$72k \u2013 $85k",
 "no_sponsor": false
 },
 {
@@ -59279,7 +59287,7 @@
 ]
 },
 "hey-mirza": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Mirza",
@@ -62484,8 +62492,30 @@
 ]
 },
 "kyra-creator": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Kyra",
+"id": "4069264",
+"title": "Product Builder",
+"location": "Remote (United Kingdom); London",
+"remote": true,
+"url": "https://wellfound.com/jobs/4069264-2-product-builder",
+"posted": "2026-12-19T00:56:54Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Kyra",
+"id": "5376171",
+"title": "Events Manager Growth (UK Based",
+"location": "Remote (United Kingdom)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376171-events-manager-growth-uk-based",
+"posted": "2026-12-18T12:52:53Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Kyra",
 "id": "4612868",
@@ -63393,7 +63423,7 @@
 ]
 },
 "lightfield-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Lightfield",
@@ -64787,6 +64817,44 @@
 }
 ]
 },
+"manual-2-ai": {
+"fetched": "2026-12-20",
+"jobs": [
+{
+"company": "Manual 2 AI",
+"id": "5376365",
+"title": "QA Engineer",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376365-qa-engineer",
+"posted": "2026-12-18T15:54:26Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Manual 2 AI",
+"id": "5376363",
+"title": "Senior Backend Engineer, Client-Facing",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376363-senior-backend-engineer-client-facing",
+"posted": "2026-12-18T15:51:35Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Manual 2 AI",
+"id": "5376357",
+"title": "Backend Engineer",
+"location": "Dwarka; Gurgaon",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376357-backend-engineer",
+"posted": "2026-12-18T15:46:56Z",
+"pay": "",
+"no_sponsor": false
+}
+]
+},
 "manufex": {
 "fetched": "2026-12-19",
 "jobs": [
@@ -65194,7 +65262,7 @@
 ]
 },
 "marketeq-digital": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Marketeq Digital",
@@ -65270,28 +65338,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4897616-ai-product-engineer-internship",
 "posted": "2026-10-27T16:47:45Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Marketeq Digital",
-"id": "4867126",
-"title": "Quality Assurance Intern ( U.S.A )",
-"location": "Remote (United States); Miami",
-"remote": true,
-"url": "https://wellfound.com/jobs/4867126-quality-assurance-intern-u-s-a",
-"posted": "2026-10-19T19:46:30Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Marketeq Digital",
-"id": "4436600",
-"title": "AI Software Engineer Intern",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4436600-ai-product-engineer-internship-clone",
-"posted": "2026-10-19T16:30:36Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -68098,7 +68144,7 @@
 ]
 },
 "moog-4": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "MOOG",
@@ -71172,7 +71218,7 @@
 ]
 },
 "onos-health-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Onos Health",
@@ -75404,7 +75450,7 @@
 ]
 },
 "pylon-17": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Pylon",
@@ -77338,230 +77384,230 @@
 ]
 },
 "riskified": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "robinhood": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Robinhood",
-"id": "5361340",
-"title": "Customer Experience Representative, Social",
-"location": "Denver; Westlake",
-"remote": false,
-"url": "https://wellfound.com/jobs/5361340-customer-experience-representative-social",
-"posted": "2026-12-14T16:47:30Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5356481",
-"title": "iOS Engineer II, Government Products",
-"location": "Chicago; Denver; New York City; Washington DC; Florida; Menlo Park; Gainesville; Clearwater; Bellevue; Westlake",
-"remote": false,
-"url": "https://wellfound.com/jobs/5356481-ios-engineer-ii-government-products",
-"posted": "2026-12-14T18:39:10Z",
-"pay": "$166k \u2013 $195k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5355493",
-"title": "Staff Web Engineer, Advisory Products",
-"location": "New York City; Toronto",
-"remote": false,
-"url": "https://wellfound.com/jobs/5355493-staff-web-engineer-advisory-products",
-"posted": "2026-12-14T13:38:53Z",
-"pay": "$200k \u2013 $235k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5354487",
-"title": "Crypto Partnership Intern (Summer 2027)",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5354487-crypto-partnership-intern-summer-2027",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5349852",
-"title": "Android Engineer II, Government Products",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5349852-android-engineer-ii-government-products",
-"posted": "2026-12-14T18:41:52Z",
-"pay": "$166k \u2013 $195k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5348172",
-"title": "Android Engineer, Crypto Core Trading",
-"location": "Menlo Park",
-"remote": false,
-"url": "https://wellfound.com/jobs/5348172-android-engineer-crypto-core-trading",
-"posted": "2026-12-14T18:40:22Z",
-"pay": "$128k \u2013 $150k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5331981",
-"title": "Software Engineer II, Backend",
+"id": "5376353",
+"title": "Staff Software Engineer Web, Crypto Transfers",
 "location": "New York City; Menlo Park",
 "remote": false,
-"url": "https://wellfound.com/jobs/5331981-software-engineer-ii-backend",
-"posted": "2026-12-14T22:03:52Z",
-"pay": "$166k \u2013 $195k",
+"url": "https://wellfound.com/jobs/5376353-staff-software-engineer-web-crypto-transfers",
+"posted": "2026-12-16T13:24:20Z",
+"pay": "$230k \u2013 $270k",
 "no_sponsor": false
 },
 {
 "company": "Robinhood",
-"id": "5325545",
-"title": "Android Engineer II, Social",
-"location": "New York City; Menlo Park",
-"remote": false,
-"url": "https://wellfound.com/jobs/5325545-android-engineer-ii-social",
-"posted": "2026-12-14T18:41:55Z",
-"pay": "$166k \u2013 $195k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5324338",
-"title": "Android Engineer II, Money Experience",
-"location": "Chicago; Denver; New York City; Washington DC; Florida; Menlo Park; Gainesville; Clearwater; Bellevue; Westlake",
-"remote": false,
-"url": "https://wellfound.com/jobs/5324338-android-engineer-ii-money-experience",
-"posted": "2026-12-14T18:41:54Z",
-"pay": "$166k \u2013 $195k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5312780",
-"title": "Financial Reporting Intern (Summer 2027)",
-"location": "Menlo Park",
-"remote": false,
-"url": "https://wellfound.com/jobs/5312780-financial-reporting-intern-summer-2027",
-"posted": "2026-12-11T18:52:12Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5312139",
-"title": "Software Engineer, Detection and Response Platform",
-"location": "Toronto",
-"remote": false,
-"url": "https://wellfound.com/jobs/5312139-software-engineer-detection-and-response-platform",
-"posted": "2026-12-11T11:27:55Z",
-"pay": "$136k \u2013 $160k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5312106",
-"title": "Director of Engineering, Infrastructure",
-"location": "Menlo Park",
-"remote": false,
-"url": "https://wellfound.com/jobs/5312106-director-of-engineering-infrastructure",
-"posted": "2026-12-10T15:25:52Z",
-"pay": "$294k \u2013 $345k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5311800",
-"title": "Finance & Strategy Manager",
-"location": "Chicago; New York City; Washington DC; Menlo Park",
-"remote": false,
-"url": "https://wellfound.com/jobs/5311800-finance-strategy-manager",
-"posted": "2026-12-11T16:13:14Z",
-"pay": "$120k \u2013 $160k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5301788",
-"title": "Regulatory Management Senior Specialist",
+"id": "5376317",
+"title": "Senior Product Designer",
 "location": "New York City",
 "remote": false,
-"url": "https://wellfound.com/jobs/5301788-regulatory-management-senior-specialist",
-"posted": "2026-12-09T10:47:28Z",
-"pay": "$140k \u2013 $165k",
+"url": "https://wellfound.com/jobs/5376317-senior-product-designer",
+"posted": "2026-12-09T14:05:55Z",
+"pay": "$156k \u2013 $179k",
 "no_sponsor": false
 },
 {
 "company": "Robinhood",
-"id": "5300131",
-"title": "Customer Experience Manager, Brokerage Services",
-"location": "Westlake",
-"remote": false,
-"url": "https://wellfound.com/jobs/5300131-customer-experience-manager-brokerage-services",
-"posted": "2026-12-09T11:29:38Z",
-"pay": "$96k \u2013 $114k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5299944",
-"title": "Network Engineer",
-"location": "Menlo Park",
-"remote": false,
-"url": "https://wellfound.com/jobs/5299944-network-engineer",
-"posted": "2026-12-09T14:35:04Z",
-"pay": "$132k \u2013 $155k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5299732",
-"title": "Customer Experience Manager, Brokerage Services",
-"location": "Denver",
-"remote": false,
-"url": "https://wellfound.com/jobs/5299732-customer-experience-manager-brokerage-services",
-"posted": "2026-12-09T11:29:43Z",
-"pay": "$96k \u2013 $114k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5299726",
-"title": "Software Engineer, AI Security",
-"location": "Menlo Park; Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/5299726-software-engineer-ai-security",
-"posted": "2026-12-09T14:27:52Z",
-"pay": "$166k \u2013 $195k",
-"no_sponsor": false
-},
-{
-"company": "Robinhood",
-"id": "5290913",
-"title": "Finance and Strategy Intern (Summer 2027)",
+"id": "5376192",
+"title": "Finance & Strategy Analyst",
 "location": "New York City",
 "remote": false,
-"url": "https://wellfound.com/jobs/5290913-finance-and-strategy-intern-summer-2027",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "",
+"url": "https://wellfound.com/jobs/5376192-finance-strategy-analyst",
+"posted": "2026-12-09T13:53:59Z",
+"pay": "$87k \u2013 $100k",
 "no_sponsor": false
 },
 {
 "company": "Robinhood",
-"id": "5279389",
-"title": "Senior Full Stack Engineer, Credit Cards",
+"id": "5375812",
+"title": "Senior Credit Business Analyst",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375812-senior-credit-business-analyst",
+"posted": "2026-12-09T13:21:06Z",
+"pay": "$162k \u2013 $187k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375779",
+"title": "Data Scientist Product, Corporate Strategy",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375779-data-scientist-product-corporate-strategy",
+"posted": "2026-12-14T15:33:05Z",
+"pay": "$79k \u2013 $91k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375616",
+"title": "Staff Software Engineer",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375616-staff-software-engineer",
+"posted": "2026-12-09T14:04:58Z",
+"pay": "$221k \u2013 $254k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375569",
+"title": "Associate Product Manager",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375569-associate-product-manager",
+"posted": "2026-12-09T14:02:30Z",
+"pay": "$83k \u2013 $96k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375527",
+"title": "Senior Product Designer",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375527-senior-product-designer",
+"posted": "2026-12-09T14:07:43Z",
+"pay": "$195k \u2013 $224k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375454",
+"title": "Senior Accountant, Financial Reporting",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375454-senior-accountant-financial-reporting",
+"posted": "2026-12-09T13:50:48Z",
+"pay": "$99k \u2013 $114k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375396",
+"title": "Quality Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375396-quality-engineer",
+"posted": "2026-12-09T13:21:43Z",
+"pay": "$107k \u2013 $123k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375317",
+"title": "Software Engineer",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375317-software-engineer",
+"posted": "2026-12-14T15:23:24Z",
+"pay": "$137k \u2013 $157k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375315",
+"title": "Senior Software Engineer",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375315-senior-software-engineer",
+"posted": "2026-12-14T15:09:00Z",
+"pay": "$222k \u2013 $255k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375302",
+"title": "Senior Machine Learning Engineer",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375302-senior-machine-learning-engineer",
+"posted": "2026-12-09T13:13:45Z",
+"pay": "$137k \u2013 $157k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375261",
+"title": "Software Engineer, Credit Cards & Banking Platform",
+"location": "Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375261-software-engineer-credit-cards-banking-platform",
+"posted": "2026-12-09T14:03:12Z",
+"pay": "$137k \u2013 $157k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5375194",
+"title": "Senior Software Engineer, Agentic Trading.",
 "location": "New York City; Menlo Park",
 "remote": false,
-"url": "https://wellfound.com/jobs/5279389-senior-full-stack-engineer-credit-cards",
-"posted": "2026-12-09T00:27:02Z",
+"url": "https://wellfound.com/jobs/5375194-senior-software-engineer-agentic-trading",
+"posted": "2026-12-16T12:51:59Z",
 "pay": "$196k \u2013 $230k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5374881",
+"title": "Senior Software Engineer Web, Crypto Transfers",
+"location": "New York City; Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374881-senior-software-engineer-web-crypto-transfers",
+"posted": "2026-12-16T13:13:51Z",
+"pay": "$196k \u2013 $230k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5374546",
+"title": "Software Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374546-software-engineer",
+"posted": "2026-12-14T15:05:15Z",
+"pay": "$137k \u2013 $158k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5374530",
+"title": "Software Engineer",
+"location": "Bellevue",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374530-software-engineer",
+"posted": "2026-12-09T13:56:16Z",
+"pay": "$143k \u2013 $164k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5373099",
+"title": "Applications Engineer, Corporate Systems",
+"location": "Chicago; Denver; New York City; Washington DC; Florida; Menlo Park; Gainesville; Clearwater; Bellevue; Westlake",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373099-applications-engineer-corporate-systems",
+"posted": "2026-12-15T15:04:42Z",
+"pay": "$125k \u2013 $190k",
+"no_sponsor": false
+},
+{
+"company": "Robinhood",
+"id": "5367703",
+"title": "Compliance Testing & Monitoring Senior Specialist",
+"location": "Chicago; Denver; New York City; Florida",
+"remote": false,
+"url": "https://wellfound.com/jobs/5367703-compliance-testing-monitoring-senior-specialist",
+"posted": "2026-12-15T14:44:07Z",
+"pay": "$123k \u2013 $145k",
 "no_sponsor": false
 }
 ]
@@ -79212,7 +79258,7 @@
 ]
 },
 "servicetitan-2": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "ServiceTitan",
@@ -79497,8 +79543,41 @@
 ]
 },
 "shield-ai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Shield AI",
+"id": "5373563",
+"title": "Director, IT Infrastructure Services (R6338)",
+"location": "San Diego",
+"remote": false,
+"url": "https://wellfound.com/jobs/5373563-director-it-infrastructure-services-r6338",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$191k \u2013 $344k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5371979",
+"title": "Sr Manager Weapons Finance",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5371979-sr-manager-weapons-finance",
+"posted": "2026-12-10T00:00:00Z",
+"pay": "$176k \u2013 $264k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5368743",
+"title": "Senior Flight Test Engineer",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5368743-senior-flight-test-engineer",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$118k \u2013 $178k",
+"no_sponsor": false
+},
 {
 "company": "Shield AI",
 "id": "5360484",
@@ -79684,39 +79763,6 @@
 "url": "https://wellfound.com/jobs/5322602-electrical-engineer-hardware-test",
 "posted": "2026-12-09T00:00:00Z",
 "pay": "$96k \u2013 $145k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5320751",
-"title": "Staff Product Designer (R4854)",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5320751-staff-product-designer-r4854",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$167k \u2013 $209k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5305173",
-"title": "Director, Systems Engineering & Architecture - Hivemind Enterprise",
-"location": "San Diego",
-"remote": false,
-"url": "https://wellfound.com/jobs/5305173-director-systems-engineering-architecture-hivemind-enterprise",
-"posted": "2026-11-14T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5299146",
-"title": "2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5299146-2027-summer-intern-hardware-test-mechanical-engineering-6426",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -80921,7 +80967,7 @@
 ]
 },
 "somewear-labs": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Somewear Labs",
@@ -81868,7 +81914,7 @@
 ]
 },
 "squint-ai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Squint",
@@ -82169,8 +82215,30 @@
 ]
 },
 "standardbots": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Standard Bots",
+"id": "5376671",
+"title": "Strategy & Operations Manager",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376671-strategy-operations-manager",
+"posted": "2026-12-19T00:23:10Z",
+"pay": "$180k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Standard Bots",
+"id": "5376670",
+"title": "Program Manager, Product Development & Launch",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376670-program-manager-product-development-launch",
+"posted": "2026-12-19T00:23:05Z",
+"pay": "$180k \u2013 $220k",
+"no_sponsor": false
+},
 {
 "company": "Standard Bots",
 "id": "5374888",
@@ -82334,28 +82402,6 @@
 "url": "https://wellfound.com/jobs/4573094-applications-engineering-manager-west-coast",
 "posted": "2026-11-16T00:00:00Z",
 "pay": "$140k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Standard Bots",
-"id": "4869791",
-"title": "Welding Sales Manager",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4869791-welding-sales-manager",
-"posted": "2026-10-20T23:23:45Z",
-"pay": "$190k \u2013 $225k",
-"no_sponsor": false
-},
-{
-"company": "Standard Bots",
-"id": "4716649",
-"title": "Senior Electrical Engineer (Hybrid)",
-"location": "Glen Cove",
-"remote": false,
-"url": "https://wellfound.com/jobs/4716649-senior-electrical-engineer-hybrid",
-"posted": "2026-10-19T00:00:00Z",
-"pay": "$120k \u2013 $180k",
 "no_sponsor": false
 }
 ]
@@ -83306,7 +83352,7 @@
 ]
 },
 "supraway": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Supraway",
@@ -84842,7 +84888,7 @@
 ]
 },
 "tensorpass": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "TensorPass",
@@ -85368,7 +85414,7 @@
 ]
 },
 "the-college-board": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "College Board",
@@ -85533,17 +85579,6 @@
 "url": "https://wellfound.com/jobs/4891454-lead-content-engineer",
 "posted": "2026-10-23T00:00:00Z",
 "pay": "$80k \u2013 $140k",
-"no_sponsor": false
-},
-{
-"company": "College Board",
-"id": "4886340",
-"title": "Product Security Engineer IV",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/4886340-product-security-engineer-iv",
-"posted": "2026-10-20T00:00:00Z",
-"pay": "$140k \u2013 $151k",
 "no_sponsor": false
 }
 ]
@@ -86096,7 +86131,7 @@
 ]
 },
 "tia-by-tabu-health": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "tiktok-7": {
@@ -86807,7 +86842,7 @@
 ]
 },
 "traba-work": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Traba",
@@ -87414,7 +87449,7 @@
 ]
 },
 "truebill": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Rocket Money",
@@ -87966,8 +88001,96 @@
 ]
 },
 "usaa-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "USAA",
+"id": "5370802",
+"title": "Contact Center Voice Engineer - Mid Level",
+"location": "San Antonio",
+"remote": false,
+"url": "https://wellfound.com/jobs/5370802-contact-center-voice-engineer-mid-level",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$93k \u2013 $179k",
+"no_sponsor": false
+},
+{
+"company": "USAA",
+"id": "5369454",
+"title": "Data Engineer - Intermediate",
+"location": "Remote (San Antonio, Texas); San Antonio",
+"remote": true,
+"url": "https://wellfound.com/jobs/5369454-data-engineer-intermediate",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$85k \u2013 $162k",
+"no_sponsor": false
+},
+{
+"company": "USAA",
+"id": "5369396",
+"title": "Financial Accountant Senior",
+"location": "Colorado Springs",
+"remote": false,
+"url": "https://wellfound.com/jobs/5369396-financial-accountant-senior",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$85k \u2013 $162k",
+"no_sponsor": false
+},
+{
+"company": "USAA",
+"id": "5369052",
+"title": "Financial Accountant Senior",
+"location": "Remote (San Antonio, Texas); San Antonio",
+"remote": true,
+"url": "https://wellfound.com/jobs/5369052-financial-accountant-senior",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$85k \u2013 $162k",
+"no_sponsor": false
+},
+{
+"company": "USAA",
+"id": "5368461",
+"title": "Digital Product Manager - Mid Level",
+"location": "Colorado Springs",
+"remote": false,
+"url": "https://wellfound.com/jobs/5368461-digital-product-manager-mid-level",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$103k \u2013 $197k",
+"no_sponsor": false
+},
+{
+"company": "USAA",
+"id": "5367130",
+"title": "Digital/Technical Product Manager Senior",
+"location": "Phoenix",
+"remote": false,
+"url": "https://wellfound.com/jobs/5367130-digital-technical-product-manager-senior",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$114k \u2013 $218k",
+"no_sponsor": false
+},
+{
+"company": "USAA",
+"id": "5365680",
+"title": "Digital Product Manager - Mid Level",
+"location": "Plano",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365680-digital-product-manager-mid-level",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$103k \u2013 $197k",
+"no_sponsor": false
+},
+{
+"company": "USAA",
+"id": "5365575",
+"title": "Business Analyst",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5365575-business-analyst",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$127k \u2013 $243k",
+"no_sponsor": false
+},
 {
 "company": "USAA",
 "id": "5361180",
@@ -88099,99 +88222,11 @@
 "posted": "2026-12-07T00:00:00Z",
 "pay": "$103k \u2013 $197k",
 "no_sponsor": false
-},
-{
-"company": "USAA",
-"id": "5351009",
-"title": "Senior AI Data Scientist \u2013 Solutions Developer",
-"location": "Plano",
-"remote": false,
-"url": "https://wellfound.com/jobs/5351009-senior-ai-data-scientist-solutions-developer",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$143k \u2013 $273k",
-"no_sponsor": false
-},
-{
-"company": "USAA",
-"id": "5350144",
-"title": "Infrastructure Engineer - Mid Level (Snowflake)",
-"location": "Remote (San Antonio, Texas); San Antonio",
-"remote": true,
-"url": "https://wellfound.com/jobs/5350144-infrastructure-engineer-mid-level-snowflake",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$93k \u2013 $179k",
-"no_sponsor": false
-},
-{
-"company": "USAA",
-"id": "5350104",
-"title": "Business Analyst",
-"location": "San Antonio",
-"remote": false,
-"url": "https://wellfound.com/jobs/5350104-business-analyst",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$127k \u2013 $243k",
-"no_sponsor": false
-},
-{
-"company": "USAA",
-"id": "5349078",
-"title": "Insurance Sales & Service Rep | Licensed & Entry-Level Opportunities | Up to $2,000 Signing Bonus",
-"location": "Phoenix",
-"remote": false,
-"url": "https://wellfound.com/jobs/5349078-insurance-sales-service-rep-licensed-entry-level-opportunities-up-to-2-000-signing-bonus",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$43k \u2013 $74k",
-"no_sponsor": false
-},
-{
-"company": "USAA",
-"id": "5348837",
-"title": "Insurance Sales & Service Rep | Licensed & Entry-Level Opportunities | Up to $2,000 Signing Bonus",
-"location": "Colorado Springs",
-"remote": false,
-"url": "https://wellfound.com/jobs/5348837-insurance-sales-service-rep-licensed-entry-level-opportunities-up-to-2-000-signing-bonus",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$43k \u2013 $74k",
-"no_sponsor": false
-},
-{
-"company": "USAA",
-"id": "5348734",
-"title": "Lead Digital/Technical Product Manager - AI Product Solutions",
-"location": "Phoenix",
-"remote": false,
-"url": "https://wellfound.com/jobs/5348734-lead-digital-technical-product-manager-ai-product-solutions",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$143k \u2013 $273k",
-"no_sponsor": false
-},
-{
-"company": "USAA",
-"id": "5346195",
-"title": "Business Rules Analyst Lead",
-"location": "Remote (Plano, Texas); San Antonio",
-"remote": true,
-"url": "https://wellfound.com/jobs/5346195-business-rules-analyst-lead",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$114k \u2013 $218k",
-"no_sponsor": false
-},
-{
-"company": "USAA",
-"id": "5345935",
-"title": "Data & AI Governance & Ethics Lead",
-"location": "Phoenix",
-"remote": false,
-"url": "https://wellfound.com/jobs/5345935-data-ai-governance-ethics-lead",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$143k \u2013 $273k",
-"no_sponsor": false
 }
 ]
 },
 "useascend": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "usepepper": {
@@ -88314,7 +88349,7 @@
 "jobs": []
 },
 "vannevar-labs": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "vdart-7": {
@@ -91201,8 +91236,19 @@
 ]
 },
 "weknow-group": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "WeKnow Group",
+"id": "4014774",
+"title": "Frontend Engineer",
+"location": "Remote (India); Bangalore Urban",
+"remote": true,
+"url": "https://wellfound.com/jobs/4014774-frontend-engineer",
+"posted": "2026-12-11T05:01:56Z",
+"pay": "\u20b911L \u2013 \u20b915L",
+"no_sponsor": false
+},
 {
 "company": "WeKnow Group",
 "id": "3721620",
@@ -91271,7 +91317,7 @@
 ]
 },
 "withspotme": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "wolters-kluwer": {
