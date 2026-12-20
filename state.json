@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-19T23:20:42Z",
+"last_run": "2026-12-20T02:26:52Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -4015,6 +4015,7 @@
 "BrowserStack:JR103808",
 "BrowserStack:JR103810",
 "BrowserStack:JR103811",
+"BrowserStack:JR103812",
 "BrowserStack:JR103817",
 "BrowserStack:JR103820",
 "Browserbase:4438063009",
@@ -5354,6 +5355,7 @@
 "Chiacon Consulting:4829551",
 "Chroma:9ed3aee8-07dd-44e3-9ca1-dd1a3020fb6f",
 "Cicero Integrated Consult:5238371",
+"Cicero Integrated Consult:5376828",
 "CiceroAI:4970254",
 "CipherSchools:3703545",
 "CipherSchools:5156818",
@@ -19464,6 +19466,8 @@
 "Kaizen Labs:4995388",
 "Kaizen Labs:5044955",
 "Kaizen Labs:5164875",
+"Kaizen Labs:5374906",
+"Kaizen Labs:5374910",
 "Kalepa:4121915",
 "Kalepa:4884703",
 "Kalpa Labs:119606",
@@ -32715,6 +32719,7 @@
 "Tabs:4986241",
 "Tabs:5137872",
 "Tabs:5137873",
+"Talent Connect Pro:5376896",
 "TalentRover:5243223",
 "Talmenta:5314969",
 "Tapestry PRM:5079517",
@@ -39298,8 +39303,52 @@
 ]
 },
 "airbnb": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Airbnb",
+"id": "5376462",
+"title": "Market Associate",
+"location": "California; Washington DC; Oregon; Hawaii",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376462-market-associate",
+"posted": "2026-12-16T18:21:25Z",
+"pay": "$88k \u2013 $103k",
+"no_sponsor": false
+},
+{
+"company": "Airbnb",
+"id": "5375911",
+"title": "Market Manager",
+"location": "North Carolina; Tennessee",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375911-market-manager",
+"posted": "2026-12-16T13:58:59Z",
+"pay": "$111k \u2013 $123k",
+"no_sponsor": false
+},
+{
+"company": "Airbnb",
+"id": "5369980",
+"title": "Market Manager",
+"location": "Illinois",
+"remote": false,
+"url": "https://wellfound.com/jobs/5369980-market-manager",
+"posted": "2026-12-15T16:31:52Z",
+"pay": "$111k \u2013 $123k",
+"no_sponsor": false
+},
+{
+"company": "Airbnb",
+"id": "5367216",
+"title": "Media Operations Project Manager (contract)",
+"location": "Remote (San Francisco, California); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5367216-media-operations-project-manager-contract",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Airbnb",
 "id": "5338932",
@@ -39474,50 +39523,6 @@
 "url": "https://wellfound.com/jobs/5226220-staff-machine-learning-engineer-ai-platform",
 "posted": "2026-12-02T13:12:41Z",
 "pay": "$196k \u2013 $227k",
-"no_sponsor": false
-},
-{
-"company": "Airbnb",
-"id": "5218835",
-"title": "Recruiter, Sales & G&A (12-month contract)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5218835-recruiter-sales-g-a-12-month-contract",
-"posted": "2026-11-19T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Airbnb",
-"id": "5217663",
-"title": "Market Associate - US East (contract)",
-"location": "Remote (San Francisco, California); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5217663-market-associate-us-east-contract",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Airbnb",
-"id": "5201388",
-"title": "Senior Software Engineer Guest & Host",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5201388-senior-software-engineer-guest-host",
-"posted": "2026-11-16T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Airbnb",
-"id": "5201370",
-"title": "Senior Data Scientist, Trust (ML/Algo)",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5201370-senior-data-scientist-trust-ml-algo",
-"posted": "2026-11-16T00:00:00Z",
-"pay": "$179k \u2013 $210k",
 "no_sponsor": false
 }
 ]
@@ -39752,7 +39757,7 @@
 ]
 },
 "alpaca": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Alpaca",
@@ -41541,7 +41546,7 @@
 ]
 },
 "array": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Array",
@@ -41896,7 +41901,7 @@
 "jobs": []
 },
 "arya-health-ai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "ashbyhq": {
@@ -42664,7 +42669,7 @@
 ]
 },
 "avela-ed": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "awear-ai": {
@@ -44267,7 +44272,7 @@
 "jobs": []
 },
 "briidgeone": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Briidge.one",
@@ -44579,7 +44584,7 @@
 ]
 },
 "butterfly-network": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "caci-international": {
@@ -45401,8 +45406,19 @@
 "jobs": []
 },
 "checkhq": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Check",
+"id": "5373472",
+"title": "Head of Talent",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5373472-head-of-talent",
+"posted": "2026-12-17T12:57:13Z",
+"pay": "$189k \u2013 $245k",
+"no_sponsor": false
+},
 {
 "company": "Check",
 "id": "4311280",
@@ -45428,12 +45444,12 @@
 {
 "company": "Check",
 "id": "4522287",
-"title": "Senior Recruiter",
+"title": "Senior Talent Acquisition Partner",
 "location": "Remote (United States); United States",
 "remote": true,
-"url": "https://wellfound.com/jobs/4522287-senior-recruiter",
+"url": "https://wellfound.com/jobs/4522287-senior-talent-acquisition-partner",
 "posted": "2026-12-01T01:04:36Z",
-"pay": "$129k \u2013 $167k",
+"pay": "$129k \u2013 $204k",
 "no_sponsor": false
 },
 {
@@ -46673,7 +46689,7 @@
 ]
 },
 "cleardemandinc": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Clear Demand",
@@ -46929,7 +46945,7 @@
 ]
 },
 "clipboard": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Clipboard",
@@ -48556,8 +48572,41 @@
 ]
 },
 "coreweave-1": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "CoreWeave",
+"id": "5370880",
+"title": "Senior Financial Analyst, Infrastructure",
+"location": "Sunnyvale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5370880-senior-financial-analyst-infrastructure",
+"posted": "2026-12-15T10:49:49Z",
+"pay": "$108k \u2013 $143k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5369346",
+"title": "Data Center Security Initiatives Project Manager",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5369346-data-center-security-initiatives-project-manager",
+"posted": "2026-12-15T13:28:59Z",
+"pay": "$134k \u2013 $179k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5368933",
+"title": "Senior Software Engineer, PKI",
+"location": "Bellevue",
+"remote": false,
+"url": "https://wellfound.com/jobs/5368933-senior-software-engineer-pki",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "$153k \u2013 $204k",
+"no_sponsor": false
+},
 {
 "company": "CoreWeave",
 "id": "5366787",
@@ -48742,39 +48791,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5344362-senior-forward-deployed-engineer-ai-agents",
 "posted": "2026-12-07T00:00:00Z",
-"pay": "$182k \u2013 $242k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5337406",
-"title": "Account Executive - Greenfield",
-"location": "Remote (Chicago, Illinois); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5337406-account-executive-greenfield",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$165k \u2013 $195k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5334263",
-"title": "Technical Support Engineer (Bare Metal)",
-"location": "Remote (New York City, New York); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5334263-technical-support-engineer-bare-metal",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$99k \u2013 $132k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5332882",
-"title": "Engineering Manager, Object Storage Control Plane",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5332882-engineering-manager-object-storage-control-plane",
-"posted": "2026-12-02T00:00:00Z",
 "pay": "$182k \u2013 $242k",
 "no_sponsor": false
 }
@@ -54248,7 +54264,7 @@
 ]
 },
 "feathr": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "feeld": {
@@ -57005,7 +57021,7 @@
 ]
 },
 "getaleph": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Aleph",
@@ -57092,7 +57108,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5137881-senior-performance-marketing-manager",
 "posted": "2026-11-26T00:36:13Z",
-"pay": "$106k \u2013 $220k",
+"pay": "$95k \u2013 $190k",
 "no_sponsor": false
 },
 {
@@ -58864,7 +58880,7 @@
 ]
 },
 "harvey-ai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Harvey",
@@ -59485,7 +59501,7 @@
 ]
 },
 "housecall": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "hunarstreet-technologies-1": {
@@ -60158,33 +60174,6 @@
 }
 ]
 },
-"invaraxis": {
-"fetched": "2026-12-12",
-"jobs": [
-{
-"company": "Invaraxis",
-"id": "5143208",
-"title": "Founding Engineer \u2013 Computational Geometry & Mathematical Algorithms",
-"location": "Remote; Sacramento",
-"remote": true,
-"url": "https://wellfound.com/jobs/5143208-founding-engineer-computational-geometry-mathematical-algorithms",
-"posted": "2026-11-27T07:13:06Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Invaraxis",
-"id": "5143199",
-"title": "Founding Engineer \u2013 Scientific AI & Systems Architecture",
-"location": "Remote; Sacramento",
-"remote": true,
-"url": "https://wellfound.com/jobs/5143199-founding-engineer-scientific-ai-systems-architecture",
-"posted": "2026-11-27T07:00:45Z",
-"pay": "",
-"no_sponsor": false
-}
-]
-},
 "ionq": {
 "fetched": "2026-12-19",
 "jobs": []
@@ -60453,16 +60442,38 @@
 ]
 },
 "ispot-tv-3": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "iterative-health": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "ivo-https-www-ivo-ai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Ivo",
+"id": "5376728",
+"title": "Strategic Account Executive",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376728-strategic-account-executive",
+"posted": "2026-12-19T00:59:50Z",
+"pay": "$400k \u2013 $400k",
+"no_sponsor": false
+},
+{
+"company": "Ivo",
+"id": "5376727",
+"title": "Strategic Account Executive",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376727-strategic-account-executive",
+"posted": "2026-12-19T00:59:49Z",
+"pay": "$400k \u2013 $400k",
+"no_sponsor": false
+},
 {
 "company": "Ivo",
 "id": "5367057",
@@ -60494,6 +60505,17 @@
 "url": "https://wellfound.com/jobs/5302073-forward-deployed-engineer",
 "posted": "2026-12-11T00:57:31Z",
 "pay": "$170k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Ivo",
+"id": "4099682",
+"title": "Senior Software Engineer, Backend",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4099682-2-senior-software-engineer-backend",
+"posted": "2026-12-10T17:30:46Z",
+"pay": "$235k \u2013 $305k",
 "no_sponsor": false
 },
 {
@@ -60648,39 +60670,6 @@
 "url": "https://wellfound.com/jobs/5027324-talent-coordinator",
 "posted": "2026-11-09T12:57:48Z",
 "pay": "$75k \u2013 $100k",
-"no_sponsor": false
-},
-{
-"company": "Ivo",
-"id": "4986274",
-"title": "Engagement Manager (NY)",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4986274-engagement-manager-ny",
-"posted": "2026-11-05T01:06:51Z",
-"pay": "$190k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "Ivo",
-"id": "4986273",
-"title": "Engagement Manager (SF)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4986273-engagement-manager-sf",
-"posted": "2026-11-05T01:06:49Z",
-"pay": "$190k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "Ivo",
-"id": "4876032",
-"title": "Open Application, Exceptional Talent",
-"location": "Rapperswil-Jona",
-"remote": false,
-"url": "https://wellfound.com/jobs/4876032-open-application-exceptional-talent",
-"posted": "2026-10-22T00:24:02Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -61453,8 +61442,96 @@
 ]
 },
 "kaizen-labs-2": {
-"fetched": "2026-12-17",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Kaizen Labs",
+"id": "5376678",
+"title": "Workplace Operations Manager",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376678-workplace-operations-manager",
+"posted": "2026-12-19T00:30:51Z",
+"pay": "$125k \u2013 $165k",
+"no_sponsor": false
+},
+{
+"company": "Kaizen Labs",
+"id": "5376677",
+"title": "Product Design Lead, Delivery",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376677-product-design-lead-delivery",
+"posted": "2026-12-19T00:30:45Z",
+"pay": "$227k \u2013 $268k",
+"no_sponsor": false
+},
+{
+"company": "Kaizen Labs",
+"id": "5376676",
+"title": "Event & Field Marketing Manager",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376676-event-field-marketing-manager",
+"posted": "2026-12-19T00:30:41Z",
+"pay": "$119k \u2013 $165k",
+"no_sponsor": false
+},
+{
+"company": "Kaizen Labs",
+"id": "5374910",
+"title": "Senior Software Engineer, Platform",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374910-senior-software-engineer-platform",
+"posted": "2026-12-18T00:30:26Z",
+"pay": "$180k \u2013 $260k",
+"no_sponsor": false
+},
+{
+"company": "Kaizen Labs",
+"id": "5374908",
+"title": "Proposal & Capture (DoW)",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374908-proposal-capture-dow",
+"posted": "2026-12-18T00:30:15Z",
+"pay": "$158k \u2013 $188k",
+"no_sponsor": false
+},
+{
+"company": "Kaizen Labs",
+"id": "5374906",
+"title": "Customer Experience Engineer",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374906-customer-experience-engineer",
+"posted": "2026-12-18T00:30:04Z",
+"pay": "$157k \u2013 $178k",
+"no_sponsor": false
+},
+{
+"company": "Kaizen Labs",
+"id": "5374905",
+"title": "Customer Enablement Lead",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374905-customer-enablement-lead",
+"posted": "2026-12-18T00:30:02Z",
+"pay": "$192k \u2013 $224k",
+"no_sponsor": false
+},
+{
+"company": "Kaizen Labs",
+"id": "5374904",
+"title": "Controller",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374904-controller",
+"posted": "2026-12-18T00:30:00Z",
+"pay": "$222k \u2013 $262k",
+"no_sponsor": false
+},
 {
 "company": "Kaizen Labs",
 "id": "5198629",
@@ -61496,7 +61573,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4659057-senior-recruiter",
 "posted": "2026-12-02T17:31:08Z",
-"pay": "$140k \u2013 $180k",
+"pay": "$150k \u2013 $200k",
 "no_sponsor": false
 },
 {
@@ -61535,10 +61612,10 @@
 {
 "company": "Kaizen Labs",
 "id": "4965878",
-"title": "Software Engineer",
+"title": "Software Engineer, Delivery",
 "location": "Washington DC",
 "remote": false,
-"url": "https://wellfound.com/jobs/4965878-software-engineer",
+"url": "https://wellfound.com/jobs/4965878-software-engineer-delivery",
 "posted": "2026-11-03T00:32:53Z",
 "pay": "$160k \u2013 $230k",
 "no_sponsor": false
@@ -61546,10 +61623,10 @@
 {
 "company": "Kaizen Labs",
 "id": "4965877",
-"title": "Senior Software Engineer",
+"title": "Senior Software Engineer, Delivery",
 "location": "New York",
 "remote": false,
-"url": "https://wellfound.com/jobs/4965877-senior-software-engineer",
+"url": "https://wellfound.com/jobs/4965877-senior-software-engineer-delivery",
 "posted": "2026-11-03T00:32:51Z",
 "pay": "$180k \u2013 $260k",
 "no_sponsor": false
@@ -63343,7 +63420,7 @@
 ]
 },
 "lilt": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "LILT",
@@ -63375,17 +63452,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4589354-project-manager-life-sciences-emea-production",
 "posted": "2026-12-05T12:27:10Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "LILT",
-"id": "5237100",
-"title": "Arabic speaking Project Manager, Production",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/5237100-arabic-speaking-project-manager-production",
-"posted": "2026-12-05T12:26:52Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -63562,6 +63628,17 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4901657-subject-matter-expert-real-estate-property-management-leasing-english-arabic-remote",
 "posted": "2026-10-28T23:28:54Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "LILT",
+"id": "4290068",
+"title": "AI Training Contributor - Tswana - Remote",
+"location": "Remote (Luxembourg); Luxembourg",
+"remote": true,
+"url": "https://wellfound.com/jobs/4290068-ai-training-contributor-tswana-remote",
+"posted": "2026-10-22T16:30:29Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -64116,7 +64193,7 @@
 "jobs": []
 },
 "luna-24": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "LUNA",
@@ -66283,15 +66360,15 @@
 ]
 },
 "meter-2": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Meter",
 "id": "5320916",
-"title": "Network Engineer",
+"title": "Network Engineer (London)",
 "location": "London",
 "remote": false,
-"url": "https://wellfound.com/jobs/5320916-network-engineer",
+"url": "https://wellfound.com/jobs/5320916-network-engineer-london",
 "posted": "2026-12-15T22:32:57Z",
 "pay": "",
 "no_sponsor": false
@@ -66299,10 +66376,10 @@
 {
 "company": "Meter",
 "id": "5320914",
-"title": "Network Engineer",
+"title": "Network Engineer (Phoenix)",
 "location": "Phoenix",
 "remote": false,
-"url": "https://wellfound.com/jobs/5320914-network-engineer",
+"url": "https://wellfound.com/jobs/5320914-network-engineer-phoenix",
 "posted": "2026-12-15T22:32:56Z",
 "pay": "",
 "no_sponsor": false
@@ -66310,10 +66387,10 @@
 {
 "company": "Meter",
 "id": "5320913",
-"title": "Network Engineer",
+"title": "Network Engineer (New York)",
 "location": "New York",
 "remote": false,
-"url": "https://wellfound.com/jobs/5320913-network-engineer",
+"url": "https://wellfound.com/jobs/5320913-network-engineer-new-york",
 "posted": "2026-12-15T22:32:55Z",
 "pay": "$100k \u2013 $170k",
 "no_sponsor": false
@@ -66442,10 +66519,10 @@
 {
 "company": "Meter",
 "id": "5320883",
-"title": "Network Engineer",
+"title": "Network Engineer (London)",
 "location": "London",
 "remote": false,
-"url": "https://wellfound.com/jobs/5320883-network-engineer",
+"url": "https://wellfound.com/jobs/5320883-network-engineer-london",
 "posted": "2026-12-15T22:31:36Z",
 "pay": "",
 "no_sponsor": false
@@ -66453,10 +66530,10 @@
 {
 "company": "Meter",
 "id": "5320882",
-"title": "Network Engineer",
+"title": "Network Engineer (Phoenix)",
 "location": "Phoenix",
 "remote": false,
-"url": "https://wellfound.com/jobs/5320882-network-engineer",
+"url": "https://wellfound.com/jobs/5320882-network-engineer-phoenix",
 "posted": "2026-12-15T22:31:34Z",
 "pay": "",
 "no_sponsor": false
@@ -66464,10 +66541,10 @@
 {
 "company": "Meter",
 "id": "5320881",
-"title": "Network Engineer",
+"title": "Network Engineer (New York)",
 "location": "New York",
 "remote": false,
-"url": "https://wellfound.com/jobs/5320881-network-engineer",
+"url": "https://wellfound.com/jobs/5320881-network-engineer-new-york",
 "posted": "2026-12-15T22:31:32Z",
 "pay": "$100k \u2013 $170k",
 "no_sponsor": false
@@ -67181,7 +67258,7 @@
 ]
 },
 "mintlify-2": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Mintlify",
@@ -69505,7 +69582,7 @@
 ]
 },
 "nex-7": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Nex",
@@ -70322,7 +70399,7 @@
 ]
 },
 "northbeam-io": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Northbeam",
@@ -71127,8 +71204,74 @@
 ]
 },
 "openai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "OpenAI",
+"id": "5376744",
+"title": "Client Partner, Ads Solutions - Telco",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376744-client-partner-ads-solutions-telco",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$239k \u2013 $273k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5376404",
+"title": "Manufacturing & Quality Engineer, PCBA",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376404-manufacturing-quality-engineer-pcba",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$261k \u2013 $365k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5376209",
+"title": "Capture Manager",
+"location": "Washington DC",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376209-capture-manager",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$221k \u2013 $295k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5375997",
+"title": "Partnerships Lead, Healthcare",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375997-partnerships-lead-healthcare",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$401k \u2013 $527k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5374828",
+"title": "Client Partner, Ads Solutions - QSR",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374828-client-partner-ads-solutions-qsr",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$239k \u2013 $273k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5374382",
+"title": "Child Safety Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5374382-child-safety-manager",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$393k \u2013 $425k",
+"no_sponsor": false
+},
 {
 "company": "OpenAI",
 "id": "5369716",
@@ -71281,72 +71424,6 @@
 "url": "https://wellfound.com/jobs/5337799-engineering-manager-model-experimentation-platform",
 "posted": "2026-12-10T00:00:00Z",
 "pay": "$401k \u2013 $445k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5337735",
-"title": "Applied AI Engineer, Enterprise",
-"location": "Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5337735-applied-ai-engineer-enterprise",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$251k \u2013 $278k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5333075",
-"title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5333075-forward-deployed-engineer-fde-physical-engineering-sf",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$302k \u2013 $335k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5331974",
-"title": "Founding Engineer, Verticals",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5331974-founding-engineer-verticals",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$347k \u2013 $445k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5323973",
-"title": "Data Engineer, Capacity Analysis & Tooling",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5323973-data-engineer-capacity-analysis-tooling",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$266k \u2013 $385k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5321010",
-"title": "Software Engineer, Identity Platform",
-"location": "Remote (Mountain View, California); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5321010-software-engineer-identity-platform",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$266k \u2013 $445k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5314033",
-"title": "Software Engineer, Workplace Systems",
-"location": "San Francisco; Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5314033-software-engineer-workplace-systems",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$347k \u2013 $445k",
 "no_sponsor": false
 }
 ]
@@ -73161,7 +73238,7 @@
 ]
 },
 "pantheon": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "pave-3": {
@@ -76033,7 +76110,7 @@
 ]
 },
 "raise-robotics-2": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Raise Robotics",
@@ -76098,7 +76175,7 @@
 ]
 },
 "ravenna-software": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Ravenna Software",
@@ -78587,15 +78664,15 @@
 "jobs": []
 },
 "secfix": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Secfix",
 "id": "5135360",
-"title": "Head of Marketing (German-speaking)",
+"title": "Head of Marketing",
 "location": "Munich",
 "remote": false,
-"url": "https://wellfound.com/jobs/5135360-head-of-marketing-german-speaking",
+"url": "https://wellfound.com/jobs/5135360-head-of-marketing",
 "posted": "2026-11-23T12:24:50Z",
 "pay": "",
 "no_sponsor": false
@@ -79612,8 +79689,19 @@
 ]
 },
 "shiftsmart": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "Shiftsmart",
+"id": "4574526",
+"title": "Senior Software Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4574526-senior-software-engineer",
+"posted": "2026-12-11T19:38:41Z",
+"pay": "$155k \u2013 $225k",
+"no_sponsor": false
+},
 {
 "company": "Shiftsmart",
 "id": "5106122",
@@ -79645,17 +79733,6 @@
 "url": "https://wellfound.com/jobs/5135562-product-designer",
 "posted": "2026-11-24T00:24:40Z",
 "pay": "$135k \u2013 $175k",
-"no_sponsor": false
-},
-{
-"company": "Shiftsmart",
-"id": "4574526",
-"title": "Senior Software Engineer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4574526-senior-software-engineer",
-"posted": "2026-11-11T19:38:59Z",
-"pay": "$155k \u2013 $225k",
 "no_sponsor": false
 },
 {
@@ -80000,7 +80077,7 @@
 ]
 },
 "sigma-computing-2": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "signifyd": {
@@ -80242,7 +80319,7 @@
 "jobs": []
 },
 "siro-ai": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Siro",
@@ -81407,7 +81484,7 @@
 ]
 },
 "speechifyapp": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Speechify",
@@ -83410,7 +83487,7 @@
 ]
 },
 "sweep360": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Sweep",
@@ -84441,8 +84518,19 @@
 ]
 },
 "tennr-2": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "tennr",
+"id": "3531706",
+"title": "Senior Technical Talent Acquisition Partner",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/3531706-senior-technical-talent-acquisition-partner",
+"posted": "2026-12-19T00:42:05Z",
+"pay": "$150k \u2013 $200k",
+"no_sponsor": false
+},
 {
 "company": "tennr",
 "id": "5366845",
@@ -84484,7 +84572,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/3493801-associate-forward-deployed-engineer",
 "posted": "2026-12-14T00:00:00Z",
-"pay": "$100k \u2013 $120k",
+"pay": "$130k \u2013 $145k",
 "no_sponsor": false
 },
 {
@@ -84572,7 +84660,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/3407463-enterprise-account-partner",
 "posted": "2026-11-16T00:40:18Z",
-"pay": "$190k \u2013 $215k",
+"pay": "$200k \u2013 $230k",
 "no_sponsor": false
 },
 {
@@ -84583,7 +84671,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5067580-sr-forward-deployed-engineer-post-sales",
 "posted": "2026-11-14T00:43:48Z",
-"pay": "$170k \u2013 $190k",
+"pay": "$185k \u2013 $205k",
 "no_sponsor": false
 },
 {
@@ -84605,7 +84693,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/3964058-forward-deployed-engineer-post-sales",
 "posted": "2026-11-14T00:43:43Z",
-"pay": "$140k \u2013 $160k",
+"pay": "$150k \u2013 $175k",
 "no_sponsor": false
 },
 {
@@ -85913,8 +86001,19 @@
 "jobs": []
 },
 "tiktok-7": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
+{
+"company": "TikTok",
+"id": "5375714",
+"title": "Global Brand Designer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375714-global-brand-designer",
+"posted": "2026-12-15T15:00:50Z",
+"pay": "$159k \u2013 $272k",
+"no_sponsor": false
+},
 {
 "company": "TikTok",
 "id": "5371420",
@@ -86122,17 +86221,6 @@
 "url": "https://wellfound.com/jobs/5327464-product-strategy-and-narratives-risk-manager-tiktok-platform-responsibility",
 "posted": "2026-12-05T00:00:00Z",
 "pay": "$121k \u2013 $272k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5323365",
-"title": "Senior Partner Manager - Global AdTech Partnerships",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5323365-senior-partner-manager-global-adtech-partnerships",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -88008,7 +88096,7 @@
 "jobs": []
 },
 "usepepper": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Pepper",
@@ -88970,7 +89058,7 @@
 ]
 },
 "verizon": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Verizon",
@@ -90702,7 +90790,7 @@
 ]
 },
 "watney-robotics": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Watney Robotics",
