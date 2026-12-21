@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-21T19:17:27Z",
+"last_run": "2026-12-21T19:34:37Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -3352,6 +3352,7 @@
 "Avacasa:5376279",
 "Avante:5015993",
 "AveFold:5243205",
+"Avela:5175526",
 "Aventior:4901357",
 "Aviator:108193",
 "Aviator:61694",
@@ -21801,6 +21802,7 @@
 "Morgan Stanley:PT-JR045819",
 "Morgan Stanley:PT-JR045825",
 "Morgan Stanley:PT-JR045897",
+"Morgan Stanley:PT-JR045977",
 "Morgan Stanley:PT-JR046036",
 "Morgan Stanley:PT-JR046069",
 "Morgan Stanley:PT-JR046094",
@@ -21825,10 +21827,12 @@
 "Morgan Stanley:PT-JR047448",
 "Morgan Stanley:PT-JR047472",
 "Morgan Stanley:PT-JR047473",
+"Morgan Stanley:PT-JR047539",
 "Morgan Stanley:PT-JR047572",
 "Morgan Stanley:PT-JR047652",
 "Morgan Stanley:PT-JR047657",
 "Morgan Stanley:PT-JR047661",
+"Morgan Stanley:PT-JR047771",
 "Morgan Stanley:PT-JR047780",
 "Morgan Stanley:PT-JR047808",
 "Moring AI:5086190",
@@ -27338,9 +27342,7 @@
 "Palo Alto Networks:JR-025712",
 "Palo Alto Networks:JR-025766",
 "Palo Alto Networks:JR-025787",
-"Palo Alto Networks:JR-025812",
 "Palo Alto Networks:JR-025840",
-"Palo Alto Networks:JR-025841",
 "Palo Alto Networks:JR-025842",
 "Palo Alto Networks:JR-025855",
 "Palo Alto Networks:JR-025856",
@@ -28480,6 +28482,7 @@
 "Pylon:4903494",
 "Pylon:4903495",
 "Pylon:5027510",
+"Pylon:5376710",
 "Q-CTRL:112dfc16-dc30-49e5-b70d-a10458efb7a3",
 "Q-CTRL:4938b98e-d573-4f2f-9f3b-b7f21d55cc22",
 "Q-CTRL:595c2541-a87c-4a4b-bca2-142b54cb76bb",
@@ -28616,6 +28619,7 @@
 "Qualcomm:3096765",
 "Qualcomm:3096822",
 "Qualcomm:3096828",
+"Qualcomm:3096953",
 "Qualcomm:3096958",
 "Qualcomm:3096978",
 "Qualcomm:3097094",
@@ -29636,6 +29640,7 @@
 "Robinhood:8458185",
 "Robinhood:8458813",
 "Robinhood:8463606",
+"Robinhood:8464636",
 "Robinhood:8469139",
 "Robinhood:8469234",
 "Robinhood:8469242",
@@ -31404,6 +31409,7 @@
 "Snap:R0044935",
 "Snap:R0045213",
 "Snap:R0045397",
+"Snap:R0045544",
 "Snap:R0045588",
 "Snap:R0045907",
 "Snap:R0046055",
@@ -31462,6 +31468,7 @@
 "Snap:R0047403",
 "Snap:R0047425",
 "Snap:R0047426",
+"Snap:R0047431",
 "Snap:R0047473",
 "Snap:R0047474",
 "Snap:R0047479",
@@ -31489,6 +31496,7 @@
 "Snap:R0047719",
 "Snap:R0047723",
 "Snap:R0047724",
+"Snap:R0047731",
 "Snap:R0047732",
 "Snap:R0047734",
 "Snap:R0047736",
@@ -31502,6 +31510,7 @@
 "Snap:R0047779",
 "Snap:R0047780",
 "Snap:R0047792",
+"Snap:R0047821",
 "Snapchat:4851330",
 "Snapchat:4911760",
 "Sniffspot:5034768",
@@ -32789,6 +32798,10 @@
 "Super:5319640",
 "Super:5371050",
 "SuperApp:5376606",
+"SuperApp:5376608",
+"SuperApp:5376609",
+"SuperApp:5376610",
+"SuperApp:5376611",
 "SuperApp:5376612",
 "SuperKalam:64552",
 "SuperKalam:66031",
@@ -36162,6 +36175,7 @@
 "Zoox:0f3ea839-5cc1-466f-907c-3d2c935c20b8",
 "Zoox:0f42ac76-3821-4805-8b59-446477d1e1db",
 "Zoox:116fa648-0397-47b5-a7ab-08d7f96594b3",
+"Zoox:1374b34a-e0b0-463a-805f-f6b7a32b38cb",
 "Zoox:1394e247-f0fe-47eb-bafd-f2e26ac50138",
 "Zoox:15b6716e-5b08-4e04-a0c7-00532b82fa69",
 "Zoox:170c22c2-24f8-4163-a007-45dec5bdb902",
@@ -38723,7 +38737,7 @@
 "jobs": []
 },
 "abbott-laboratories": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Abbott Laboratories",
@@ -39477,7 +39491,7 @@
 "jobs": []
 },
 "agave-api": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Agave API",
@@ -39553,7 +39567,7 @@
 ]
 },
 "ai-sales-2": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "aios-tech": {
@@ -39672,7 +39686,7 @@
 ]
 },
 "airbnb": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Airbnb",
@@ -40351,7 +40365,7 @@
 ]
 },
 "alpaca-health-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Alpaca Health",
@@ -42274,30 +42288,8 @@
 "jobs": []
 },
 "ashbyhq": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
-{
-"company": "Ashby",
-"id": "5376667",
-"title": "Solutions Engineer, Startup Programs",
-"location": "Remote (Canada, United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5376667-solutions-engineer-startup-programs",
-"posted": "2026-12-19T00:20:51Z",
-"pay": "$220k \u2013 $280k",
-"no_sponsor": false
-},
-{
-"company": "Ashby",
-"id": "5376666",
-"title": "Director of Recruiting Operations Consulting",
-"location": "Remote (Canada, United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5376666-director-of-recruiting-operations-consulting",
-"posted": "2026-12-19T00:20:38Z",
-"pay": "$175k \u2013 $235k",
-"no_sponsor": false
-},
 {
 "company": "Ashby",
 "id": "5366492",
@@ -42495,11 +42487,33 @@
 "posted": "2026-11-16T00:21:03Z",
 "pay": "$320k \u2013 $407k",
 "no_sponsor": false
+},
+{
+"company": "Ashby",
+"id": "5067552",
+"title": "Senior Security Platform Engineer - Secure Delivery",
+"location": "Remote (Canada, United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5067552-senior-security-platform-engineer-secure-delivery",
+"posted": "2026-11-14T00:21:11Z",
+"pay": "$178k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Ashby",
+"id": "5067551",
+"title": "Senior Security Platform Engineer - Secure Delivery",
+"location": "Remote (United Kingdom)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5067551-senior-security-platform-engineer-secure-delivery",
+"posted": "2026-11-14T00:21:08Z",
+"pay": "\u20ac108k \u2013 \u20ac145k",
+"no_sponsor": false
 }
 ]
 },
 "assemblyai-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "AssemblyAI",
@@ -42890,7 +42904,7 @@
 ]
 },
 "avalon-healthcare-solutions-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Avalon Healthcare Solutions",
@@ -43038,8 +43052,141 @@
 ]
 },
 "avela-ed": {
-"fetched": "2026-12-20",
-"jobs": []
+"fetched": "2026-12-21",
+"jobs": [
+{
+"company": "Avela",
+"id": "5300127",
+"title": "NA Customer Success Manager",
+"location": "Raleigh; South Jordan",
+"remote": false,
+"url": "https://wellfound.com/jobs/5300127-na-customer-success-manager",
+"posted": "2026-12-09T12:11:06Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5350447",
+"title": "Project Manager, Client Onboarding & Automation",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5350447-project-manager-client-onboarding-automation",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$70k \u2013 $75k",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5325365",
+"title": "Sr. Enterprise Account Executive",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5325365-sr-enterprise-account-executive",
+"posted": "2026-12-07T21:27:53Z",
+"pay": "$130k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5248658",
+"title": "B2B Mid-Market Account Executive..",
+"location": "Remote; Beaverton",
+"remote": true,
+"url": "https://wellfound.com/jobs/5248658-b2b-mid-market-account-executive",
+"posted": "2026-12-04T23:46:05Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5153962",
+"title": "Senior Risk Intelligence Analyst",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5153962-senior-risk-intelligence-analyst",
+"posted": "2026-12-01T21:06:32Z",
+"pay": "$60k \u2013 $95k",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5148887",
+"title": "Marketing Internship - Summer 2027",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5148887-marketing-internship-summer-2027",
+"posted": "2026-11-26T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5175526",
+"title": "GTM AI Engineer",
+"location": "California",
+"remote": false,
+"url": "https://wellfound.com/jobs/5175526-gtm-ai-engineer",
+"posted": "2026-11-23T00:00:00Z",
+"pay": "$202k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5136726",
+"title": "Inside Sales Account Executive (Mid-Market)",
+"location": "Remote; San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5136726-inside-sales-account-executive-mid-market",
+"posted": "2026-11-21T06:25:46Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5131900",
+"title": "Global Account Manager",
+"location": "Remote; Ballerup",
+"remote": true,
+"url": "https://wellfound.com/jobs/5131900-global-account-manager",
+"posted": "2026-11-20T11:45:25Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5131050",
+"title": "Manager,  Commercial Sales Engineering",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5131050-manager-commercial-sales-engineering",
+"posted": "2026-11-20T11:36:41Z",
+"pay": "$131k \u2013 $174k",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5279146",
+"title": "Analytics Engineer",
+"location": "Washington DC",
+"remote": false,
+"url": "https://wellfound.com/jobs/5279146-analytics-engineer",
+"posted": "2026-11-06T23:48:19Z",
+"pay": "$130k \u2013 $145k",
+"no_sponsor": false
+},
+{
+"company": "Avela",
+"id": "5308867",
+"title": "Software Engineer",
+"location": "California",
+"remote": false,
+"url": "https://wellfound.com/jobs/5308867-software-engineer",
+"posted": "2026-10-30T21:45:14Z",
+"pay": "$100k \u2013 $130k",
+"no_sponsor": false
+}
+]
 },
 "awear-ai": {
 "fetched": "2026-12-21",
@@ -43199,7 +43346,7 @@
 ]
 },
 "bask-health": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Bask Health",
@@ -43796,7 +43943,7 @@
 ]
 },
 "bitwarden": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Bitwarden",
@@ -43840,6 +43987,17 @@
 "url": "https://wellfound.com/jobs/5269128-senior-product-manager-admin-msp",
 "posted": "2026-12-09T21:13:17Z",
 "pay": "$200k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Bitwarden",
+"id": "5269127",
+"title": "IT Operations Engineer",
+"location": "Remote (United States)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5269127-it-operations-engineer",
+"posted": "2026-12-09T21:13:16Z",
+"pay": "$130k \u2013 $130k",
 "no_sponsor": false
 },
 {
@@ -44326,7 +44484,7 @@
 ]
 },
 "brave": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Brave",
@@ -44386,7 +44544,7 @@
 ]
 },
 "braze": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Braze",
@@ -44611,7 +44769,7 @@
 ]
 },
 "breezeway": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "brex": {
@@ -44619,7 +44777,7 @@
 "jobs": []
 },
 "briidgeone": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Briidge.one",
@@ -45138,7 +45296,7 @@
 ]
 },
 "capgemini": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Capgemini",
@@ -45719,7 +45877,7 @@
 "jobs": []
 },
 "checkhq": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Check",
@@ -46037,7 +46195,7 @@
 ]
 },
 "cipherschools": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "CipherSchools",
@@ -47040,7 +47198,7 @@
 ]
 },
 "clever": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "clio-cloud-based-legal-technology": {
@@ -47543,30 +47701,8 @@
 ]
 },
 "cloudflare": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
-{
-"company": "Cloudflare",
-"id": "5376775",
-"title": "Senior Majors Account Executive - San Francisco/Bay Area (Frontier AI)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5376775-senior-majors-account-executive-san-francisco-bay-area-frontier-ai",
-"posted": "2026-12-16T14:06:11Z",
-"pay": "$360k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Cloudflare",
-"id": "5376635",
-"title": "Senior Product Manager, Containers",
-"location": "Austin; New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5376635-senior-product-manager-containers",
-"posted": "2026-12-17T04:52:39Z",
-"pay": "$172k \u2013 $224k",
-"no_sponsor": false
-},
 {
 "company": "Cloudflare",
 "id": "5376448",
@@ -47763,6 +47899,28 @@
 "url": "https://wellfound.com/jobs/5320767-senior-product-manager-wallets",
 "posted": "2026-12-08T00:00:00Z",
 "pay": "$179k \u2013 $224k",
+"no_sponsor": false
+},
+{
+"company": "Cloudflare",
+"id": "5314347",
+"title": "Systems Engineer",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5314347-systems-engineer",
+"posted": "2026-12-11T20:55:56Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Cloudflare",
+"id": "5311418",
+"title": "Senior Customer Engineer, Majors",
+"location": "Chicago; Minnesota",
+"remote": false,
+"url": "https://wellfound.com/jobs/5311418-senior-customer-engineer-majors",
+"posted": "2026-12-10T11:16:29Z",
+"pay": "",
 "no_sponsor": false
 }
 ]
@@ -48020,7 +48178,7 @@
 ]
 },
 "code-for-america": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Code for America",
@@ -48058,7 +48216,7 @@
 ]
 },
 "codepath-org": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "coder-3": {
@@ -49336,7 +49494,7 @@
 ]
 },
 "credx-3": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "CredX",
@@ -49566,8 +49724,19 @@
 ]
 },
 "crossk-worldwide": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5377005",
+"title": "Co-Founder & Chief Operating Officer (COO) \u2013 Enterprise Delivery, Customer Success & Business Operations",
+"location": "Remote; Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377005-co-founder-chief-operating-officer-coo-enterprise-delivery-customer-success-business-operations",
+"posted": "2026-12-21T10:25:51Z",
+"pay": "0.75% \u2013 1.0%",
+"no_sponsor": false
+},
 {
 "company": "CROSSK - Creator of Whitebrinjal",
 "id": "5376899",
@@ -49775,17 +49944,6 @@
 "url": "https://wellfound.com/jobs/4791958-co-founder-capital-strategic-finance-fundraising-institutional-partnerships-commercial-strategy-company-building-equity-only",
 "posted": "2026-12-17T22:17:47Z",
 "pay": "4.0% \u2013 5.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5101714",
-"title": "Executive Assistant to the Founder | Founder\u2019s Office, Executive Operations & AI Intelligence",
-"location": "Remote; Delhi; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5101714-executive-assistant-to-the-founder-founder-s-office-executive-operations-ai-intelligence",
-"posted": "2026-12-10T16:17:17Z",
-"pay": "1.0% \u2013 1.5%",
 "no_sponsor": false
 }
 ]
@@ -51247,7 +51405,7 @@
 ]
 },
 "dealpath": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "dearhiringmanager-io": {
@@ -52853,7 +53011,7 @@
 ]
 },
 "eightsleep": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Eight Sleep",
@@ -53806,11 +53964,11 @@
 ]
 },
 "endor-labs": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "enigma-data": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "enurgen": {
@@ -53960,7 +54118,7 @@
 ]
 },
 "evonaireinc": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Evonaire",
@@ -54050,7 +54208,7 @@
 "jobs": []
 },
 "fairwai-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "FairwAI",
@@ -54657,7 +54815,7 @@
 ]
 },
 "fictiv": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "fieldguide": {
@@ -54886,7 +55044,7 @@
 ]
 },
 "figma-com": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Figma",
@@ -55182,7 +55340,7 @@
 ]
 },
 "first-gen-financial": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "First Gen Financial",
@@ -55193,28 +55351,6 @@
 "url": "https://wellfound.com/jobs/5319405-corporate-recruiter",
 "posted": "2026-12-15T20:27:54Z",
 "pay": "$75k \u2013 $85k",
-"no_sponsor": false
-},
-{
-"company": "First Gen Financial",
-"id": "3737937",
-"title": "Customer Success Manager - Payroll Specialist",
-"location": "Remote (United States); Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/3737937-customer-success-manager-payroll-specialist",
-"posted": "2026-12-13T21:36:38Z",
-"pay": "$60k \u2013 $75k",
-"no_sponsor": false
-},
-{
-"company": "First Gen Financial",
-"id": "3991755",
-"title": "Customer Success Manager",
-"location": "Remote (United States); Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/3991755-customer-success-manager",
-"posted": "2026-12-13T21:32:44Z",
-"pay": "$60k \u2013 $75k",
 "no_sponsor": false
 },
 {
@@ -55248,6 +55384,39 @@
 "url": "https://wellfound.com/jobs/4505677-director-of-finance",
 "posted": "2026-11-16T19:22:47Z",
 "pay": "$150k \u2013 $160k",
+"no_sponsor": false
+},
+{
+"company": "First Gen Financial",
+"id": "3737937",
+"title": "Customer Success Manager - Payroll Specialist",
+"location": "Remote (United States); Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/3737937-customer-success-manager-payroll-specialist",
+"posted": "2026-11-13T21:36:13Z",
+"pay": "$60k \u2013 $75k",
+"no_sponsor": false
+},
+{
+"company": "First Gen Financial",
+"id": "3991755",
+"title": "Customer Success Manager",
+"location": "Remote (United States); Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/3991755-customer-success-manager",
+"posted": "2026-11-13T21:32:54Z",
+"pay": "$60k \u2013 $75k",
+"no_sponsor": false
+},
+{
+"company": "First Gen Financial",
+"id": "4452769",
+"title": "Business Engineer",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/4452769-business-engineer",
+"posted": "2026-10-21T16:30:40Z",
+"pay": "$80k \u2013 $80k",
 "no_sponsor": false
 }
 ]
@@ -55773,7 +55942,7 @@
 ]
 },
 "flipcx": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "flox-dev": {
@@ -56261,7 +56430,7 @@
 "jobs": []
 },
 "foxo-2": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "FOXO",
@@ -59542,7 +59711,7 @@
 ]
 },
 "hey-mirza": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Mirza",
@@ -62058,7 +62227,7 @@
 ]
 },
 "karnival": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "kepler": {
@@ -63420,7 +63589,7 @@
 ]
 },
 "lightfield-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Lightfield",
@@ -63476,44 +63645,11 @@
 "posted": "2026-11-11T00:55:33Z",
 "pay": "$300k \u2013 $400k",
 "no_sponsor": false
-},
-{
-"company": "Lightfield",
-"id": "4875259",
-"title": "Research Scientist (Staff+)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4875259-research-scientist-staff",
-"posted": "2026-10-21T23:57:05Z",
-"pay": "$220k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Lightfield",
-"id": "4875258",
-"title": "Applied Researcher (Staff+)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4875258-applied-researcher-staff",
-"posted": "2026-10-21T23:57:04Z",
-"pay": "$220k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Lightfield",
-"id": "4875257",
-"title": "Deployment Strategist",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4875257-deployment-strategist",
-"posted": "2026-10-21T23:57:00Z",
-"pay": "$170k \u2013 $250k",
-"no_sponsor": false
 }
 ]
 },
 "lilt": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "LILT",
@@ -63828,7 +63964,7 @@
 "jobs": []
 },
 "liveramp": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "LiveRamp",
@@ -64286,7 +64422,7 @@
 "jobs": []
 },
 "luna-24": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "LUNA",
@@ -64815,7 +64951,7 @@
 ]
 },
 "manual-2-ai": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Manual 2 AI",
@@ -64853,7 +64989,7 @@
 ]
 },
 "manufex": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Manufex",
@@ -66398,7 +66534,7 @@
 ]
 },
 "metabase": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Metabase",
@@ -66436,7 +66572,7 @@
 ]
 },
 "meter-2": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Meter",
@@ -69658,19 +69794,8 @@
 ]
 },
 "nex-7": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
-{
-"company": "Nex",
-"id": "5377253",
-"title": "Supply Delivery Manager",
-"location": "Hong Kong; San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5377253-supply-delivery-manager",
-"posted": "2026-12-21T11:21:58Z",
-"pay": "",
-"no_sponsor": false
-},
 {
 "company": "Nex",
 "id": "5348580",
@@ -69878,6 +70003,17 @@
 "url": "https://wellfound.com/jobs/4895686-associate-producer-motion-based-games",
 "posted": "2026-10-26T08:24:16Z",
 "pay": "$85k \u2013 $115k",
+"no_sponsor": false
+},
+{
+"company": "Nex",
+"id": "4881298",
+"title": "Summer 2027 | UI Motion Artist Intern",
+"location": "Remote (United States); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/4881298-summer-2027-ui-motion-artist-intern",
+"posted": "2026-10-22T20:24:37Z",
+"pay": "",
 "no_sponsor": false
 }
 ]
@@ -73084,7 +73220,7 @@
 ]
 },
 "pandadoc": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "PandaDoc",
@@ -75232,8 +75368,19 @@
 ]
 },
 "pylon-17": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
+{
+"company": "Pylon",
+"id": "5376710",
+"title": "Sales Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376710-sales-engineer",
+"posted": "2026-12-19T00:53:51Z",
+"pay": "$155k \u2013 $195k",
+"no_sponsor": false
+},
 {
 "company": "Pylon",
 "id": "5008771",
@@ -75993,7 +76140,7 @@
 ]
 },
 "raise-robotics-2": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Raise Robotics",
@@ -77071,7 +77218,7 @@
 "jobs": []
 },
 "robinhood": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Robinhood",
@@ -78743,7 +78890,7 @@
 ]
 },
 "sentilink": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "SentiLink",
@@ -78968,7 +79115,7 @@
 ]
 },
 "servicetitan-2": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "ServiceTitan",
@@ -79478,7 +79625,7 @@
 ]
 },
 "shiftsmart": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Shiftsmart",
@@ -81722,7 +81869,7 @@
 ]
 },
 "standardbots": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Standard Bots",
@@ -82324,7 +82471,7 @@
 ]
 },
 "stepsecurity": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "StepSecurity",
@@ -83680,7 +83827,7 @@
 ]
 },
 "tabs-8": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Tabs",
@@ -84362,7 +84509,7 @@
 ]
 },
 "tensorpass": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "TensorPass",
@@ -84625,7 +84772,7 @@
 ]
 },
 "tesla-motors": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Tesla",
@@ -84888,7 +85035,7 @@
 ]
 },
 "the-college-board": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "College Board",
@@ -85512,7 +85659,7 @@
 ]
 },
 "thresh-consulting": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Thresh Consulting",
@@ -86316,7 +86463,7 @@
 ]
 },
 "traba-work": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Traba",
@@ -86415,6 +86562,17 @@
 "url": "https://wellfound.com/jobs/5154579-pcb-rework-technician",
 "posted": "2026-12-02T00:36:16Z",
 "pay": "",
+"no_sponsor": false
+},
+{
+"company": "Traba",
+"id": "4622553",
+"title": "Customer On-Site - Minneapolis, MN",
+"location": "Minneapolis",
+"remote": false,
+"url": "https://wellfound.com/jobs/4622553-customer-on-site-minneapolis-mn",
+"posted": "2026-11-25T00:32:36Z",
+"pay": "$50k \u2013 $70k",
 "no_sponsor": false
 },
 {
@@ -86983,7 +87141,7 @@
 ]
 },
 "trunk-tools": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Trunk Tools",
@@ -87790,7 +87948,7 @@
 "jobs": []
 },
 "vannevar-labs": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "vdart-7": {
@@ -89083,7 +89241,7 @@
 ]
 },
 "vestwell": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Vestwell",
@@ -90381,7 +90539,7 @@
 ]
 },
 "waymo": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Waymo",
@@ -91896,7 +92054,7 @@
 ]
 },
 "yipitdata": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "YipitData",
@@ -92318,7 +92476,7 @@
 ]
 },
 "zenefits": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "zentrades-3": {
@@ -92788,6 +92946,88 @@
 "url": "https://wellfound.com/jobs/5187703-general-application",
 "posted": "2026-12-03T19:12:28Z",
 "pay": "$130k \u2013 $210k",
+"no_sponsor": false
+}
+]
+},
+"superapp-3": {
+"fetched": "2026-12-21",
+"jobs": [
+{
+"company": "SuperApp",
+"id": "5376612",
+"title": "Software Engineer - Frontend",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376612-software-engineer-frontend",
+"posted": "2026-12-18T21:45:48Z",
+"pay": "$160k \u2013 $185k",
+"no_sponsor": false
+},
+{
+"company": "SuperApp",
+"id": "5376611",
+"title": "Solution Engineer (Early to Mid Level)",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376611-solution-engineer-early-to-mid-level",
+"posted": "2026-12-18T21:45:47Z",
+"pay": "\u20b923.52L \u2013 \u20b928.81L",
+"no_sponsor": false
+},
+{
+"company": "SuperApp",
+"id": "5376610",
+"title": "Software Engineer, Backend (Early Careers)",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376610-software-engineer-backend-early-careers",
+"posted": "2026-12-18T21:45:46Z",
+"pay": "\u20b928L \u2013 \u20b930.8L",
+"no_sponsor": false
+},
+{
+"company": "SuperApp",
+"id": "5376609",
+"title": "Software Engineer, Full-Stack (Early Careers)",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376609-software-engineer-full-stack-early-careers",
+"posted": "2026-12-18T21:45:45Z",
+"pay": "\u20b928L \u2013 \u20b930.8L",
+"no_sponsor": false
+},
+{
+"company": "SuperApp",
+"id": "5376608",
+"title": "Software Engineer, Backend Core Services (Mid Level)",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376608-software-engineer-backend-core-services-mid-level",
+"posted": "2026-12-18T21:45:44Z",
+"pay": "\u20b928L \u2013 \u20b930.8L",
+"no_sponsor": false
+},
+{
+"company": "SuperApp",
+"id": "5376607",
+"title": "Executive Assistant",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376607-executive-assistant",
+"posted": "2026-12-18T21:45:43Z",
+"pay": "$120k \u2013 $145k",
+"no_sponsor": false
+},
+{
+"company": "SuperApp",
+"id": "5376606",
+"title": "Software Engineer - Early Careers",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376606-software-engineer-early-careers",
+"posted": "2026-12-18T21:45:41Z",
+"pay": "$145k \u2013 $145k",
 "no_sponsor": false
 }
 ]
