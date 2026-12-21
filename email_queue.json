@@ -1,7 +1,585 @@
 {
-"jobs": {},
+"jobs": {
+"Amazon:10634067": {
+"id": "10634067",
+"title": "SDE II, EE Experiences, Progressive Discovery and Monetization",
+"location": "Bengaluru, Karnataka, IND",
+"remote": false,
+"url": "https://www.amazon.jobs/en/jobs/10634067/sde-ii-ee-experiences-progressive-discovery-and-monetization",
+"company": "Amazon",
+"role": "engineering"
+},
+"Amazon:10634232": {
+"id": "10634232",
+"title": "Software Dev Engineer II, Amazon Freight",
+"location": "Hyderabad, Telangana, IND",
+"remote": false,
+"url": "https://www.amazon.jobs/en/jobs/10634232/software-dev-engineer-ii-amazon-freight",
+"company": "Amazon",
+"role": "engineering"
+},
+"Arista Networks:744000168259197": {
+"id": "744000168259197",
+"title": "Software Engineer Graduate 2026/2027",
+"location": "Dublin, County Dublin, ie",
+"remote": false,
+"url": "https://jobs.smartrecruiters.com/aristanetworks/744000168259197",
+"posted": "2026-12-21T15:34:39Z",
+"company": "Arista Networks",
+"role": "engineering",
+"london": true
+},
+"Apple:200690088": {
+"id": "200690088",
+"title": "Software Development Engineer - Test",
+"location": "Hyderabad",
+"remote": false,
+"url": "https://jobs.apple.com/en-in/details/200690088/software-development-engineer-test?team=SFTWR",
+"posted": "2026-12-21T12:54:26Z",
+"company": "Apple",
+"role": "engineering"
+},
+"Cerebras Systems:9cbc404d-6da2-4e08-8028-950d842d6abc": {
+"id": "9cbc404d-6da2-4e08-8028-950d842d6abc",
+"title": "Director of Product, Self-Service Neocloud",
+"location": "Sunnyvale, CA",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/cerebras/9cbc404d-6da2-4e08-8028-950d842d6abc",
+"posted": "2026-12-21T15:31:18Z",
+"company": "Cerebras Systems",
+"role": "product",
+"us_h1b": true
+},
+"Checkout.com:356fd3b3-29bb-4cc8-8065-5885e6c12f0f": {
+"id": "356fd3b3-29bb-4cc8-8065-5885e6c12f0f",
+"title": "Senior Software Engineer I",
+"location": "Tallinn",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/checkout.com/356fd3b3-29bb-4cc8-8065-5885e6c12f0f",
+"posted": "2026-12-21T14:05:11Z",
+"company": "Checkout.com",
+"role": "engineering",
+"london": true
+},
+"Clay:6b17834a-f98b-47e7-a87a-303a705b6618": {
+"id": "6b17834a-f98b-47e7-a87a-303a705b6618",
+"title": "GTM Engineer - Systems and Infrastructure",
+"location": "New York",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/claylabs/6b17834a-f98b-47e7-a87a-303a705b6618",
+"posted": "2026-12-21T14:06:40Z",
+"company": "Clay",
+"role": "engineering",
+"us_h1b": true
+},
+"Citi:261015226": {
+"id": "261015226",
+"title": "Automation Developer",
+"location": "PUNE, Mah\u0101r\u0101shtra, India",
+"remote": false,
+"url": "https://citi.eightfold.ai/careers/job/859039424523",
+"posted": "2026-12-21T00:00:00Z",
+"company": "Citi",
+"role": "engineering"
+},
+"Elastic:8500543": {
+"id": "8500543",
+"title": "Senior Solutions Architect",
+"location": "Germany",
+"remote": false,
+"url": "https://jobs.elastic.co/jobs?gh_jid=8500543&gh_jid=8500543",
+"posted": "2026-12-21T14:09:46Z",
+"company": "Elastic",
+"role": "engineering",
+"london": true
+},
+"EPAM Systems:bltbl6wlpej87m503l2": {
+"id": "bltbl6wlpej87m503l2",
+"title": "Lead / Senior Security System Engineer - DevSecops",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/bltbl6wlpej87m503l2_en",
+"company": "EPAM Systems",
+"role": "security"
+},
+"EPAM Systems:bltovr8fn9tb7a1fqv4": {
+"id": "bltovr8fn9tb7a1fqv4",
+"title": "Lead Security System Engineer - Vulnerability Management with Python",
+"location": "Hyderabad",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/bltovr8fn9tb7a1fqv4_en",
+"company": "EPAM Systems",
+"role": "security"
+},
+"EPAM Systems:blt224zlnsh25l0jwd0": {
+"id": "blt224zlnsh25l0jwd0",
+"title": "Senior Security System Engineer - Application Security Testing",
+"location": "Pune",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/blt224zlnsh25l0jwd0_en",
+"company": "EPAM Systems",
+"role": "security"
+},
+"EPAM Systems:blt81nygwns7x8bxa44": {
+"id": "blt81nygwns7x8bxa44",
+"title": "Senior Security System Engineer - Vulnerability Management / EASM",
+"location": "Pune",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/blt81nygwns7x8bxa44_en",
+"company": "EPAM Systems",
+"role": "security"
+},
+"EPAM Systems:bltr7u0mvxb3mgjpd9v": {
+"id": "bltr7u0mvxb3mgjpd9v",
+"title": "Lead / Senior Security System Engineer - Application Security",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/bltr7u0mvxb3mgjpd9v_en",
+"company": "EPAM Systems",
+"role": "security"
+},
+"EPAM Systems:bltzz3ez6jwn3iv3f6q": {
+"id": "bltzz3ez6jwn3iv3f6q",
+"title": "Senior Security Testing Engineer - Penetration Testing",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/bltzz3ez6jwn3iv3f6q_en",
+"company": "EPAM Systems",
+"role": "security"
+},
+"EPAM Systems:bltzec9val3l8g9eqoi": {
+"id": "bltzec9val3l8g9eqoi",
+"title": "Senior Software Developer - Java with Azure",
+"location": "Pune",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/bltzec9val3l8g9eqoi_en",
+"company": "EPAM Systems",
+"role": "engineering"
+},
+"EPAM Systems:bltfj6hpnzdlp8iq3b1": {
+"id": "bltfj6hpnzdlp8iq3b1",
+"title": "Senior Software Engineer - BRAZE",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/bltfj6hpnzdlp8iq3b1_en",
+"company": "EPAM Systems",
+"role": "engineering"
+},
+"EPAM Systems:blte59qy1nxbtn57wey": {
+"id": "blte59qy1nxbtn57wey",
+"title": "Lead Software Engineer - BRAZE",
+"location": "Gurgaon",
+"remote": false,
+"url": "https://careers.epam.com/en/vacancy/blte59qy1nxbtn57wey_en",
+"company": "EPAM Systems",
+"role": "engineering"
+},
+"GitLab:8977372002": {
+"id": "8977372002",
+"title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
+"location": "Remote, Poland",
+"remote": true,
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002",
+"posted": "2026-12-21T14:29:48Z",
+"company": "GitLab",
+"role": "engineering",
+"london": true
+},
+"GitLab:8977328002": {
+"id": "8977328002",
+"title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+"location": "Remote, Poland",
+"remote": true,
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8977328002",
+"posted": "2026-12-21T14:17:33Z",
+"company": "GitLab",
+"role": "engineering",
+"london": true
+},
+"GitLab:8977395002": {
+"id": "8977395002",
+"title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+"location": "Remote, Poland",
+"remote": true,
+"url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002",
+"posted": "2026-12-21T15:01:46Z",
+"company": "GitLab",
+"role": "engineering",
+"london": true
+},
+"IBM:e645dd16a22d5c08f27cd7907dd4b8279c7b2f7386c387571cde6dc4966b140d": {
+"id": "e645dd16a22d5c08f27cd7907dd4b8279c7b2f7386c387571cde6dc4966b140d",
+"title": "Data Engineer-Data Platforms-Snowflake",
+"location": "Bangalore, India",
+"remote": false,
+"url": "https://careers.ibm.com/careers/JobDetail?jobId=147160",
+"posted": "2026-12-21",
+"company": "IBM",
+"role": "engineering"
+},
+"IBM:4769853bfb67d513209f19fdcd764adce06508c8418909a0e811110e15e86757": {
+"id": "4769853bfb67d513209f19fdcd764adce06508c8418909a0e811110e15e86757",
+"title": "Security Consultant-Data Security",
+"location": "MUMBAI, India",
+"remote": false,
+"url": "https://careers.ibm.com/careers/JobDetail?jobId=150516",
+"posted": "2026-12-21",
+"company": "IBM",
+"role": "security"
+},
+"Google:140789892647920326": {
+"id": "140789892647920326",
+"title": "Software Engineer Manager, Commerce Infrastructure, Health and Home",
+"location": "Bengaluru, Karnataka, India",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/140789892647920326",
+"company": "Google",
+"role": "engineering"
+},
+"Google:97298435333333702": {
+"id": "97298435333333702",
+"title": "Product Manager, Payments Risk Management",
+"location": "Hyderabad, Telangana, India",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/97298435333333702",
+"company": "Google",
+"role": "product"
+},
+"Google:93841433336652486": {
+"id": "93841433336652486",
+"title": "Senior Software Engineer, Search Intelligence",
+"location": "Bengaluru, Karnataka, India",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/93841433336652486",
+"company": "Google",
+"role": "engineering"
+},
+"Google:86382346453820102": {
+"id": "86382346453820102",
+"title": "Staff Software Engineer, Accelerators Systems Platforms Software Architect",
+"location": "Sunnyvale, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/86382346453820102",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Google:118690533563343558": {
+"id": "118690533563343558",
+"title": "Software Engineer Manager II, Rack, Power and Cooling Systems",
+"location": "Sunnyvale, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/118690533563343558",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"MongoDB:8306655": {
+"id": "8306655",
+"title": "Senior Software Engineer",
+"location": "Dublin, Ireland",
+"remote": false,
+"url": "https://www.mongodb.com/careers/job/?gh_jid=8306655",
+"posted": "2026-12-21T14:40:15Z",
+"company": "MongoDB",
+"role": "engineering",
+"london": true
+},
+"n8n:8efd42da-94f8-4623-bdde-795edec5ce86": {
+"id": "8efd42da-94f8-4623-bdde-795edec5ce86",
+"title": "Deployment Strategist | Remote | Europe",
+"location": "Berlin, Germany",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/n8n/8efd42da-94f8-4623-bdde-795edec5ce86",
+"posted": "2026-12-21T14:29:07Z",
+"company": "n8n",
+"role": "science",
+"london": true
+},
+"Millennium:REQ-31357": {
+"id": "REQ-31357",
+"title": "Full Stack Developer \u2013 Equities Trading Technology",
+"location": "London, United Kingdom",
+"remote": false,
+"url": "https://mlp.eightfold.ai/careers/job/755959006437",
+"posted": "2026-10-01T00:00:00Z",
+"company": "Millennium",
+"role": "engineering",
+"london": true
+},
+"Optiver:8732657002": {
+"id": "8732657002",
+"title": "SoC Architect",
+"location": "Amsterdam, North Holland, Netherlands",
+"remote": false,
+"url": "https://www.optiver.com/join-us/jobs/8732657002/?gh_jid=8732657002",
+"posted": "2026-12-21T13:12:29Z",
+"company": "Optiver",
+"role": "security",
+"london": true
+},
+"Netflix:JR44100": {
+"id": "JR44100",
+"title": "Site Reliability Engineer 5 (SRE)",
+"location": "Warsaw,Poland",
+"remote": false,
+"url": "https://explore.jobs.netflix.net/careers/job/790320063611",
+"posted": "2026-12-21T00:00:00Z",
+"company": "Netflix",
+"role": "engineering",
+"london": true
+},
+"Netflix:JR44099": {
+"id": "JR44099",
+"title": "Manager, Site Reliability Engineering (SRE)",
+"location": "Warsaw,Poland",
+"remote": false,
+"url": "https://explore.jobs.netflix.net/careers/job/790320063668",
+"posted": "2026-12-21T00:00:00Z",
+"company": "Netflix",
+"role": "engineering",
+"london": true
+},
+"JPMorgan Chase:210818429": {
+"id": "210818429",
+"title": "Senior Lead Infrastructure Engineer - HyperV and VMware Virtualization",
+"location": "LONDON, United Kingdom",
+"remote": false,
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818429",
+"posted": "2026-12-21",
+"company": "JPMorgan Chase",
+"role": "engineering",
+"london": true
+},
+"JPMorgan Chase:210818718": {
+"id": "210818718",
+"title": "Software Engineer III - Fullstack",
+"location": "Bengaluru, Karnataka, India",
+"remote": false,
+"url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818718",
+"posted": "2026-12-21",
+"company": "JPMorgan Chase",
+"role": "engineering"
+},
+"Qualcomm:3098630": {
+"id": "3098630",
+"title": "5G NR L2/L1 & RAN Development - Engineer / Sr Engineer",
+"location": "Hyderabad, Telang\u0101na, India",
+"remote": false,
+"url": "https://careers.qualcomm.com/careers/job/446721930436",
+"posted": "2026-12-21T00:00:00Z",
+"company": "Qualcomm",
+"role": "engineering"
+},
+"Stripe:8318745": {
+"id": "8318745",
+"title": "Backend Engineer, Datalake",
+"location": "Dublin",
+"remote": false,
+"url": "https://stripe.com/jobs/search?gh_jid=8318745",
+"posted": "2026-12-21T14:31:58Z",
+"company": "Stripe",
+"role": "engineering",
+"london": true
+},
+"Stripe:8488438": {
+"id": "8488438",
+"title": "Solutions Architect, Platforms",
+"location": "Madrid",
+"remote": false,
+"url": "https://stripe.com/jobs/search?gh_jid=8488438",
+"posted": "2026-12-21T14:21:17Z",
+"company": "Stripe",
+"role": "engineering",
+"london": true
+},
+"Oracle:354944": {
+"id": "354944",
+"title": "AI Platform & Strategy Intern",
+"location": "LONDON, United Kingdom",
+"remote": false,
+"url": "https://careers.oracle.com/en/sites/jobsearch/job/354944",
+"posted": "2026-12-21",
+"company": "Oracle",
+"role": "engineering",
+"london": true
+},
+"Oracle:354957": {
+"id": "354957",
+"title": "OCI & GPU/ AI Infrastructure Sales  - Customer Acceleration",
+"location": "LONDON, United Kingdom; DUBLIN, Ireland",
+"remote": false,
+"url": "https://careers.oracle.com/en/sites/jobsearch/job/354957",
+"posted": "2026-12-21",
+"company": "Oracle",
+"role": "engineering",
+"london": true
+},
+"Oracle:353991": {
+"id": "353991",
+"title": "Manager, Core Infrastructure Engineering",
+"location": "BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India",
+"remote": false,
+"url": "https://careers.oracle.com/en/sites/jobsearch/job/353991",
+"posted": "2026-12-15",
+"company": "Oracle",
+"role": "engineering"
+},
+"Oracle:353758": {
+"id": "353758",
+"title": "Senior Support Engineer",
+"location": "India",
+"remote": false,
+"url": "https://careers.oracle.com/en/sites/jobsearch/job/353758",
+"posted": "2026-12-11",
+"company": "Oracle",
+"role": "engineering"
+},
+"Udacity:8995225002": {
+"id": "8995225002",
+"title": "Tutor (External Contractor) - Android Developer with Kotlin Fundamentals Nanodegree",
+"location": "Remote",
+"remote": true,
+"url": "https://job-boards.greenhouse.io/udacity/jobs/8995225002",
+"posted": "2026-12-21T14:56:19Z",
+"company": "Udacity",
+"role": "engineering"
+},
+"UiPath:c3c597df-9a07-4e13-84d5-abe75f6c606b": {
+"id": "c3c597df-9a07-4e13-84d5-abe75f6c606b",
+"title": "Senior Principal Deployment Strategist",
+"location": "London",
+"remote": false,
+"url": "https://jobs.ashbyhq.com/uipath/c3c597df-9a07-4e13-84d5-abe75f6c606b",
+"posted": "2026-12-21T15:17:13Z",
+"company": "UiPath",
+"role": "science",
+"london": true
+},
+"Texas Instruments:25020660": {
+"id": "25020660",
+"title": "Product Marketing Engineer - Bi-directional GaN",
+"location": "Dallas, TX, United States",
+"remote": false,
+"url": "https://careers.ti.com/en/sites/CX/job/25020660",
+"posted": "2026-12-21",
+"company": "Texas Instruments",
+"role": "engineering",
+"us_h1b": true
+},
+"Wells Fargo:R-592112": {
+"id": "R-592112",
+"title": "Lead Software Engineer",
+"location": "CHARLOTTE, NC",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Lead-Software-Engineer_R-592112",
+"posted": "2026-12-21",
+"company": "Wells Fargo",
+"role": "engineering",
+"us_h1b": true
+},
+"Wells Fargo:R-593228": {
+"id": "R-593228",
+"title": "Lead Data Engineer",
+"location": "CHARLOTTE, NC",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Lead-Data-Engineer_R-593228",
+"posted": "2026-12-21",
+"company": "Wells Fargo",
+"role": "engineering",
+"us_h1b": true
+},
+"Wells Fargo:R-593710": {
+"id": "R-593710",
+"title": "Lead Software Engineer",
+"location": "Hyderabad, India",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer_R-593710",
+"posted": "2026-12-21",
+"company": "Wells Fargo",
+"role": "engineering"
+},
+"Wells Fargo:R-593714": {
+"id": "R-593714",
+"title": "Senior Software Engineer",
+"location": "Hyderabad, India",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer_R-593714",
+"posted": "2026-12-21",
+"company": "Wells Fargo",
+"role": "engineering"
+},
+"Wells Fargo:R-593704": {
+"id": "R-593704",
+"title": "Lead Software Engineer",
+"location": "Hyderabad, India",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer_R-593704",
+"posted": "2026-12-21",
+"company": "Wells Fargo",
+"role": "engineering"
+},
+"Wells Fargo:R-593716": {
+"id": "R-593716",
+"title": "Lead Software Engineer",
+"location": "Bengaluru, India",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Software-Engineer_R-593716-1",
+"posted": "2026-12-21",
+"company": "Wells Fargo",
+"role": "engineering"
+},
+"Wells Fargo:R-593365": {
+"id": "R-593365",
+"title": "Lead Java Software Engineer- Fixed Income Spread Technology",
+"location": "NEW YORK, NY",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/NEW-YORK-NY/Lead-Java-Software-Engineer--Fixed-Income-Spread-Technology_R-593365",
+"posted": "2026-12-21",
+"company": "Wells Fargo",
+"role": "engineering",
+"us_h1b": true
+},
+"Cogniify:4897417": {
+"company": "Cogniify",
+"id": "4897417",
+"title": "Machine Learning Engineer - USA (Remote)",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/4897417-machine-learning-engineer-usa-remote",
+"posted": "2026-12-21T08:10:13Z",
+"pay": "$119k \u2013 $131k",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+}
+},
 "contracts": {},
 "labs": {},
-"funded": {},
+"funded": {
+"UBIX|series a|2026-12-21": {
+"company": "UBIX",
+"round": "series a",
+"amount_m": 11.9,
+"date": "2026-12-21",
+"headline": "UBIX raises $11.9M Series A for AI storage push",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFFqbm1PVU5MRU43c0FPbl9iZFg0YllHYWtjRERxSjRJTkhQRW0zWkw3Wkh2cGNVbm8yMk9OTFJjd21ldFFIV3J5bkQxUElQZXpwNWNCZnlIc1FocWpNT1RSb012WlVsYV9wSFQwZ0V0QVB6RFZPSmNQeXhiTHlzRnA3eldBRzg?oc=5"
+],
+"source": "Dealroom",
+"first_seen": "2026-12-21",
+"tracked": "",
+"board": null,
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=UBIX%20founder",
+"x": "https://x.com/search?q=UBIX%20founder&f=user",
+"web": "https://www.google.com/search?q=UBIX%20startup"
+}
+}
+},
 "last_sent": "2026-12-21T13:04:31.286640+00:00"
 }
