@@ -689,6 +689,55 @@
    "who": "DigitalOcean",
    "link": "https://github.com/khu3086/flagship-inference-architecture/tree/master/docs",
    "note": "Expected pillars: kernels and precision (FP8/INT8/experimental FP4, SRAM vs HBM for long-context attention); distributed inference (TP/DP/PP/EP under the slow inter-node link, disaggregated prefill/decode, KV cache, prefix caching, continuous batching); resiliency and observability (cold starts for 100GB+ models, profiling, KPIs: TTFT, TPOT, ITL, tokens/sec/$). Give tradeoffs and alternatives. Your write-up: TensorRT-LLM on NVIDIA, SGLang/vLLM-ROCm on AMD, model-class-aware routing."
+  },
+  {
+   "c": "dsa",
+   "q": "Find the two values in an array whose sum is closest to zero. Explain the approach, write clean code, dry-run test cases.",
+   "who": "Nutanix MTS-2",
+   "link": null,
+   "note": null
+  },
+  {
+   "c": "be",
+   "q": "Design an optimal storage structure for a 100GB sparse file (~90% empty). Code write(offset, length, char[]) and read(offset, length) from scratch in a Google Doc, dry-run test cases and explain the memory layout.",
+   "who": "Nutanix MTS-2",
+   "link": null,
+   "note": null
+  },
+  {
+   "c": "be",
+   "q": "Given a ~3-page client-server codebase, make it thread-safe. Both sides have dependencies when closing a connection; a client may open unlimited connections but only N may execute concurrently.",
+   "who": "Nutanix MTS-2",
+   "link": null,
+   "note": "Follow-ups: how malloc works under the hood, write a semaphore, mutex vs spinlock, core Linux/OS internals."
+  },
+  {
+   "c": "be",
+   "q": "How does malloc work under the hood? Implement a semaphore. Mutex vs spinlock: when would you use each?",
+   "who": "Nutanix MTS-2",
+   "link": null,
+   "note": null
+  },
+  {
+   "c": "sd",
+   "q": "Design a distributed test execution system: N Linux user machines hold test binaries and run them on M Linux worker machines, with at most one test running per worker at a time.",
+   "who": "Nutanix MTS-2",
+   "link": null,
+   "note": "Scaled step by step: 1 user / 1 test / 1 worker, then 1 user / many tests / 1 worker, then many users / 1 test / 1 worker."
+  },
+  {
+   "c": "dsa",
+   "q": "Delete the current node of a singly linked list given only a pointer to that node.",
+   "who": "Nutanix MTS-2",
+   "link": null,
+   "note": "Quick problem asked in the hiring-manager round."
+  },
+  {
+   "c": "beh",
+   "q": "Hiring-manager round: deep dive into past projects with cross-questions, OS fundamentals (processes, memory, stack), design questions and behavioral fit.",
+   "who": "Nutanix MTS-2",
+   "link": null,
+   "note": null
   }
  ],
  "loops": [
@@ -848,6 +897,19 @@
     "Managerial: teamwork, ownership, problem approach"
    ],
    "out": "Bug Squash was the deciding gap: deep debugging and advanced language knowledge."
+  },
+  {
+   "co": "Nutanix: MTS-2 (SDE-2), Bengaluru",
+   "meta": "~4 YOE · ~₹44+ LPA first-year TC",
+   "link": null,
+   "rounds": [
+    "Screening / DSA (45 min): pair with sum closest to zero",
+    "Systems coding (1 hr): storage structure for a 100GB sparse file, write/read from scratch",
+    "Debugging & OS internals (1 hr): make a client-server codebase thread-safe; malloc, semaphore, mutex vs spinlock",
+    "System design (HLD): distributed test execution, N user machines to M workers, one test per worker",
+    "Techno-managerial / hiring manager: project deep dive, OS fundamentals, quick DSA, behavioral"
+   ],
+   "out": "No trick LeetCode Hards: the loop tests real-world systems, OS internals and debugging."
   }
  ],
  "prep": [
