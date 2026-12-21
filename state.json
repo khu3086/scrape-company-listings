@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-21T09:49:53Z",
+"last_run": "2026-12-21T13:04:32Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -772,6 +772,7 @@
 "Adobe:R174229",
 "Adobe:R174234",
 "Adobe:R174235",
+"Adobe:R174269",
 "Advio:5106095",
 "Adyen:4956050",
 "Adyen:5129040",
@@ -1399,6 +1400,7 @@
 "Amazon:10630642",
 "Amazon:10630984",
 "Amazon:10630985",
+"Amazon:10630987",
 "Amazon:10631614",
 "Amazon:10632018",
 "Amazon:10632142",
@@ -2100,6 +2102,7 @@
 "Anthropic:5508491008",
 "Anthropic:5508496008",
 "Anthropic:5508560008",
+"Anthropic:5508620008",
 "Anthropic:5509366008",
 "Anthropic:5509744008",
 "Anthropic:5510279008",
@@ -3203,7 +3206,9 @@
 "AssemblyAI:4758185005",
 "AssemblyAI:4759840005",
 "AssemblyAI:4762277005",
+"AssemblyAI:4765044005",
 "AssemblyAI:4765046005",
+"AssemblyAI:4766170005",
 "Assured:3045417",
 "Assured:4824938",
 "Assured:4995446",
@@ -5540,6 +5545,7 @@
 "Citi:261007639",
 "Citi:261007704",
 "Citi:261007784",
+"Citi:261007835",
 "Citi:261007961",
 "Citi:261008001",
 "Citi:261008059",
@@ -5745,6 +5751,8 @@
 "Citi:261015282",
 "Citi:261015325",
 "Citi:261015338",
+"Citi:261015339",
+"Citi:261015344",
 "Citi:261015513",
 "Citi:261015521",
 "Citi:261015734",
@@ -5756,6 +5764,8 @@
 "Citi:261016351",
 "Citi:261016352",
 "Citi:261016379",
+"Citi:261016730",
+"Citi:261016839",
 "Citi:261017015",
 "Citi:261017245",
 "Citi:26970847",
@@ -6852,6 +6862,7 @@
 "CrowdStrike:R29733",
 "CrowdStrike:R29744",
 "CrowdStrike:R29752",
+"CrowdStrike:R29780",
 "CrowdStrike:R29787",
 "CrowdStrike:R29789",
 "CrowdStrike:R29791",
@@ -7044,6 +7055,7 @@
 "CrowdStrike:R31165",
 "CrowdStrike:R31168",
 "CrowdStrike:R31172",
+"CrowdStrike:R31204",
 "CrowdStrike:R31211",
 "CrowdStrike:R31221",
 "CrowdStrike:R31224",
@@ -7053,6 +7065,11 @@
 "CrowdStrike:R31253",
 "CrowdStrike:R31259",
 "CrowdStrike:R31277",
+"CrowdStrike:R31374",
+"CrowdStrike:R31399",
+"CrowdStrike:R31403",
+"CrowdStrike:R31447",
+"CrowdStrike:R31491",
 "Crucibl AI:4607095",
 "Crunchyroll:5310990",
 "Crusoe Energy:0027f489-8720-4bba-ba86-23d16799541e",
@@ -8388,6 +8405,7 @@
 "DeepL:22c4e48d-09ed-446d-bf74-4a546db31e8c",
 "DeepL:236d8651-c4c9-4bb8-a9ea-57d535cb76fb",
 "DeepL:7c913163-e90d-4ef7-bfaf-99e89af41dec",
+"DeepL:b4166ee6-5fab-4d97-afd2-7d2f3d29848f",
 "DeepL:fb25de9d-3b6f-4c5f-8b33-41aba66ba997",
 "DeepRunner:4092833",
 "Deepgram:1278975c-e0d8-45be-82dd-8d0d1f2774e5",
@@ -10422,6 +10440,8 @@
 "GitLab:8982684002",
 "GitLab:8982704002",
 "GitLab:8987324002",
+"GitLab:8987961002",
+"GitLab:8988161002",
 "GitLab:8988355002",
 "GitLab:8989026002",
 "GitLab:8992216002",
@@ -11510,6 +11530,7 @@
 "Google:120017373515129542",
 "Google:120033677210985158",
 "Google:120080062857781958",
+"Google:120093372961432262",
 "Google:120123662144545478",
 "Google:120132827604755142",
 "Google:120146574721327814",
@@ -12162,6 +12183,7 @@
 "Google:137945569078190790",
 "Google:137963413325128390",
 "Google:137984229957870278",
+"Google:137997820308136646",
 "Google:138017861967717062",
 "Google:138021412563493574",
 "Google:138087256828060358",
@@ -12650,6 +12672,7 @@
 "Google:77824301993992902",
 "Google:77835364756005574",
 "Google:77878795465302726",
+"Google:77907310826922694",
 "Google:77950623693054662",
 "Google:77951158148047558",
 "Google:77952887140819654",
@@ -12692,6 +12715,7 @@
 "Google:78794470950085318",
 "Google:78800058434101958",
 "Google:78806085346960070",
+"Google:78839696687276742",
 "Google:78862744823964358",
 "Google:78908464482394822",
 "Google:78928822627377862",
@@ -13335,6 +13359,7 @@
 "Google:95639625548079814",
 "Google:95657833256624838",
 "Google:95661198095065798",
+"Google:95675418731782854",
 "Google:95717544844763846",
 "Google:95728972678996678",
 "Google:95785531123606214",
@@ -13530,6 +13555,7 @@
 "Grafana Labs:6296991004",
 "Grafana Labs:6298260004",
 "Grafana Labs:6298285004",
+"Grafana Labs:6302324004",
 "Granola:13e11445-b17a-457e-8e9c-9721fe3b545b",
 "Granola:494fe9a6-0144-4ebd-89a8-b8a187f93ff1",
 "Granola:559ae443-4595-48d3-9cb8-580439762d19",
@@ -13785,6 +13811,7 @@
 "HSBC:71098",
 "HSBC:71100",
 "HSBC:71111",
+"HSBC:71171",
 "HSBC:71173",
 "HSBC:71189",
 "HSBC:71203",
@@ -14379,6 +14406,7 @@
 "HubSpot:8175197",
 "HubSpot:8195046",
 "HubSpot:8208410",
+"HubSpot:8223099",
 "HubSpot:8223123",
 "HubSpot:8236723",
 "HubSpot:8256969",
@@ -15124,6 +15152,7 @@
 "IBM:342398c057b594cbf29086673c5c58f00f6e9d8d30376449a6afffce0dad97cb",
 "IBM:343a6f12b86e74e385dbc65e544c0f71b54e4cf4c89644339a799d3ce6425027",
 "IBM:344d8cdc52e5bccd12bbd7aecc100555bf32b1e8946cc071e4e8b97179a374dc",
+"IBM:345c61c990577f82822413a0f763e153c9bf6daac368fb259c7c5b6a66b96637",
 "IBM:346f71b911b76657263da5cbfb11519a1dac05a82d8217af47cece085367cd1d",
 "IBM:347766f524dbff247b500db97ed7b8c47c69709de4797cf8850347045e4cc823",
 "IBM:34796709d545fc7f6f78492f4788bbbe0534df4f2cac39fdbd2276b992d4c3b8",
@@ -15856,6 +15885,7 @@
 "IBM:7557aa7cf8d9b8283ce0f0ef924091b888f9e1a775f9fa862f121f7d97a06549",
 "IBM:756e8c9651e322a7c25e915083c1cc1daddd1a6b7a2a8553a7933b43f9048ce3",
 "IBM:7576f42fcaa7a527165a4dca61ed1cacb6fc72e28e6aa218e0e2a0ac620e1168",
+"IBM:757c8ee6435021965cb7989c96bd3d71a1281716f081d1082fbbc91beda3e7fa",
 "IBM:75aeadf5a02f0d09003ab45c5943db376367bed11e3df00e82c7eaff6b5d7389",
 "IBM:75c55f0b39fbb2e9818e9ddde3215d1f1dd6433a525b877145ae3c165909a8b9",
 "IBM:75c8b01b26dbfa56b56c5d4878bc4aa31679509fbab4eba26a69258d4a146a6e",
@@ -16101,6 +16131,7 @@
 "IBM:8acdbcbf56e0d0518f49e1242c89e74cee76451c0d0c5d24e9879056e86b3993",
 "IBM:8ad93cc217cacfc1f3bda2ed1c8421e096cd3a5c0e2a5364bf6b813bcd7731d2",
 "IBM:8ae2af99f5c49aa169108f16040b398beba1c877da237bdf342b07cedba9be2e",
+"IBM:8af110c7851e6d15c7c84167e1ecb1440c298a2401af586175a9b203ec50a815",
 "IBM:8af485fe39f7f832f453b66bc0a8dc0f720a29bddfce6068d2ab94a29ba19ff0",
 "IBM:8b28d3311028272c7356a142967da817b611e83f2b6258448f2d35af1e3a1861",
 "IBM:8b36f0e99c80ef80d57214dae50910b9444bdf7dc056103b4a735ee5e59d1894",
@@ -17379,6 +17410,7 @@
 "IBM:fa5b12969ebfb6a708a5dc0452b6326318b7d6ce6056ee23b2cba1a7a8215077",
 "IBM:fa77ed8dc2a3ae45866c1b87736c5dab3b9a7ee23290c42784bc2a4b25998f26",
 "IBM:fa7f803723ec20a7c9789fc25a7c784344ec806e318d150225ed457d45e1f523",
+"IBM:fa83a3d646498ebbc8558685b4640bf32bb5b963a8349a7b828bf314318240c8",
 "IBM:fa88c310ab0feff081327dfd222a913f7bd8b4c8e232acd9b06b5915a74cb920",
 "IBM:faa0af10d00ca549a065caf982efa8242f004ffaf21fbebe650f0b2f91f1f149",
 "IBM:fab0de0cc0deaa86e9f1830f6edbb5d4aa489a2d901253ac6369124c87dd8012",
@@ -18174,6 +18206,7 @@
 "Intel:JR0288385",
 "Intel:JR0288387",
 "Intel:JR0288389",
+"Intel:JR0288391",
 "Intel:JR0288393",
 "Intel:JR0288394",
 "Intel:JR0288395",
@@ -18413,6 +18446,7 @@
 "Intel:JR0289883",
 "Intel:JR0289887",
 "Intel:JR0289890",
+"Intel:JR0289892",
 "Intel:JR0289893",
 "Intel:JR0289894",
 "Intel:JR0289895",
@@ -19057,6 +19091,7 @@
 "JPMorgan Chase:210808660",
 "JPMorgan Chase:210808672",
 "JPMorgan Chase:210808676",
+"JPMorgan Chase:210808679",
 "JPMorgan Chase:210808681",
 "JPMorgan Chase:210808705",
 "JPMorgan Chase:210808733",
@@ -19286,8 +19321,11 @@
 "JPMorgan Chase:210817820",
 "JPMorgan Chase:210818232",
 "JPMorgan Chase:210818258",
+"JPMorgan Chase:210818424",
 "JPMorgan Chase:210818649",
+"JPMorgan Chase:210818666",
 "JPMorgan Chase:210818667",
+"JPMorgan Chase:210818678",
 "Jacobs Engineering Group:4952790",
 "Jacobs Engineering Group:5054180",
 "Jais Brandworks:5374269",
@@ -20123,6 +20161,7 @@
 "Legora:ceda582e-2513-46da-b038-946258c035e1",
 "Legora:d18129f2-a51b-4569-a1c2-60b4072638b2",
 "Legora:d6adf24c-ad91-416e-92f6-b04d09dc767b",
+"Legora:de7989b0-d39f-4559-9f87-66bc3fd0c8b2",
 "Legora:e30a83fd-f911-4564-bbfa-68c98c68d08f",
 "Legora:e87743c2-d68f-4217-ac2c-093845076b1d",
 "Legora:e8a73972-c09a-40a3-b453-4905d9e0e7fd",
@@ -20864,6 +20903,7 @@
 "Microsoft:200057612",
 "Microsoft:200057613",
 "Microsoft:200057796",
+"Microsoft:200058177",
 "Microsoft:200058762",
 "Microsoft:200059251",
 "Microsoft:200059614",
@@ -21015,6 +21055,7 @@
 "Microsoft:200071471",
 "Microsoft:200071625",
 "Microsoft:200071626",
+"Microsoft:200071634",
 "Middesk:123589",
 "Midjourney:05a7ea0e-a274-4e54-aea8-d1256ec85fbc",
 "Midjourney:0a1545ef-505e-4648-940f-6d9ea675c68d",
@@ -21059,6 +21100,7 @@
 "Millennium:REQ-30412",
 "Millennium:REQ-30456",
 "Millennium:REQ-30532",
+"Millennium:REQ-30669",
 "Millennium:REQ-30775",
 "Millennium:REQ-30782",
 "Millennium:REQ-30796",
@@ -23650,6 +23692,8 @@
 "NVIDIA:JR2029704",
 "NVIDIA:JR2029706",
 "NVIDIA:JR2029760",
+"NVIDIA:JR2029767",
+"NVIDIA:JR2029769",
 "NVIDIA:JR2029772",
 "NVIDIA:JR2029799",
 "NVIDIA:JR2029809",
@@ -23661,13 +23705,16 @@
 "NVIDIA:JR2029901",
 "NVIDIA:JR2029912",
 "NVIDIA:JR2029924",
+"NVIDIA:JR2029980",
 "NVIDIA:JR2029997",
 "NVIDIA:JR2030051",
 "NVIDIA:JR2030090",
 "NVIDIA:JR2030091",
+"NVIDIA:JR2030110",
 "NVIDIA:JR2030158",
 "NVIDIA:JR2030349",
 "NVIDIA:JR2030416",
+"NVIDIA:JR2030419",
 "NVIDIA:JR2030452",
 "NVIDIA:JR2030501",
 "NVIDIA:JR2030615",
@@ -23696,6 +23743,7 @@
 "NVIDIA:JR2031259",
 "NVIDIA:JR2031270",
 "NVIDIA:JR2031275",
+"NVIDIA:JR2031280",
 "NVIDIA:JR2031309",
 "NVIDIA:JR2031312",
 "NVIDIA:JR2031325",
@@ -23747,6 +23795,7 @@
 "NVIDIA:JR2031690",
 "NVIDIA:JR2031691",
 "NVIDIA:JR2031692",
+"NVIDIA:JR2031750",
 "NVIDIA:JR2031755",
 "NVIDIA:JR2031802",
 "NVIDIA:JR2031831",
@@ -23755,6 +23804,7 @@
 "NVIDIA:JR2031871",
 "NVIDIA:JR2031879",
 "NVIDIA:JR2031880",
+"NVIDIA:JR2031885",
 "NVIDIA:JR2031950",
 "NVIDIA:JR2031954",
 "NVIDIA:JR2032007",
@@ -23767,6 +23817,7 @@
 "NVIDIA:JR2032143",
 "NVIDIA:JR2032157",
 "NVIDIA:JR2032213",
+"NVIDIA:JR2032238",
 "Naijaluxemart:4632591",
 "Naijaluxemart:4662932",
 "Namespace Labs:168f6c0b-a28c-4b04-9432-228a297aeedc",
@@ -24907,8 +24958,10 @@
 "Okta:8487643",
 "Okta:8487716",
 "Okta:8501105",
+"Okta:8505853",
 "Okta:8505863",
 "Okta:8505865",
+"Okta:8505874",
 "Oleka Labs:4351354",
 "Olo:5296380",
 "Oloid:4523234",
@@ -26439,6 +26492,7 @@
 "Oracle:354428",
 "Oracle:354429",
 "Oracle:354449",
+"Oracle:354450",
 "Oracle:354453",
 "Oracle:354454",
 "Oracle:354455",
@@ -27166,6 +27220,7 @@
 "Palo Alto Networks:JR-025210",
 "Palo Alto Networks:JR-025222",
 "Palo Alto Networks:JR-025223",
+"Palo Alto Networks:JR-025308",
 "Palo Alto Networks:JR-025318",
 "Palo Alto Networks:JR-025342",
 "Palo Alto Networks:JR-025347",
@@ -27201,6 +27256,7 @@
 "Palo Alto Networks:JR-025591",
 "Palo Alto Networks:JR-025627",
 "Palo Alto Networks:JR-025629",
+"Palo Alto Networks:JR-025630",
 "Palo Alto Networks:JR-025651",
 "Palo Alto Networks:JR-025653",
 "Palo Alto Networks:JR-025658",
@@ -27210,15 +27266,19 @@
 "Palo Alto Networks:JR-025681",
 "Palo Alto Networks:JR-025684",
 "Palo Alto Networks:JR-025685",
+"Palo Alto Networks:JR-025686",
 "Palo Alto Networks:JR-025687",
+"Palo Alto Networks:JR-025689",
 "Palo Alto Networks:JR-025712",
 "Palo Alto Networks:JR-025766",
 "Palo Alto Networks:JR-025787",
+"Palo Alto Networks:JR-025840",
 "Palo Alto Networks:JR-025842",
 "Palo Alto Networks:JR-025855",
 "Palo Alto Networks:JR-025856",
 "Palo Alto Networks:JR-025866",
 "Palo Alto Networks:JR-025867",
+"Palo Alto Networks:JR-025873",
 "PandaDoc:5153972",
 "Paperless Post:4851971",
 "Parabola:5362890",
@@ -27580,6 +27640,7 @@
 "PayPal:R0139691",
 "PayPal:R0139692",
 "PayPal:R0139710",
+"PayPal:R0139719",
 "PayPal:R0139724",
 "PayPal:R0139725",
 "PayPal:R0139727",
@@ -28465,6 +28526,7 @@
 "Qualcomm:3095996",
 "Qualcomm:3095997",
 "Qualcomm:3096017",
+"Qualcomm:3096021",
 "Qualcomm:3096032",
 "Qualcomm:3096036",
 "Qualcomm:3096037",
@@ -30029,9 +30091,11 @@
 "S&P Global Market Intelligence:4961216",
 "SALT:47f01d96-cdbc-4212-86e8-5266eef01a8a",
 "SALT:5f27c7b4-c6f9-4755-8ca1-1a786d8d3dd8",
+"SCIKIQ:https://scikiqdata.greythr.com/hire/jobs/devops-engineer",
 "SCIKIQ:https://scikiqdata.greythr.com/hire/jobs/full-stack-developer-364",
 "SCIKIQ:https://scikiqdata.greythr.com/hire/jobs/genai-engineer",
 "SCIKIQ:https://scikiqdata.greythr.com/hire/jobs/product-manager",
+"SCIKIQ:https://scikiqdata.greythr.com/hire/jobs/qa-engineer",
 "SCIKIQ:https://scikiqdata.greythr.com/hire/jobs/qa-engineer-114",
 "SCIKIQ:https://scikiqdata.greythr.com/hire/jobs/solution-architect",
 "SCIKIQ:https://scikiqdata.greythr.com/hire/jobs/solution-architect-ai-ai-governance",
@@ -30127,6 +30191,7 @@
 "Salesforce:JR347675",
 "Salesforce:JR348859",
 "Salesforce:JR348863",
+"Salesforce:JR349190",
 "Salesforce:JR349213",
 "Salesforce:JR349216",
 "Salesforce:JR349251",
@@ -30374,6 +30439,7 @@
 "Salesforce:JR372344",
 "Salesforce:JR372352",
 "Salesforce:JR372354",
+"Salesforce:JR372365",
 "Salesforce:JR372543",
 "Salesforce:JR372544",
 "Salesforce:JR372545",
@@ -30398,6 +30464,7 @@
 "Salesforce:JR373222",
 "Salesforce:JR373239",
 "Salesforce:JR373243",
+"Salesforce:JR373244",
 "Salesforce:JR373246",
 "Salesforce:JR373254",
 "Salesforce:JR373256",
@@ -31748,6 +31815,7 @@
 "Sonatype:0bb269f9-2045-40f1-a3b3-77a2bb7b26c6",
 "Sonatype:88dce200-e0c5-404b-a33b-20efbe82fba1",
 "Sonatype:c5278048-18e9-429c-aeec-62b23e5bb397",
+"Sonatype:d2418cb7-01cb-4133-8e93-c4243d122bf1",
 "Songbird Fusion Labs:5067375",
 "SonicAI:4903558",
 "Sosuv Consulting:2150668",
@@ -32123,6 +32191,7 @@
 "Sprinto:6317f326-3e05-4e5f-8f49-80ef4b5ffe34",
 "Sprinto:782a8e02-54ef-4f99-999c-661123b30eb9",
 "Sprinto:7e89750a-4013-4da8-9fa8-3e3112d9f46c",
+"Sprinto:83ef80b1-c6ef-40fa-960c-0939fbab72de",
 "Sprinto:87917894-f1b7-4921-93aa-d28129783a63",
 "Sprinto:96239caa-e8c8-4d04-a734-49fd6a12eb0f",
 "Sprinto:a5f26631-6667-4de5-b5d6-944959deeabf",
@@ -32850,6 +32919,7 @@
 "Swiggy:6000000001662731",
 "Swiggy:6000000001662737",
 "Swiggy:6000000001662744",
+"Swiggy:6000000001665804",
 "SwitchOn:4849739",
 "SwitchOn:4872308",
 "Swoop Technologies:4174920",
@@ -32861,6 +32931,7 @@
 "Synthesia:78656c70-f0c9-44d2-83d4-f18ad4fb593f",
 "Synthesia:e934a7ac-b668-46c0-9953-eed4504658b7",
 "Synthesized:4492090",
+"SyntheticFi:132214",
 "Synthio Labs:am9icG9zdDoqK0ASTmonri5-fZFapQ5h",
 "Synthio Labs:am9icG9zdDp8yHH0IGRlNGf1VfZH3m6v",
 "Synthio Labs:am9icG9zdDpRG9QAd8I5YRavhXoIcM_w",
@@ -33030,6 +33101,7 @@
 "Target:R0000482284",
 "Target:R0000482434",
 "Target:R0000483366",
+"Target:R0000483462",
 "Target:R0000483719",
 "Taskade:5184519",
 "Taskade:5184606",
@@ -34829,7 +34901,9 @@
 "Vansun Mediatech:5147929",
 "Vanta:06fbe631-946a-4628-a3f8-9d5d523b9fb2",
 "Vanta:157384dc-0060-445c-8bee-ba11a3077e9a",
+"Vanta:54f9eeea-6a2f-4998-bc6d-b33abd164307",
 "Vanta:70a8c96d-ab5d-4e3e-9ff3-7f45a3147be4",
+"Vanta:988bc3ad-5136-4b64-88dc-b3c75029d8f9",
 "Vanta:a2371f65-5777-47b7-9f4e-bcb260ce70a4",
 "Vanta:d38e7474-2b44-415c-824a-3debb757c9af",
 "Vantage:4903663",
@@ -35652,6 +35726,7 @@
 "Wells Fargo:R-588245",
 "Wells Fargo:R-588466",
 "Wells Fargo:R-588469",
+"Wells Fargo:R-588487",
 "Wells Fargo:R-588513",
 "Wells Fargo:R-588631",
 "Wells Fargo:R-588714",
@@ -41578,7 +41653,7 @@
 "jobs": []
 },
 "ariveguru-technology-solutions": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Ariveguru Technology Solutions",
@@ -42093,7 +42168,7 @@
 ]
 },
 "artian": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "arya-health-ai": {
@@ -42633,7 +42708,7 @@
 ]
 },
 "astoria-ai-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Astoria AI",
@@ -43475,7 +43550,7 @@
 ]
 },
 "bitgo": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "BitGo",
@@ -43848,7 +43923,7 @@
 ]
 },
 "blend": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "blockstream": {
@@ -45434,7 +45509,7 @@
 "jobs": []
 },
 "cashclever": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "certa-2": {
@@ -45650,8 +45725,19 @@
 ]
 },
 "checkr": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
+{
+"company": "Checkr",
+"id": "5376840",
+"title": "Director, Commercial Sales",
+"location": "Denver; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376840-director-commercial-sales",
+"posted": "2026-12-19T11:05:56Z",
+"pay": "$383k \u2013 $450k",
+"no_sponsor": false
+},
 {
 "company": "Checkr",
 "id": "4265671",
@@ -45859,17 +45945,6 @@
 "url": "https://wellfound.com/jobs/5153959-senior-software-engineer-integrations-crawler",
 "posted": "2026-12-01T21:06:10Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Checkr",
-"id": "5150947",
-"title": "Strategic Partnerships Lead, POS/LOS and Data Supply",
-"location": "Remote (United States)",
-"remote": true,
-"url": "https://wellfound.com/jobs/5150947-strategic-partnerships-lead-pos-los-and-data-supply",
-"posted": "2026-11-30T21:06:42Z",
-"pay": "$201k \u2013 $237k",
 "no_sponsor": false
 }
 ]
@@ -48111,7 +48186,7 @@
 "jobs": []
 },
 "concurrencehq": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Concurrence",
@@ -48215,7 +48290,7 @@
 ]
 },
 "constructor-io": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Constructor.io",
@@ -48665,7 +48740,7 @@
 ]
 },
 "convex_dev": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Convex",
@@ -51285,7 +51360,7 @@
 ]
 },
 "deloitte": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Deloitte",
@@ -51510,7 +51585,7 @@
 ]
 },
 "digital-factory-inc": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Digital Factory Inc.",
@@ -51619,28 +51694,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/3324314-chief-financial-officer-cfo-remote",
 "posted": "2026-10-29T18:44:05Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Digital Factory Inc.",
-"id": "4849813",
-"title": "React Full Stack Developer - REMOTE",
-"location": "Remote (United States); Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4849813-react-native-full-stack-developer-remote",
-"posted": "2026-10-21T18:22:41Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Digital Factory Inc.",
-"id": "4872285",
-"title": "Talent Acquisition Partner - REMOTE",
-"location": "Remote (United States); Chicago; Los Angeles",
-"remote": true,
-"url": "https://wellfound.com/jobs/4872285-talent-acquisition-partner-remote",
-"posted": "2026-10-21T01:48:17Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -53103,7 +53156,7 @@
 ]
 },
 "eliseai-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "EliseAI",
@@ -54053,7 +54106,7 @@
 ]
 },
 "fanaticoinc": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "fanaticoinc",
@@ -55321,7 +55374,7 @@
 ]
 },
 "fleetworks": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "FleetWorks",
@@ -56860,7 +56913,7 @@
 ]
 },
 "general-medicine-3": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "General Medicine",
@@ -57331,7 +57384,7 @@
 ]
 },
 "getnametag": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Nametag",
@@ -57342,17 +57395,6 @@
 "url": "https://wellfound.com/jobs/5305550-senior-ios-engineer",
 "posted": "2026-12-11T21:20:25Z",
 "pay": "$160k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "Nametag",
-"id": "3828354",
-"title": "Enterprise Solutions Engineer (pre-sales)",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/3828354-enterprise-solutions-engineer-pre-sales",
-"posted": "2026-10-20T20:23:14Z",
-"pay": "$175k \u2013 $230k",
 "no_sponsor": false
 }
 ]
@@ -63215,7 +63257,7 @@
 "jobs": []
 },
 "lestolabs-com": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "lestolabs.com",
@@ -64303,7 +64345,7 @@
 ]
 },
 "madhive": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Madhive",
@@ -67342,7 +67384,7 @@
 ]
 },
 "miralabsai": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Mira Labs Ai",
@@ -67380,7 +67422,7 @@
 ]
 },
 "mixpanel": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Mixpanel",
@@ -68192,7 +68234,7 @@
 "jobs": []
 },
 "naijaluxemart": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Naijaluxemart",
@@ -70330,7 +70372,7 @@
 ]
 },
 "northrop-grumman-33": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Northrop Grumman",
@@ -71601,7 +71643,7 @@
 ]
 },
 "ora-organic": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Ora Organic",
@@ -72264,7 +72306,7 @@
 ]
 },
 "pallet-8": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Pallet",
@@ -72692,7 +72734,7 @@
 ]
 },
 "palo-alto-networks": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Palo Alto Networks",
@@ -73312,7 +73354,7 @@
 ]
 },
 "perfectserve-3": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "permitflow": {
@@ -73931,8 +73973,19 @@
 ]
 },
 "point72-asset-management-l-p-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
+{
+"company": "Point72 Asset Management L.P.",
+"id": "5376758",
+"title": "FX Market Microstructure Quant",
+"location": "New York City; Stamford",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376758-fx-market-microstructure-quant",
+"posted": "2026-12-16T16:22:36Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Point72 Asset Management L.P.",
 "id": "5375825",
@@ -74140,17 +74193,6 @@
 "url": "https://wellfound.com/jobs/4983470-network-engineer-systematic-trading-infrastructure",
 "posted": "2026-11-03T16:25:27Z",
 "pay": "$200k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Point72 Asset Management L.P.",
-"id": "4943817",
-"title": "Systems Engineer, Collaboration Technology",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4943817-systems-engineer-collaboration-technology",
-"posted": "2026-10-29T16:35:52Z",
-"pay": "$185k \u2013 $220k",
 "no_sponsor": false
 }
 ]
@@ -76716,7 +76758,7 @@
 ]
 },
 "rentableapts": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "revolut-12": {
@@ -78472,7 +78514,7 @@
 ]
 },
 "sent-dm": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Sent",
@@ -79371,7 +79413,7 @@
 ]
 },
 "shipthis-co": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Shipthis Inc",
@@ -79639,7 +79681,7 @@
 ]
 },
 "sierra-studio-2": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Sierra Studio",
@@ -80126,8 +80168,19 @@
 ]
 },
 "smartly-io": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
+{
+"company": "Smartly.io",
+"id": "5377258",
+"title": "Workplace Experience Coordinator",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5377258-workplace-experience-coordinator",
+"posted": "2026-12-21T11:23:18Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Smartly.io",
 "id": "5376598",
@@ -80335,17 +80388,6 @@
 "url": "https://wellfound.com/jobs/5101713-chief-of-staff-people-ai-transformation",
 "posted": "2026-11-18T11:25:15Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Smartly.io",
-"id": "5101712",
-"title": "Chief of Staff, People & AI Transformation",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5101712-chief-of-staff-people-ai-transformation",
-"posted": "2026-11-18T11:25:08Z",
-"pay": "$95k \u2013 $130k",
 "no_sponsor": false
 }
 ]
@@ -82949,7 +82991,7 @@
 ]
 },
 "swivl-ai": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "swivl",
@@ -83294,7 +83336,7 @@
 ]
 },
 "symmetric-health-solutions": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Symmetric Health Solutions",
@@ -83705,7 +83747,7 @@
 ]
 },
 "take2ai": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "taskade": {
@@ -85957,28 +85999,39 @@
 ]
 },
 "topsort": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
+{
+"company": "Topsort",
+"id": "5376848",
+"title": "Account Manager",
+"location": "Bogota; Mexico City; Buenos Aires",
+"remote": false,
+"url": "https://wellfound.com/jobs/5376848-account-manager",
+"posted": "2026-12-19T11:19:03Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Topsort",
 "id": "5374319",
 "title": "Head of Marketing",
-"location": "San Francisco",
-"remote": false,
+"location": "Remote (United States); Boston; New York City; San Francisco",
+"remote": true,
 "url": "https://wellfound.com/jobs/5374319-head-of-marketing",
 "posted": "2026-12-17T21:19:31Z",
-"pay": "",
+"pay": "$100k \u2013 $180k \u2022 0.01% \u2013 0.05%",
 "no_sponsor": false
 },
 {
 "company": "Topsort",
 "id": "5374317",
 "title": "Senior Growth Product Designer \u2014 Activation & Monetization - US Based",
-"location": "Boston; San Francisco",
-"remote": false,
+"location": "Remote (United States); Boston; New York City; San Francisco",
+"remote": true,
 "url": "https://wellfound.com/jobs/5374317-senior-growth-product-designer-activation-monetization-us-based",
 "posted": "2026-12-17T21:19:29Z",
-"pay": "",
+"pay": "$100k \u2013 $180k \u2022 0.01% \u2013 0.05%",
 "no_sponsor": false
 },
 {
@@ -86165,17 +86218,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5153988-software-engineer-integrations",
 "posted": "2026-12-01T21:21:52Z",
-"pay": "$80k \u2013 $120k \u2022 0.01% \u2013 0.05%",
-"no_sponsor": false
-},
-{
-"company": "Topsort",
-"id": "5153987",
-"title": "Software Engineer - Integrations",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5153987-software-engineer-integrations",
-"posted": "2026-12-01T21:21:50Z",
 "pay": "$80k \u2013 $120k \u2022 0.01% \u2013 0.05%",
 "no_sponsor": false
 }
@@ -87177,7 +87219,7 @@
 "jobs": []
 },
 "upbound": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Upbound",
@@ -91089,7 +91131,7 @@
 ]
 },
 "workday-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Workday",
@@ -91636,7 +91678,7 @@
 ]
 },
 "xoxoday": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Xoxoday",
