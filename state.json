@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-21T00:23:55Z",
+"last_run": "2026-12-21T03:30:59Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -836,6 +836,7 @@
 "AfterQuery:a06f0b5f-63f6-4e33-a195-e2f5d5f6e1b1",
 "AfterQuery:c33f01ac-783a-4ab3-9efe-d29a060c4524",
 "AfterQuery:f9055979-9c2d-4b5d-a0ec-f248205b1d16",
+"Afterwalk:5376923",
 "Agave API:3272257",
 "Agave API:4897771",
 "Agave API:4901966",
@@ -5011,6 +5012,7 @@
 "Capital One:R1007739",
 "Capital One:R1007767",
 "Capital One:R1007811",
+"Capital One:R1007838",
 "Capital One:R1007891",
 "Capital One:R1007914",
 "Capital One:R1007954",
@@ -6561,6 +6563,7 @@
 "CoreWeave:4736347006",
 "CoreWeave:4736351006",
 "CoreWeave:4737125006",
+"CoreWeave:4737359006",
 "CoreWeave:4737566006",
 "Coreshield Technologies:4874965",
 "Corgi:124589",
@@ -8398,6 +8401,7 @@
 "Dharmik Vibes:3522631",
 "Diagnal Technologies:5153752",
 "Dialoft AI:5150977",
+"Dialoft AI:5377012",
 "Dieture:5137615",
 "Digit88:4846241",
 "Digit88:4846253",
@@ -20560,6 +20564,7 @@
 "Mercor:4bb1232c-3f1e-4fd7-8894-fcd68f96e3db",
 "Mercor:4d817fa9-8860-4063-9da7-f484569ed1dc",
 "Mercor:4f4fc8c3-4056-47bb-9e00-1db6e5dd958f",
+"Mercor:505df33d-4051-41b7-baa1-82723f3c1229",
 "Mercor:56f8c926-0435-4e11-941b-6b168da1e2f1",
 "Mercor:57c3adbf-a7cd-4bb4-a6fc-779cc81d1daf",
 "Mercor:5ece408b-0741-4917-a3f7-27d5acb25d57",
@@ -23691,6 +23696,7 @@
 "NVIDIA:JR2031954",
 "NVIDIA:JR2032007",
 "NVIDIA:JR2032022",
+"NVIDIA:JR2032050",
 "NVIDIA:JR2032086",
 "NVIDIA:JR2032109",
 "NVIDIA:JR2032111",
@@ -26386,6 +26392,7 @@
 "Oracle:354731",
 "Oracle:354800",
 "Oracle:354806",
+"Oracle:354902",
 "Orangewood Labs:85857",
 "Orangewood Labs:98324",
 "OrbitShift:https://orbitshift.zohorecruit.in/jobs/Careers/235055000000403066/Senior-Software-Development-Engineer?source=CareerSite",
@@ -35619,6 +35626,7 @@
 "Wells Fargo:R-593677",
 "Wells Fargo:R-593678",
 "Wells Fargo:R-593679",
+"Westra:5376793",
 "WhatBytes:4235690",
 "Whatnot:5187015",
 "WhereTo:5368250",
@@ -38232,7 +38240,7 @@
 ],
 "wellfound_companies": {
 "4catalyzer": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "6sense": {
@@ -38968,7 +38976,7 @@
 "jobs": []
 },
 "affirm": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Affirm",
@@ -39277,7 +39285,7 @@
 "jobs": []
 },
 "aios-tech": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "AIOS",
@@ -40510,7 +40518,7 @@
 ]
 },
 "altana-trade": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "amazon": {
@@ -46706,7 +46714,7 @@
 ]
 },
 "clarion-3": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Clarion",
@@ -48819,7 +48827,7 @@
 ]
 },
 "cornelis-networks": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Cornelis Networks",
@@ -48873,28 +48881,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5154189-principal-asic-verification-engineer",
 "posted": "2026-11-09T15:42:22Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Cornelis Networks",
-"id": "4875987",
-"title": "Principal Embedded Firmware Engineer \u2014 AI/HPC Networking Silicon",
-"location": "Remote (United States); Pennsylvania",
-"remote": true,
-"url": "https://wellfound.com/jobs/4875987-principal-embedded-firmware-engineer-ai-hpc-networking-silicon",
-"posted": "2026-10-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Cornelis Networks",
-"id": "4875979",
-"title": "NIC Kernel Driver Managing Engineer",
-"location": "Remote (New York City, New York); Pennsylvania",
-"remote": true,
-"url": "https://wellfound.com/jobs/4875979-nic-kernel-driver-managing-engineer",
-"posted": "2026-10-20T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -49709,7 +49695,7 @@
 ]
 },
 "crusoe-energy-systems": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Crusoe",
@@ -50115,7 +50101,7 @@
 ]
 },
 "cyberhaven": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Cyberhaven",
@@ -50854,7 +50840,7 @@
 "jobs": []
 },
 "datagrail": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "dataviv": {
@@ -51584,7 +51570,7 @@
 ]
 },
 "docusign": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "DocuSign",
@@ -51809,7 +51795,7 @@
 ]
 },
 "domino-data-lab": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Domino Data Lab",
@@ -53494,7 +53480,7 @@
 ]
 },
 "emplay-analytics": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Emplay",
@@ -55585,7 +55571,7 @@
 ]
 },
 "fluidstack": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "FluidStack",
@@ -57970,7 +57956,7 @@
 ]
 },
 "glossgenius": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "gomotive": {
@@ -59595,7 +59581,7 @@
 ]
 },
 "hourglass-shapewear-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Hourglass Shapewear",
@@ -59849,7 +59835,7 @@
 ]
 },
 "ideasoft-io": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Ideasoft.io",
@@ -60949,7 +60935,7 @@
 ]
 },
 "jerry-ai-1": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Jerry.ai",
@@ -61316,7 +61302,7 @@
 ]
 },
 "juniper-square": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Juniper Square",
@@ -61518,17 +61504,6 @@
 },
 {
 "company": "Juniper Square",
-"id": "5135582",
-"title": "Staff Accountant II",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5135582-staff-accountant-ii",
-"posted": "2026-11-24T00:30:21Z",
-"pay": "$73k \u2013 $93k",
-"no_sponsor": false
-},
-{
-"company": "Juniper Square",
 "id": "5106135",
 "title": "Staff Security Operations Engineer",
 "location": "Remote (United States); United States",
@@ -61536,6 +61511,17 @@
 "url": "https://wellfound.com/jobs/5106135-staff-security-operations-engineer",
 "posted": "2026-11-24T00:00:00Z",
 "pay": "$140k \u2013 $185k",
+"no_sponsor": false
+},
+{
+"company": "Juniper Square",
+"id": "5106134",
+"title": "Senior Director, Security Engineering",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5106134-senior-director-security-engineering",
+"posted": "2026-11-20T00:29:02Z",
+"pay": "$260k \u2013 $325k",
 "no_sponsor": false
 }
 ]
@@ -61881,7 +61867,7 @@
 ]
 },
 "kitab": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Kitab",
@@ -61947,83 +61933,6 @@
 "url": "https://wellfound.com/jobs/4901939-senior-finance-investment-portfolio-manager",
 "posted": "2026-10-28T23:42:46Z",
 "pay": "\u20b93L \u2013 \u20b915L \u2022 0.5% \u2013 1.0%",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "3239219",
-"title": "Program Manager",
-"location": "Remote; Hyderabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/3239219-program-manager",
-"posted": "2026-10-20T19:23:09Z",
-"pay": "\u20b95L \u2013 \u20b912L",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "3532932",
-"title": "Brand Marketer",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/3532932-brand-marketer",
-"posted": "2026-10-20T19:20:34Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "3418000",
-"title": "Content & Curriculum Strategist",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/3418000-content-curriculum-strategist",
-"posted": "2026-10-20T19:20:07Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "4318751",
-"title": "Writing & Research Intern",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/4318751-writing-research-intern",
-"posted": "2026-10-20T19:19:38Z",
-"pay": "\u20b91.44L \u2013 \u20b91.8L",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "4318969",
-"title": "Content & Learning Strategist",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/4318969-content-learning-strategist",
-"posted": "2026-10-20T19:19:11Z",
-"pay": "\u20b99.6L \u2013 \u20b912L",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "4056637",
-"title": "Performance Marketer",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/4056637-performance-marketer",
-"posted": "2026-10-20T19:18:43Z",
-"pay": "\u20b97L \u2013 \u20b915L",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "4287557",
-"title": "Content Creator",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/4287557-content-creator",
-"posted": "2026-10-20T19:18:32Z",
-"pay": "\u20b94.8L \u2013 \u20b96L",
 "no_sponsor": false
 }
 ]
@@ -62292,7 +62201,7 @@
 ]
 },
 "kpmg": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "KPMG",
@@ -63243,7 +63152,7 @@
 "jobs": []
 },
 "leantaas": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "ledgy": {
@@ -63607,7 +63516,7 @@
 ]
 },
 "linq-app": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Linq",
@@ -66530,7 +66439,7 @@
 ]
 },
 "methodfi": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Method Financial",
@@ -66815,7 +66724,7 @@
 ]
 },
 "metropolistech": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "microcom-technologies-1": {
@@ -67274,7 +67183,7 @@
 ]
 },
 "mirage-app": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Mirage",
@@ -67743,7 +67652,7 @@
 ]
 },
 "modemobile": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "mongodb": {
@@ -68224,7 +68133,7 @@
 ]
 },
 "mozee": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": []
 },
 "naijaluxemart": {
@@ -68622,7 +68531,7 @@
 ]
 },
 "neoware-technology-solutions": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Neoware Technology Solutions",
@@ -71396,7 +71305,7 @@
 ]
 },
 "optivolt-": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Optivolt",
@@ -71430,88 +71339,11 @@
 "posted": "2026-11-21T00:00:00Z",
 "pay": "$150k \u2013 $210k",
 "no_sponsor": false
-},
-{
-"company": "Optivolt",
-"id": "4869660",
-"title": "Strategic Finance Lead",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4869660-strategic-finance-lead",
-"posted": "2026-10-20T12:18:09Z",
-"pay": "$150k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "Optivolt",
-"id": "4869659",
-"title": "Open Application: Sales (Residential / C&I / Gov't / Utility / Data Centers)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4869659-open-application-sales-residential-c-i-gov-t-utility-data-centers",
-"posted": "2026-10-20T12:18:05Z",
-"pay": "$140k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Optivolt",
-"id": "4869658",
-"title": "Open Application: Growth",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4869658-open-application-growth",
-"posted": "2026-10-20T12:18:03Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Optivolt",
-"id": "4869656",
-"title": "Manufacturing Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4869656-manufacturing-engineer",
-"posted": "2026-10-20T12:17:59Z",
-"pay": "$150k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Optivolt",
-"id": "4869655",
-"title": "Hardware Test Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4869655-hardware-test-engineer",
-"posted": "2026-10-20T12:17:56Z",
-"pay": "$150k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Optivolt",
-"id": "4869654",
-"title": "Global Supply Chain Manager",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4869654-global-supply-chain-manager",
-"posted": "2026-10-20T12:17:55Z",
-"pay": "$160k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "Optivolt",
-"id": "4869653",
-"title": "Engineering Program Manager",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4869653-engineering-program-manager",
-"posted": "2026-10-20T12:17:52Z",
-"pay": "$160k \u2013 $220k",
-"no_sponsor": false
 }
 ]
 },
 "optum": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Optum",
@@ -71911,8 +71743,19 @@
 ]
 },
 "oscar-insurance": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
+{
+"company": "Oscar Health",
+"id": "5375991",
+"title": "Manager, Talent Development",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5375991-manager-talent-development",
+"posted": "2026-12-16T13:09:11Z",
+"pay": "$123k \u2013 $161k",
+"no_sponsor": false
+},
 {
 "company": "Oscar Health",
 "id": "5373095",
@@ -72109,17 +71952,6 @@
 "url": "https://wellfound.com/jobs/5210240-staff-product-manager",
 "posted": "2026-11-06T00:00:00Z",
 "pay": "$180k \u2013 $236k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5189656",
-"title": "Senior Manager, Network Optimization",
-"location": "Phoenix",
-"remote": false,
-"url": "https://wellfound.com/jobs/5189656-senior-manager-network-optimization",
-"posted": "2026-11-17T00:00:00Z",
-"pay": "$138k \u2013 $181k",
 "no_sponsor": false
 }
 ]
@@ -74906,7 +74738,7 @@
 ]
 },
 "prime-intellect": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Prime Intellect",
@@ -75376,7 +75208,7 @@
 ]
 },
 "quilter-3": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Quilter",
@@ -78466,7 +78298,7 @@
 ]
 },
 "seekr-4": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Seekr",
@@ -78587,17 +78419,6 @@
 "url": "https://wellfound.com/jobs/4903616-chief-information-security-officer",
 "posted": "2026-10-29T20:25:40Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Seekr",
-"id": "4875171",
-"title": "Director, Strategic Defense Programs",
-"location": "Reston",
-"remote": false,
-"url": "https://wellfound.com/jobs/4875171-director-strategic-defense-programs",
-"posted": "2026-10-21T20:25:39Z",
-"pay": "$200k \u2013 $280k",
 "no_sponsor": false
 }
 ]
@@ -81423,8 +81244,19 @@
 ]
 },
 "stackadapt": {
-"fetched": "2026-12-18",
+"fetched": "2026-12-21",
 "jobs": [
+{
+"company": "StackAdapt",
+"id": "5363180",
+"title": "Principal Product Marketing Manager",
+"location": "Remote (United States); Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5363180-principal-product-marketing-manager",
+"posted": "2026-12-10T00:00:00Z",
+"pay": "$125k \u2013 $172k",
+"no_sponsor": false
+},
 {
 "company": "StackAdapt",
 "id": "5311276",
@@ -81632,17 +81464,6 @@
 "url": "https://wellfound.com/jobs/5124263-account-executive-pacific-northwest",
 "posted": "2026-11-18T15:44:44Z",
 "pay": "$108k \u2013 $126k",
-"no_sponsor": false
-},
-{
-"company": "StackAdapt",
-"id": "5100574",
-"title": "Staff Software Engineer, Inventory",
-"location": "Remote (Canada, United States); Toronto",
-"remote": true,
-"url": "https://wellfound.com/jobs/5100574-staff-software-engineer-inventory",
-"posted": "2026-11-16T15:02:15Z",
-"pay": "$196k \u2013 $269k",
 "no_sponsor": false
 }
 ]
@@ -83452,7 +83273,7 @@
 ]
 },
 "t-mobile": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "T-Mobile",
@@ -86001,7 +85822,7 @@
 ]
 },
 "tonbo-imaging-pvt-ltd": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Tonbo Imaging Pvt.Ltd",
@@ -92277,7 +92098,7 @@
 ]
 },
 "zaniaai": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Zania",
@@ -92412,7 +92233,7 @@
 ]
 },
 "zillow": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Zillow",
@@ -92708,7 +92529,7 @@
 ]
 },
 "zoocad": {
-"fetched": "2026-12-19",
+"fetched": "2026-12-21",
 "jobs": [
 {
 "company": "Zoo",
