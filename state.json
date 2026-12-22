@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-22T02:04:33Z",
+"last_run": "2026-12-22T05:11:16Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -826,9 +826,11 @@
 "Affirm:5311951",
 "Affirm:5372538",
 "Affirm:5372712",
+"Affirm:5379950",
 "AfterQuery:2482b2df-d6aa-46f1-a39e-706c26f483e1",
 "AfterQuery:3e8161e3-52f1-403d-8742-a687fe1c1df8",
 "AfterQuery:41a7fe68-6892-4d98-bb0e-857d63bd721d",
+"AfterQuery:5d2505f8-f5c5-464e-908d-0c5fbc9d05c2",
 "AfterQuery:6e284af0-9eb3-49de-b92a-09d7bdc8d707",
 "AfterQuery:7df65be5-5338-4d54-bc0a-ac550633618b",
 "AfterQuery:83ca470d-b1f7-41d6-935f-c1f2b8243e4b",
@@ -2126,6 +2128,7 @@
 "Anthropic:5513924008",
 "Anthropic:5514023008",
 "Anthropic:5515203008",
+"Anthropic:5515268008",
 "Anthropic:5515271008",
 "Anthropic:5515594008",
 "Anthropic:5515668008",
@@ -3101,6 +3104,7 @@
 "Armadin:f5b86435-5376-4c3a-9d1a-6fa750daa4c5",
 "Armadin:fa5fee31-cd7d-4213-b934-59623a170443",
 "Armory Medical:5087801",
+"Arohnexus:5377323",
 "Arq:3f714ba2-e37a-471f-aa20-fe86c22d65d4",
 "Arq:42bfc312-fb18-43aa-95a3-b3b98a4c0ed6",
 "Arq:433d8cb9-5a19-4ca2-9218-940d4e008ed9",
@@ -4052,6 +4056,7 @@
 "Broccoli AI:100502",
 "BrowserStack:JR103577",
 "BrowserStack:JR103661",
+"BrowserStack:JR103703",
 "BrowserStack:JR103738",
 "BrowserStack:JR103751",
 "BrowserStack:JR103807",
@@ -5404,6 +5409,7 @@
 "Checkr:5314995",
 "Checkr:5314996",
 "Checkr:5373033",
+"Checkr:5377407",
 "Chiacon Consulting:4829551",
 "Chroma:9ed3aee8-07dd-44e3-9ca1-dd1a3020fb6f",
 "Cicero Integrated Consult:5238371",
@@ -5470,6 +5476,7 @@
 "Citi:261000794",
 "Citi:261000846",
 "Citi:261000880",
+"Citi:261000884",
 "Citi:261000889",
 "Citi:261001252",
 "Citi:261001423",
@@ -6049,6 +6056,7 @@
 "Cognition AI:02772183-104d-4cc6-92a4-8e928f51b862",
 "Cognition AI:0d4833fe-43b9-41db-9e4b-1e4b14c65d29",
 "Cognition AI:13fdacf7-b4dc-4b9a-ac43-addc87de79ec",
+"Cognition AI:1c199b6b-0d6a-4dac-b1cc-f8d9894fe24b",
 "Cognition AI:1e47fa81-bfe3-436c-a6f7-fccd66a98b1e",
 "Cognition AI:1f3ff659-8106-4041-ab28-56713c1860d0",
 "Cognition AI:30a67c92-b908-4e07-b0aa-4b046d66113c",
@@ -13904,6 +13912,7 @@
 "HSBC:71455",
 "HSBC:71633",
 "HSBC:71748",
+"HSBC:71827",
 "HYPR:5305496",
 "HackerEarth:5158236",
 "Haize Labs:4627852008",
@@ -19532,6 +19541,7 @@
 "January:5095010",
 "January:5316232",
 "January:5316234",
+"January:5378912",
 "Jarvis Technology & Strategy Consulting:4874964",
 "Jash Data Sciences:4995481",
 "Javis:3355468",
@@ -21148,12 +21158,15 @@
 "Microsoft:200070368",
 "Microsoft:200070393",
 "Microsoft:200070415",
+"Microsoft:200070537",
+"Microsoft:200070539",
 "Microsoft:200070644",
 "Microsoft:200070677",
 "Microsoft:200070679",
 "Microsoft:200070680",
 "Microsoft:200070814",
 "Microsoft:200070922",
+"Microsoft:200071124",
 "Microsoft:200071125",
 "Microsoft:200071274",
 "Microsoft:200071282",
@@ -21909,6 +21922,8 @@
 "Movable Ink:5051821",
 "Movable Ink:5128634",
 "Moxie:4855338",
+"Moxie:5378755",
+"Moxie:5378757",
 "Mudrex:https://mudrex.careers-page.com/jobs/348c3291-ed0a-4179-b046-4d844f983172",
 "Multiply Labs:04ae7064-39cc-421f-beee-41b7f9266c27",
 "Multiply Labs:085e47ce-44eb-4103-8977-e83a034281a2",
@@ -25110,6 +25125,7 @@
 "One Dot Six Design:4985727",
 "Onos Health:3677198",
 "Onos Health:4463061",
+"Onos Health:4634478",
 "Onos Health:4787360",
 "Onyx:019079d7-6479-44e7-b616-b11605385515",
 "Onyx:2b0fbfaf-6f68-45e2-8bd0-e46020f7a36e",
@@ -25201,6 +25217,7 @@
 "OpenAI:1f148786-2e00-472a-96b9-0b29015980e1",
 "OpenAI:1f7c6071-ad3a-4903-9b05-4684f5c1a7c8",
 "OpenAI:1f99d5d3-4512-4247-aaba-3133a3dabf5a",
+"OpenAI:1f9c3666-82c8-45a7-8d4b-633a265ce996",
 "OpenAI:1faee5e7-3b2f-4d8c-9a6f-ff0f2a4a42a7",
 "OpenAI:1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
 "OpenAI:1feb4383-2671-43f1-8ab6-6b06e63104ef",
@@ -28582,6 +28599,7 @@
 "Qualcomm:3090200",
 "Qualcomm:3090704",
 "Qualcomm:3090793",
+"Qualcomm:3091253",
 "Qualcomm:3091657",
 "Qualcomm:3091752",
 "Qualcomm:3091794",
@@ -30085,6 +30103,7 @@
 "Rox:63bbf645-0265-4fc9-87b5-82ecc014bf38",
 "Rox:6660cde6-e56d-4dbd-86db-488579b02fa3",
 "Rox:6e6b44f9-8bc2-4dfa-9432-5a0d2931a113",
+"Rox:70dc04f8-ea4f-4766-94d0-6d68810c8b66",
 "Rox:88122e39-b638-49b5-8e25-6b2483c47155",
 "Rox:8c1d393b-3bf5-48bd-99f9-4ae9d960f8b4",
 "Rox:a7a7638b-7db0-4722-979f-602ff62fe73f",
@@ -32375,6 +32394,7 @@
 "Stacksync:110498",
 "Standard Bots:4756950",
 "Standard Bots:5213722",
+"Standard Bots:5378769",
 "Stantech AI:5149547",
 "Staple:3938079",
 "StarCast:4496982",
@@ -34523,6 +34543,7 @@
 "TrueFoundry:5502003008",
 "TrueFoundry:5513429008",
 "TrueFoundry:5513432008",
+"TrueFoundry:5517909008",
 "Truewind:82425",
 "Trunnio:5044763",
 "Truv:08cdf1df-d353-4a28-8fa7-c909f9368170",
@@ -35060,6 +35081,7 @@
 "Vals AI:9cccd88a-e87d-46cc-ad09-cd5d039ff742",
 "Vals AI:c39f98f0-8286-4313-9189-a917f5027b7b",
 "Vals AI:de59bff8-d14d-489a-96d9-b0a5cfceea4f",
+"Valthos:4048335",
 "Valve:https://www.valvesoftware.com/en/jobs?job_id=116",
 "Valve:https://www.valvesoftware.com/en/jobs?job_id=14",
 "Valve:https://www.valvesoftware.com/en/jobs?job_id=41",
@@ -41950,7 +41972,7 @@
 ]
 },
 "arize-ai": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Arize AI",
@@ -41994,17 +42016,6 @@
 "url": "https://wellfound.com/jobs/5035167-senior-ai-product-manager-evals-annotations",
 "posted": "2026-11-11T11:24:21Z",
 "pay": "$200k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Arize AI",
-"id": "4879027",
-"title": "Head of Growth Marketing",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4879027-head-of-growth-marketing",
-"posted": "2026-10-22T08:23:25Z",
-"pay": "$225k \u2013 $275k",
 "no_sponsor": false
 }
 ]
@@ -42594,8 +42605,41 @@
 ]
 },
 "assemblyai-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
+{
+"company": "AssemblyAI",
+"id": "5377426",
+"title": "Business Development Representative",
+"location": "London",
+"remote": false,
+"url": "https://wellfound.com/jobs/5377426-business-development-representative",
+"posted": "2026-12-21T21:15:37Z",
+"pay": "\u00a370k \u2013 \u00a390k",
+"no_sponsor": false
+},
+{
+"company": "AssemblyAI",
+"id": "5377242",
+"title": "Senior Research Engineer, On-Device",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5377242-senior-research-engineer-on-device",
+"posted": "2026-12-21T11:16:10Z",
+"pay": "$270k \u2013 $310k",
+"no_sponsor": false
+},
+{
+"company": "AssemblyAI",
+"id": "5377241",
+"title": "Senior Research Engineer, Performance",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5377241-senior-research-engineer-performance",
+"posted": "2026-12-21T11:16:08Z",
+"pay": "$270k \u2013 $310k",
+"no_sponsor": false
+},
 {
 "company": "AssemblyAI",
 "id": "5374302",
@@ -42737,17 +42781,6 @@
 "url": "https://wellfound.com/jobs/5015912-product-marketing-manager",
 "posted": "2026-11-07T11:17:29Z",
 "pay": "$135k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "AssemblyAI",
-"id": "4995343",
-"title": "Business Development Representative",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4995343-business-development-representative",
-"posted": "2026-11-05T21:18:09Z",
-"pay": "$100k \u2013 $140k",
 "no_sponsor": false
 },
 {
@@ -43290,7 +43323,7 @@
 ]
 },
 "basis-36": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Basis AI",
@@ -44516,7 +44549,7 @@
 ]
 },
 "brave": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Brave",
@@ -45782,7 +45815,7 @@
 "jobs": []
 },
 "casca-3": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "cashclever": {
@@ -47061,7 +47094,7 @@
 ]
 },
 "citizenapp": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Citizen",
@@ -52514,7 +52547,7 @@
 ]
 },
 "dorsia_": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "doss-com": {
@@ -52593,7 +52626,7 @@
 "jobs": []
 },
 "dropbox": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Dropbox",
@@ -53246,8 +53279,19 @@
 ]
 },
 "elasticsearch": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
+{
+"company": "Elastic",
+"id": "5376788",
+"title": "Principal Security Research Engineer, AI Security (Endpoint)",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376788-principal-security-research-engineer-ai-security-endpoint",
+"posted": "2026-12-16T15:03:36Z",
+"pay": "$159k \u2013 $252k",
+"no_sponsor": false
+},
 {
 "company": "Elastic",
 "id": "5375877",
@@ -53455,17 +53499,6 @@
 "url": "https://wellfound.com/jobs/5301195-federal-account-executive-department-of-justice",
 "posted": "2026-12-09T14:01:36Z",
 "pay": "$226k \u2013 $358k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5299633",
-"title": "Regional Vice President - NYC",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5299633-regional-vice-president-nyc",
-"posted": "2026-12-09T12:36:27Z",
-"pay": "$170k \u2013 $268k",
 "no_sponsor": false
 }
 ]
@@ -56467,7 +56500,7 @@
 ]
 },
 "fpjs": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "frequency-cx-1": {
@@ -59377,7 +59410,7 @@
 ]
 },
 "harvey-ai": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Harvey",
@@ -59998,7 +60031,7 @@
 ]
 },
 "housecall": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "hyperproof": {
@@ -60665,7 +60698,7 @@
 ]
 },
 "isomorph-ai": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Isomorph AI",
@@ -60791,7 +60824,7 @@
 ]
 },
 "ispot-tv-3": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "iterative-health": {
@@ -61413,7 +61446,7 @@
 ]
 },
 "jotpsych": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "JotPsych",
@@ -62645,7 +62678,7 @@
 ]
 },
 "kyra-creator": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Kyra",
@@ -63375,7 +63408,7 @@
 "jobs": []
 },
 "ledgy": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "lestolabs-com": {
@@ -67711,7 +67744,7 @@
 "jobs": []
 },
 "mongodb": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "MongoDB",
@@ -68183,6 +68216,66 @@
 "url": "https://wellfound.com/jobs/5295780-senior-product-engineer",
 "posted": "2026-12-02T00:00:00Z",
 "pay": "$90k \u2013 $130k",
+"no_sponsor": false
+}
+]
+},
+"moxie-10": {
+"fetched": "2026-12-22",
+"jobs": [
+{
+"company": "Moxie",
+"id": "5137492",
+"title": "Senior Event Marketing Manager",
+"location": "Remote (Remote); Anyk\u0161\u010diai",
+"remote": true,
+"url": "https://wellfound.com/jobs/5137492-senior-event-marketing-manager",
+"posted": "2026-11-25T00:22:27Z",
+"pay": "$117k \u2013 $143k \u2022 0.013% \u2013 0.017%",
+"no_sponsor": false
+},
+{
+"company": "Moxie",
+"id": "5027457",
+"title": "Medspa Medical Director (California)",
+"location": "Remote (United States); Anyk\u0161\u010diai",
+"remote": true,
+"url": "https://wellfound.com/jobs/5027457-medspa-medical-director-california",
+"posted": "2026-11-10T00:23:24Z",
+"pay": "$0k \u2013 $11k",
+"no_sponsor": false
+},
+{
+"company": "Moxie",
+"id": "4970327",
+"title": "Staff AI Engineer",
+"location": "Remote (Remote); Anyk\u0161\u010diai",
+"remote": true,
+"url": "https://wellfound.com/jobs/4970327-staff-ai-engineer",
+"posted": "2026-11-04T00:22:28Z",
+"pay": "$97k \u2013 $170k",
+"no_sponsor": false
+},
+{
+"company": "Moxie",
+"id": "4897747",
+"title": "Staff Product Engineer, Frontend (LATAM)",
+"location": "Remote (Remote); Anyk\u0161\u010diai",
+"remote": true,
+"url": "https://wellfound.com/jobs/4897747-staff-product-engineer-frontend-latam",
+"posted": "2026-10-27T23:22:28Z",
+"pay": "$97k \u2013 $170k",
+"no_sponsor": false
+},
+{
+"company": "Moxie",
+"id": "4897746",
+"title": "Staff Product Engineer, Backend (LATAM)",
+"location": "Brazil; Chile; Columbia; Dominican Republic",
+"remote": false,
+"url": "https://wellfound.com/jobs/4897746-staff-product-engineer-backend-latam",
+"posted": "2026-10-27T23:22:25Z",
+"pay": "$97k \u2013 $170k",
 "no_sponsor": false
 }
 ]
@@ -72996,7 +73089,7 @@
 "jobs": []
 },
 "payhawk": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Payhawk",
@@ -73061,17 +73154,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5319869-partnerships-manager-isv",
 "posted": "2026-12-15T21:14:47Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Payhawk",
-"id": "2310969",
-"title": "SEO Manager",
-"location": "Sofia",
-"remote": false,
-"url": "https://wellfound.com/jobs/2310969-seo-manager",
-"posted": "2026-12-15T21:14:34Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -73216,6 +73298,17 @@
 "url": "https://wellfound.com/jobs/5245350-isv-partnerships-lead",
 "posted": "2026-12-08T11:13:24Z",
 "pay": "",
+"no_sponsor": false
+},
+{
+"company": "Payhawk",
+"id": "2684153",
+"title": "Business Development Representative",
+"location": "Amsterdam",
+"remote": false,
+"url": "https://wellfound.com/jobs/2684153-business-development-representative",
+"posted": "2026-12-07T11:13:20Z",
+"pay": "\u20ac45k \u2013 \u20ac50k",
 "no_sponsor": false
 }
 ]
@@ -77189,7 +77282,7 @@
 ]
 },
 "rula": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Rula",
@@ -77303,17 +77396,6 @@
 },
 {
 "company": "Rula",
-"id": "5213942",
-"title": "Staff Technical Program Manager (Remote)",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5213942-staff-technical-program-manager-remote",
-"posted": "2026-12-05T00:30:38Z",
-"pay": "$180k \u2013 $221k",
-"no_sponsor": false
-},
-{
-"company": "Rula",
 "id": "5151033",
 "title": "Head of Organic Growth (SEO | AEO)",
 "location": "Remote (United States); United States",
@@ -77321,17 +77403,6 @@
 "url": "https://wellfound.com/jobs/5151033-head-of-organic-growth-seo-aeo",
 "posted": "2026-12-01T00:29:49Z",
 "pay": "$239k \u2013 $284k",
-"no_sponsor": false
-},
-{
-"company": "Rula",
-"id": "5135581",
-"title": "Support Specialist",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5135581-support-specialist",
-"posted": "2026-11-24T00:29:59Z",
-"pay": "",
 "no_sponsor": false
 },
 {
@@ -77409,6 +77480,17 @@
 "url": "https://wellfound.com/jobs/4986234-head-of-provider-growth-strategy-operations",
 "posted": "2026-11-05T00:30:25Z",
 "pay": "$258k \u2013 $306k",
+"no_sponsor": false
+},
+{
+"company": "Rula",
+"id": "4903674",
+"title": "Lifecycle Marketing Manager",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/4903674-lifecycle-marketing-manager",
+"posted": "2026-10-29T23:30:19Z",
+"pay": "$128k \u2013 $149k",
 "no_sponsor": false
 }
 ]
@@ -78308,7 +78390,7 @@
 "jobs": []
 },
 "secfix": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Secfix",
@@ -79037,7 +79119,7 @@
 ]
 },
 "sftwbtq": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Health-Tech Software Boutique",
@@ -79097,7 +79179,7 @@
 ]
 },
 "shield-ai": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Shield AI",
@@ -79322,7 +79404,7 @@
 ]
 },
 "shiftsmart": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Shiftsmart",
@@ -79398,7 +79480,7 @@
 ]
 },
 "siemens-healthcare": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Siemens Healthineers",
@@ -80773,7 +80855,7 @@
 ]
 },
 "speak-app": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Speak",
@@ -81512,6 +81594,66 @@
 }
 ]
 },
+"stacked-5": {
+"fetched": "2026-12-22",
+"jobs": [
+{
+"company": "STACKED",
+"id": "5378362",
+"title": "Growth Hacker \u2014 E-commerce & Software",
+"location": "Remote; Dubai",
+"remote": true,
+"url": "https://wellfound.com/jobs/5378362-growth-hacker-e-commerce-software",
+"posted": "2026-12-21T23:35:30Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "STACKED",
+"id": "5378124",
+"title": "TikTok Shop Growth & Affiliate Manager",
+"location": "Remote; Dubai",
+"remote": true,
+"url": "https://wellfound.com/jobs/5378124-tiktok-shop-growth-affiliate-manager",
+"posted": "2026-12-21T23:20:26Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "STACKED",
+"id": "5376929",
+"title": "Social Media Manager & Content Creator \u2014 E-commerce",
+"location": "Remote; Dubai",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376929-social-media-manager-content-creator-e-commerce",
+"posted": "2026-12-19T22:05:32Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "STACKED",
+"id": "5376913",
+"title": "Performance Marketing Lead \u2014 DTC E-commerce",
+"location": "Remote; Dubai",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376913-performance-marketing-lead-dtc-e-commerce",
+"posted": "2026-12-19T18:34:24Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "STACKED",
+"id": "5300816",
+"title": "Full-Stack Developer, E-commerce",
+"location": "Remote; Dubai",
+"remote": true,
+"url": "https://wellfound.com/jobs/5300816-full-stack-developer-e-commerce",
+"posted": "2026-12-19T18:23:35Z",
+"pay": "",
+"no_sponsor": false
+}
+]
+},
 "stackguard": {
 "fetched": "2026-12-21",
 "jobs": [
@@ -81989,19 +82131,8 @@
 ]
 },
 "stepful-3": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
-{
-"company": "Stepful",
-"id": "5323277",
-"title": "Manager, Faculty Development",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5323277-manager-faculty-development",
-"posted": "2026-12-16T00:38:21Z",
-"pay": "",
-"no_sponsor": false
-},
 {
 "company": "Stepful",
 "id": "5245563",
@@ -82010,7 +82141,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5245563-senior-engagement-manager-solution-architecture",
 "posted": "2026-12-09T00:39:27Z",
-"pay": "$145k \u2013 $165k",
+"pay": "$160k \u2013 $190k",
 "no_sponsor": false
 },
 {
@@ -82022,17 +82153,6 @@
 "url": "https://wellfound.com/jobs/5245562-director-compliance-regulatory",
 "posted": "2026-12-09T00:39:23Z",
 "pay": "$200k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "Stepful",
-"id": "5137510",
-"title": "Manager, Instructor Quality",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137510-manager-instructor-quality",
-"posted": "2026-11-25T00:37:45Z",
-"pay": "",
 "no_sponsor": false
 },
 {
@@ -82098,17 +82218,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5034660-sterile-processing-instructor-virtual",
 "posted": "2026-11-10T12:40:44Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Stepful",
-"id": "5027486",
-"title": "Nursing Academic Advisor",
-"location": "Remote (United States); New York",
-"remote": true,
-"url": "https://wellfound.com/jobs/5027486-nursing-academic-advisor",
-"posted": "2026-11-10T00:43:24Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -82645,7 +82754,7 @@
 ]
 },
 "sunset-4": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Sunset",
@@ -82743,7 +82852,7 @@
 ]
 },
 "supraway": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Supraway",
@@ -82968,7 +83077,7 @@
 ]
 },
 "sweep360": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Sweep",
@@ -83038,7 +83147,7 @@
 ]
 },
 "swoop-search-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Swoop Technologies",
@@ -83564,7 +83673,7 @@
 ]
 },
 "tabs-8": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Tabs",
@@ -84931,7 +85040,7 @@
 ]
 },
 "the-farmers-dog": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "the-home-depot": {
@@ -86419,7 +86528,7 @@
 ]
 },
 "tremendous": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Tremendous",
@@ -87540,7 +87649,7 @@
 ]
 },
 "useascend": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "usepepper": {
@@ -90123,7 +90232,7 @@
 ]
 },
 "watney-robotics": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Watney Robotics",
@@ -91676,7 +91785,7 @@
 ]
 },
 "yipitdata": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "YipitData",
@@ -91698,17 +91807,6 @@
 "url": "https://wellfound.com/jobs/5269113-senior-security-operations-analyst",
 "posted": "2026-12-09T21:07:39Z",
 "pay": "$175k \u2013 $175k",
-"no_sponsor": false
-},
-{
-"company": "YipitData",
-"id": "4437273",
-"title": "Data Scientist, Corporate",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4437273-data-scientist-corporate",
-"posted": "2026-12-09T21:07:32Z",
-"pay": "Up to $170k",
 "no_sponsor": false
 },
 {
@@ -91897,11 +91995,22 @@
 "posted": "2026-11-02T21:07:07Z",
 "pay": "$100k \u2013 $100k",
 "no_sponsor": false
+},
+{
+"company": "YipitData",
+"id": "4953778",
+"title": "Senior Sales Executive, Strategic Banking",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/4953778-senior-sales-executive-strategic-banking",
+"posted": "2026-10-31T10:07:39Z",
+"pay": "$130k \u2013 $160k",
+"no_sponsor": false
 }
 ]
 },
 "yuzuhealth": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Yuzu Health",
