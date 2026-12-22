@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-22T01:47:05Z",
+"last_run": "2026-12-22T02:04:33Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -6029,6 +6029,7 @@
 "Coast:5127312",
 "Coastal Carbon:4895920",
 "Coastal Carbon:4895921",
+"Codal:5377458",
 "Code for America:3547959",
 "Code for America:5135500",
 "CodePraxis:4943211",
@@ -35047,8 +35048,6 @@
 "VMware:R028328",
 "VMware:R028332",
 "VMware:R028333",
-"VMware:R028341",
-"VMware:R028345",
 "VMware:R028372",
 "VMware:R028379",
 "VMware:R028408",
@@ -38819,7 +38818,7 @@
 "jobs": []
 },
 "abbott-laboratories": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Abbott Laboratories",
@@ -39573,7 +39572,7 @@
 "jobs": []
 },
 "agave-api": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Agave API",
@@ -44243,7 +44242,7 @@
 "jobs": []
 },
 "bobyard": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Bobyard",
@@ -44420,28 +44419,6 @@
 "posted": "2026-11-10T17:30:54Z",
 "pay": "$145k \u2013 $175k \u2022 0.02% \u2013 0.04%",
 "no_sponsor": false
-},
-{
-"company": "Bobyard",
-"id": "4881390",
-"title": "Staff Fullstack Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4881390-staff-fullstack-engineer",
-"posted": "2026-10-22T23:49:16Z",
-"pay": "$170k \u2013 $190k \u2022 0.02% \u2013 0.06%",
-"no_sponsor": false
-},
-{
-"company": "Bobyard",
-"id": "4881153",
-"title": "Enterprise Account Executive",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4881153-enterprise-account-executive",
-"posted": "2026-10-22T11:50:05Z",
-"pay": "$250k \u2013 $300k",
-"no_sponsor": false
 }
 ]
 },
@@ -44539,7 +44516,7 @@
 ]
 },
 "brave": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Brave",
@@ -44599,8 +44576,19 @@
 ]
 },
 "braze": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
+{
+"company": "Braze",
+"id": "5377409",
+"title": "Technical Program Manager",
+"location": "S\u00e3o Paulo",
+"remote": false,
+"url": "https://wellfound.com/jobs/5377409-technical-program-manager",
+"posted": "2026-12-21T21:08:37Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Braze",
 "id": "5376565",
@@ -44807,17 +44795,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5308154-lead-ux-researcher",
 "posted": "2026-12-12T11:08:52Z",
-"pay": "$156k \u2013 $222k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5308153",
-"title": "Lead UX Researcher",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5308153-lead-ux-researcher",
-"posted": "2026-12-12T11:08:50Z",
 "pay": "$156k \u2013 $222k",
 "no_sponsor": false
 }
@@ -45351,7 +45328,7 @@
 ]
 },
 "capgemini": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Capgemini",
@@ -45576,19 +45553,8 @@
 ]
 },
 "capital-one": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
-{
-"company": "Capital One",
-"id": "5377456",
-"title": "Staff Engineer, Director (IC)",
-"location": "New York City; Richmond; Wilmington; McLean",
-"remote": false,
-"url": "https://wellfound.com/jobs/5377456-staff-engineer-director-ic",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$269k \u2013 $307k",
-"no_sponsor": false
-},
 {
 "company": "Capital One",
 "id": "5375937",
@@ -45796,6 +45762,17 @@
 "url": "https://wellfound.com/jobs/5362496-manager-product-management-card-credit-bureau-reporting",
 "posted": "2026-12-11T00:00:00Z",
 "pay": "$179k \u2013 $205k",
+"no_sponsor": false
+},
+{
+"company": "Capital One",
+"id": "5361655",
+"title": "AI Engineer 5 (AI Foundations)",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5361655-ai-engineer-5-ai-foundations",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$250k \u2013 $286k",
 "no_sponsor": false
 }
 ]
@@ -46409,19 +46386,8 @@
 ]
 },
 "cisco": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
-{
-"company": "Cisco",
-"id": "5377660",
-"title": "Senior Staff Engineer - Agentic Identity",
-"location": "Phoenix",
-"remote": false,
-"url": "https://wellfound.com/jobs/5377660-senior-staff-engineer-agentic-identity",
-"posted": "2026-12-15T05:45:55Z",
-"pay": "$214k \u2013 $356k",
-"no_sponsor": false
-},
 {
 "company": "Cisco",
 "id": "5376373",
@@ -46629,6 +46595,17 @@
 "url": "https://wellfound.com/jobs/5371327-senior-software-engineer-hybrid",
 "posted": "2026-12-14T23:34:28Z",
 "pay": "$139k \u2013 $203k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5369862",
+"title": "Solutions Engineer - US Commercial, Atlanta",
+"location": "Atlanta",
+"remote": false,
+"url": "https://wellfound.com/jobs/5369862-solutions-engineer-us-commercial-atlanta",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$192k \u2013 $308k",
 "no_sponsor": false
 }
 ]
@@ -47204,7 +47181,7 @@
 ]
 },
 "cleardemandinc": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Clear Demand",
@@ -49467,7 +49444,7 @@
 "jobs": []
 },
 "courier-health": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Courier Health",
@@ -49533,17 +49510,6 @@
 "url": "https://wellfound.com/jobs/5044901-director-business-development",
 "posted": "2026-11-12T21:23:47Z",
 "pay": "$175k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Courier Health",
-"id": "4881296",
-"title": "People Operations Lead",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4881296-people-operations-lead",
-"posted": "2026-10-22T20:23:54Z",
-"pay": "$140k \u2013 $175k",
 "no_sponsor": false
 }
 ]
@@ -50816,7 +50782,7 @@
 ]
 },
 "databento": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Databento",
@@ -51367,7 +51333,7 @@
 "jobs": []
 },
 "dataviv": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Dataviv",
@@ -51453,7 +51419,7 @@
 "jobs": []
 },
 "dearhiringmanager-io": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "decentro": {
@@ -52852,7 +52818,7 @@
 ]
 },
 "earnin": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "EarnIn",
@@ -53734,7 +53700,7 @@
 "jobs": []
 },
 "embedding-vc": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Embedding VC",
@@ -54008,7 +53974,7 @@
 ]
 },
 "endor-labs": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "enigma-data": {
@@ -54817,7 +54783,7 @@
 ]
 },
 "feathr": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "feeld": {
@@ -56384,7 +56350,7 @@
 ]
 },
 "forma-ai": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "forushq": {
@@ -56801,7 +56767,7 @@
 ]
 },
 "fx31-labs-ahmedabad-1": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Fx31 Labs Ahmedabad",
@@ -57574,7 +57540,7 @@
 ]
 },
 "getaleph": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Aleph",
@@ -57585,17 +57551,6 @@
 "url": "https://wellfound.com/jobs/5306182-applied-products-mba-internship-spring",
 "posted": "2026-12-12T00:35:40Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Aleph",
-"id": "4718661",
-"title": "Sales Development Representative",
-"location": "United States",
-"remote": false,
-"url": "https://wellfound.com/jobs/4718661-sales-development-representative",
-"posted": "2026-12-11T00:34:38Z",
-"pay": "$60k \u2013 $71k",
 "no_sponsor": false
 },
 {
@@ -58177,7 +58132,7 @@
 ]
 },
 "globallogic": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "GlobalLogic",
@@ -58313,17 +58268,6 @@
 },
 {
 "company": "GlobalLogic",
-"id": "5122842",
-"title": "Lead Shopify Developer IRC307887",
-"location": "Remote (San Jose, California); California",
-"remote": true,
-"url": "https://wellfound.com/jobs/5122842-lead-shopify-developer-irc307887",
-"posted": "2026-11-11T00:00:00Z",
-"pay": "$120k \u2013 $130k",
-"no_sponsor": false
-},
-{
-"company": "GlobalLogic",
 "id": "5089842",
 "title": "Senior Data Engineer \u2013 AWS, Python IRC308780",
 "location": "Charlotte",
@@ -58396,6 +58340,17 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4977797-principle-devops-engineer",
 "posted": "2026-11-02T22:46:55Z",
+"pay": "$140k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "GlobalLogic",
+"id": "4977168",
+"title": "Principle DevOps Engineer IRC307365",
+"location": "Waltham",
+"remote": false,
+"url": "https://wellfound.com/jobs/4977168-principle-devops-engineer-irc307365",
+"posted": "2026-11-02T23:13:14Z",
 "pay": "$140k \u2013 $150k",
 "no_sponsor": false
 }
@@ -58635,7 +58590,7 @@
 ]
 },
 "govwell": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "GovWell",
@@ -59647,11 +59602,11 @@
 ]
 },
 "hashi-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "hexmodal-technologies-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Hexmodal Technologies",
@@ -60569,7 +60524,7 @@
 ]
 },
 "ionq": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "ironclad": {
@@ -61458,7 +61413,7 @@
 ]
 },
 "jotpsych": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "JotPsych",
@@ -61573,31 +61528,8 @@
 ]
 },
 "julius-ai": {
-"fetched": "2026-12-20",
-"jobs": [
-{
-"company": "Julius AI",
-"id": "4875020",
-"title": "Investment Banking - AI Research (MBA Intern)",
-"location": "",
-"remote": false,
-"url": "https://wellfound.com/jobs/4875020-investment-banking-ai-research-mba-intern",
-"posted": "2026-10-21T11:54:53Z",
-"pay": "$2k \u2013 $12k",
-"no_sponsor": false
-},
-{
-"company": "Julius AI",
-"id": "4875019",
-"title": "AI Finance Researcher (MBA Student)",
-"location": "",
-"remote": false,
-"url": "https://wellfound.com/jobs/4875019-ai-finance-researcher-mba-student",
-"posted": "2026-10-21T11:54:51Z",
-"pay": "",
-"no_sponsor": false
-}
-]
+"fetched": "2026-12-22",
+"jobs": []
 },
 "juniper-square": {
 "fetched": "2026-12-21",
@@ -62123,11 +62055,11 @@
 ]
 },
 "karnival": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "kepler": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Kepler",
@@ -62138,6 +62070,17 @@
 "url": "https://wellfound.com/jobs/4464720-machine-learning-engineer",
 "posted": "2026-10-27T17:30:32Z",
 "pay": "$200k \u2013 $280k",
+"no_sponsor": false
+},
+{
+"company": "Kepler",
+"id": "4875256",
+"title": "Founding GTM",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4875256-founding-gtm",
+"posted": "2026-10-21T23:56:38Z",
+"pay": "$170k \u2013 $230k",
 "no_sponsor": false
 }
 ]
@@ -62861,7 +62804,7 @@
 ]
 },
 "lambdalabs": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Lambda",
@@ -63534,8 +63477,19 @@
 ]
 },
 "lilt": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
+{
+"company": "LILT",
+"id": "5378820",
+"title": "Medical Translators - Korean - US-based",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5378820-medical-translators-korean-us-based",
+"posted": "2026-12-22T00:27:07Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "LILT",
 "id": "5366623",
@@ -63692,28 +63646,6 @@
 },
 {
 "company": "LILT",
-"id": "4688439",
-"title": "Voice Talent - Australian English (female) - Remote",
-"location": "Remote (Australia); Canberra",
-"remote": true,
-"url": "https://wellfound.com/jobs/4688439-voice-talent-australian-english-female-remote",
-"posted": "2026-11-27T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "LILT",
-"id": "4579627",
-"title": "Linguist - Mongolian - Remote",
-"location": "Remote (Mongolia); Ulaanbaatar",
-"remote": true,
-"url": "https://wellfound.com/jobs/4579627-linguist-mongolian-remote",
-"posted": "2026-11-13T17:30:40Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "LILT",
 "id": "5035349",
 "title": "Medical Translators - Nepali - US-based",
 "location": "Remote (United States); San Francisco",
@@ -63742,17 +63674,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4901657-subject-matter-expert-real-estate-property-management-leasing-english-arabic-remote",
 "posted": "2026-10-28T23:28:54Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "LILT",
-"id": "4290068",
-"title": "AI Training Contributor - Tswana - Remote",
-"location": "Remote (Luxembourg); Luxembourg",
-"remote": true,
-"url": "https://wellfound.com/jobs/4290068-ai-training-contributor-tswana-remote",
-"posted": "2026-10-22T16:30:29Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -64307,7 +64228,7 @@
 "jobs": []
 },
 "luna-24": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "LUNA",
@@ -65538,7 +65459,7 @@
 ]
 },
 "mavenclinic": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "maybern": {
@@ -67660,7 +67581,7 @@
 "jobs": []
 },
 "mochi-health": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Mochi Health",
@@ -67670,6 +67591,17 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5376849-physical-therapist",
 "posted": "2026-12-19T11:19:15Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Mochi Health",
+"id": "5375996",
+"title": "Member Experience Representative, Phone",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5375996-member-experience-representative-phone",
+"posted": "2026-12-18T11:18:36Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -67779,7 +67711,7 @@
 "jobs": []
 },
 "mongodb": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "MongoDB",
@@ -71012,7 +70944,7 @@
 ]
 },
 "onos-health-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Onos Health",
@@ -72107,7 +72039,7 @@
 ]
 },
 "palantir-technologies": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Palantir Technologies",
@@ -73056,7 +72988,7 @@
 ]
 },
 "pantheon": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "pave-3": {
@@ -75390,7 +75322,7 @@
 ]
 },
 "quixta": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Quixta",
@@ -78056,7 +77988,7 @@
 ]
 },
 "scale-ai": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "scan-com-3": {
@@ -79466,7 +79398,7 @@
 ]
 },
 "siemens-healthcare": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Siemens Healthineers",
@@ -80134,7 +80066,7 @@
 ]
 },
 "skylight-9": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Skylight",
@@ -80567,7 +80499,7 @@
 ]
 },
 "somewear-labs": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Somewear Labs",
@@ -80841,7 +80773,7 @@
 ]
 },
 "speak-app": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Speak",
@@ -81318,7 +81250,7 @@
 ]
 },
 "squint-ai": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Squint",
@@ -82811,7 +82743,7 @@
 ]
 },
 "supraway": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": [
 {
 "company": "Supraway",
@@ -83052,8 +82984,20 @@
 ]
 },
 "switchon": {
-"fetched": "2026-12-22",
-"jobs": []
+"fetched": "2026-12-20",
+"jobs": [
+{
+"company": "SwitchOn",
+"id": "4872308",
+"title": "QA Engineer Lead",
+"location": "Bangalore Urban",
+"remote": false,
+"url": "https://wellfound.com/jobs/4872308-qa-engineer-lead",
+"posted": "2026-10-21T07:21:25Z",
+"pay": "\u20b915L \u2013 \u20b918L",
+"no_sponsor": false
+}
+]
 },
 "swivl-ai": {
 "fetched": "2026-12-21",
@@ -84991,7 +84935,7 @@
 "jobs": []
 },
 "the-home-depot": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Home Depot",
@@ -85534,7 +85478,7 @@
 ]
 },
 "tia-by-tabu-health": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "tiktok-7": {
@@ -87199,7 +87143,7 @@
 "jobs": []
 },
 "unifize-1": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "unite-us": {
@@ -87596,11 +87540,11 @@
 ]
 },
 "useascend": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-20",
 "jobs": []
 },
 "usepepper": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Pepper",
@@ -88562,7 +88506,7 @@
 ]
 },
 "verizon": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Verizon",
@@ -88709,17 +88653,6 @@
 },
 {
 "company": "Verizon",
-"id": "5152591",
-"title": "Client Executive Business Sales",
-"location": "Tampa",
-"remote": false,
-"url": "https://wellfound.com/jobs/5152591-client-executive-business-sales",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Verizon",
 "id": "5148724",
 "title": "Engineer III, Network Construction",
 "location": "United States; Walnut Creek",
@@ -88782,6 +88715,17 @@
 "url": "https://wellfound.com/jobs/5143655-account-manager-smb-business-sales",
 "posted": "2026-11-20T00:00:00Z",
 "pay": "",
+"no_sponsor": false
+},
+{
+"company": "Verizon",
+"id": "5140927",
+"title": "Account Manager SMB- Business Sales",
+"location": "Chino Hills",
+"remote": false,
+"url": "https://wellfound.com/jobs/5140927-account-manager-smb-business-sales",
+"posted": "2026-11-20T00:00:00Z",
+"pay": "$37k \u2013 $64k",
 "no_sponsor": false
 }
 ]
@@ -90801,7 +90745,7 @@
 ]
 },
 "wonderschool": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Wonderschool",
