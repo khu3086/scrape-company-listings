@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-22T14:29:29Z",
+"last_run": "2026-12-22T17:42:28Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -1440,6 +1440,7 @@
 "Amazon:10635076",
 "Amazon:10635078",
 "Amazon:10635086",
+"Amazon:10635269",
 "Ambient.ai:0a43c6a3-8f88-47a3-b45b-6d5b04430fe6",
 "Ambient.ai:0e41df72-b6c6-43c5-9601-8bf48226acc1",
 "Ambient.ai:16078dde-74dc-4fd9-a16f-d6d96b87eb4f",
@@ -1463,6 +1464,7 @@
 "American Express:26013312",
 "American Express:26013376",
 "American Express:26013714",
+"American Express:26013757",
 "American Express:26013892",
 "American Express:26014038",
 "American Express:26014297",
@@ -3084,6 +3086,8 @@
 "Arista Networks:744000167532719",
 "Arista Networks:744000168259197",
 "Arista Networks:744000168502639",
+"Arista Networks:744000168563206",
+"Arista Networks:744000168568008",
 "Ariveguru Technology Solutions:3647094",
 "Ariveguru Technology Solutions:4634157",
 "Ariveguru Technology Solutions:5153785",
@@ -3104,12 +3108,14 @@
 "Armadin:6dda04ec-3b6e-481f-b4fb-4767a5594cc2",
 "Armadin:7c0004c8-134d-4b39-a9f1-dd273a556939",
 "Armadin:8ddb9c3a-3031-42d4-ad68-adcc865e32cf",
+"Armadin:a33498c9-98b4-4399-9510-498f23fcdccc",
 "Armadin:a76403f3-a21e-4e89-986c-d2292fec93db",
 "Armadin:a9a8c8e2-3b1b-43fc-811a-e54a2a5a8c2b",
 "Armadin:ad08ec3f-c29d-4b02-873e-73e06d16aa52",
 "Armadin:afb209b9-94dc-47a5-a71a-108554913aa0",
 "Armadin:c67e3b05-55ee-4c28-b75a-631102bab039",
 "Armadin:c6ec43cc-da88-4196-9407-9fc647321eea",
+"Armadin:dfe86429-d578-414e-b04c-97f25a8ae1a5",
 "Armadin:f3be2b09-77d6-42c8-b126-f5cfe6aa0811",
 "Armadin:f5b86435-5376-4c3a-9d1a-6fa750daa4c5",
 "Armadin:fa5fee31-cd7d-4213-b934-59623a170443",
@@ -3950,6 +3956,7 @@
 "Braintrust:525eda64-5ca0-46c5-bac2-ef8056d3f10c",
 "Braintrust:57487086-68ae-4c81-8c62-c6157c20e4ac",
 "Braintrust:65e834aa-ef60-45de-aed6-bc0fe9066f09",
+"Braintrust:6f10c118-8268-49ec-8ba6-80dc5adaa4f8",
 "Braintrust:7d0a5b62-a554-48f0-b2f7-8cbac0e98ae6",
 "Braintrust:8b9cfa26-627f-442c-a358-783b0e4ef930",
 "Braintrust:8f7560d2-cfb1-4e3a-92d1-8e24b532d10c",
@@ -4226,6 +4233,7 @@
 "Caltech:11277",
 "Caltech:11278",
 "Caltech:11285",
+"Caltech:11295",
 "Camunda:5068058",
 "Canary Technologies:26a4979a-8e52-4e0b-8d81-bac4f05db2a9",
 "Canary Technologies:a94cde58-922d-4d4b-9056-7964181f3561",
@@ -5077,6 +5085,7 @@
 "Capital One:R1007974",
 "Capital One:R1008048",
 "Capital One:R1008071",
+"Capital One:R1008092",
 "Capital One:R221589",
 "Capital One:R225766",
 "Capital One:R225774",
@@ -5662,6 +5671,7 @@
 "Citi:261010241",
 "Citi:261010262",
 "Citi:261010364",
+"Citi:261010422",
 "Citi:261010449",
 "Citi:261010457",
 "Citi:261010477",
@@ -5787,6 +5797,7 @@
 "Citi:261014714",
 "Citi:261014862",
 "Citi:261014864",
+"Citi:261014890",
 "Citi:261014916",
 "Citi:261014923",
 "Citi:261014924",
@@ -5841,6 +5852,7 @@
 "Citi:26995668",
 "Citi:26996353",
 "Citi:26996736",
+"Citi:26996851",
 "Citi:26997681",
 "Citi:26997835",
 "Citi:26997949",
@@ -5901,6 +5913,7 @@
 "Citizen:5105958",
 "Cityblock Health:4189020",
 "Cityfurnish:126107",
+"CivicPlus:5377637",
 "Claim Health:4875264",
 "ClaimSorted:4534e326-06b7-4cc7-8385-cce56e6113f2",
 "ClaimSorted:5f5b938d-3c69-49f9-9e9e-ae2d050e460d",
@@ -5956,6 +5969,7 @@
 "ClickHouse:3646aa4e-c900-4a10-9fc1-6b4669517bdb",
 "ClickHouse:3787b9f2-3184-4ed5-b78e-6454d5631f3d",
 "ClickHouse:39e42a38-1cbf-40c7-b373-717b4cdddbac",
+"ClickHouse:3a812755-7b40-4d59-a5ce-7e8488708296",
 "ClickHouse:40afb024-2f2b-4045-8bed-48af9dd32cd6",
 "ClickHouse:41ac0701-d445-4e37-9c4d-ca92dcd20e37",
 "ClickHouse:4dc25e4c-6710-4b47-aedc-7caa260f043a",
@@ -6316,6 +6330,8 @@
 "Coinbase:8474238",
 "Coinbase:8477169",
 "Coinbase:8498908",
+"Coinbase:8507335",
+"Coinbase:8507347",
 "Coinbase:8508296",
 "Collabora:1d10fee4-5504-4abb-a623-276c926aad03",
 "Collabora:fb757480-1900-48c6-b903-2db192408c63",
@@ -6599,6 +6615,7 @@
 "CoreWeave:4730014006",
 "CoreWeave:4730047006",
 "CoreWeave:4730173006",
+"CoreWeave:4730293006",
 "CoreWeave:4730432006",
 "CoreWeave:4730531006",
 "CoreWeave:4730623006",
@@ -7381,6 +7398,7 @@
 "DAZN:633999",
 "DAZN:634002",
 "DAZN:642298",
+"DAZN:644885",
 "DC Tech Consulting:4903436",
 "DC Tech Consulting:4903437",
 "DRW:6821173",
@@ -8175,6 +8193,8 @@
 "Databricks:8990280002",
 "Databricks:8990283002",
 "Databricks:8992199002",
+"Databricks:8996166002",
+"Databricks:8997347002",
 "Datadog:3851927",
 "Datadog:3851935",
 "Datadog:6572669",
@@ -8309,6 +8329,7 @@
 "Datadog:8441585",
 "Datadog:8441588",
 "Datadog:8442831",
+"Datadog:8443104",
 "Datadog:8443242",
 "Datadog:8443249",
 "Datadog:8443296",
@@ -8812,6 +8833,7 @@
 "DoorDash:8496930",
 "DoorDash:8500235",
 "DoorDash:8502159",
+"DoorDash:8506755",
 "Doppel:4238803009",
 "Doppel:4281999009",
 "Doppel:4289119009",
@@ -10792,6 +10814,7 @@
 "Google DeepMind:132535440367329990",
 "Google DeepMind:133253380389642950",
 "Google DeepMind:134156779515716294",
+"Google DeepMind:134697773596320454",
 "Google DeepMind:135513115423843014",
 "Google DeepMind:135707687911334598",
 "Google DeepMind:136669348268778182",
@@ -13706,6 +13729,7 @@
 "Granola:6b7b5dc6-8320-48c4-a534-12a2d84e3014",
 "Granola:7312639c-f971-4027-b1d0-5341254ac798",
 "Granola:77cf40dd-0a11-4b23-ab9d-ff9d9d1e5f41",
+"Granola:a501b2c0-4cb8-4047-b7c8-e0906482451a",
 "Granola:bcbf9372-124e-42d6-8100-bddc2de8a169",
 "Granola:beb98f7b-a6c8-4949-a0c1-1ac963dfa449",
 "Granola:ed52eb55-cb81-4ed8-b97b-92b477876f9e",
@@ -14469,6 +14493,7 @@
 "Helsing:5056912101",
 "Helsing:5057072101",
 "Helsing:5059749101",
+"Helsing:5082081101",
 "Helsing:5083221101",
 "Hemut:85034",
 "Hera:5367082",
@@ -16726,6 +16751,7 @@
 "IBM:aed03b47faf2f47cba964a42a7ba7e2c05074f31b64fde32e42ed545f6b42163",
 "IBM:af06aeea9a4a6b711d39e37e89f48543e16acbda5b8dcb5da99398296bcdad2c",
 "IBM:af1a5d826fac30b562bbfe39daed87718ae30ab65166b7fc8aacfd24ee70111d",
+"IBM:af277198b6a9b259e297054e34240c0627131dc8b4b462c00e0693458ecc17c9",
 "IBM:af308340a89dd67e7298f0684ddbffe36ca647b5a63b913edf49b200f04f8061",
 "IBM:af3bb8fe8d9325614aa97310868356f3762db6f00dbc566ed3987cad3ba37fd2",
 "IBM:af3e1a311e2fa3bd42b7837e41263f9d6b2de1cf76f42e833510f5a2ad91ca1c",
@@ -17164,6 +17190,7 @@
 "IBM:d64d287936be1be525534c176e2e5f5cb724ecbf33ce1274ed5cd406b9fd2e48",
 "IBM:d659aa8a74b0166fa161f9d5cbe1e73823574bf84182dc4769c841a88942ee53",
 "IBM:d66f6748653ad33b4ef0a65d2bd48ff8a26cf3fcb015dd77ba9d47dae57d97a6",
+"IBM:d67685200e57989ce19f2dbb271e95b787429149ce29273d5e74f883bd15ccf9",
 "IBM:d6868c0ff476e068ac08b4b0b6c6c5bd24183a4d269326accccaa1f67b691fe3",
 "IBM:d68ba8b4630947b2f6a83784b2bd1a3e87221c6f5944082a7b7f61be539f384a",
 "IBM:d6f5b731d089b9a65406dd44a218c281dc50e9a6a9fd53afa896563f266b29f1",
@@ -17243,6 +17270,7 @@
 "IBM:ddee6bd0cf8a9b2dec44334b27ecb6e037399efb5a334e84e2eefc93b673f828",
 "IBM:ddf64ded6c3c6fc47410d93d94599fb16527d34390eb96e4ee256ec73197c539",
 "IBM:de1d7ec511433fd94924ee017f6f3fb0a76558fc9b82202743f63bd0ba43e719",
+"IBM:de5a54148971ebbc41ac1bfbb872f10fa43fef3760a8d536aab32a4256fae5e7",
 "IBM:de6ab0472641c85dff167a05edcc2b97ffa7a0d7936822c9b0c11b9e4c95af53",
 "IBM:de7d693a078039b3408686f0bfc3c26225da6c96be477368f63b5f9ea3caf0f2",
 "IBM:de86151e94a8d4d5cfef0e0b5aa8497c23e4d7e9ba05483a584cea9f4592a4e0",
@@ -17478,6 +17506,7 @@
 "IBM:f203eb647837778c9a56ee50ad0eaceef2fb79f969a2cb74b50686bd02cd1705",
 "IBM:f209a248c3236822fd6cf8fbf4472aeacc3d42e3344000978976135346028edf",
 "IBM:f20dce556341cfae6650d7da9c0fb952e6a54a4aaea43338aa52ea7c247775e7",
+"IBM:f2217ee43f66ede1f26439275d1aa7821f565e554b479cb06033fac7c7b9d303",
 "IBM:f253230195691751dc7acf54ebc70f179a751d283b49c27f219326e74191b2bb",
 "IBM:f2623c265b05eaea6d3e575d9910cc055ff295975aaab4bf4087e469017e224a",
 "IBM:f2650c5858175c9c9d50e10dfc98a3634b3e18685765abfaf06e93e68c9d85cd",
@@ -19428,6 +19457,7 @@
 "JPMorgan Chase:210813887",
 "JPMorgan Chase:210813914",
 "JPMorgan Chase:210813917",
+"JPMorgan Chase:210813922",
 "JPMorgan Chase:210813933",
 "JPMorgan Chase:210813946",
 "JPMorgan Chase:210813984",
@@ -19493,10 +19523,12 @@
 "JPMorgan Chase:210817305",
 "JPMorgan Chase:210817306",
 "JPMorgan Chase:210817326",
+"JPMorgan Chase:210817335",
 "JPMorgan Chase:210817337",
 "JPMorgan Chase:210817339",
 "JPMorgan Chase:210817346",
 "JPMorgan Chase:210817403",
+"JPMorgan Chase:210817432",
 "JPMorgan Chase:210817442",
 "JPMorgan Chase:210817447",
 "JPMorgan Chase:210817818",
@@ -19510,8 +19542,11 @@
 "JPMorgan Chase:210818666",
 "JPMorgan Chase:210818667",
 "JPMorgan Chase:210818678",
+"JPMorgan Chase:210818680",
 "JPMorgan Chase:210818718",
+"JPMorgan Chase:210818985",
 "JPMorgan Chase:210818986",
+"JPMorgan Chase:210819378",
 "Jacobs Engineering Group:4952790",
 "Jacobs Engineering Group:5054180",
 "Jais Brandworks:5374269",
@@ -20584,6 +20619,11 @@
 "Lyft:8986952002",
 "Lyft:8988738002",
 "Lyft:8989165002",
+"Lyft:8996593002",
+"Lyft:8996620002",
+"Lyft:8996621002",
+"Lyft:8996924002",
+"Lyft:8996937002",
 "Lyzr AI:102e181c-cc12-4bf8-95f5-6203692b15fb",
 "Lyzr AI:189d0d91-7a85-48ad-b38e-7311e5fb70a7",
 "Lyzr AI:19ff9b6f-59b7-4849-a4b9-8e3fb1a4808e",
@@ -21258,6 +21298,7 @@
 "Microsoft:200070679",
 "Microsoft:200070680",
 "Microsoft:200070814",
+"Microsoft:200070902",
 "Microsoft:200070922",
 "Microsoft:200071124",
 "Microsoft:200071125",
@@ -21371,6 +21412,7 @@
 "Millennium:REQ-32255",
 "Millennium:REQ-32317",
 "Millennium:REQ-32318",
+"Mindex:5381220",
 "Mintlify:4716fd90-e038-4112-b319-aff7cf17a568",
 "Mira Health:5101336",
 "Mira Labs Ai:4602425",
@@ -24129,6 +24171,7 @@
 "Netflix:JR33083",
 "Netflix:JR33085",
 "Netflix:JR33623",
+"Netflix:JR34842",
 "Netflix:JR35649",
 "Netflix:JR35942",
 "Netflix:JR36476",
@@ -26776,6 +26819,9 @@
 "Oracle:354954",
 "Oracle:354955",
 "Oracle:354957",
+"Oracle:354997",
+"Oracle:355058",
+"Oracle:355060",
 "Oracle:355093",
 "Orangewood Labs:85857",
 "Orangewood Labs:98324",
@@ -28212,6 +28258,7 @@
 "PhysicsX:5035958101",
 "PhysicsX:5058261101",
 "PhysicsX:5079155101",
+"PhysicsX:5079181101",
 "PhysicsX:5079748101",
 "Pika:3800dd06-4d34-4557-a038-b8cda5980b6c",
 "Pika:b075e6fb-df01-4eac-9437-1c1db97ea881",
@@ -28519,6 +28566,23 @@
 "PranaTree:4903412",
 "PreSales Collective:5203700",
 "Priceline:5258350",
+"Prime Intellect:07f6f7bc-5f5b-4565-8897-9876763198dd",
+"Prime Intellect:26c41d54-f823-4aac-8fdf-4e78fc760184",
+"Prime Intellect:297d925e-5a42-40bd-b02f-5c928d226f18",
+"Prime Intellect:3103e1a4-2515-4ae0-a2f0-784e25d30cfe",
+"Prime Intellect:330bae2f-2f9c-4beb-8cf6-322baa997e55",
+"Prime Intellect:393db694-2537-4343-b2bb-03cd369f3d94",
+"Prime Intellect:4132d698-c931-4b9c-a11c-6edcc9be6a19",
+"Prime Intellect:5366fc55-df00-4c2c-b389-8850a9393840",
+"Prime Intellect:7bd4beca-6c73-4a38-9a6b-09dfa855dcf0",
+"Prime Intellect:7ef14297-51c3-45b1-abe4-890489a0bddb",
+"Prime Intellect:8597d151-46db-4c67-a809-5d40daae7185",
+"Prime Intellect:8bd52610-175c-42a7-a7cd-b29c45f9d305",
+"Prime Intellect:93783399-a5cc-4037-853e-824cf0ad1aeb",
+"Prime Intellect:9dae2470-0e2c-4d42-8e7f-20b7f534440e",
+"Prime Intellect:af2f419f-6596-4805-8e83-9cee5016aa1a",
+"Prime Intellect:c1a0bffe-c8cb-4bf1-b4ed-6f7eb0281183",
+"Prime Intellect:d70f38c9-ae8e-4252-933a-666cb900e3b4",
 "PrivaSapien:5094794",
 "Proaction:5035336",
 "Procedure Tech:5138093",
@@ -31958,6 +32022,7 @@
 "Snowflake:a5363c05-6def-43d1-9491-d7acea0061cf",
 "Snowflake:a5e82d44-7509-4e1b-a651-ea0934b82a82",
 "Snowflake:a7e02b19-d103-4ebe-9346-4f7be0b89949",
+"Snowflake:a8d42eba-34cf-4188-a5fb-0d73ea1df2cf",
 "Snowflake:aada80b0-a940-4441-89c0-08d929db38a7",
 "Snowflake:ab028e3c-c1cf-4455-8915-8e4e6b0cc9e8",
 "Snowflake:ab43c4b4-49d0-4f15-b970-ecfc561ee145",
@@ -33782,6 +33847,7 @@
 "Texas Instruments:25014045",
 "Texas Instruments:25014051",
 "Texas Instruments:25014052",
+"Texas Instruments:25014073",
 "Texas Instruments:25014077",
 "Texas Instruments:25014082",
 "Texas Instruments:25014086",
@@ -34826,6 +34892,7 @@
 "UiPath:07b159b6-9a6a-4103-9527-cc0d7349ddc8",
 "UiPath:0b884b67-85f8-4307-aa6f-b39d0100ea0b",
 "UiPath:0cd499ef-31b4-452e-8a6e-e4f2ce8cd21f",
+"UiPath:114d4c7a-e02e-4ab1-8e92-6961fa3ac281",
 "UiPath:1da52524-3db1-4e0a-a8f1-7bba5440805f",
 "UiPath:212db31c-5b6a-4462-8e01-76f4d017d83b",
 "UiPath:2912609e-9691-4ed8-ba3d-f54bca62a78f",
@@ -35186,9 +35253,12 @@
 "VMware:R028328",
 "VMware:R028332",
 "VMware:R028333",
+"VMware:R028341",
+"VMware:R028345",
 "VMware:R028372",
 "VMware:R028379",
 "VMware:R028408",
+"VMware:R028411",
 "Vahan.ai:https://vahan.ai/careers/ai-engineer-intern/",
 "Vahan.ai:https://vahan.ai/careers/sde-2-backend-engineer/",
 "Vahan.ai:https://vahan.ai/careers/senior-backend-engineer/",
@@ -36091,6 +36161,7 @@
 "Wells Fargo:R-592484",
 "Wells Fargo:R-592486",
 "Wells Fargo:R-592487",
+"Wells Fargo:R-592617",
 "Wells Fargo:R-592687",
 "Wells Fargo:R-592735",
 "Wells Fargo:R-592739",
@@ -36117,6 +36188,7 @@
 "Wells Fargo:R-593366",
 "Wells Fargo:R-593369",
 "Wells Fargo:R-593412",
+"Wells Fargo:R-593518",
 "Wells Fargo:R-593529",
 "Wells Fargo:R-593537",
 "Wells Fargo:R-593677",
@@ -36129,6 +36201,7 @@
 "Wells Fargo:R-593710",
 "Wells Fargo:R-593714",
 "Wells Fargo:R-593716",
+"Wells Fargo:R-593719",
 "Westra:5376793",
 "WhatBytes:4235690",
 "Whatnot:5187015",
@@ -39485,7 +39558,7 @@
 "jobs": []
 },
 "affirm": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Affirm",
@@ -39794,7 +39867,7 @@
 "jobs": []
 },
 "aios-tech": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "AIOS",
@@ -39909,7 +39982,7 @@
 ]
 },
 "airbnb": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Airbnb",
@@ -40813,7 +40886,7 @@
 ]
 },
 "alphasense": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "AlphaSense",
@@ -41984,11 +42057,11 @@
 ]
 },
 "arcade-dev-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "ariveguru-technology-solutions": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Ariveguru Technology Solutions",
@@ -42492,7 +42565,7 @@
 ]
 },
 "artian": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "arya-health-ai": {
@@ -43580,7 +43653,7 @@
 ]
 },
 "bask-health": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Bask Health",
@@ -43991,7 +44064,7 @@
 ]
 },
 "big-leap-health": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Big Leap Health",
@@ -45942,7 +46015,7 @@
 ]
 },
 "carbon-direct-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "casca-3": {
@@ -48646,7 +48719,7 @@
 ]
 },
 "coinbag-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "commercehub-2": {
@@ -49469,7 +49542,7 @@
 ]
 },
 "cornelis-networks": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Cornelis Networks",
@@ -52327,7 +52400,7 @@
 ]
 },
 "domino-data-lab": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Domino Data Lab",
@@ -52605,7 +52678,7 @@
 "jobs": []
 },
 "doss-com": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Doss",
@@ -57857,7 +57930,7 @@
 ]
 },
 "getnametag": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Nametag",
@@ -59343,7 +59416,7 @@
 ]
 },
 "gustohq": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Gusto",
@@ -60699,7 +60772,7 @@
 ]
 },
 "intuition-machines-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Intuition Machines",
@@ -60990,8 +61063,19 @@
 "jobs": []
 },
 "ivo-https-www-ivo-ai": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
+{
+"company": "Ivo",
+"id": "5379088",
+"title": "Account Executive, APAC",
+"location": "Sydney",
+"remote": false,
+"url": "https://wellfound.com/jobs/5379088-account-executive-apac",
+"posted": "2026-12-22T00:58:18Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Ivo",
 "id": "5376728",
@@ -61056,17 +61140,6 @@
 "url": "https://wellfound.com/jobs/4099682-2-senior-software-engineer-backend",
 "posted": "2026-12-10T17:30:46Z",
 "pay": "$235k \u2013 $305k",
-"no_sponsor": false
-},
-{
-"company": "Ivo",
-"id": "4288751",
-"title": "Strategic Partnerships",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4288751-strategic-partnerships",
-"posted": "2026-12-10T01:05:19Z",
-"pay": "$267k \u2013 $300k",
 "no_sponsor": false
 },
 {
@@ -61357,17 +61430,39 @@
 ]
 },
 "jerry-ai-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Jerry.ai",
-"id": "5376875",
-"title": "Senior Associate, Business Operations (growth-stage startup)",
-"location": "Remote (United States); New York",
+"id": "5379048",
+"title": "Legal Operations Associate, Compliance & Automation (Remote)",
+"location": "Remote (United States, Canada); Toronto; Tampa",
 "remote": true,
-"url": "https://wellfound.com/jobs/5376875-senior-associate-business-operations-growth-stage-startup",
-"posted": "2026-12-19T12:52:06Z",
-"pay": "$140k \u2013 $160k",
+"url": "https://wellfound.com/jobs/5379048-legal-operations-associate-compliance-automation-remote",
+"posted": "2026-12-22T00:53:44Z",
+"pay": "$65k \u2013 $90k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5379047",
+"title": "Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)",
+"location": "Remote (United States, Canada); Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5379047-associate-counsel-commercial-regulatory-growth-stage-tech-startup",
+"posted": "2026-12-22T00:53:33Z",
+"pay": "$105k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5199585",
+"title": "Legal Analyst, Operations & Automation (Remote)",
+"location": "Remote (United States, Canada); Toronto; Waterloo",
+"remote": true,
+"url": "https://wellfound.com/jobs/5199585-legal-analyst-operations-automation-remote",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$65k \u2013 $90k",
 "no_sponsor": false
 },
 {
@@ -61438,17 +61533,6 @@
 },
 {
 "company": "Jerry.ai",
-"id": "5376720",
-"title": "Senior Data Scientist (growth-stage startup)",
-"location": "Remote (United States); New York",
-"remote": true,
-"url": "https://wellfound.com/jobs/5376720-senior-data-scientist-growth-stage-startup",
-"posted": "2026-12-19T00:54:49Z",
-"pay": "$160k \u2013 $190k",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
 "id": "5376719",
 "title": "Senior Conversion Copywriter, Growth",
 "location": "Remote (United States, Canada); United States",
@@ -61456,17 +61540,6 @@
 "url": "https://wellfound.com/jobs/5376719-senior-conversion-copywriter-growth",
 "posted": "2026-12-19T00:54:46Z",
 "pay": "$120k \u2013 $165k",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5376718",
-"title": "Senior Compliance Lead, Insurance Operations",
-"location": "Remote (United States); Chicago",
-"remote": true,
-"url": "https://wellfound.com/jobs/5376718-senior-compliance-lead-insurance-operations",
-"posted": "2026-12-19T00:54:45Z",
-"pay": "$70k \u2013 $100k",
 "no_sponsor": false
 },
 {
@@ -61493,17 +61566,6 @@
 },
 {
 "company": "Jerry.ai",
-"id": "5376715",
-"title": "Insurance Compliance & Automation Lead (Remote)",
-"location": "Remote (United States); Austin; Tampa",
-"remote": true,
-"url": "https://wellfound.com/jobs/5376715-insurance-compliance-automation-lead-remote",
-"posted": "2026-12-19T00:54:32Z",
-"pay": "$70k \u2013 $100k",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
 "id": "5376714",
 "title": "HR Generalist",
 "location": "Remote (United States, Canada); Palo Alto",
@@ -61526,17 +61588,6 @@
 },
 {
 "company": "Jerry.ai",
-"id": "5376712",
-"title": "GM, New Bets (0-1 products)",
-"location": "Remote (United States, Canada); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5376712-gm-new-bets-0-1-products",
-"posted": "2026-12-19T00:54:24Z",
-"pay": "$200k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
 "id": "5376711",
 "title": "Conversion Copywriter, Growth",
 "location": "Remote (United States, Canada); United States",
@@ -61544,17 +61595,6 @@
 "url": "https://wellfound.com/jobs/5376711-conversion-copywriter-growth",
 "posted": "2026-12-19T00:54:17Z",
 "pay": "$100k \u2013 $145k",
-"no_sponsor": false
-},
-{
-"company": "Jerry.ai",
-"id": "5375013",
-"title": "Legal Operations Associate, Compliance & Automation (Remote)",
-"location": "Remote (United States, Canada); Toronto; Tampa",
-"remote": true,
-"url": "https://wellfound.com/jobs/5375013-legal-operations-associate-compliance-automation-remote",
-"posted": "2026-12-18T00:53:16Z",
-"pay": "$65k \u2013 $90k",
 "no_sponsor": false
 },
 {
@@ -61570,13 +61610,46 @@
 },
 {
 "company": "Jerry.ai",
-"id": "5375010",
-"title": "Associate Counsel, Commercial & Regulatory (Growth-stage tech startup)",
-"location": "Remote (United States, Canada); Toronto",
+"id": "5323634",
+"title": "Insurance Sales Agent (Remote)",
+"location": "Remote (United States); Chandler",
 "remote": true,
-"url": "https://wellfound.com/jobs/5375010-associate-counsel-commercial-regulatory-growth-stage-tech-startup",
-"posted": "2026-12-18T00:53:02Z",
-"pay": "$105k \u2013 $150k",
+"url": "https://wellfound.com/jobs/5323634-insurance-sales-agent-remote",
+"posted": "2026-12-16T00:52:54Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5323633",
+"title": "Inbound Insurance Sales Representative (Remote)",
+"location": "Remote (United States); Chattanooga",
+"remote": true,
+"url": "https://wellfound.com/jobs/5323633-inbound-insurance-sales-representative-remote",
+"posted": "2026-12-16T00:52:52Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316388",
+"title": "Remote Insurance Agent, Sales or Service (Tech Startup)",
+"location": "Remote (United States); Augusta",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316388-remote-insurance-agent-sales-or-service-tech-startup",
+"posted": "2026-12-15T00:54:13Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Jerry.ai",
+"id": "5316385",
+"title": "People Operations Generalist",
+"location": "Remote (United States, Canada); Palo Alto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5316385-people-operations-generalist",
+"posted": "2026-12-15T00:54:07Z",
+"pay": "$80k \u2013 $100k",
 "no_sponsor": false
 }
 ]
@@ -61926,7 +61999,7 @@
 ]
 },
 "kaizen-labs-2": {
-"fetched": "2026-12-20",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Kaizen Labs",
@@ -62578,7 +62651,7 @@
 ]
 },
 "kpmg": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "KPMG",
@@ -63529,7 +63602,7 @@
 "jobs": []
 },
 "leantaas": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "learntube-ai": {
@@ -63800,7 +63873,7 @@
 ]
 },
 "lightfield-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Lightfield",
@@ -67610,7 +67683,7 @@
 ]
 },
 "mintlify-2": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Mintlify",
@@ -69753,7 +69826,7 @@
 ]
 },
 "new-york-times": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "The New York Times",
@@ -69907,17 +69980,6 @@
 "url": "https://wellfound.com/jobs/4898246-technical-product-manager-ii-data-platforms",
 "posted": "2026-10-26T13:35:01Z",
 "pay": "$120k \u2013 $142k",
-"no_sponsor": false
-},
-{
-"company": "The New York Times",
-"id": "4885240",
-"title": "Senior Android Developer, Games Apps",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4885240-senior-android-developer-games-apps",
-"posted": "2026-10-22T15:47:53Z",
-"pay": "$140k \u2013 $160k",
 "no_sponsor": false
 }
 ]
@@ -70987,8 +71049,41 @@
 ]
 },
 "nova-intelligence": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
+{
+"company": "Nova Intelligence",
+"id": "5379061",
+"title": "Pre-Sales Solution Architect (SAP)",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5379061-pre-sales-solution-architect-sap",
+"posted": "2026-12-22T00:54:57Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Nova Intelligence",
+"id": "5379060",
+"title": "Enterprise Account Executive (SAP)",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5379060-enterprise-account-executive-sap",
+"posted": "2026-12-22T00:54:54Z",
+"pay": "$125k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Nova Intelligence",
+"id": "5379059",
+"title": "Enterprise Account Executive (Enterprise Landscape)",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5379059-enterprise-account-executive-enterprise-landscape",
+"posted": "2026-12-22T00:54:53Z",
+"pay": "$125k \u2013 $200k",
+"no_sponsor": false
+},
 {
 "company": "Nova Intelligence",
 "id": "5293697",
@@ -72208,8 +72303,30 @@
 ]
 },
 "oscar-insurance": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
+{
+"company": "Oscar Health",
+"id": "5378623",
+"title": "Manager, Insurance Product Strategy & Innovation",
+"location": "Remote (Alabama, United States, Arizona, United States, Arkansas, United States, California, United States, Colorado, United States, Connecticut, United States, Washington DC, District of Columbia, Florida, United States, Georgia, United States, Idaho, United States, Illinois, United States, Indiana, United States, Iowa, United States, Kansas, United States, Kentucky, United States, Maine, United States, Maryland, United States, Massachusetts, United States, Michigan, United States, Minnesota, United States, Mississippi, United States, Missouri, United States, Nebraska, United States, Nevada, United States, New Hampshire, United States, New Jersey, United States, New Mexico, United States, New York City, New York, North Carolina, United States, Ohio, United States, Oregon, United States, Pennsylvania, United States, Rhode Island, United States, South Carolina, United States, South Dakota, United States, Tennessee, United States, Texas, United States, Utah, United States, Vermont, United States, Virginia, United States, Washington, United States, Wisconsin, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5378623-manager-insurance-product-strategy-innovation",
+"posted": "2026-12-17T17:24:02Z",
+"pay": "$113k \u2013 $207k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5377752",
+"title": "Workplace Benefits Growth Manager",
+"location": "Remote (Georgia, United States, North Carolina, United States, Ohio, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377752-workplace-benefits-growth-manager",
+"posted": "2026-12-17T11:53:17Z",
+"pay": "$75k \u2013 $95k",
+"no_sponsor": false
+},
 {
 "company": "Oscar Health",
 "id": "5375991",
@@ -72394,28 +72511,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5223952-senior-engineering-manager-lucie",
 "posted": "2026-12-02T17:05:11Z",
-"pay": "$180k \u2013 $236k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5210397",
-"title": "Senior Analyst, Data Analytics, SIU",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5210397-senior-analyst-data-analytics-siu",
-"posted": "2026-11-06T00:00:00Z",
-"pay": "$75k \u2013 $98k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5210240",
-"title": "Staff Product Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5210240-staff-product-manager",
-"posted": "2026-11-06T00:00:00Z",
 "pay": "$180k \u2013 $236k",
 "no_sponsor": false
 }
@@ -73907,7 +74002,7 @@
 ]
 },
 "pinion1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "PINION",
@@ -74943,6 +75038,99 @@
 }
 ]
 },
+"poulina": {
+"fetched": "2026-12-22",
+"jobs": [
+{
+"company": "Poulina",
+"id": "5377250",
+"title": "Software QA Engineer",
+"location": "Remote (Canada); Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377250-technical-project-manager-clone",
+"posted": "2026-12-21T11:20:42Z",
+"pay": "$85k \u2013 $110k CAD",
+"no_sponsor": false
+},
+{
+"company": "Poulina",
+"id": "5377248",
+"title": "Technical Project Manager",
+"location": "Remote (Canada); Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377248-network-infrastructure-engineer-clone",
+"posted": "2026-12-21T11:19:28Z",
+"pay": "$110k \u2013 $140k CAD",
+"no_sponsor": false
+},
+{
+"company": "Poulina",
+"id": "5377246",
+"title": "Network & Infrastructure Engineer",
+"location": "Remote (Canada); Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377246-data-engineer-clone",
+"posted": "2026-12-21T11:18:38Z",
+"pay": "$95k \u2013 $125k CAD",
+"no_sponsor": false
+},
+{
+"company": "Poulina",
+"id": "5377243",
+"title": "Data Engineer",
+"location": "Remote (Canada); Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377243-cybersecurity-consultant-clone",
+"posted": "2026-12-21T11:17:23Z",
+"pay": "$110k \u2013 $140k CAD",
+"no_sponsor": false
+},
+{
+"company": "Poulina",
+"id": "5377240",
+"title": "Cybersecurity Consultant",
+"location": "Remote (Canada); Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377240-ai-machine-learning-engineer-clone",
+"posted": "2026-12-21T11:16:06Z",
+"pay": "$110k \u2013 $140k CAD",
+"no_sponsor": false
+},
+{
+"company": "Poulina",
+"id": "5377239",
+"title": "AI / Machine Learning Engineer",
+"location": "Remote (Canada); Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377239-software-engineer-clone",
+"posted": "2026-12-21T11:14:52Z",
+"pay": "$120k \u2013 $150k CAD",
+"no_sponsor": false
+},
+{
+"company": "Poulina",
+"id": "5377238",
+"title": "Software Engineer",
+"location": "Remote (Canada); Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377238-cloud-solutions-architect-clone",
+"posted": "2026-12-21T11:13:19Z",
+"pay": "$105k \u2013 $130k CAD",
+"no_sponsor": false
+},
+{
+"company": "Poulina",
+"id": "5377237",
+"title": "Cloud & Solutions Architect",
+"location": "Remote (Canada); Ontario",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377237-cloud-solutions-architect",
+"posted": "2026-12-21T11:11:08Z",
+"pay": "$130k \u2013 $160k CAD",
+"no_sponsor": false
+}
+]
+},
 "prachub": {
 "fetched": "2026-12-21",
 "jobs": [
@@ -75169,7 +75357,7 @@
 ]
 },
 "prime-intellect": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Prime Intellect",
@@ -75650,7 +75838,7 @@
 ]
 },
 "quilter-3": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Quilter",
@@ -77148,7 +77336,7 @@
 ]
 },
 "rentableapts": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": []
 },
 "revolut-12": {
@@ -78217,7 +78405,7 @@
 ]
 },
 "sardine-1": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Sardine",
@@ -78756,7 +78944,7 @@
 ]
 },
 "seekr-4": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Seekr",
@@ -82202,7 +82390,7 @@
 ]
 },
 "starbridge-ai": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Starbridge.AI",
@@ -82251,7 +82439,7 @@
 ]
 },
 "stealth-323": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Stealth",
@@ -83087,7 +83275,7 @@
 ]
 },
 "superapp-3": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "SuperApp",
@@ -86592,8 +86780,63 @@
 ]
 },
 "traba-work": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
+{
+"company": "Traba",
+"id": "4234437",
+"title": "Customer On-Site - Laredo, TX",
+"location": "Laredo",
+"remote": false,
+"url": "https://wellfound.com/jobs/4234437-customer-on-site-laredo-tx",
+"posted": "2026-12-22T12:35:04Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Traba",
+"id": "5378865",
+"title": "Strategic Finance Lead",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5378865-strategic-finance-lead",
+"posted": "2026-12-22T00:33:04Z",
+"pay": "$150k \u2013 $180k",
+"no_sponsor": false
+},
+{
+"company": "Traba",
+"id": "5378863",
+"title": "Senior Product Manager (AI Agents)",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5378863-senior-product-manager-ai-agents",
+"posted": "2026-12-22T00:33:01Z",
+"pay": "$180k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Traba",
+"id": "5378862",
+"title": "Director of Analytics & Data",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5378862-director-of-analytics-data",
+"posted": "2026-12-22T00:32:59Z",
+"pay": "$200k \u2013 $230k",
+"no_sponsor": false
+},
+{
+"company": "Traba",
+"id": "4970398",
+"title": "Customer On-Site - Keller, TX",
+"location": "Keller",
+"remote": false,
+"url": "https://wellfound.com/jobs/4970398-customer-on-site-keller-tx",
+"posted": "2026-12-22T00:32:58Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Traba",
 "id": "5323134",
@@ -86618,17 +86861,6 @@
 },
 {
 "company": "Traba",
-"id": "5316207",
-"title": "Strategic Finance Lead",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5316207-strategic-finance-lead",
-"posted": "2026-12-15T00:33:38Z",
-"pay": "$150k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "Traba",
 "id": "5316205",
 "title": "Senior Technical Recruiter",
 "location": "New York City; San Francisco",
@@ -86636,28 +86868,6 @@
 "url": "https://wellfound.com/jobs/5316205-senior-technical-recruiter",
 "posted": "2026-12-15T00:33:37Z",
 "pay": "$100k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Traba",
-"id": "4867243",
-"title": "Senior Product Manager (AI Agents)",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4867243-senior-product-manager-ai-agents",
-"posted": "2026-12-15T00:33:36Z",
-"pay": "$180k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Traba",
-"id": "5316203",
-"title": "Director of Analytics & Data",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5316203-director-of-analytics-data",
-"posted": "2026-12-15T00:33:34Z",
-"pay": "$200k \u2013 $230k",
 "no_sponsor": false
 },
 {
@@ -86701,17 +86911,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5127358-customer-on-site-mauldin-sc",
 "posted": "2026-11-21T00:33:52Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Traba",
-"id": "5105932",
-"title": "Customer On-Site - Groveport, OH",
-"location": "Groveport",
-"remote": false,
-"url": "https://wellfound.com/jobs/5105932-customer-on-site-groveport-oh",
-"posted": "2026-11-19T12:33:32Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -88284,7 +88483,7 @@
 ]
 },
 "veersa-technologies": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Veersa Technologies",
@@ -90843,7 +91042,7 @@
 ]
 },
 "with-luminary": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-22",
 "jobs": [
 {
 "company": "Luminary",

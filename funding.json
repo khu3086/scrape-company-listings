@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:29+00:00",
+ "updated": "2026-12-22T17:42+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -11920,6 +11920,28 @@
     "x": "https://x.com/search?q=Haipu%20Precision%20founder&f=user",
     "web": "https://www.google.com/search?q=Haipu%20Precision%20startup"
    }
+  },
+  "petrichor": {
+   "company": "Petrichor",
+   "round": "pre-seed",
+   "amount_m": 2.81,
+   "date": "2026-12-22",
+   "headline": "AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round - EU-Startups",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWFJRlhEV3k4VXZWYUl1RXRhV2pqN3NMT0R4UHFmcDNIbXVXTjhjY1RJbkNNY2pKdXZpQWFCUnNscnp1SW9tNXFnX3pZNFJoblNWSFVWWXh3b0hWX3A1bGVIMHJnanR0TnlWRk12bVRfNmE5cjhOanFsMlN5cGdGQ2ttRXRiRE5ibEVvVlNNa19LLTlXZ1dOSjBBR2FFT3NMLWVyc3p0MFI2ZDNKa2oyMlh4NFVOWkU4bkNBMElScm5wX3hRcUJLRy10YU1OMnZjc1E?oc=5"
+   ],
+   "source": "EU-Startups",
+   "first_seen": "2026-12-22",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Petrichor%20founder",
+    "x": "https://x.com/search?q=Petrichor%20founder&f=user",
+    "web": "https://www.google.com/search?q=Petrichor%20startup"
+   }
   }
  },
  "probes": {
@@ -12629,7 +12651,8 @@
   "hyq": null,
   "metafin": null,
   "serbianpetrichorai": null,
-  "haipuprecision": null
+  "haipuprecision": null,
+  "petrichor": null
  },
  "sec_seen": []
 }
