@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:48+00:00",
+ "updated": "2026-12-22T23:53+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -11965,6 +11965,28 @@
     "x": "https://x.com/search?q=Personal%20AI%20Agent%20%27Pickle%20founder&f=user",
     "web": "https://www.google.com/search?q=Personal%20AI%20Agent%20%27Pickle%20startup"
    }
+  },
+  "aetherquist": {
+   "company": "AetherQuist",
+   "round": "seed",
+   "amount_m": 14.0,
+   "date": "2026-12-22",
+   "headline": "Shanghai’s AetherQuist raises about $14M seed for AI data-link chips",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ2pRZlFDWW1mWjQ1cnhXaEdCZE84YVQ0YjNJX3NZemp2VXc1V3J4S2djUk1jaUpsRkVtYUZlWEJVQklHUnNhdE1wOGlVYW1IaEoyUXFfOTN0SlhzelBjc3k2M1AweWlvaTRkTVdTRzZ4WDJtWVd6cVhlblRLTVVlcHllVmhmYlBLNW91cmln?oc=5"
+   ],
+   "source": "The Next Web",
+   "first_seen": "2026-12-22",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=AetherQuist%20founder",
+    "x": "https://x.com/search?q=AetherQuist%20founder&f=user",
+    "web": "https://www.google.com/search?q=AetherQuist%20startup"
+   }
   }
  },
  "probes": {
@@ -12676,7 +12698,8 @@
   "serbianpetrichorai": null,
   "haipuprecision": null,
   "petrichor": null,
-  "personalaiagentpickle": null
+  "personalaiagentpickle": null,
+  "aetherquist": null
  },
  "sec_seen": []
 }
