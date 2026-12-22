@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:23+00:00",
+ "updated": "2026-12-22T14:29+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -10740,7 +10740,9 @@
    "round_guessed": false,
    "founders": [],
    "sources": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uRGIxa1pfd3hzZlc2VkxWZ2FkanBkMngzUjNCNi1Gc2VQMWhyd1N0LWxYbG00MVZRZ2F3V1VQMHFuejRjYkpEaEd5QTR4a3l0aDBTbzlhM1Yxc1Y1aVpmallUaURaMHVrbkFVZWR3bw?oc=5"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uRGIxa1pfd3hzZlc2VkxWZ2FkanBkMngzUjNCNi1Gc2VQMWhyd1N0LWxYbG00MVZRZ2F3V1VQMHFuejRjYkpEaEd5QTR4a3l0aDBTbzlhM1Yxc1Y1aVpmallUaURaMHVrbkFVZWR3bw?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMmllTVMyaGluVTFrbkg3TVlGRW0yYnpBcHFDaGhEMlVoR1dveU83a0E1bjRIY0dnYXZYaGJaMi1rak4yeWppWDMxQW81cUlFdWV6TEQtcmZVc3BqeVlqdlJyemtWZ3BJM1QxdWVSMFRRbHBrWnN2NHJMd2g1SFNKQ3RvQ0NQaE5QMUNJVXpMMmJKd19KT2JBQXpDMUhvUTc0blFVZm1mNnVVeFVPN1hB?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5DMGxYOUhBM1pJa1VmOVhrRDBvYzBtN2NMdk5jT2MyUjltdEFPQ2ZRcVVPQnF1S1FmWU9YM1BpZVVDelBFTFVobHpB?oc=5"
    ],
    "source": "CryptoRank",
    "first_seen": "2026-12-17",
@@ -11874,6 +11876,50 @@
     "x": "https://x.com/search?q=Metafin%20founder&f=user",
     "web": "https://www.google.com/search?q=Metafin%20startup"
    }
+  },
+  "serbianpetrichorai": {
+   "company": "Serbian Petrichor AI",
+   "round": "pre-seed",
+   "amount_m": null,
+   "date": "2026-12-22",
+   "headline": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2xDLTJPUkMxVTN3Uk1nQUF0YklPendVQnRwQ0JobkU3c3hkeXZNU29GXzVscVBFRkRVWW9Ga3BoVkI4YnZ2OXEtRE9wdmRab3daaDhnUUUyVm4wSnpTZmw5SEk3elFiT2F2N3R0U21iR3huMjk3TWRyUFF4RmZzYndHb1hYR283NzRTRURxbVpHRnFk?oc=5"
+   ],
+   "source": "The Recursive",
+   "first_seen": "2026-12-22",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Serbian%20Petrichor%20AI%20founder",
+    "x": "https://x.com/search?q=Serbian%20Petrichor%20AI%20founder&f=user",
+    "web": "https://www.google.com/search?q=Serbian%20Petrichor%20AI%20startup"
+   }
+  },
+  "haipuprecision": {
+   "company": "Haipu Precision",
+   "round": "series a",
+   "amount_m": 4.47,
+   "date": "2026-12-22",
+   "headline": "Haipu Precision raises $4.47M Series A for semiconductor metals",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDgxR20zU3Y2WEFLVGtWa0wycWFPdkhuYVlDTWcwcW9TSHFtTENreTl6UllwN212eE1hbXB3bjZWMjkwWjk1QXV3NGdUVUktT0VrbnVGWVF2azZGVExpTW5WOVpmX1FEbE5jZ2J3SXRjalVQcUdTZ1dzM1dkXzdmcDRVVFJzWkRLUEUtU1MtU25HQU5LbDBYS0dKanA?oc=5"
+   ],
+   "source": "Dealroom",
+   "first_seen": "2026-12-22",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Haipu%20Precision%20founder",
+    "x": "https://x.com/search?q=Haipu%20Precision%20founder&f=user",
+    "web": "https://www.google.com/search?q=Haipu%20Precision%20startup"
+   }
   }
  },
  "probes": {
@@ -12581,7 +12627,9 @@
   "baizeyuzhi": null,
   "pickle": null,
   "hyq": null,
-  "metafin": null
+  "metafin": null,
+  "serbianpetrichorai": null,
+  "haipuprecision": null
  },
  "sec_seen": []
 }
