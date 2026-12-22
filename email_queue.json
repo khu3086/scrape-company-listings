@@ -1,7 +1,292 @@
 {
-"jobs": {},
+"jobs": {
+"Amazon:10634469": {
+"id": "10634469",
+"title": "SDE II, UnifiedAuth",
+"location": "Hyderabad, Telangana, IND",
+"remote": false,
+"url": "https://www.amazon.jobs/en/jobs/10634469/sde-ii-unifiedauth",
+"company": "Amazon",
+"role": "engineering"
+},
+"Amazon:10634471": {
+"id": "10634471",
+"title": "SDE II, UnifiedAuth",
+"location": "Hyderabad, Telangana, IND",
+"remote": false,
+"url": "https://www.amazon.jobs/en/jobs/10634471/sde-ii-unifiedauth",
+"company": "Amazon",
+"role": "engineering"
+},
+"Amazon:10634198": {
+"id": "10634198",
+"title": "Software Development Engineer",
+"location": "Noida, Uttar Pradesh, IND",
+"remote": false,
+"url": "https://www.amazon.jobs/en/jobs/10634198/software-development-engineer",
+"company": "Amazon",
+"role": "engineering"
+},
+"American Express:26018277": {
+"id": "26018277",
+"title": "Quality Engineer II",
+"location": "Chennai, TN, India",
+"remote": false,
+"url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018277",
+"posted": "2026-12-22",
+"company": "American Express",
+"role": "engineering"
+},
+"Apple:200702422": {
+"id": "200702422",
+"title": "ML System Software Engineer",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://jobs.apple.com/en-in/details/200702422/ml-system-software-engineer?team=OPMFG",
+"posted": "2026-12-22T07:55:52Z",
+"company": "Apple",
+"role": "engineering"
+},
+"CERN:744000168460979": {
+"id": "744000168460979",
+"title": "CMMS and Asset Management Engineer (TE-CRG-ML-2026-186-GRAP)",
+"location": "Geneva, GENEVA, ch",
+"remote": false,
+"url": "https://jobs.smartrecruiters.com/CERN/744000168460979",
+"posted": "2026-12-22T07:13:17Z",
+"company": "CERN",
+"role": "engineering",
+"london": true
+},
+"Goldman Sachs:191817_GS_MID_CAREER": {
+"id": "191817_GS_MID_CAREER",
+"title": "Txb Banking Engineering Associate/Analyst",
+"location": "Bengaluru, Karnataka, India",
+"remote": false,
+"url": "https://higher.gs.com/roles/191817",
+"company": "Goldman Sachs",
+"role": "engineering"
+},
+"Goldman Sachs:191281_GS_MID_CAREER": {
+"id": "191281_GS_MID_CAREER",
+"title": "The Core Engineering-L2-Bengaluru-Associate-Software Engineering",
+"location": "Bengaluru, Karnataka, India",
+"remote": false,
+"url": "https://higher.gs.com/roles/191281",
+"company": "Goldman Sachs",
+"role": "engineering"
+},
+"Goldman Sachs:191280_GS_MID_CAREER": {
+"id": "191280_GS_MID_CAREER",
+"title": "The Core Engineering-L2-Bengaluru-Vice President-Software Engineering",
+"location": "Bengaluru, Karnataka, India",
+"remote": false,
+"url": "https://higher.gs.com/roles/191280",
+"company": "Goldman Sachs",
+"role": "engineering"
+},
+"Google:136852816386761414": {
+"id": "136852816386761414",
+"title": "CPU Physical Design Engineering Manager, Silicon",
+"location": "Mountain View, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/136852816386761414",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Google:120424278716752582": {
+"id": "120424278716752582",
+"title": "Field Sales Representative, Engineering, Architecture and Nuclear Services, Google Cloud",
+"location": "Addison, TX, USA; Austin, TX, USA; New York, USA; California, USA; Florida, USA; Georgia, USA; Pennsylvania, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/120424278716752582",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"Google:77637518161257158": {
+"id": "77637518161257158",
+"title": "Technical Program Manager III, ML Capacity and Allocation Planning, AI and Infrastructure",
+"location": "Sunnyvale, CA, USA; Kirkland, WA, USA; Mountain View, CA, USA",
+"remote": false,
+"url": "https://www.google.com/about/careers/applications/jobs/results/77637518161257158",
+"company": "Google",
+"role": "engineering",
+"us_h1b": true
+},
+"IBM:d35ffeb3d735c7bfd10fdb2db7de3607bdff51100bf09a4163b35aa4535ad0b9": {
+"id": "d35ffeb3d735c7bfd10fdb2db7de3607bdff51100bf09a4163b35aa4535ad0b9",
+"title": "Package Specialist-SAP HANA Application Security",
+"location": "Kolkata, India",
+"remote": false,
+"url": "https://careers.ibm.com/careers/JobDetail?jobId=150462",
+"posted": "2026-12-21",
+"company": "IBM",
+"role": "security"
+},
+"OpenArt:56b06a6a-18d5-4003-a35e-a1f99e360fdb": {
+"id": "56b06a6a-18d5-4003-a35e-a1f99e360fdb",
+"title": "Senior Security Engineer",
+"location": "San Carlos, California, USA",
+"remote": true,
+"url": "https://jobs.ashbyhq.com/openart/56b06a6a-18d5-4003-a35e-a1f99e360fdb",
+"posted": "2026-12-22T05:24:31Z",
+"company": "OpenArt",
+"role": "security",
+"us_hub": true
+},
+"Microsoft:200063991": {
+"id": "200063991",
+"title": "Software Engineer II - Front End",
+"location": "India, Telangana, Hyderabad",
+"remote": false,
+"url": "https://apply.careers.microsoft.com/careers/job/1970393557047625",
+"posted": "2026-12-22T07:06:34Z",
+"company": "Microsoft",
+"role": "engineering"
+},
+"Oracle:344349": {
+"id": "344349",
+"title": "Senior Core Infrastructure Engineer",
+"location": "BENGALURU, KARNATAKA, India",
+"remote": false,
+"url": "https://careers.oracle.com/en/sites/jobsearch/job/344349",
+"posted": "2026-12-22",
+"company": "Oracle",
+"role": "engineering"
+},
+"Qualcomm:3100600": {
+"id": "3100600",
+"title": "Audio Systems -Engineer, Senior",
+"location": "Hyderabad, Telang\u0101na, India",
+"remote": false,
+"url": "https://careers.qualcomm.com/careers/job/446722670278",
+"posted": "2026-12-22T00:00:00Z",
+"company": "Qualcomm",
+"role": "engineering"
+},
+"TrueFoundry:5518123008": {
+"id": "5518123008",
+"title": "Forward Deployed Strategist",
+"location": "San Francisco, CA (Hybrid)",
+"remote": false,
+"url": "https://app.careerpuck.com/job-board/truefoundry/job/5518123008?gh_jid=5518123008",
+"posted": "2026-12-22T07:40:17Z",
+"company": "TrueFoundry",
+"role": "engineering",
+"us_hub": true
+},
+"TrueFoundry:5516548008": {
+"id": "5516548008",
+"title": "Growth Engineer",
+"location": "Bengaluru, India",
+"remote": false,
+"url": "https://app.careerpuck.com/job-board/truefoundry/job/5516548008?gh_jid=5516548008",
+"posted": "2026-12-22T07:21:24Z",
+"company": "TrueFoundry",
+"role": "engineering"
+},
+"TrueFoundry:5518110008": {
+"id": "5518110008",
+"title": "Software Engineer \u2013 EO Team",
+"location": "Bengaluru, India (Hybrid)",
+"remote": false,
+"url": "https://app.careerpuck.com/job-board/truefoundry/job/5518110008?gh_jid=5518110008",
+"posted": "2026-12-22T07:27:39Z",
+"company": "TrueFoundry",
+"role": "engineering"
+},
+"Wells Fargo:R-588472": {
+"id": "R-588472",
+"title": "Systems Quality Assurance Analyst",
+"location": "Hyderabad, India",
+"remote": false,
+"url": "https://wd1.myworkdaysite.com/en-US/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Systems-Quality-Assurance-Analyst_R-588472",
+"posted": "2026-12-22",
+"company": "Wells Fargo",
+"role": "engineering"
+},
+"Monsoon CreditTech:3077429": {
+"company": "Monsoon CreditTech",
+"id": "3077429",
+"title": "Senior Data Scientist",
+"location": "Gurgaon; Mumbai",
+"remote": false,
+"url": "https://wellfound.com/jobs/3077429-senior-data-scientist",
+"posted": "2026-12-14T17:30:49Z",
+"pay": "\u20b915L \u2013 \u20b930L \u2022 0.0% \u2013 0.4%",
+"no_sponsor": false,
+"role": "science",
+"wellfound": true
+},
+"REVOPT - Revenue Optimization Solution:5377210": {
+"company": "REVOPT - Revenue Optimization Solution",
+"id": "5377210",
+"title": "Data Scientist \u2013 Demand Forecasting (Hotels)",
+"location": "Chennai",
+"remote": false,
+"url": "https://wellfound.com/jobs/5377210-pricing-revenue-optimization-scientist-hotels-3-5-years-experience-clone",
+"posted": "2026-12-21T09:03:02Z",
+"pay": "\u20b912L \u2013 \u20b918L",
+"no_sponsor": false,
+"role": "science",
+"wellfound": true
+},
+"Oklo:5377425": {
+"company": "Oklo",
+"id": "5377425",
+"title": "Nuclear Criticality Safety Engineer II",
+"location": "Remote (United States); Santa Clara",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377425-nuclear-criticality-safety-engineer-ii",
+"posted": "2026-12-21T21:14:51Z",
+"pay": "$85k \u2013 $165k",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+},
+"Oklo:5377424": {
+"company": "Oklo",
+"id": "5377424",
+"title": "Shielding Analysis Engineer II - Fuel Recycling",
+"location": "Remote (United States); Santa Clara",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377424-shielding-analysis-engineer-ii-fuel-recycling",
+"posted": "2026-12-21T21:14:49Z",
+"pay": "$102k \u2013 $225k",
+"no_sponsor": false,
+"role": "engineering",
+"wellfound": true,
+"us_hub": true
+}
+},
 "contracts": {},
 "labs": {},
-"funded": {},
+"funded": {
+"Farmevo|seed|2026-12-22": {
+"company": "Farmevo",
+"round": "seed",
+"amount_m": 4.0,
+"date": "2026-12-22",
+"headline": "Farmevo Raises $4M in Seed Round Led by Gutter Capital, Expands Its Tech Team in Pakistan",
+"india": false,
+"round_guessed": false,
+"founders": [],
+"sources": [
+"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWJIVVZkMVktSElKUW9Cdi1iRXR5WkVRSkNKQVlkM3RZcHlkcmRHRGFYRTlveTdaeXdKUW51SHJ1dXpsZWhwb2NxTzBuVUJBbDVzZkdmX0U3bXRsYWJQZUZiUHd4UVJWOFBuNldSYi14ODB4VWE0ampmcjI3X2dSdm4xUUd5U2kzUG11dUYyRnF1UF81WTRESjBOcHVBZXFuTzB6TXVWVWxuM0F4YXFLRzBKN3lGQTJXUFNfSE8wTVbSAfwBQVVfeXFMTldLRXhlZ1Z5enBTcm1lTjhlWVhPb0t2UTZNMEc3VXN5TDRVR1ZkMnAxLWdxanRjQk1GV2hvY2dPcmxjMDRqN3hzWGNENFd2MzBNMlloMWk2emtLWEFKamRzOGNEendsaHRRaFFVWGgtc3pmXzJ1bjZFQjQ4S2p0SjRsQjR5UWd3X1p0Q1BFOHdyX2tpUTQ5ZlBvUE1NZHI5Q0NrZGVSWmQwcnhXYl9zLXJIN0ZHcGN2ZVBzbWNneXlTVnpHSU1wUzNndGVNTkdQZWd6NUczOV9rUzYwdGJUWlZ6LWVUSFRzeUgzZnNaR3R6ZThtTmlqbFlGVHcx?oc=5"
+],
+"source": "ProPakistani",
+"first_seen": "2026-12-22",
+"tracked": "",
+"board": null,
+"links": {
+"linkedin": "https://www.linkedin.com/search/results/people/?keywords=Farmevo%20founder",
+"x": "https://x.com/search?q=Farmevo%20founder&f=user",
+"web": "https://www.google.com/search?q=Farmevo%20startup"
+}
+}
+},
 "last_sent": "2026-12-22T05:11:14.979894+00:00"
 }
