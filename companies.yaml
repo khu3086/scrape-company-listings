@@ -106,6 +106,9 @@ companies:
   Alice & Bob:
     ats: lever
     slug: alice-bob
+  Allen Institute for AI:
+    ats: greenhouse
+    slug: thealleninstitute
   Allium:
     ats: ashby
     slug: allium
@@ -284,6 +287,9 @@ companies:
   Attio:
     ats: ashby
     slug: attio
+  Avra AI:
+    ats: ashby
+    slug: avra
   Axiom Math:
     ats: ashby
     slug: axiommath
@@ -337,6 +343,9 @@ companies:
   Blacksmith:
     ats: ashby
     slug: blacksmith
+  Blackstar:
+    ats: ashby
+    slug: blackstar
   Blackstone:
     ats: workday
     tenant: blackstone
@@ -416,6 +425,9 @@ companies:
     any_location: true  # US university: cap-exempt H-1B sponsor
     include_titles: 'research scientist|research engineer|postdoc|scientist'
     title_filter: 'software|develop|data|\bai\b|machine learning|research scientist|research engineer|postdoc|comput|network|electronic|electrical|detector|automation|scientist'
+  Cambridge Aerospace:
+    ats: ashby
+    slug: cambridge-aerospace
   Canary Technologies:
     ats: lever
     slug: canarytechnologies
@@ -571,6 +583,9 @@ companies:
   CoLoop:
     ats: yc
     slug: coloop
+  Comand AI:
+    ats: ashby
+    slug: comand-ai
   Combinely:
     ats: yc
     slug: combinely
@@ -583,6 +598,9 @@ companies:
   CompUp:
     ats: yc
     slug: compup
+  Conception:
+    ats: ashby
+    slug: conception
   Conduit AI:
     ats: ashby
     slug: Conduit
@@ -770,6 +788,9 @@ companies:
   Duffel:
     ats: ashby
     slug: duffel
+  Dust:
+    ats: ashby
+    slug: dust
   Dyno Therapeutics:
     ats: greenhouse
     slug: dynotherapeutics
@@ -809,6 +830,9 @@ companies:
   Encord:
     ats: ashby
     slug: encord
+  Endex:
+    ats: ashby
+    slug: endex
   Engine:
     ats: greenhouse
     slug: engine   # Engine (business travel, formerly Hotel Engine)
@@ -926,6 +950,9 @@ companies:
   Fondeadora:
     ats: yc
     slug: fondeadora
+  Foundry Robotics:
+    ats: ashby
+    slug: foundry-robotics
   Fractal Analytics:
     ats: workday
     tenant: fractal
@@ -1162,6 +1189,9 @@ companies:
   Humanoid:
     ats: ashby
     slug: humanoid
+  humans&:
+    ats: ashby
+    slug: humans-and
   Hume AI:
     ats: greenhouse
     slug: humeai
@@ -1352,6 +1382,9 @@ companies:
   Kore.ai:
     ats: smartrecruiters
     slug: Koreai
+  Korza:
+    ats: ashby
+    slug: korza
   Koshex:
     ats: yc
     slug: koshex
@@ -1373,6 +1406,9 @@ companies:
   Langfuse:
     ats: ashby
     slug: langfuse
+  Lassie:
+    ats: ashby
+    slug: lassie
   Latent Labs:
     ats: ashby
     slug: latentlabs
@@ -1601,6 +1637,9 @@ companies:
     url: https://mudrex.careers-page.com/
     link: /jobs/[0-9a-f-]{36}$
     default_location: Bengaluru, India
+  Mueon:
+    ats: ashby
+    slug: mueon
   Multiply Labs:
     ats: lever
     slug: multiplylabs
@@ -1635,6 +1674,9 @@ companies:
   Neuralink:
     ats: greenhouse
     slug: neuralink
+  Nevis Wealth:
+    ats: ashby
+    slug: nevis
   Nextera Robotics:
     ats: yc
     slug: nextera-robotics-didgeai
@@ -1673,6 +1715,9 @@ companies:
   Nourish:
     ats: greenhouse
     slug: usenourish
+  Nous Research:
+    ats: ashby
+    slug: nousresearch
   Novig:
     ats: ashby
     slug: novig
@@ -1694,6 +1739,9 @@ companies:
     tenant: nvidia
     dc: wd5
     site: NVIDIAExternalCareerSite
+  Obin:
+    ats: gem
+    slug: obin-ai
   Observe.AI:
     ats: greenhouse
     slug: observeai
@@ -1709,6 +1757,9 @@ companies:
   OLIX:
     ats: ashby
     slug: olix
+  Omen AI:
+    ats: greenhouse
+    slug: omenai
   Omnea:
     ats: ashby
     slug: omnea
@@ -1760,6 +1811,9 @@ companies:
   Otter.ai:
     ats: greenhouse
     slug: otterai
+  OtterSec:
+    ats: breezy
+    slug: osec
   Oxide Computer:
     ats: feed
     url: https://oxide.computer/careers/feed
@@ -1790,6 +1844,9 @@ companies:
   Parallel:
     ats: ashby
     slug: parallel   # parallel.ai, web search API (greenhouse 'parallel' is Parallel Systems, rail)
+  Parasail:
+    ats: ashby
+    slug: parasail
   Pareto AI:
     ats: ashby
     slug: pareto-ai
@@ -1840,6 +1897,9 @@ companies:
   Pika:
     ats: ashby
     slug: pika
+  Pilot:
+    ats: greenhouse
+    slug: pilothq
   Pinecone:
     ats: ashby
     slug: pinecone
@@ -1855,6 +1915,9 @@ companies:
   PLAUD:
     ats: ashby
     slug: plaud
+  Pocket:
+    ats: ashby
+    slug: pocket
   Pogo:
     ats: ashby
     slug: joinpogo
@@ -1935,6 +1998,9 @@ companies:
     domain: qualcomm.com
     location: India
     max: 50
+  Qualitate:
+    ats: ashby
+    slug: qualitate
   QuestDB:
     ats: yc
     slug: questdb
@@ -1957,9 +2023,15 @@ companies:
     wait_ms: 5000
     link: career\.qure\.ai/jobs/Careers/\d+
     default_location: Mumbai, India
+  Radical Numerics:
+    ats: ashby
+    slug: radical-numerics
   Radix Trading:
     ats: greenhouse
     slug: radixexperienced
+  RadixArk:
+    ats: ashby
+    slug: radixark
   Raindrop:
     ats: ashby
     slug: raindrop
@@ -1998,6 +2070,9 @@ companies:
   Reflection AI:
     ats: ashby
     slug: reflectionai
+  Refold AI:
+    ats: ashby
+    slug: refoldai
   Reka AI:
     ats: ashby
     slug: reka
@@ -2051,6 +2126,9 @@ companies:
   Rippling:
     ats: rippling
     slug: rippling
+  River AI:
+    ats: greenhouse
+    slug: riverai
   River Markets:
     ats: ashby
     slug: river
@@ -2098,6 +2176,9 @@ companies:
   Runpod:
     ats: ashby
     slug: runpod
+  RunSybil:
+    ats: ashby
+    slug: runsybil-jobs
   Runway:
     ats: ashby
     slug: runway
@@ -2314,6 +2395,9 @@ companies:
   Squint:
     ats: ashby
     slug: squint.ai
+  ST Labs:
+    ats: ashby
+    slug: st-labs
   Stord:
     ats: workday
     tenant: stord
@@ -2372,6 +2456,9 @@ companies:
   Swiggy:
     ats: smartrecruiters
     slug: swiggy
+  Swimlane:
+    ats: rippling
+    slug: swimlane
   Synthesia:
     ats: ashby
     slug: synthesia
@@ -2384,6 +2471,9 @@ companies:
     tags: h3(?=[^>]*class="m-0 heading")
     heading: .
     default_location: Denver, CO
+  Tar:
+    ats: ashby
+    slug: tar
   Target:
     ats: workday
     tenant: target
@@ -2414,6 +2504,9 @@ companies:
   Terra API:
     ats: yc
     slug: terra-api
+  Terra Firma:
+    ats: ashby
+    slug: TerraFirma-Inc
   Texas Instruments:
     ats: oracle
     host: edbz.fa.us2.oraclecloud.com
@@ -2438,6 +2531,9 @@ companies:
   Thunder Compute:
     ats: ashby
     slug: thundercompute
+  Tines:
+    ats: greenhouse
+    slug: tines
   Together AI:
     ats: greenhouse
     slug: togetherai
@@ -2456,6 +2552,9 @@ companies:
   Trajectory:
     ats: ashby
     slug: trajectory
+  TrashLab:
+    ats: gem
+    slug: trashlab
   Traversal:
     ats: ashby
     slug: traversal
@@ -2471,6 +2570,9 @@ companies:
   Truv:
     ats: lever
     slug: truv
+  TryHackMe:
+    ats: feed
+    url: https://careers.tryhackme.com/jobs.rss
   Turbopuffer:
     ats: ashby
     slug: turbopuffer
@@ -2492,6 +2594,9 @@ companies:
   Twitch:
     ats: greenhouse
     slug: twitch
+  TYL Semi:
+    ats: rippling
+    slug: tylsemi
   Typesafe AI:
     ats: ashby
     slug: typesafe-ai
@@ -2501,6 +2606,9 @@ companies:
   Udacity:
     ats: greenhouse
     slug: udacity
+  Uforce:
+    ats: ashby
+    slug: uforce
   UiPath:
     ats: ashby
     slug: uipath
@@ -2523,6 +2631,9 @@ companies:
     url: https://vahan.ai/careers/
     link: vahan.ai(:443)?/careers/[a-z0-9-]+/$
     default_location: Bengaluru, India
+  Valk AI:
+    ats: ashby
+    slug: valkai
   Vals AI:
     ats: ashby
     slug: vals-ai
@@ -2621,6 +2732,9 @@ companies:
   Voleon:
     ats: ashby
     slug: voleon
+  Volta Compute:
+    ats: ashby
+    slug: volta
   Vooma:
     ats: ashby
     slug: vooma
@@ -3055,6 +3169,28 @@ unresolved:
 - Arborum Labs
 - Neocambrian AI
 - Panoculon Labs
+- Arda Industries
+- Gantry
+- Worktrace AI
+- Synthefy
+- Exabite
+- Hex-Rays
+- Netlas
+- Knight Squad Academy
+- White Knight Labs
+- Vector 35
+- Campfire Security
+- Altered Security
+- Intezer
+- RAD Security
+- Logpresso
+- Fig Security
+- LogZilla
+- Prescera Labs
+- Launchpoint
+- GoAI
+- Rune Energy
+- Automerge
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
@@ -3404,6 +3540,7 @@ stages:
   - IAIRO
   - MIT CSAIL
   - Mirendil
+  - Allen Institute for AI
   public:
   - Reddit
   - Canonical
@@ -3646,6 +3783,7 @@ stages:
   - WEKA
   - Yotta Data Services
   - Zepto
+  - Swimlane
   series_c:
   - Meter
   - n8n
@@ -3687,6 +3825,9 @@ stages:
   - Fractile
   - Nominal
   - Clara
+  - Pilot
+  - Tines
+  - Intezer
   series_b:
   - Boltz
   - Charta Health
@@ -3833,6 +3974,10 @@ stages:
   - Daylight Security
   - Garage
   - Luminoah
+  - River AI
+  - Dust
+  - Cambridge Aerospace
+  - Logpresso
   series_a:
   - Diode Computers
   - Kindo
@@ -3946,6 +4091,17 @@ stages:
   - SE3 Labs
   - General Translation
   - Luminal
+  - Comand AI
+  - RunSybil
+  - Conception
+  - Korza
+  - Nous Research
+  - Qualitate
+  - Lassie
+  - Nevis Wealth
+  - Endex
+  - RAD Security
+  - Fig Security
   seed:
   - Arcfront
   - Dream
@@ -4091,6 +4247,26 @@ stages:
   - Dreeze
   - Tendrils Compute
   - Inkbox
+  - humans&
+  - Blackstar
+  - RadixArk
+  - Tar
+  - Obin
+  - TYL Semi
+  - Parasail
+  - Pocket
+  - Terra Firma
+  - Valk AI
+  - Foundry Robotics
+  - Avra AI
+  - TrashLab
+  - Omen AI
+  - Mueon
+  - ST Labs
+  - Refold AI
+  - Radical Numerics
+  - Worktrace AI
+  - Synthefy
   pre_seed:
   - ancep
   other:
@@ -4114,3 +4290,23 @@ stages:
   - Teenage Engineering
   - The Browser Company
   - Wish
+  - OtterSec
+  - TryHackMe
+  - Volta Compute
+  - Uforce
+  - Arda Industries
+  - Gantry
+  - Exabite
+  - Hex-Rays
+  - Netlas
+  - Knight Squad Academy
+  - White Knight Labs
+  - Vector 35
+  - Campfire Security
+  - Altered Security
+  - LogZilla
+  - Prescera Labs
+  - Launchpoint
+  - GoAI
+  - Rune Energy
+  - Automerge
