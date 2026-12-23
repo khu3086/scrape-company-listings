@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:43+00:00",
+ "updated": "2026-12-23T15:50+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -4061,7 +4061,7 @@
    ],
    "source": "Business Wire",
    "first_seen": "2026-12-02",
-   "tracked": "",
+   "tracked": "Terra Firma",
    "board": null,
    "links": {
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=TerraFirma%20founder",
@@ -6832,7 +6832,7 @@
    ],
    "source": "Unite.AI",
    "first_seen": "2026-12-08",
-   "tracked": "",
+   "tracked": "Obin",
    "board": null,
    "links": {
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Obin%20founder",
@@ -12084,6 +12084,28 @@
     "x": "https://x.com/search?q=IORQ%20founder&f=user",
     "web": "https://www.google.com/search?q=IORQ%20startup"
    }
+  },
+  "bionitlabs": {
+   "company": "BionIT Labs",
+   "round": "series a",
+   "amount_m": 7.24,
+   "date": "2026-12-23",
+   "headline": "BionIT Labs Raises €6.7M Series A SAFE to Develop Robotic Hands",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVFE4cld5SWdSM0YyV2F1MEM5ZDJ2T1pNTWVVb2ZqRm9tbHNlb0ExazNUdVp6UEl2Q1B0M3A4emVYZVJNQ1pjbGZDeV90ZktrQl93TXhlS2JpcE8tNTFLZnpTTm91S29rZmVXRXpKR0Jra2NfOGc2a1hjQzF2NHRyQTVCMDFtNndtRFh0VQ?oc=5"
+   ],
+   "source": "Unite.AI",
+   "first_seen": "2026-12-23",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=BionIT%20Labs%20founder",
+    "x": "https://x.com/search?q=BionIT%20Labs%20founder&f=user",
+    "web": "https://www.google.com/search?q=BionIT%20Labs%20startup"
+   }
   }
  },
  "probes": {
@@ -12800,7 +12822,8 @@
   "jaipurhealthtechzoomedo": null,
   "ailytics": null,
   "uaefintechbyzanlink": null,
-  "iorq": null
+  "iorq": null,
+  "bionitlabs": null
  },
  "sec_seen": []
 }
