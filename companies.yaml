@@ -1751,6 +1751,9 @@ companies:
   OkCredit:
     ats: yc
     slug: okcredit
+  Obvious:
+    ats: ashby
+    slug: obvious   # obvious.ai, makes AutoMerge
   Okta:
     ats: greenhouse
     slug: okta
@@ -3190,7 +3193,6 @@ unresolved:
 - Launchpoint
 - GoAI
 - Rune Energy
-- Automerge
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
@@ -3427,13 +3429,13 @@ h1b_sponsors:
 - xAI
 - Zoox
 
-# Startups whose SF / Bay Area / California / NYC engineering roles are emailed
+# Startups whose US roles (anywhere in the country) are emailed
 # too (own section), even without an H-1B filing history. Each company's
 # existing roles are absorbed silently the first time; only new ones are sent.
 # Excluded: defense/space firms whose roles need US-person status (ITAR).
 us_hubs:
-  stages: [research, late, series_c, series_b, series_a, seed, pre_seed]
-  exclude: [SpaceX, Anduril Industries, Shield AI, Hadrian, K2 Space, Northwood Space,
+  stages: [research, late, series_c, series_b, series_a, seed, pre_seed, other]
+  exclude: [SpaceX, Anduril Industries, Shield AI, Saronic, Hadrian, K2 Space, Northwood Space,
             Apex Space, Varda Space, Vast Space, General Matter]
   # Their current roles are emailed once (not seeded silently): Cosign Nov 9-13 batch.
   email_backlog: [Mirendil, Fractile, Nominal, Imprint, Rox, Mavria, Daylight Security, Clara,
@@ -4270,6 +4272,7 @@ stages:
   pre_seed:
   - ancep
   other:
+  - Obvious
   - Atoms
   - Hark
   - Core Automation
@@ -4309,4 +4312,3 @@ stages:
   - Launchpoint
   - GoAI
   - Rune Energy
-  - Automerge

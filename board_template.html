@@ -164,7 +164,7 @@ const DATA = /*DATA*/null;
 const $=id=>document.getElementById(id), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>Number(n).toLocaleString("en-US");
 const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}}, lsSet=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
-const REG={india:"India & Remote",us_h1b:"US · H-1B sponsors",us_hub:"SF / CA / NYC startups",london:"Europe",abroad:"Abroad",academic:"Academic",contract:"Contract"};
+const REG={india:"India & Remote",us_h1b:"US · H-1B sponsors",us_hub:"US startups",london:"Europe",abroad:"Abroad",academic:"Academic",contract:"Contract"};
 const KIND={engineering:"Engineering",fde:"Forward deployed",science:"Scientist",security:"Security",product:"Product management"};
 const STG={research:"Research lab",public:"Public / big co",late:"Late stage",series_c:"Series C",series_b:"Series B",series_a:"Series A",seed:"Seed",pre_seed:"Pre-seed",contract:"Contract platform",other:"Other"};
 const CSTG={public:"Public",late:"Late stage (Series D+)",series_c:"Series C",series_b:"Series B",series_a:"Series A",seed:"Seed",pre_seed:"Pre-seed",bootstrapped:"Bootstrapped / no VC",subsidiary:"Part of a bigger company",acquired:"Acquired",nonprofit_research:"Research / non-profit",unknown:"Unknown"};

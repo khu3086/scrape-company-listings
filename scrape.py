@@ -263,22 +263,27 @@ def is_us_hub(job):
     return bool(US_HUB_RE.search(job.get("location") or ""))
 
 
+def is_us_startup_role(job):
+    """Any US role (the user is open to US roles nationwide), incl. bare hub names like "Palo Alto"."""
+    return is_us_hub(job) or is_us(job)
+
+
 def load_hub_email_backlog():
-    """Startups whose CURRENT SF/CA/NYC roles should be emailed once, not seeded."""
+    """Startups whose CURRENT US roles should be emailed once, not seeded."""
     with open(COMPANIES_YAML) as f:
         doc = yaml.safe_load(f) or {}
     return set((doc.get("us_hubs") or {}).get("email_backlog") or [])
 
 
 def load_us_hub_companies(registry):
-    """Companies whose SF / California / NYC roles are emailed (us_hubs: in companies.yaml)."""
+    """Companies whose US roles are emailed (us_hubs: in companies.yaml)."""
     with open(COMPANIES_YAML) as f:
         doc = yaml.safe_load(f) or {}
     cfg = doc.get("us_hubs") or {}
     stages = set(cfg.get("stages") or [])
     exclude = set(cfg.get("exclude") or [])
     tagged = load_stages()
-    return {c for c in registry if tagged.get(c) in stages and c not in exclude}
+    return {c for c in registry if tagged.get(c, "other") in stages and c not in exclude}
 
 
 # --- state ------------------------------------------------------------------
@@ -308,7 +313,7 @@ def load_us_seeded(path):
 
 
 def load_hub_seeded(path):
-    """Startups whose existing SF / CA / NYC roles have already been absorbed into state."""
+    """Startups whose existing US roles have already been absorbed into state."""
     return set(_read_state(path).get("hub_seeded", []))
 
 
@@ -340,7 +345,8 @@ def load_contract_seeded(path):
 
 
 def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contract_seeded=None,
-               role_seeded=ROLE_TYPES, company_seeded=None, europe_seeded=False):
+               role_seeded=ROLE_TYPES, company_seeded=None, europe_seeded=False,
+               us_wide_seeded=False):
     # last_run: the workflow's hourly gate reads it to keep real scrapes ~3 hours apart.
     data = {"last_run": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "seen": sorted(seen), "us_seeded": sorted(us_seeded),
@@ -349,6 +355,8 @@ def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contra
         data["hub_seeded"] = sorted(hub_seeded)
     if europe_seeded:
         data["europe_seeded"] = True
+    if us_wide_seeded:
+        data["us_wide_seeded"] = True
     if contract_seeded is not None:
         data["contract_seeded"] = sorted(contract_seeded)
     if company_seeded is not None:
@@ -605,7 +613,7 @@ def gather_matches(registry, workers=12, h1b_sponsors=(), hub_companies=()):
                 elif company in h1b_sponsors and is_us(j):
                     j["us_h1b"] = True
                     matches.append(j)
-                elif company in hub_companies and is_us_hub(j):
+                elif company in hub_companies and is_us_startup_role(j):
                     j["us_hub"] = True
                     matches.append(j)
     return matches
@@ -616,7 +624,7 @@ YC_BOARD = "(YC jobs board)"
 
 def gather_yc_board(registry):
     """Roles from YC's public jobs board at YC companies not already tracked directly.
-    India / remote roles match like any board; SF / NYC roles go in the startups section,
+    India / remote roles match like any board; US roles go in the startups section,
     except those YC marks "US citizen/visa only" (no sponsorship)."""
     tracked = {c.lower() for c in registry}
     out = []
@@ -632,7 +640,7 @@ def gather_yc_board(registry):
         elif is_london(j):
             j["london"] = True
             out.append(j)
-        elif is_us_hub(j) and "citizen" not in j.get("visa", "").lower():
+        elif is_us_startup_role(j) and "citizen" not in j.get("visa", "").lower():
             j["us_hub"] = True
             out.append(j)
     return out
@@ -653,7 +661,7 @@ WELLFOUND_EMAIL_DAYS = 10  # older unseen Wellfound roles (newly surfaced) are r
 def gather_wellfound_board(registry, exclude=()):
     """Roles from Wellfound's public role pages at startups not tracked directly (nor in
     `exclude`, e.g. the YC board's companies), posted in the last WELLFOUND_MAX_AGE_DAYS.
-    India / open-remote roles match as usual; SF / NYC roles go in the startups section
+    India / open-remote roles match as usual; US roles go in the startups section
     unless the description rules out sponsorship (US citizen, clearance, no sponsorship).
     Returns (jobs, complete); complete is False if Cloudflare blocked the pass partway."""
     skip = {c.lower() for c in registry} | {c.lower() for c in exclude}
@@ -670,7 +678,7 @@ def gather_wellfound_board(registry, exclude=()):
         j["role"], j["wellfound"] = role, True
         if is_india_or_remote(j):
             out.append(j)
-        elif is_us_hub(j) and not j.get("no_sponsor"):
+        elif is_us_startup_role(j) and not j.get("no_sponsor"):
             j["us_hub"] = True
             out.append(j)
     return out, complete
@@ -721,7 +729,7 @@ def render_email(new_jobs, lab_updates=(), contract_jobs=(), funded=()):
         lines += [f"{len(us)} new US engineering listing(s) at H-1B sponsors:", ""]
         lines += _render_by_stage(us, stages)
     if hub:
-        lines += [f"{len(hub)} new startup listing(s) in SF / California / NYC "
+        lines += [f"{len(hub)} new US startup listing(s) "
                   f"(no H-1B history; check sponsorship):", ""]
         lines += _render_by_stage(hub, stages)
     if europe:
@@ -971,7 +979,7 @@ def main():
         n_abroad = sum(1 for j in matches if j.get("abroad"))
         print(f"Matched {len(matches) - n_us - n_hub - n_abroad} engineering roles via ATS "
               f"(India + Remote), plus {n_us} US roles at {len(sponsors)} H-1B sponsors, "
-              f"{n_hub} SF/CA/NYC roles at {len(hubs)} startups and {n_abroad} abroad "
+              f"{n_hub} US roles at {len(hubs)} startups and {n_abroad} abroad "
               f"(any_location boards).", file=sys.stderr)
 
     li_found = None
@@ -1003,15 +1011,24 @@ def main():
         print(f"Seeding {len(backlog)} existing US roles for {len(unseeded)} newly listed "
               f"H-1B sponsor(s) without emailing.", file=sys.stderr)
     us_seeded |= sponsors
-    # Same for startups newly in us_hubs scope: absorb current SF/CA/NYC roles silently.
+    # Same for startups newly in us_hubs scope: absorb current US roles silently.
     hub_seeded = load_hub_seeded(args.state)
     hub_new = hubs - hub_seeded - load_hub_email_backlog()
     if hub_new and not fresh_state:
         backlog = [j for j in matches if j.get("us_hub") and j["company"] in hub_new]
         seen.update(job_key(j["company"], j) for j in backlog)
-        print(f"Seeding {len(backlog)} existing SF/CA/NYC roles for {len(hub_new)} startup(s) "
+        print(f"Seeding {len(backlog)} existing US roles for {len(hub_new)} startup(s) "
               f"without emailing.", file=sys.stderr)
     hub_seeded |= hubs
+    # Startup roles were SF/CA/NYC only until 2026-12. The first run that covers the whole US
+    # records the other US roles already open silently, so only new postings get emailed.
+    us_wide_seeded = bool(_read_state(args.state).get("us_wide_seeded"))
+    if not us_wide_seeded and not fresh_state and not args.no_ats:
+        backlog = [j for j in matches if j.get("us_hub") and not is_us_hub(j)]
+        seen.update(job_key(j["company"], j) for j in backlog)
+        print(f"Seeding {len(backlog)} existing startup roles elsewhere in the US without emailing.",
+              file=sys.stderr)
+    us_wide_seeded = us_wide_seeded or not args.no_ats
     # Role types newly tracked (e.g. product management): absorb their backlog silently.
     role_new = set(ROLE_TYPES) - load_role_seeded(args.state)
     if role_new and not fresh_state and not args.no_ats:
@@ -1162,7 +1179,8 @@ def main():
         lab_state = _read_state(args.state).get("lab_watch")
     save_state(seen, args.state, us_seeded, lab_state,
                hub_seeded if not args.no_ats else load_hub_seeded(args.state), contract_seeded,
-               company_seeded=company_seeded, europe_seeded=europe_seeded)
+               company_seeded=company_seeded, europe_seeded=europe_seeded,
+               us_wide_seeded=us_wide_seeded)
     print(f"State now tracks {len(seen)} job ids.", file=sys.stderr)
     if email_failed:
         sys.exit(1)

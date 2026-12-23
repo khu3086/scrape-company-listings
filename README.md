@@ -72,10 +72,10 @@ public & established, late-stage (Series D+), Series C, B, A, seed, pre-seed,
 then other. Stages come from the hand-editable `stages:` section of
 `companies.yaml`; an untagged company lands in "Other".
 
-## SF / California / NYC roles at startups
+## US roles at startups
 
 `us_hubs:` in `companies.yaml` picks startups by stage (research labs through
-pre-seed) whose engineering roles in SF / the Bay Area / California / NYC are
+pre-seed, plus unknown-stage) whose US roles, anywhere in the country, are
 emailed in their own section, even without an H-1B filing history (check
 sponsorship before applying). Each startup's existing roles are recorded
 silently the first time, so only new postings are sent, except for companies
@@ -260,7 +260,7 @@ against `profile.yaml` and opens a page at http://localhost:8765 with:
 
 - a match score (0-100) and the reasons behind it (green: skills that match;
   orange: penalties such as "Too senior" or "Hardware")
-- filters by region (India & Remote, US H-1B sponsors, SF/CA/NYC startups,
+- filters by region (India & Remote, US H-1B sponsors, US startups,
   abroad, academic), funding stage, minimum score and search, plus a "New since
   last build" toggle
 - a "Posted" filter (past 24 hours / 3 days / week) and a Newest sort. Most
