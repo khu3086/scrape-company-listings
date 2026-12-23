@@ -263,9 +263,10 @@ def is_us_hub(job):
     return bool(US_HUB_RE.search(job.get("location") or ""))
 
 
-def is_us_startup_role(job):
-    """Any US role (the user is open to US roles nationwide), incl. bare hub names like "Palo Alto"."""
-    return is_us_hub(job) or is_us(job)
+def is_us_startup_role(job, nationwide=True):
+    """A US role at a startup. Late-stage companies (nationwide=False) count only in SF/CA/NYC:
+    the user wants US-wide roles from smaller-stage companies."""
+    return is_us_hub(job) or (nationwide and is_us(job))
 
 
 def load_hub_email_backlog():
@@ -346,7 +347,7 @@ def load_contract_seeded(path):
 
 def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contract_seeded=None,
                role_seeded=ROLE_TYPES, company_seeded=None, europe_seeded=False,
-               us_wide_seeded=False):
+               us_wide_seeded=()):
     # last_run: the workflow's hourly gate reads it to keep real scrapes ~3 hours apart.
     data = {"last_run": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "seen": sorted(seen), "us_seeded": sorted(us_seeded),
@@ -356,7 +357,7 @@ def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contra
     if europe_seeded:
         data["europe_seeded"] = True
     if us_wide_seeded:
-        data["us_wide_seeded"] = True
+        data["us_wide_seeded"] = sorted(us_wide_seeded)
     if contract_seeded is not None:
         data["contract_seeded"] = sorted(contract_seeded)
     if company_seeded is not None:
@@ -570,8 +571,14 @@ def load_stages():
     return out
 
 
+# Boards that returned any job at all in this run. A failed fetch looks like an empty board, so
+# only these may be marked as seeded (else the backlog is emailed once the board recovers).
+ANSWERED = set()
+
+
 def gather_matches(registry, workers=12, h1b_sponsors=(), hub_companies=()):
     matches = []
+    late = {c for c, stage in load_stages().items() if stage == "late"}
     with ThreadPoolExecutor(max_workers=workers) as ex:
         futs = {ex.submit(fetch_company, c, cfg): c for c, cfg in registry.items()}
         for fut in as_completed(futs):
@@ -581,6 +588,8 @@ def gather_matches(registry, workers=12, h1b_sponsors=(), hub_companies=()):
             except Exception as e:  # noqa: BLE001 - never let one board kill the run
                 print(f"  ! {company}: {e}", file=sys.stderr)
                 continue
+            if jobs:
+                ANSWERED.add(company)
             anywhere = bool(registry[company].get("any_location"))
             # Optional per-company title regex, narrowing broad boards (e.g. CERN's
             # civil/mechanical roles) to software-adjacent ones.
@@ -613,7 +622,7 @@ def gather_matches(registry, workers=12, h1b_sponsors=(), hub_companies=()):
                 elif company in h1b_sponsors and is_us(j):
                     j["us_h1b"] = True
                     matches.append(j)
-                elif company in hub_companies and is_us_startup_role(j):
+                elif company in hub_companies and is_us_startup_role(j, company not in late):
                     j["us_hub"] = True
                     matches.append(j)
     return matches
@@ -662,7 +671,7 @@ def gather_wellfound_board(registry, exclude=()):
     """Roles from Wellfound's public role pages at startups not tracked directly (nor in
     `exclude`, e.g. the YC board's companies), posted in the last WELLFOUND_MAX_AGE_DAYS.
     India / open-remote roles match as usual; US roles go in the startups section
-    unless the description rules out sponsorship (US citizen, clearance, no sponsorship).
+    unless the company has 1,000+ people or the description rules out sponsorship (US citizen, clearance, no sponsorship).
     Returns (jobs, complete); complete is False if Cloudflare blocked the pass partway."""
     skip = {c.lower() for c in registry} | {c.lower() for c in exclude}
     cutoff = (dt.datetime.now(dt.timezone.utc)
@@ -678,7 +687,7 @@ def gather_wellfound_board(registry, exclude=()):
         j["role"], j["wellfound"] = role, True
         if is_india_or_remote(j):
             out.append(j)
-        elif is_us_startup_role(j) and not j.get("no_sponsor"):
+        elif is_us_startup_role(j) and not j.get("no_sponsor") and not j.get("big_company"):
             j["us_hub"] = True
             out.append(j)
     return out, complete
@@ -1019,16 +1028,24 @@ def main():
         seen.update(job_key(j["company"], j) for j in backlog)
         print(f"Seeding {len(backlog)} existing US roles for {len(hub_new)} startup(s) "
               f"without emailing.", file=sys.stderr)
-    hub_seeded |= hubs
-    # Startup roles were SF/CA/NYC only until 2026-12. The first run that covers the whole US
-    # records the other US roles already open silently, so only new postings get emailed.
-    us_wide_seeded = bool(_read_state(args.state).get("us_wide_seeded"))
-    if not us_wide_seeded and not fresh_state and not args.no_ats:
-        backlog = [j for j in matches if j.get("us_hub") and not is_us_hub(j)]
-        seen.update(job_key(j["company"], j) for j in backlog)
-        print(f"Seeding {len(backlog)} existing startup roles elsewhere in the US without emailing.",
-              file=sys.stderr)
-    us_wide_seeded = us_wide_seeded or not args.no_ats
+    hub_seeded |= hubs & ANSWERED
+    # Startup roles were SF/CA/NYC only until 2026-12. The first time each source answers since,
+    # its other US roles already open are recorded silently, so only new postings get emailed.
+    us_wide_seeded = set(_read_state(args.state).get("us_wide_seeded") or [])
+    if not args.no_ats:
+        def us_source(j):
+            return YC_BOARD if j.get("yc_board") else WELLFOUND_BOARD if j.get("wellfound") else j["company"]
+        backlog = [j for j in matches if j.get("us_hub") and not is_us_hub(j)
+                   and us_source(j) not in us_wide_seeded]
+        if backlog and not fresh_state:
+            seen.update(job_key(j["company"], j) for j in backlog)
+            print(f"Seeding {len(backlog)} existing startup roles elsewhere in the US without emailing.",
+                  file=sys.stderr)
+        us_wide_seeded |= hubs & ANSWERED
+        if yc:
+            us_wide_seeded.add(YC_BOARD)
+        if wf and wf_complete:
+            us_wide_seeded.add(WELLFOUND_BOARD)
     # Role types newly tracked (e.g. product management): absorb their backlog silently.
     role_new = set(ROLE_TYPES) - load_role_seeded(args.state)
     if role_new and not fresh_state and not args.no_ats:

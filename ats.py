@@ -1007,6 +1007,7 @@ WELLFOUND_MAX_PAGES = 40
 # (/company/<slug>/jobs) lists them all. Those pages are fetched a few per run, oldest
 # first, and cached in state.json (WELLFOUND_COMPANIES, loaded / saved by scrape.py).
 WELLFOUND_COMPANY_BUDGET = 40
+WELLFOUND_BIG = {"SIZE_1001_5000", "SIZE_5000_PLUS"}  # not startups: their US roles are skipped
 WELLFOUND_COMPANY_TTL_DAYS = 7
 WELLFOUND_COMPANIES = {}  # slug -> {"fetched": "YYYY-MM-DD", "jobs": [normalized job, ...]}
 _NEXT_DATA_RE = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
@@ -1087,7 +1088,7 @@ def wellfound_board(pages=WELLFOUND_PAGES, pause=1.5, max_pages=WELLFOUND_MAX_PA
     `location` ("Remote (India)", "Remote (United States)") so foreign-only ones filter out,
     and `no_sponsor` when the description rules out visa sponsorship.
     Fetched one page at a time: parallel fetching gets the IP challenged within minutes."""
-    jobs, startups, truncated, complete = {}, {}, set(), True
+    jobs, startups, truncated, complete, big = {}, {}, set(), True, set()
     calls = [0]
 
     def get(url):
@@ -1111,6 +1112,8 @@ def wellfound_board(pages=WELLFOUND_PAGES, pause=1.5, max_pages=WELLFOUND_MAX_PA
                             and su.get("name") and su.get("slug")):
                         continue
                     startups[su["slug"]] = _s(su["name"])
+                    if su.get("companySize") in WELLFOUND_BIG:
+                        big.add(startups[su["slug"]])
                     refs = su.get("highlightedJobListings") or []
                     if len(refs) >= 3:
                         truncated.add(su["slug"])
@@ -1138,7 +1141,7 @@ def wellfound_board(pages=WELLFOUND_PAGES, pause=1.5, max_pages=WELLFOUND_MAX_PA
     for slug in startups:
         for j in (WELLFOUND_COMPANIES.get(slug) or {}).get("jobs") or []:
             jobs.setdefault(j["id"], {**j, "company": startups[slug]})
-    return list(jobs.values()), complete
+    return [{**j, "big_company": j["company"] in big} for j in jobs.values()], complete
 
 
 def apple(cfg):

@@ -76,7 +76,8 @@ then other. Stages come from the hand-editable `stages:` section of
 
 `us_hubs:` in `companies.yaml` picks startups by stage (research labs through
 pre-seed, plus unknown-stage) whose US roles, anywhere in the country, are
-emailed in their own section, even without an H-1B filing history (check
+emailed (late-stage ones: SF / California / NYC only; Wellfound companies with 1,000+
+people are skipped) in their own section, even without an H-1B filing history (check
 sponsorship before applying). Each startup's existing roles are recorded
 silently the first time, so only new postings are sent, except for companies
 listed under `email_backlog:`. Defense/space firms that need US-person status
