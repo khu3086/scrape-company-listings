@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-23T18:56:58Z",
+"last_run": "2026-12-23T22:03:03Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -1500,6 +1500,7 @@
 "Amazon:10635429",
 "Amazon:10636031",
 "Amazon:10636334",
+"Amazon:10636916",
 "Ambient.ai:0a43c6a3-8f88-47a3-b45b-6d5b04430fe6",
 "Ambient.ai:0e41df72-b6c6-43c5-9601-8bf48226acc1",
 "Ambient.ai:16078dde-74dc-4fd9-a16f-d6d96b87eb4f",
@@ -3245,6 +3246,7 @@
 "Arrowhead:5327675007",
 "Arrowhead:5328507007",
 "Arrowhead:5331208007",
+"Arrowhead:5336256007",
 "Artefact:5136302",
 "Artefact:5136583",
 "Artefact:5136799",
@@ -3314,6 +3316,7 @@
 "Asana:8264096",
 "Asana:8282422",
 "Asana:8282574",
+"Asana:8304422",
 "Asana:8304617",
 "Asana:8311577",
 "Asana:8311992",
@@ -3525,6 +3528,7 @@
 "Attio:88050a69-b889-43e2-875b-fe8bfcdb8763",
 "Attio:98e8228d-661f-4795-8c6b-a4caedb03c2c",
 "Attio:c05a61a4-ae7c-4d93-a920-08d60c7448ad",
+"Attio:ce226be1-8237-41ce-b5ca-97c18d3ca8e6",
 "Attio:cf068f31-891d-4646-b95f-09f9700543d7",
 "Attio:d48617ff-be9b-41cd-aff7-3ad2f826ca74",
 "Attio:eef50b66-c092-4018-bff5-08b81889a4f4",
@@ -3613,6 +3617,7 @@
 "Baseten:1532aa00-5a93-4967-bb24-6561495d9605",
 "Baseten:19972142-ec0b-4049-8d8f-6a341f57f938",
 "Baseten:1c308353-cc7f-49f5-9c9c-7fe8d2f0ac0e",
+"Baseten:1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
 "Baseten:1f7d7fda-5540-4205-890b-cdbf774f0814",
 "Baseten:26af6cd9-6ef1-4d6b-b5f6-77a581e45dc4",
 "Baseten:2d78fdcf-53e1-45d3-a047-2aefb5ad3153",
@@ -3959,6 +3964,7 @@
 "Blackstone:46812",
 "Blackstone:46825",
 "Blackstone:46873",
+"Blackstone:47011",
 "Bland AI:2e815d0d-8e7a-43cc-8853-c1b029aeb499",
 "Bland AI:649affe5-cec0-40f3-88cd-50d51ba48971",
 "Bland AI:681dfcda-f016-4bda-826e-7e813fae0083",
@@ -4311,7 +4317,9 @@
 "Businessonbot (Y Combinator W21):4717798",
 "ByteDance:4909842",
 "C42:4897481",
+"CARCC:5385738",
 "CARCC:5385745",
+"CARCC:5385746",
 "CASCFO Advisory:4868468",
 "CCC Information Services:5126650",
 "CDPG, IISc Bangalore:5077974",
@@ -5646,6 +5654,7 @@
 "Checkout.com:9427fe4d-b2c6-4854-9e82-758bb75b6607",
 "Checkout.com:9e7c9cb3-bb89-48fa-942b-048eaa7ded5c",
 "Checkout.com:a8bb5a45-0565-4c13-84e2-020f4e9207e1",
+"Checkout.com:b07febc1-4c79-42ad-9d65-a70be12106e1",
 "Checkout.com:b5fb3c66-d4cb-4f8f-a363-d59c7f4264fb",
 "Checkout.com:c3ecaa19-eb63-4b2c-8067-9b3f3b1e12d3",
 "Checkout.com:c682948c-9221-4cc9-8ed8-0ce30073b773",
@@ -6353,6 +6362,7 @@
 "Code for America:3547959",
 "Code for America:4704065",
 "Code for America:5135500",
+"Code for America:5389422",
 "CodePraxis:4943211",
 "CodeRabbit:1d445756-f46d-4e7c-8dc9-04e645d056ee",
 "CodeRabbit:24c45128-c103-4615-8cec-e1cc6585c894",
@@ -8779,6 +8789,7 @@
 "Dataiku:6275323004",
 "Dataiku:6281810004",
 "Dataiku:6281812004",
+"Dataiku:6292108004",
 "Dataiku:6293377004",
 "Dataminr:5176550",
 "DataraAI:4866667",
@@ -8807,6 +8818,7 @@
 "Daylight Security:4487849009",
 "Daylight Security:4488384009",
 "Daysheets:5137361",
+"Dearborn Labs:5389398",
 "Decagon:04ecd31d-338c-443a-8937-4ce371e5fa55",
 "Decagon:0902f176-33a3-4233-be8a-1e22d1e8d23d",
 "Decagon:13056902-5ab6-4451-83a8-aa72e9f72532",
@@ -10505,6 +10517,7 @@
 "Flagler Health:4602725",
 "Flagler Health:4630187",
 "Flagler Health:5160575",
+"Flean.ai:5389187",
 "Fleek:126503",
 "Fleek:127130",
 "Fleet AI:https://fleetai.com/careers/former-founder-with-track-record-and-experience",
@@ -11114,6 +11127,8 @@
 "GitLab:8988355002",
 "GitLab:8989026002",
 "GitLab:8992216002",
+"GitLab:8995871002",
+"GitLab:8998998002",
 "Givelify:4533610",
 "Glacier:5027494",
 "Glean:743999708013815",
@@ -12618,6 +12633,7 @@
 "Google:130017812948099782",
 "Google:130077482123436742",
 "Google:130112988618072774",
+"Google:130116589679715014",
 "Google:130140910200464070",
 "Google:130145388509176518",
 "Google:130155875745571526",
@@ -14633,6 +14649,7 @@
 "Handshake AI:e268b973-f9b3-46b8-afe8-31254a430451",
 "Handshake AI:e3f93a22-f6dc-4a3a-b055-6bfe6db351c5",
 "Handshake AI:e9002936-cb1e-48d6-a2b3-29f415d82b1f",
+"Handshake AI:eb3b47f7-7277-41e2-a73f-bddcd14fbbaf",
 "Handshake AI:ecfa0ef0-1ea9-48c9-a2c5-792f1187e620",
 "Handshake AI:f632f0c3-0b9c-49a7-984b-de92e18e6d0b",
 "Handshake AI:fb47a304-2ea1-4971-81cd-5183619f9a81",
@@ -14776,10 +14793,12 @@
 "Harvey AI:3ae2aecf-16c4-4e6e-a8fd-0db33ebeb16c",
 "Harvey AI:3dddfa17-83f1-47d9-8777-aead971ea23c",
 "Harvey AI:4154ddf4-99e3-4863-9509-826a6faddeea",
+"Harvey AI:43c53e4d-2808-4f2a-a542-dc9501daf1a0",
 "Harvey AI:43c6e218-ea85-4519-b2fe-dd188ff3234f",
 "Harvey AI:46912896-5a97-4955-ae27-1b110b3487ec",
 "Harvey AI:4727eb5e-0ff2-4866-bba2-91bb43796d12",
 "Harvey AI:491934a4-50ce-4df0-971c-a9aa7b2c2deb",
+"Harvey AI:49d9215e-68e8-4391-a517-1790530e6ad4",
 "Harvey AI:4a7a598a-2dff-4c13-96e4-be39ec32bbd1",
 "Harvey AI:4a82c276-1113-41f6-baf9-a5be27e5c78f",
 "Harvey AI:4d661139-19ad-42af-9f6c-a68c71263e14",
@@ -14847,6 +14866,7 @@
 "Harvey AI:992183a0-4526-4ea6-be3d-799a2401da4f",
 "Harvey AI:994d18db-236e-4516-a949-ab6af1df3499",
 "Harvey AI:99b8dd9e-76ef-42bc-9ad4-f8e52b45a889",
+"Harvey AI:9a3eefb5-fe39-40a3-a70c-62de8e7493f3",
 "Harvey AI:9b63e15d-2d43-4c4a-94be-75908e942ea7",
 "Harvey AI:9b7ae8f4-773e-4f83-83fa-096d157ae00d",
 "Harvey AI:9cc08902-8916-47a8-a849-eec2c67ab3bd",
@@ -20397,6 +20417,7 @@
 "Jerry:3967a27e-69bf-4450-aee8-32165a9f9ccd",
 "Jerry:4f0e0848-f73b-42e5-83a7-0fd74d05805c",
 "Jerry:5f75ed43-c9b9-40fb-8edc-c945c52600b3",
+"Jerry:5f8798cb-9f2b-4cd3-bee4-18003844ca23",
 "Jerry:62d15042-9e60-405a-a14b-5689ce1bdcf0",
 "Jerry:67b832c4-8d9f-4953-ba43-ba892d06fe8a",
 "Jerry:735082c1-139b-4c3f-9b3b-cdbce6e3c73c",
@@ -22295,6 +22316,7 @@
 "Mistral AI:037f507d-f369-4d2a-a939-45bb740df644",
 "Mistral AI:03bd50da-9ffb-4031-ad96-501bd2323bf1",
 "Mistral AI:0b0c3fab-5c79-43e7-b66c-de7fef7d28b7",
+"Mistral AI:0baac884-3f00-40d0-be1d-23a710672b0f",
 "Mistral AI:0e578cff-741d-4870-9c2c-aac85f9de266",
 "Mistral AI:0f9e239e-d3f0-4f60-9272-a0f1f273f740",
 "Mistral AI:162e8d27-8a88-403e-9f35-2bf541b387d7",
@@ -22304,10 +22326,12 @@
 "Mistral AI:1ac55397-7c38-4567-80dc-4b4bc31f4113",
 "Mistral AI:1d04f989-fa28-45bb-ac4f-60d4bf3f38bc",
 "Mistral AI:1e616545-2209-4e12-930e-54c5e47c50b5",
+"Mistral AI:22ee7788-d0db-46c5-b08a-c9fe1414a6d1",
 "Mistral AI:22fee4f2-f6c9-4516-a0cd-92d6aeb21a52",
 "Mistral AI:242aabbf-a2de-4824-8610-561258083268",
 "Mistral AI:25944723-62e2-498e-8149-a588907c39d6",
 "Mistral AI:25de1f2a-391f-4de6-9d48-a7d21131b475",
+"Mistral AI:276bfc3a-8954-4158-843a-5cd38d35ec32",
 "Mistral AI:2ab8ce8d-0110-4c54-bce1-044b0fa97e0e",
 "Mistral AI:2ad44b54-079c-4ce6-8176-7d733a2b364a",
 "Mistral AI:2ec2dacd-1117-479b-a4c1-efa9df530798",
@@ -22338,6 +22362,7 @@
 "Mistral AI:4f7e2c43-638d-4595-9d10-da4708128fa7",
 "Mistral AI:51c1df24-53f1-4ec9-9523-cd40c88e00cf",
 "Mistral AI:52e1cc10-dfe0-4361-81c1-227f70f61e20",
+"Mistral AI:538da5e5-3f09-4eeb-8df2-07667a4161dd",
 "Mistral AI:53965754-7ac7-4c43-b756-47a54e4474c9",
 "Mistral AI:56c046a0-98d1-4c44-a3c0-5d0e9b2c2c87",
 "Mistral AI:56d369cc-5576-4d6c-8c4c-24e5b4756430",
@@ -22379,6 +22404,7 @@
 "Mistral AI:937fa938-f91d-4989-993e-80a2ec87890e",
 "Mistral AI:94097082-dd90-439e-8685-0dd07df0bb1d",
 "Mistral AI:94fa2529-f84f-4261-a209-95d92e35cc79",
+"Mistral AI:9582b3c4-3ba5-441d-88c6-0a435156a09e",
 "Mistral AI:9873f968-d5b2-4fb0-b268-7a274a4a2029",
 "Mistral AI:98b2383d-dba7-4c06-b9d9-a950507c64a0",
 "Mistral AI:98e96edd-e91f-4558-a248-4e0a2765845b",
@@ -22409,6 +22435,7 @@
 "Mistral AI:c1d29d94-c1d5-4168-92fd-a01cc176e471",
 "Mistral AI:c55aa346-38ea-46b5-8b39-1ce40e56dfe1",
 "Mistral AI:c5fd092e-adb9-4912-a1cb-b23f140183a3",
+"Mistral AI:c8beaf12-675c-4b63-a07c-8bad9260c08c",
 "Mistral AI:ca89e0d5-ac39-4a53-991a-e29217bd0baa",
 "Mistral AI:cce4be06-ac42-4c69-9bcd-7f5dca6f5e3c",
 "Mistral AI:cd855286-8f62-42f3-8fcc-c3e7a7876be7",
@@ -22425,6 +22452,7 @@
 "Mistral AI:e2e589b9-2e66-420a-b091-2582759bf48c",
 "Mistral AI:e3849558-a056-4077-822c-3fdaeca8a897",
 "Mistral AI:e663da6d-b70e-40e3-a4e9-551ba3d1ca4c",
+"Mistral AI:e86002ed-ce29-4623-adb1-35854d06b36f",
 "Mistral AI:e8ea6de2-5eb0-4abc-bad6-724da592c6c8",
 "Mistral AI:e91d8785-a4a1-4fc5-b214-21d285005cd0",
 "Mistral AI:e9d8c642-2348-43e3-885e-1d2a765574d5",
@@ -26937,6 +26965,7 @@
 "OpenArt:0416bb67-4064-42e1-a847-135a24bf9640",
 "OpenArt:09bc1c33-a8e4-48ac-a831-de4c16a77636",
 "OpenArt:0fc06a39-65de-41ed-ac7f-e21f311989ad",
+"OpenArt:2d77fb27-3834-42cf-a6d0-07babff292be",
 "OpenArt:31bc0271-8721-4a57-8c52-2f5f7940498c",
 "OpenArt:3dad78e1-8e1f-4dc6-b042-3537b4beec46",
 "OpenArt:40f6d8c3-e4cf-4f2f-abca-b448fe17eeee",
@@ -26946,9 +26975,11 @@
 "OpenArt:8b5db90f-5593-464b-a501-e10cebd9d1d0",
 "OpenArt:94da224a-3f8b-4967-86e5-4ddee078ecc9",
 "OpenArt:94ec0c86-8fd2-435f-9203-42e39921cd95",
+"OpenArt:9cde7b66-33c8-4017-be8f-8ce837164e95",
 "OpenArt:9dcd42a2-aab7-427c-ae55-d80d856912d0",
 "OpenArt:a2319639-3a87-4291-b8fc-8d5eba5ff220",
 "OpenArt:b5e04802-f810-4da8-867d-37edfdef0001",
+"OpenArt:cb22e81e-8cac-4cc1-acb8-bdcbdf4b6b9d",
 "OpenArt:dea087a1-a04f-4254-94ef-7a9035d5e05b",
 "OpenArt:f025c87f-76ec-47f4-83c4-a7dfacab8668",
 "OpenEvidence:4c577aae-1ad0-444b-9e15-2ad994333de4",
@@ -30646,6 +30677,7 @@
 "Render:a3f88090-5e37-43a7-b392-04b02056db6d",
 "Render:af5b6699-2e4a-47de-99f7-664baa738190",
 "Render:b011a0c1-eed8-4afd-ab8b-3b4f974df199",
+"Render:b8f242d7-8043-4d2f-a38e-748c0b6f8613",
 "Render:cbc4cf2e-9263-4ca5-a033-427d3aae82b3",
 "Render:d0860ea9-fdbd-4a66-82bc-1d75228cf594",
 "Render:e1f2d6a2-b9e2-4f16-b863-3ca228c83e75",
@@ -31106,6 +31138,7 @@
 "Robinhood:8476413",
 "Robinhood:8477099",
 "Robinhood:8477118",
+"Robinhood:8477123",
 "Robinhood:8477126",
 "Robinhood:8477132",
 "Robinhood:8477136",
@@ -31126,6 +31159,7 @@
 "Robinhood:8502577",
 "Robinhood:8502582",
 "Robinhood:8506238",
+"Robinhood:8507819",
 "Roblox:7309267",
 "Roblox:7332473",
 "Roblox:7351220",
@@ -32695,6 +32729,8 @@
 "Shipt:5322200",
 "Shiraz AI:129572",
 "ShopNavi:5377193",
+"ShopNavi:5388481",
+"ShopNavi:5388495",
 "SiGaN:4867076",
 "SiPhox Health:100105",
 "Siemens Healthineers:4999520",
@@ -37637,6 +37673,7 @@
 "Wells Fargo:R-582156",
 "Wells Fargo:R-582220",
 "Wells Fargo:R-582405",
+"Wells Fargo:R-582612",
 "Wells Fargo:R-583109",
 "Wells Fargo:R-583209",
 "Wells Fargo:R-583357",
@@ -37734,6 +37771,7 @@
 "Wells Fargo:R-592463",
 "Wells Fargo:R-592464",
 "Wells Fargo:R-592467",
+"Wells Fargo:R-592468",
 "Wells Fargo:R-592478",
 "Wells Fargo:R-592479",
 "Wells Fargo:R-592480",
@@ -37769,6 +37807,8 @@
 "Wells Fargo:R-593365",
 "Wells Fargo:R-593366",
 "Wells Fargo:R-593369",
+"Wells Fargo:R-593377",
+"Wells Fargo:R-593378",
 "Wells Fargo:R-593412",
 "Wells Fargo:R-593518",
 "Wells Fargo:R-593529",
@@ -41487,7 +41527,7 @@
 ]
 },
 "aavaz": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "abbott-laboratories": {
@@ -43108,8 +43148,63 @@
 ]
 },
 "alpaca-health-1": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
+{
+"company": "Alpaca Health",
+"id": "5389149",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Las Animas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389149-registered-behavior-technician-rbt",
+"posted": "2026-12-23T12:57:52Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "4589689",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Calhan",
+"remote": false,
+"url": "https://wellfound.com/jobs/4589689-registered-behavior-technician-rbt",
+"posted": "2026-12-23T12:57:50Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "4875018",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Brighton",
+"remote": false,
+"url": "https://wellfound.com/jobs/4875018-registered-behavior-technician-rbt",
+"posted": "2026-12-23T12:57:45Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "4792108",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Bulverde",
+"remote": false,
+"url": "https://wellfound.com/jobs/4792108-registered-behavior-technician-rbt",
+"posted": "2026-12-23T12:57:42Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Alpaca Health",
+"id": "4602407",
+"title": "Registered Behavior Technician (RBT)",
+"location": "Monument",
+"remote": false,
+"url": "https://wellfound.com/jobs/4602407-registered-behavior-technician-rbt",
+"posted": "2026-12-23T12:57:35Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Alpaca Health",
 "id": "5384154",
@@ -43161,17 +43256,6 @@
 "location": "Charlotte",
 "remote": false,
 "url": "https://wellfound.com/jobs/4683428-registered-behavior-technician-rbt",
-"posted": "2026-12-21T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "4683426",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Las Animas",
-"remote": false,
-"url": "https://wellfound.com/jobs/4683426-registered-behavior-technician-rbt",
 "posted": "2026-12-21T00:00:00Z",
 "pay": "",
 "no_sponsor": false
@@ -43283,50 +43367,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5323711-registered-behavior-technician-rbt",
 "posted": "2026-12-16T00:56:06Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5323708",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Walled Lake",
-"remote": false,
-"url": "https://wellfound.com/jobs/5323708-registered-behavior-technician-rbt",
-"posted": "2026-12-16T00:56:04Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5137347",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Pontiac",
-"remote": false,
-"url": "https://wellfound.com/jobs/5137347-registered-behavior-technician-rbt",
-"posted": "2026-12-16T00:56:03Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5323705",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Wixom",
-"remote": false,
-"url": "https://wellfound.com/jobs/5323705-registered-behavior-technician-rbt",
-"posted": "2026-12-16T00:56:01Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Alpaca Health",
-"id": "5323703",
-"title": "Registered Behavior Technician (RBT)",
-"location": "Waterford",
-"remote": false,
-"url": "https://wellfound.com/jobs/5323703-registered-behavior-technician-rbt",
-"posted": "2026-12-16T00:55:57Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -43551,7 +43591,7 @@
 "jobs": []
 },
 "amazon": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Amazon",
@@ -43956,226 +43996,226 @@
 ]
 },
 "anthropic": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Anthropic",
-"id": "5376162",
-"title": "Geopolitics Analyst, Policy",
+"id": "5389177",
+"title": "Staff+ Security Engineer, Public Sector",
 "location": "Washington DC",
 "remote": false,
-"url": "https://wellfound.com/jobs/5376162-geopolitics-analyst-policy",
-"posted": "2026-12-16T18:53:37Z",
-"pay": "$295k \u2013 $295k",
+"url": "https://wellfound.com/jobs/5389177-staff-security-engineer-public-sector",
+"posted": "2026-12-18T14:45:31Z",
+"pay": "$485k \u2013 $625k",
 "no_sponsor": false
 },
 {
 "company": "Anthropic",
-"id": "5375004",
-"title": "Product Policy Manager, Customer Engagement",
-"location": "Boston; New York City; Seattle; Washington DC; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5375004-product-policy-manager-customer-engagement",
-"posted": "2026-12-16T12:24:00Z",
-"pay": "$285k \u2013 $330k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5374685",
-"title": "Finance & Strategy Compute, Non-Accelerator",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5374685-finance-strategy-compute-non-accelerator",
-"posted": "2026-12-16T13:45:23Z",
-"pay": "$300k \u2013 $325k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5374145",
-"title": "Product Finance, Enterprise  & Verticals",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5374145-product-finance-enterprise-verticals",
-"posted": "2026-12-16T14:18:32Z",
-"pay": "$245k \u2013 $325k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5374140",
-"title": "Corporate Finance & Strategy, Applied Research",
+"id": "5388863",
+"title": "Research Engineer, Pretraining Scaling",
 "location": "San Francisco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5374140-corporate-finance-strategy-applied-research",
-"posted": "2026-12-16T12:53:30Z",
-"pay": "$245k \u2013 $325k",
+"url": "https://wellfound.com/jobs/5388863-research-engineer-pretraining-scaling",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$350k \u2013 $850k",
 "no_sponsor": false
 },
 {
 "company": "Anthropic",
-"id": "5373494",
-"title": "Staff+ Software Engineer, Developer Experience",
-"location": "New York City; Seattle; San Francisco",
+"id": "5387201",
+"title": "Research Engineer, Machine Learning (Reinforcement Learning)",
+"location": "New York City",
 "remote": false,
-"url": "https://wellfound.com/jobs/5373494-staff-software-engineer-developer-experience",
-"posted": "2026-12-15T00:39:44Z",
+"url": "https://wellfound.com/jobs/5387201-research-engineer-machine-learning-reinforcement-learning",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$500k \u2013 $850k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5386919",
+"title": "Security Engineer - Threat Intel",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386919-security-engineer-threat-intel",
+"posted": "2026-12-17T13:45:59Z",
+"pay": "$320k \u2013 $405k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5386913",
+"title": "Staff+ Software Engineer, Claude Science",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386913-staff-software-engineer-claude-science",
+"posted": "2026-12-20T00:00:00Z",
 "pay": "$405k \u2013 $485k",
 "no_sponsor": false
 },
 {
 "company": "Anthropic",
-"id": "5372964",
-"title": "Manager, Strategic Account Executive, Tech",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5372964-manager-strategic-account-executive-tech",
-"posted": "2026-12-14T17:50:39Z",
-"pay": "$450k \u2013 $550k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5372354",
-"title": "Mechanical Engineer",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5372354-mechanical-engineer",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5372184",
-"title": "Staff Software Engineer, Finance Engineering",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5372184-staff-software-engineer-finance-engineering",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$320k \u2013 $405k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5371028",
-"title": "Product Designer, Growth",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5371028-product-designer-growth",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$305k \u2013 $460k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5370764",
-"title": "Product Designer",
-"location": "Remote (San Francisco, California); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5370764-product-designer",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$305k \u2013 $460k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5370511",
-"title": "Enterprise Account Executive, Tech",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5370511-enterprise-account-executive-tech",
-"posted": "2026-12-15T13:53:08Z",
-"pay": "$290k \u2013 $380k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5370397",
-"title": "Security Software Engineer, Detection & Response Platform",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5370397-security-software-engineer-detection-response-platform",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$320k \u2013 $405k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5369383",
-"title": "Staff+ Software Engineer, Consumer",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5369383-staff-software-engineer-consumer",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$320k \u2013 $405k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5369032",
-"title": "Staff+ Software Engineer, Consumer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5369032-staff-software-engineer-consumer",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$320k \u2013 $405k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5368691",
-"title": "Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility)",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5368691-manager-applied-ai-beneficial-deployments-global-education-economic-mobility",
-"posted": "2026-12-14T19:09:46Z",
-"pay": "$315k \u2013 $380k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5368620",
-"title": "Product Designer",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5368620-product-designer",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$305k \u2013 $460k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5368254",
-"title": "Scaled Adoption Manager",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5368254-scaled-adoption-manager",
-"posted": "2026-12-15T10:30:26Z",
-"pay": "$151k \u2013 $265k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5367745",
-"title": "Security Software Engineer, Detection & Response Platform",
-"location": "Washington DC",
-"remote": false,
-"url": "https://wellfound.com/jobs/5367745-security-software-engineer-detection-response-platform",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$320k \u2013 $405k",
-"no_sponsor": false
-},
-{
-"company": "Anthropic",
-"id": "5366820",
-"title": "Product Finance & Strategy, Claude Platform, Forecasting & Rhythms",
+"id": "5386784",
+"title": "Research Engineer, Production Model Post-Training",
 "location": "San Francisco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5366820-product-finance-strategy-claude-platform-forecasting-rhythms",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$240k \u2013 $325k",
+"url": "https://wellfound.com/jobs/5386784-research-engineer-production-model-post-training",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$350k \u2013 $500k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5386564",
+"title": "Research Engineer, Visual Knowledge Work",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386564-research-engineer-visual-knowledge-work",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$350k \u2013 $850k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5386048",
+"title": "OT Security Engineer, Physical Security and Building Systems",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5386048-ot-security-engineer-physical-security-and-building-systems",
+"posted": "2026-12-17T19:04:03Z",
+"pay": "$320k \u2013 $405k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5385982",
+"title": "ML/Research Engineer, Safeguards",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5385982-ml-research-engineer-safeguards",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$350k \u2013 $500k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5385964",
+"title": "Research Engineer, RL Engineering",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5385964-research-engineer-rl-engineering",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$500k \u2013 $850k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5385229",
+"title": "Finance Systems Integration Engineer",
+"location": "Remote (San Francisco, California); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5385229-finance-systems-integration-engineer",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "$210k \u2013 $270k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5385208",
+"title": "Staff+ Hypervisor Engineer, Security Labs",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5385208-staff-hypervisor-engineer-security-labs",
+"posted": "2026-12-18T20:08:15Z",
+"pay": "$405k \u2013 $485k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5384531",
+"title": "Engineering Manager, Access Programs",
+"location": "New York City; Seattle; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5384531-engineering-manager-access-programs",
+"posted": "2026-12-18T16:07:31Z",
+"pay": "$405k \u2013 $485k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5383705",
+"title": "Performance Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5383705-performance-engineer",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$280k \u2013 $850k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5383579",
+"title": "Research Engineer / Scientist, Alignment",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5383579-research-engineer-scientist-alignment",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$350k \u2013 $500k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5381449",
+"title": "Applied AI Architect, Cyber Partnerships",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5381449-applied-ai-architect-cyber-partnerships",
+"posted": "2026-12-18T13:26:54Z",
+"pay": "$240k \u2013 $380k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5381201",
+"title": "Data Infra Engineer, Pretraining",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5381201-data-infra-engineer-pretraining",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "$500k \u2013 $850k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5379564",
+"title": "Manager, Enterprise Sales - MedTech",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5379564-manager-enterprise-sales-medtech",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$450k \u2013 $700k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5378887",
+"title": "Security Engineer, Detection & Response",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5378887-security-engineer-detection-response",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$300k \u2013 $405k",
+"no_sponsor": false
+},
+{
+"company": "Anthropic",
+"id": "5378880",
+"title": "Order Management Lead",
+"location": "Seattle; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5378880-order-management-lead",
+"posted": "2026-12-18T18:41:14Z",
+"pay": "$190k \u2013 $230k",
 "no_sponsor": false
 }
 ]
@@ -44765,7 +44805,7 @@
 ]
 },
 "artemis-18": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Artemis",
@@ -44990,7 +45030,7 @@
 ]
 },
 "artian": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "arya-health-ai": {
@@ -46078,7 +46118,7 @@
 ]
 },
 "bask-health": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Bask Health",
@@ -54814,7 +54854,7 @@
 ]
 },
 "domino-data-lab": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Domino Data Lab",
@@ -57088,7 +57128,7 @@
 ]
 },
 "fanaticoinc": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "fanaticoinc",
@@ -57313,8 +57353,30 @@
 ]
 },
 "farther-finance": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
+{
+"company": "Farther Finance",
+"id": "5386789",
+"title": "Bookkeeper & Accounting Manager",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5386789-bookkeeper-accounting-manager",
+"posted": "2026-12-22T21:18:55Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Farther Finance",
+"id": "5386788",
+"title": "Advisor Business Development, Account Executive",
+"location": "Dallas; New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386788-advisor-business-development-account-executive",
+"posted": "2026-12-22T21:18:54Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Farther Finance",
 "id": "4970261",
@@ -57323,17 +57385,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4970261-corporate-events-associate",
 "posted": "2026-12-21T21:18:16Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Farther Finance",
-"id": "4897685",
-"title": "Director, Advisor Business Development",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4897685-director-advisor-business-development",
-"posted": "2026-12-16T11:19:31Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -57455,7 +57506,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4897686-advisor-business-development-representative",
 "posted": "2026-10-27T20:21:34Z",
-"pay": "",
+"pay": "$50k \u2013 $75k",
 "no_sponsor": false
 }
 ]
@@ -62055,8 +62106,30 @@
 ]
 },
 "gustohq": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
+{
+"company": "Gusto",
+"id": "5382607",
+"title": "Executive Communications Lead",
+"location": "Denver; New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5382607-executive-communications-lead",
+"posted": "2026-12-18T13:09:10Z",
+"pay": "$165k \u2013 $227k",
+"no_sponsor": false
+},
+{
+"company": "Gusto",
+"id": "5382048",
+"title": "Client Platform Engineer",
+"location": "Denver",
+"remote": false,
+"url": "https://wellfound.com/jobs/5382048-client-platform-engineer",
+"posted": "2026-12-17T16:50:25Z",
+"pay": "$144k \u2013 $182k",
+"no_sponsor": false
+},
 {
 "company": "Gusto",
 "id": "5375508",
@@ -62253,28 +62326,6 @@
 "url": "https://wellfound.com/jobs/5296554-staff-software-engineer-retirement-ai",
 "posted": "2026-12-02T00:00:00Z",
 "pay": "$244k \u2013 $309k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5277083",
-"title": "Staff Software Engineer, Retirement AI",
-"location": "Remote (Denver, Colorado); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5277083-staff-software-engineer-retirement-ai",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$208k \u2013 $263k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5244440",
-"title": "Senior Recruiting Manager, Product/Design & Data",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5244440-senior-recruiting-manager-product-design-data",
-"posted": "2026-12-07T00:15:15Z",
-"pay": "$201k \u2013 $250k",
 "no_sponsor": false
 }
 ]
@@ -63694,7 +63745,7 @@
 ]
 },
 "ispot-tv-3": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "iterative-health": {
@@ -63927,7 +63978,7 @@
 ]
 },
 "january-tech": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "January",
@@ -63998,7 +64049,7 @@
 ]
 },
 "jatgs": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "JATGS",
@@ -64409,7 +64460,7 @@
 ]
 },
 "julius-ai": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "juniper-square": {
@@ -65241,7 +65292,7 @@
 ]
 },
 "kody-technolab-4": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Kody Technolab",
@@ -66222,7 +66273,7 @@
 ]
 },
 "leading-bird-company": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "leaflink": {
@@ -66463,7 +66514,7 @@
 "jobs": []
 },
 "lestolabs-com": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "lestolabs.com",
@@ -70601,11 +70652,11 @@
 ]
 },
 "moab-3": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "mochi-health": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Mochi Health",
@@ -70724,8 +70775,19 @@
 "jobs": []
 },
 "mongodb": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
+{
+"company": "MongoDB",
+"id": "5385638",
+"title": "Senior Technical Services Engineer, FedRamp Migration Factory",
+"location": "Colorado",
+"remote": false,
+"url": "https://wellfound.com/jobs/5385638-senior-technical-services-engineer-fedramp-migration-factory",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$119k \u2013 $209k",
+"no_sponsor": false
+},
 {
 "company": "MongoDB",
 "id": "5375666",
@@ -70933,17 +70995,6 @@
 "url": "https://wellfound.com/jobs/5305347-customer-success-manager",
 "posted": "2026-11-16T00:00:00Z",
 "pay": "$81k \u2013 $160k",
-"no_sponsor": false
-},
-{
-"company": "MongoDB",
-"id": "5296459",
-"title": "Commercial Account Manager",
-"location": "Austin; Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5296459-commercial-account-manager",
-"posted": "2026-12-08T15:08:29Z",
-"pay": "$91k \u2013 $91k",
 "no_sponsor": false
 }
 ]
@@ -72926,7 +72977,7 @@
 ]
 },
 "niuro": {
-"fetched": "2026-12-21",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Niuro",
@@ -72981,17 +73032,6 @@
 "url": "https://wellfound.com/jobs/5351337-senior-ai-engineer-llms-python-aws-clone",
 "posted": "2026-12-16T12:41:31Z",
 "pay": "$48k \u2013 $60k",
-"no_sponsor": false
-},
-{
-"company": "Niuro",
-"id": "5243341",
-"title": "Senior Web App Full Stack Engineer (AI)",
-"location": "Remote (Latin America); Santiago",
-"remote": true,
-"url": "https://wellfound.com/jobs/5243341-senior-ai-engineer-llms-python-aws-clone",
-"posted": "2026-12-07T17:24:06Z",
-"pay": "$30k \u2013 $36k",
 "no_sponsor": false
 },
 {
@@ -73128,17 +73168,6 @@
 },
 {
 "company": "Niuro",
-"id": "4855248",
-"title": "Senior AI Infrastructure Platform Engineer",
-"location": "Remote (Argentina, Brazil, Chile, Costa Rica, Mexico, Cuba, Colombia, Uruguay, Paraguay, Peru, Venezuela, Ecuador, Bolivia, Panama, Guatemala, Dominican Republic, Nicaragua, El Salvador, Honduras); Santiago",
-"remote": true,
-"url": "https://wellfound.com/jobs/4855248-senior-cloud-engineer-clone",
-"posted": "2026-11-10T00:27:55Z",
-"pay": "$36k \u2013 $42k",
-"no_sponsor": false
-},
-{
-"company": "Niuro",
 "id": "4869690",
 "title": "Lead AWS Infrastructure Engineer",
 "location": "Remote (Chile, Costa Rica, Mexico, Cuba, Colombia, Uruguay, Paraguay, Peru, Venezuela, Ecuador, Bolivia, Panama, Guatemala, Dominican Republic, Nicaragua, El Salvador, Honduras); Santiago",
@@ -73146,6 +73175,28 @@
 "url": "https://wellfound.com/jobs/4869690-lead-aws-infrastructure-engineer",
 "posted": "2026-11-10T00:27:37Z",
 "pay": "$66k \u2013 $72k",
+"no_sponsor": false
+},
+{
+"company": "Niuro",
+"id": "4869695",
+"title": "AI Engineering Lead (Agentic Development)",
+"location": "Remote (Argentina, Brazil, Chile, Costa Rica, Mexico, Cuba, Colombia, Uruguay, Paraguay, Peru, Venezuela, Ecuador, Bolivia, Panama, Guatemala, Dominican Republic, Nicaragua, El Salvador, Honduras); Santiago",
+"remote": true,
+"url": "https://wellfound.com/jobs/4869695-senior-ai-engineer-agentic-systems-and-mcp-clone",
+"posted": "2026-11-10T00:27:18Z",
+"pay": "$72k \u2013 $84k",
+"no_sponsor": false
+},
+{
+"company": "Niuro",
+"id": "4881274",
+"title": "Mechanical Engineer (Robotic Arms)",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4881274-electrical-engineer-humanoid-robotics-hardware-clone",
+"posted": "2026-11-06T16:15:59Z",
+"pay": "$230k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -76072,7 +76123,7 @@
 ]
 },
 "pantheon": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "pave-3": {
@@ -78160,7 +78211,7 @@
 ]
 },
 "prospyr": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Prospyr",
@@ -78209,7 +78260,7 @@
 ]
 },
 "pylon-17": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Pylon",
@@ -78559,7 +78610,7 @@
 ]
 },
 "qumulo": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Qumulo",
@@ -78729,7 +78780,7 @@
 ]
 },
 "quora": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Quora",
@@ -78767,7 +78818,7 @@
 ]
 },
 "rad-ai": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Rad AI",
@@ -78826,17 +78877,6 @@
 },
 {
 "company": "Rad AI",
-"id": "5126836",
-"title": "Senior Data Engineer",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5126836-senior-data-engineer",
-"posted": "2026-10-23T13:34:20Z",
-"pay": "$145k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Rad AI",
 "id": "5111956",
 "title": "Senior Engineering Manager",
 "location": "San Francisco",
@@ -78855,28 +78895,6 @@
 "url": "https://wellfound.com/jobs/5111954-machine-learning-research-manager",
 "posted": "2026-11-05T16:26:56Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Rad AI",
-"id": "5111953",
-"title": "Staff Software Engineer, Continuity Product",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5111953-staff-software-engineer-continuity-product",
-"posted": "2026-10-23T13:33:34Z",
-"pay": "$170k \u2013 $265k",
-"no_sponsor": false
-},
-{
-"company": "Rad AI",
-"id": "5111835",
-"title": "Customer Success Manager",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5111835-customer-success-manager",
-"posted": "2026-10-23T13:33:30Z",
-"pay": "$100k \u2013 $130k",
 "no_sponsor": false
 },
 {
@@ -78959,7 +78977,7 @@
 ]
 },
 "raise-robotics-2": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Raise Robotics",
@@ -79608,8 +79626,19 @@
 ]
 },
 "reflow-5": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
+{
+"company": "Reflow",
+"id": "3538367",
+"title": "GTM",
+"location": "Remote (United States, Canada); Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/3538367-2-gtm",
+"posted": "2026-12-15T17:30:49Z",
+"pay": "$160k \u2013 $240k \u2022 0.0% \u2013 0.4%",
+"no_sponsor": false
+},
 {
 "company": "Reflow",
 "id": "5137527",
@@ -79864,7 +79893,7 @@
 "jobs": []
 },
 "revolut-12": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Revolut",
@@ -80044,7 +80073,7 @@
 ]
 },
 "riskified": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "robinhood": {
@@ -82323,7 +82352,7 @@
 ]
 },
 "shield-ai": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Shield AI",
@@ -82619,6 +82648,110 @@
 "url": "https://wellfound.com/jobs/5044706-multimedia-designer-graphics-video-editor",
 "posted": "2026-11-12T11:00:44Z",
 "pay": "\u20b96L \u2013 \u20b97L",
+"no_sponsor": false
+}
+]
+},
+"shopnavi": {
+"fetched": "2026-12-23",
+"jobs": [
+{
+"company": "ShopNavi",
+"id": "5388528",
+"title": "QA Manager",
+"location": "Remote; Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5388528-qa-manager",
+"posted": "2026-12-23T06:47:53Z",
+"pay": "\u20b910.8L \u2013 \u20b910.8L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5388495",
+"title": "Software Delivery Manager",
+"location": "Remote; Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5388495-software-delivery-manager",
+"posted": "2026-12-23T06:29:10Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5388488",
+"title": "Technical Program Manager",
+"location": "Remote; Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5388488-technical-program-manager",
+"posted": "2026-12-23T06:26:10Z",
+"pay": "\u20b914.4L \u2013 \u20b914.4L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5388481",
+"title": "Software Development Manager",
+"location": "Remote; Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5388481-software-development-manager",
+"posted": "2026-12-23T06:22:04Z",
+"pay": "\u20b913.8L \u2013 \u20b913.8L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5388440",
+"title": "IT Project Manager",
+"location": "Remote; Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5388440-it-project-manager",
+"posted": "2026-12-23T06:00:39Z",
+"pay": "\u20b910L \u2013 \u20b920L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5377193",
+"title": "Engineering Manager",
+"location": "Remote; Bangalore Urban",
+"remote": true,
+"url": "https://wellfound.com/jobs/5377193-engineering-manager",
+"posted": "2026-12-21T08:51:05Z",
+"pay": "\u20b913L \u2013 \u20b915L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5376879",
+"title": "Senior Research Analyst",
+"location": "Remote; Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376879-senior-research-analyst",
+"posted": "2026-12-19T13:28:18Z",
+"pay": "\u20b97L \u2013 \u20b98L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5159465",
+"title": "Business Development Manager \u2013 International (BDM)",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5159465-business-development-manager-international-bdm",
+"posted": "2026-12-02T11:23:26Z",
+"pay": "\u20b915,000 \u2013 \u20b925,000",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5159435",
+"title": "Collection Telecaller",
+"location": "Kalyani",
+"remote": false,
+"url": "https://wellfound.com/jobs/5159435-collection-telecaller",
+"posted": "2026-12-02T11:20:44Z",
+"pay": "\u20b915,000 \u2013 \u20b920,000",
 "no_sponsor": false
 }
 ]
@@ -85062,7 +85195,7 @@
 ]
 },
 "starbridge-ai": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Starbridge.AI",
@@ -85171,7 +85304,7 @@
 ]
 },
 "steinnlabspvtltd": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Steinn Labs",
@@ -87022,7 +87155,7 @@
 "jobs": []
 },
 "taskade": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Taskade",
@@ -89703,7 +89836,7 @@
 ]
 },
 "tremendous": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Tremendous",
@@ -89802,17 +89935,6 @@
 "url": "https://wellfound.com/jobs/5027462-senior-customer-success-manager-international",
 "posted": "2026-11-10T00:25:05Z",
 "pay": "\u20ac85k \u2013 \u20ac140k",
-"no_sponsor": false
-},
-{
-"company": "Tremendous",
-"id": "5027461",
-"title": "Senior Customer Success Manager",
-"location": "Remote (United States); New York",
-"remote": true,
-"url": "https://wellfound.com/jobs/5027461-senior-customer-success-manager",
-"posted": "2026-11-10T00:25:04Z",
-"pay": "$160k \u2013 $220k",
 "no_sponsor": false
 },
 {
@@ -90381,7 +90503,7 @@
 ]
 },
 "twin-health": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": []
 },
 "uglycash-best-friend-finance": {
@@ -90458,7 +90580,7 @@
 "jobs": []
 },
 "upbound": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-23",
 "jobs": [
 {
 "company": "Upbound",
