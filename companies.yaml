@@ -607,6 +607,9 @@ companies:
   Confident AI:
     ats: yc
     slug: confident-ai
+  Confido:
+    ats: ashby
+    slug: confido
   Confluent:
     ats: ashby
     slug: confluent
@@ -1161,6 +1164,9 @@ companies:
   Hippocratic AI:
     ats: ashby
     slug: Hippocratic AI
+  Hone:
+    ats: ashby
+    slug: hone   # hone.com (AI agents); greenhouse/hone is honehq.com, a different company
   HoneyHive:
     ats: page
     url: 'https://careers.honeyhive.ai/'
@@ -1549,6 +1555,9 @@ companies:
     render: true
     wait_ms: 3000
     link: /profile/job_details/\d+$
+  Metaview:
+    ats: ashby
+    slug: metaview
   Meter:
     ats: ashby
     slug: meter
@@ -1671,6 +1680,9 @@ companies:
   Netlify:
     ats: greenhouse
     slug: netlify
+  Netskope:
+    ats: greenhouse
+    slug: netskope
   Neuralink:
     ats: greenhouse
     slug: neuralink
@@ -1706,6 +1718,9 @@ companies:
   Normal Computing:
     ats: ashby
     slug: NormalComputing
+  North.cloud:
+    ats: rippling
+    slug: north-cloud
   Northwood Space:
     ats: ashby
     slug: northwoodspace
@@ -1832,6 +1847,9 @@ companies:
     tenant: paloaltonetworks
     dc: wd5
     site: panwexternalcareers
+  Pangram:
+    ats: ashby
+    slug: pangramlabs
   Panic:
     ats: breezy
     slug: panic
@@ -2615,6 +2633,12 @@ companies:
   UiPath:
     ats: ashby
     slug: uipath
+  Ultra Robotics:
+    ats: page   # ultra.tech; ashby/ultra is a different company
+    url: https://ultra.tech/careers
+    render: false
+    link: jobs\.gem\.com/ultra/[A-Za-z0-9_-]+
+    default_location: Brooklyn, NY
   Uniphore:
     ats: workday
     tenant: uniphore
@@ -3198,6 +3222,7 @@ unresolved:
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
 # spam and can match a different company entity with the same name. Pin the
 # correct id here (find it in the company's LinkedIn /jobs/ URL: ...?f_C=<id>).
+- Sabi
 linkedin_ids:
   Adalat AI: 97202698
   Adnoxy: 105613518
@@ -3683,6 +3708,7 @@ stages:
   - AlphaGrep
   - Arista Networks
   - Texas Instruments
+  - Netskope
   late:
   - Anyscale
   - Epic Games
@@ -3833,6 +3859,7 @@ stages:
   - Pilot
   - Tines
   - Intezer
+  - Metaview
   series_b:
   - Boltz
   - Charta Health
@@ -3983,6 +4010,8 @@ stages:
   - Dust
   - Cambridge Aerospace
   - Logpresso
+  - Confido
+  - North.cloud
   series_a:
   - Diode Computers
   - Kindo
@@ -4107,6 +4136,8 @@ stages:
   - Endex
   - RAD Security
   - Fig Security
+  - Pangram
+  - Ultra Robotics
   seed:
   - Arcfront
   - Dream
@@ -4272,6 +4303,8 @@ stages:
   - Radical Numerics
   - Worktrace AI
   - Synthefy
+  - Hone
+  - Sabi
   pre_seed:
   - ancep
   other:
