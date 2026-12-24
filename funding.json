@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:41+00:00",
+ "updated": "2026-12-24T19:49+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -4868,7 +4868,7 @@
    ],
    "source": "Securities.io",
    "first_seen": "2026-12-04",
-   "tracked": "",
+   "tracked": "Pangram",
    "board": null,
    "links": {
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pangram%20founder",
@@ -12201,6 +12201,28 @@
     "x": "https://x.com/search?q=Defense%20AI%E2%80%9D%20Newtype%20Industries%20founder&f=user",
     "web": "https://www.google.com/search?q=Defense%20AI%E2%80%9D%20Newtype%20Industries%20startup"
    }
+  },
+  "propsmadness": {
+   "company": "PropsMadness",
+   "round": "seed",
+   "amount_m": 1.62,
+   "date": "2026-12-24",
+   "headline": "PropsMadness raises €1.5M seed for player analytics",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pVkpGSXl2SDNDeEFlcnhrcVdBV1BEMHExMUdnMHV5cHMzcHBhZnd0aXFNVkZmbGUzTm5Pa1lYWVFGZWlJUGVWVXNLMHZ4dVJKMTIydE1GLThCWG9uSE16cXlGZFlmeEdISF9jTVVqbkRrQTNHaHpmYw?oc=5"
+   ],
+   "source": "Betting Startups",
+   "first_seen": "2026-12-24",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=PropsMadness%20founder",
+    "x": "https://x.com/search?q=PropsMadness%20founder&f=user",
+    "web": "https://www.google.com/search?q=PropsMadness%20startup"
+   }
   }
  },
  "probes": {
@@ -12922,7 +12944,8 @@
   "ledig": null,
   "canadianinsurtechpolicybook": null,
   "newtype": null,
-  "defenseainewtypeindustries": null
+  "defenseainewtypeindustries": null,
+  "propsmadness": null
  },
  "sec_seen": []
 }
