@@ -203,6 +203,7 @@ def smartrecruiters(slug):
 # --- Workday ----------------------------------------------------------------
 def workday(cfg):
     """Workday CXS endpoint. cfg needs: tenant, dc (wd1/wd3/wd5/...), site.
+    Optional: search (e.g. India), to read only matching roles of a huge employer.
 
     Paginates by offset; normalizes the externalPath into an apply URL.
     """
@@ -220,7 +221,7 @@ def workday(cfg):
     out, offset, total = [], 0, None
     while offset < 3000:  # safety cap
         data = _post_json(api, {"appliedFacets": {}, "limit": 20,
-                                "offset": offset, "searchText": ""})
+                                "offset": offset, "searchText": _s(cfg.get("search"))})
         if not isinstance(data, dict):
             break
         if total is None:  # Workday only reports the real total on page 1

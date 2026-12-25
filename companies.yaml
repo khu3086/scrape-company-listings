@@ -34,6 +34,9 @@ companies:
   Abridge:
     ats: ashby
     slug: abridge
+  Acceldata:
+    ats: lever
+    slug: acceldata
   Accend:
     ats: yc
     slug: accend
@@ -66,6 +69,9 @@ companies:
     render: true
     heading: engineer|developer|scientist|research|programmer|architect|devops|sre|ml|ai |designer|intern|lead|manager|analyst|head of
     default_location: San Francisco, CA
+  Agon:
+    ats: ashby
+    slug: agon
   AI21 Labs:
     ats: page
     url: https://www.ai21.com/careers/
@@ -90,6 +96,9 @@ companies:
   Airbnb:
     ats: greenhouse
     slug: airbnb
+  Airbound:
+    ats: ashby
+    slug: airbound
   Ajaib:
     ats: yc
     slug: ajaib
@@ -103,6 +112,9 @@ companies:
     link: careers\.kula\.ai/alaan/\d+
     strip: ^\d+\s+
     default_location: Dubai, UAE
+  Aleph:
+    ats: ashby
+    slug: aleph
   Alice & Bob:
     ats: lever
     slug: alice-bob
@@ -237,6 +249,9 @@ companies:
   Arq:
     ats: ashby
     slug: ARQ
+  Arqit:
+    ats: greenhouse
+    slug: arqitlimited
   Arrowhead:
     ats: greenhouse
     slug: arrowheadpharmacareers
@@ -258,6 +273,9 @@ companies:
   Astraea:
     ats: yc
     slug: astraea
+  Astro Mechanica:
+    ats: ashby
+    slug: Astro-Mechanica
   Ataraxis:
     ats: ashby
     slug: ataraxis-ai
@@ -284,12 +302,21 @@ companies:
   Atoms:
     ats: greenhouse
     slug: atoms
+  Attack Capital:
+    ats: yc
+    slug: attack-capital
   Attio:
     ats: ashby
     slug: attio
+  Autostep:
+    ats: yc
+    slug: autostep
   Avra AI:
     ats: ashby
     slug: avra
+  Axiom:
+    ats: ashby
+    slug: axiom-co
   Axiom Math:
     ats: ashby
     slug: axiommath
@@ -308,12 +335,20 @@ companies:
   Basis:
     ats: ashby
     slug: basis-ai   # getbasis.ai, AI accounting (lever 'basis' is Basis Technologies, ad media)
+  Beacon Photonics:
+    ats: page
+    url: https://www.beaconphotonics.com/careers
+    link: linkedin\.com/jobs/view/\d+
+    default_location: Arlington, VA
   Bedrock Robotics:
     ats: ashby
     slug: bedrock-robotics
   Belvo:
     ats: ashby
     slug: belvo
+  Benchling:
+    ats: ashby
+    slug: benchling
   BentoLabs AI:
     ats: yc
     slug: bentolabs-ai
@@ -335,6 +370,11 @@ companies:
   Black Forest Labs:
     ats: ashby
     slug: black-forest-labs
+  BlackBerry:
+    ats: workday
+    tenant: bb
+    dc: wd3
+    site: BlackBerry
   BlackRock:
     ats: workday
     tenant: blackrock
@@ -360,6 +400,12 @@ companies:
   Blue Machines AI:
     ats: lever
     slug: blue
+  Blue Origin:
+    ats: workday
+    tenant: blueorigin
+    dc: wd5
+    site: BlueOrigin
+    search: Remote
   Bolna:
     ats: ashby
     slug: bolna
@@ -393,6 +439,14 @@ companies:
   Brex:
     ats: greenhouse
     slug: brex
+  BrightAI:
+    ats: greenhouse
+    slug: brightai
+  Broadcom:
+    ats: workday
+    tenant: broadcom
+    dc: wd1
+    site: External_Career
   Browserbase:
     ats: greenhouse
     slug: browserbaseinc
@@ -401,6 +455,10 @@ companies:
     tenant: browserstack
     dc: wd3
     site: External
+  BTQ:
+    ats: page
+    url: https://www.btq.com/careers
+    embedded: roleTitle[^>]*>(?P<title>(?P<id>[^<]+))</span><span[^>]*>(?P<loc>[^<]*)
   Buffer:
     ats: ashby
     slug: buffer
@@ -410,6 +468,9 @@ companies:
   BusinessOnBot:
     ats: yc
     slug: businessonbot
+  Calendly:
+    ats: greenhouse
+    slug: calendly
   Callosum:
     ats: ashby
     slug: callosum
@@ -428,6 +489,9 @@ companies:
   Cambridge Aerospace:
     ats: ashby
     slug: cambridge-aerospace
+  Canary (YC W26):
+    ats: yc
+    slug: canary
   Canary Technologies:
     ats: lever
     slug: canarytechnologies
@@ -460,6 +524,9 @@ companies:
   Casco:
     ats: ashby
     slug: casco
+  Cato Networks:
+    ats: greenhouse
+    slug: catonetworks
   Cekura:
     ats: yc
     slug: vocera
@@ -505,6 +572,9 @@ companies:
   Chasi:
     ats: gem
     slug: chasi-ai
+  Check Point:
+    ats: smartrecruiters
+    slug: CheckPointSoftwareTechnologies2
   Checkly:
     ats: ashby
     slug: checkly
@@ -514,12 +584,23 @@ companies:
   Chroma:
     ats: ashby
     slug: trychroma
+  Ciena:
+    ats: workday
+    tenant: ciena
+    dc: wd5
+    site: Careers
   Circleback:
     ats: ashby
     slug: circleback
   CircleCI:
     ats: greenhouse
     slug: circleci
+  Cisco:
+    ats: workday
+    tenant: cisco
+    dc: wd5
+    site: Cisco_Careers
+    search: India
   Citi:
     ats: eightfold_pcsx
     host: citi.eightfold.ai
@@ -592,12 +673,18 @@ companies:
   Comet:
     ats: greenhouse
     slug: comet
+  Commonwealth Fusion Systems:
+    ats: lever
+    slug: cfsenergy
   Composio:
     ats: ashby
     slug: composio
   CompUp:
     ats: yc
     slug: compup
+  Concept:
+    ats: ashby
+    slug: concept
   Conception:
     ats: ashby
     slug: conception
@@ -625,6 +712,9 @@ companies:
   Coulomb AI:
     ats: yc
     slug: coulomb-ai
+  Counsel Health:
+    ats: ashby
+    slug: counsel
   Coupang:
     ats: greenhouse
     slug: coupang
@@ -663,6 +753,9 @@ companies:
   Crustdata:
     ats: yc
     slug: crustdata
+  Culture Amp:
+    ats: greenhouse
+    slug: cultureamp
   Cursive:
     ats: page
     url: https://cursive.ai/careers
@@ -671,6 +764,14 @@ companies:
   CuspAI:
     ats: ashby
     slug: cuspai
+  CyberDefenders:
+    ats: page
+    url: https://cyberdefenders.org/careers/
+    heading: engineer|developer|analyst|designer|architect
+    default_location: Remote
+  Cyble:
+    ats: yc
+    slug: cyble
   Cyera:
     ats: json   # Comeet API
     url: https://www.comeet.co/careers-api/2.0/company/17.008/positions?token=7182A90154871823783FD838C031A802378
@@ -700,6 +801,12 @@ companies:
   Daylight Security:
     ats: greenhouse
     slug: daylightsecurity
+  Daytona:
+    ats: page
+    url: https://www.daytona.io/careers
+    render: false
+    link: notion\.(com|site)/
+    default_location: San Francisco, CA or Croatia
   DAZN:
     ats: json
     url: https://careers.dazn.com/postings.json
@@ -733,6 +840,14 @@ companies:
   DeepL:
     ats: ashby
     slug: DeepL
+  Descript:
+    ats: greenhouse
+    slug: descript
+  Desert Ant Labs:
+    ats: page
+    url: https://desertant.com/jobs/
+    link: desertant\.com/jobs/(?!open-)[a-z0-9-]+/?$
+    default_location: Amsterdam, Netherlands
   DevRev:
     ats: greenhouse
     slug: devrev
@@ -839,6 +954,9 @@ companies:
   Engine:
     ats: greenhouse
     slug: engine   # Engine (business travel, formerly Hotel Engine)
+  Entangl:
+    ats: yc
+    slug: entangl
   Entropik:
     ats: smartrecruiters
     slug: entropik
@@ -879,6 +997,9 @@ companies:
   Eventual:
     ats: ashby
     slug: eventualcomputing
+  Everlaw:
+    ats: greenhouse
+    slug: everlaw
   evervault:
     ats: ashby
     slug: evervault
@@ -894,6 +1015,11 @@ companies:
   Extend:
     ats: greenhouse
     slug: extend
+  F5:
+    ats: workday
+    tenant: ffive
+    dc: wd5
+    site: f5jobs
   Factory AI:
     ats: ashby
     slug: factory
@@ -906,6 +1032,9 @@ companies:
   FamPay:
     ats: lever
     slug: fampay
+  Fanatics:
+    ats: greenhouse
+    slug: fanaticsinc
   farmtheory:
     ats: yc
     slug: farmtheory
@@ -927,6 +1056,9 @@ companies:
   Fireworks AI:
     ats: ashby
     slug: fireworks
+  FirstWork:
+    ats: ashby
+    slug: firstwork
   Five Rings:
     ats: greenhouse
     slug: fiveringsllc
@@ -953,6 +1085,10 @@ companies:
   Fondeadora:
     ats: yc
     slug: fondeadora
+  Fortinet:
+    ats: oracle
+    host: edel.fa.us2.oraclecloud.com
+    site: CX_2001
   Foundry Robotics:
     ats: ashby
     slug: foundry-robotics
@@ -964,9 +1100,15 @@ companies:
   Fractile:
     ats: ashby
     slug: fractile
+  Fragment:
+    ats: ashby
+    slug: fragmentai
   Framework:
     ats: rippling
     slug: framework
+  Freight Company:
+    ats: ashby
+    slug: freight-company
   FrontPage:
     ats: yc
     slug: frontpage
@@ -998,6 +1140,14 @@ companies:
   General Translation:
     ats: ashby
     slug: generaltranslation
+  Generate Capital:
+    ats: ashby
+    slug: generate
+  Genesys:
+    ats: workday
+    tenant: genesys
+    dc: wd1
+    site: Genesys
   Genspark:
     ats: ashby
     slug: genspark
@@ -1041,6 +1191,9 @@ companies:
     location: location
     default_location: Bengaluru, India
     link: https://careers.gnani.ai/apply/{code}
+  GoGoGrandparent:
+    ats: yc
+    slug: gogograndparent
   Goldman Sachs:
     ats: goldman
   Goodfire:
@@ -1055,6 +1208,9 @@ companies:
     ats: google   # DeepMind now hires through Google's careers site
     queries:
     - company=DeepMind
+  GoSats:
+    ats: yc
+    slug: gosats
   Grafana Labs:
     ats: greenhouse
     slug: grafanalabs
@@ -1111,6 +1267,9 @@ companies:
   Handshake AI:
     ats: ashby
     slug: handshake   # staff roles; its contract gigs come via contracts.py
+  Hapi:
+    ats: yc
+    slug: hapi
   HappyRobot:
     ats: ashby
     slug: happyrobot.ai
@@ -1146,12 +1305,20 @@ companies:
   Hebbia:
     ats: ashby
     slug: hebbia-ai
+  Hellometer:
+    ats: yc
+    slug: hellometer
   Help Scout:
     ats: ashby
     slug: helpscout
   Helsing:
     ats: greenhouse
     slug: helsing
+  Hetzner:
+    ats: page
+    url: https://career.hetzner.com/en/jobs/
+    link: hetzner\.com/en/jobs?/.+
+    default_location: Germany
   HeyGen:
     ats: greenhouse
     slug: heygen
@@ -1175,6 +1342,12 @@ companies:
   Horizon3.ai:
     ats: ashby
     slug: horizon3ai
+  HPE:
+    ats: workday
+    tenant: hpe
+    dc: wd5
+    site: Jobsathpe
+    search: India
   HSBC:
     ats: eightfold
     host: portal.careers.hsbc.com
@@ -1198,6 +1371,9 @@ companies:
   humans&:
     ats: ashby
     slug: humans-and
+  Humble Robotics:
+    ats: ashby
+    slug: humble-robotics
   Hume AI:
     ats: greenhouse
     slug: humeai
@@ -1224,15 +1400,32 @@ companies:
     ats: gem
     slug: inception
     careers_url: https://www.inceptionlabs.ai/careers   # hosted Gem pages are switched off
+  Inco AI:
+    ats: ashby
+    slug: inco
+  Inductive Bio:
+    ats: ashby
+    slug: inductive-bio
   Ineffable Intelligence:
     ats: ashby
     slug: ineffable
+  InEvent:
+    ats: yc
+    slug: inevent
   Infer:
     ats: yc
     slug: infer
+  Infera:
+    ats: yc
+    slug: infera
   Inferact:
     ats: ashby
     slug: inferact
+  Infineon:
+    ats: eightfold_pcsx
+    host: infineon.eightfold.ai
+    domain: infineon.com
+    location: India
   Infinite Uptime:
     ats: ashby
     slug: infinite
@@ -1257,9 +1450,15 @@ companies:
     render: true
     link: /careers/jobdetails/\d+$
     default_location: Bengaluru, India
+  Inizio:
+    ats: greenhouse
+    slug: inizio
   Inkbox:
     ats: yc
     slug: inkbox
+  Inlet:
+    ats: yc
+    slug: inlet-2
   Innovaccer:
     ats: workable
     slug: innovaccer-analytics
@@ -1279,6 +1478,9 @@ companies:
     url: https://jobs.intuit.com/search-jobs/India/27595/2/1269750/22/79/50/2?p={page}
     pages: 6
     link: /job/[^/]+/[^/]+/27595/\d+
+  Ironclad:
+    ats: ashby
+    slug: ironcladhq
   Irregular:
     ats: ashby
     slug: irregular   # frontier AI security lab (formerly Pattern Labs), Tel Aviv
@@ -1349,12 +1551,24 @@ companies:
   Kalshi:
     ats: ashby
     slug: kalshi
+  Kara:
+    ats: page
+    url: https://app.getrolio.com/kara
+    render: true
+    link: getrolio\.com/kara/.+-j\d+
+    default_location: San Francisco, CA
   Karat:
     ats: greenhouse
     slug: karat
+  Karat Financial:
+    ats: yc
+    slug: karat-financial
   Karbon Card:
     ats: yc
     slug: karbon-card
+  Kernel:
+    ats: ashby
+    slug: usekernel
   Keycard Labs:
     ats: ashby
     slug: keycard-labs
@@ -1385,6 +1599,12 @@ companies:
   Knit Health:
     ats: greenhouse
     slug: knithealth
+  KoBold Metals:
+    ats: greenhouse
+    slug: koboldmetals
+  Kodiak:
+    ats: greenhouse
+    slug: kodiak
   Kore.ai:
     ats: smartrecruiters
     slug: Koreai
@@ -1400,6 +1620,9 @@ companies:
   Labelbox:
     ats: greenhouse
     slug: labelbox
+  Lamar Health:
+    ats: yc
+    slug: lamar-health
   Lambda Labs:
     ats: ashby
     slug: lambda
@@ -1418,6 +1641,25 @@ companies:
   Latent Labs:
     ats: ashby
     slug: latentlabs
+  LatentWorlds:
+    ats: page
+    url: https://latentworlds.ai/careers/
+    link: latentworlds\.ai/careers/[a-z0-9-]+/?$
+    default_location: Zurich, Switzerland
+  LATO:
+    ats: yc
+    slug: lato
+  Lattice Semiconductor:
+    ats: workday
+    tenant: latticesemi
+    dc: wd5
+    site: latticesemiconductorscareers
+  Laylo:
+    ats: yc
+    slug: laylo
+  Legion Health:
+    ats: ashby
+    slug: legionhealth
   Legora:
     ats: ashby
     slug: legora
@@ -1430,6 +1672,9 @@ companies:
   Linear:
     ats: ashby
     slug: linear
+  Linq:
+    ats: ashby
+    slug: linqapp
   Liquid AI:
     ats: ashby
     slug: liquid-ai
@@ -1458,6 +1703,9 @@ companies:
   Lokal:
     ats: yc
     slug: lokal
+  Loops:
+    ats: yc
+    slug: loops
   Lovable:
     ats: greenhouse
     slug: lovable
@@ -1505,6 +1753,14 @@ companies:
   MarqVision:
     ats: greenhouse
     slug: marqvision
+  Marvell:
+    ats: workday
+    tenant: marvell
+    dc: wd1
+    site: MarvellCareers
+  MATS:
+    ats: rippling
+    slug: mats-research
   Mattermost:
     ats: greenhouse
     slug: mattermost
@@ -1561,6 +1817,11 @@ companies:
   Meter:
     ats: ashby
     slug: meter
+  Microchip:
+    ats: workday
+    tenant: microchiphr
+    dc: wd5
+    site: External
   Microsoft:
     ats: eightfold_pcsx
     host: apply.careers.microsoft.com
@@ -1615,9 +1876,15 @@ companies:
     any_location: true  # US university: cap-exempt H-1B sponsor
     include_titles: 'research scientist|research engineer|postdoc|technical associate'
     title_filter: 'research|software|developer|engineer|scientist|technical|postdoc|data'
+  Mitek:
+    ats: lever
+    slug: miteksystems-2
   Modal Labs:
     ats: ashby
     slug: modal
+  Model ML:
+    ats: yc
+    slug: model-ml
   Monad:
     ats: ashby
     slug: category-labs
@@ -1655,6 +1922,9 @@ companies:
   Multis:
     ats: yc
     slug: multis
+  Mytos:
+    ats: yc
+    slug: cytera-cellworks
   n8n:
     ats: ashby
     slug: n8n
@@ -1686,6 +1956,9 @@ companies:
   Neuralink:
     ats: greenhouse
     slug: neuralink
+  Neuralwatt:
+    ats: ashby
+    slug: neuralwatt
   Nevis Wealth:
     ats: ashby
     slug: nevis
@@ -1733,6 +2006,9 @@ companies:
   Nous Research:
     ats: ashby
     slug: nousresearch
+  Novelcare:
+    ats: yc
+    slug: novelcare
   Novig:
     ats: ashby
     slug: novig
@@ -1742,6 +2018,9 @@ companies:
   Nscale:
     ats: greenhouse
     slug: nscaleoperationsukltd
+  Numeral:
+    ats: ashby
+    slug: numeral
   Nurix AI:
     ats: greenhouse
     slug: nurix
@@ -1775,6 +2054,9 @@ companies:
   OLIX:
     ats: ashby
     slug: olix
+  Ollama:
+    ats: ashby
+    slug: ollama
   Omen AI:
     ats: greenhouse
     slug: omenai
@@ -1784,15 +2066,27 @@ companies:
   Omni Analytics:
     ats: ashby
     slug: omni
+  Omnistrate:
+    ats: yc
+    slug: omnistrate
+  OneChronos:
+    ats: yc
+    slug: onechronos
   Onyx:
     ats: ashby
     slug: onyx
   OpenAI:
     ats: ashby
     slug: openai
+  OpenAI Foundation:
+    ats: ashby
+    slug: openai-foundation
   OpenArt:
     ats: ashby
     slug: openart
+  Opendoor:
+    ats: rippling
+    slug: opendoor
   OpenEvidence:
     ats: ashby
     slug: openevidence
@@ -1880,6 +2174,9 @@ companies:
   Patronus AI:
     ats: greenhouse
     slug: patronusaiinc
+  Payhawk:
+    ats: greenhouse
+    slug: payhawkio
   PayJoy:
     ats: lever
     slug: payjoy
@@ -1897,9 +2194,18 @@ companies:
   PDT Partners:
     ats: greenhouse
     slug: pdtpartners
+  Pennylane:
+    ats: ashby
+    slug: pennylane
+  Per Diem:
+    ats: yc
+    slug: per-diem
   Percona:
     ats: ashby
     slug: percona
+  Perimeter Compute:
+    ats: ashby
+    slug: perimetercompute
   Periodic Labs:
     ats: ashby
     slug: periodic-labs
@@ -1921,12 +2227,22 @@ companies:
   Pilot:
     ats: greenhouse
     slug: pilothq
+  Pine Park Health:
+    ats: rippling
+    slug: pineparkhealth
   Pinecone:
     ats: ashby
     slug: pinecone
   Pinterest:
     ats: greenhouse
     slug: pinterest
+  Pixxel:
+    ats: page
+    url: https://pixxel.darwinbox.in/ms/candidate/careers
+    render: true
+    wait_ms: 6000
+    link: candidate/careers/a[0-9a-f]{10,}
+    default_location: Bengaluru, India
   Plaid:
     ats: ashby
     slug: plaid
@@ -1939,6 +2255,9 @@ companies:
   Pocket:
     ats: ashby
     slug: pocket
+  Pocket FM:
+    ats: lever
+    slug: pocketfm
   Pogo:
     ats: ashby
     slug: joinpogo
@@ -1948,6 +2267,9 @@ companies:
   PolyAI:
     ats: greenhouse
     slug: polyai
+  Pomelo Care:
+    ats: ashby
+    slug: pomelo-care
   Poolside:
     ats: ashby
     slug: poolside
@@ -1957,6 +2279,9 @@ companies:
   Porter:
     ats: lever
     slug: porter
+  PortSwigger:
+    ats: workable
+    slug: portswigger
   Posh:
     ats: ashby
     slug: posh
@@ -1976,6 +2301,10 @@ companies:
   Prodigal:
     ats: greenhouse
     slug: prodigal
+  Productboard:
+    ats: page
+    url: https://www.productboard.com/careers/open-positions/
+    link: open-positions/[a-z0-9-]+/.+
   Profound:
     ats: greenhouse
     slug: profound
@@ -2034,6 +2363,9 @@ companies:
   Quince:
     ats: greenhouse
     slug: quince
+  Quindar:
+    ats: ashby
+    slug: quindar
   Quora:
     ats: ashby
     slug: quora
@@ -2053,9 +2385,15 @@ companies:
   RadixArk:
     ats: ashby
     slug: radixark
+  Railway:
+    ats: ashby
+    slug: railway
   Raindrop:
     ats: ashby
     slug: raindrop
+  Rally:
+    ats: yc
+    slug: rallyuxr
   Ramp:
     ats: ashby
     slug: ramp
@@ -2068,6 +2406,9 @@ companies:
   Razorpay:
     ats: greenhouse
     slug: razorpaysoftwareprivatelimited
+  Recall.ai:
+    ats: ashby
+    slug: Recall
   Recursive Intelligence:
     ats: ashby
     slug: Ricursive Intelligence
@@ -2082,6 +2423,9 @@ companies:
   Reddit:
     ats: greenhouse
     slug: reddit
+  Redwood Materials:
+    ats: greenhouse
+    slug: redwoodmaterials
   Reface:
     ats: breezy
     slug: reface
@@ -2114,6 +2458,9 @@ companies:
   Replit:
     ats: ashby
     slug: replit
+  Resend:
+    ats: ashby
+    slug: resend
   Resolve AI:
     ats: ashby
     slug: resolveai
@@ -2147,6 +2494,9 @@ companies:
   Rippling:
     ats: rippling
     slug: rippling
+  Rive:
+    ats: workable
+    slug: rivecareers
   River AI:
     ats: greenhouse
     slug: riverai
@@ -2232,6 +2582,9 @@ companies:
   SambaNova Systems:
     ats: greenhouse
     slug: sambanovasystems
+  SandboxAQ:
+    ats: ashby
+    slug: sandboxaq
   Sapling.ai:
     ats: lever
     slug: sapling
@@ -2272,6 +2625,15 @@ companies:
   Seekho:
     ats: workable
     slug: seekho
+  SentiLink:
+    ats: ashby
+    slug: sentilink
+  SentinelOne:
+    ats: greenhouse
+    slug: sentinellabs
+  Sentry:
+    ats: ashby
+    slug: sentry
   Serval:
     ats: ashby
     slug: serval
@@ -2301,6 +2663,9 @@ companies:
   Sieve:
     ats: ashby
     slug: sieve
+  SigNoz:
+    ats: ashby
+    slug: SigNoz
   Silicon Data:
     ats: page
     url: https://www.silicondata.com/careers
@@ -2319,6 +2684,9 @@ companies:
     location: location
     default_location: Bengaluru, India
     link: https://jobs.pyjamahr.com/simplismart?job_uuid={slug}-{id}
+  SiPhox Health:
+    ats: yc
+    slug: siphox-health
   Sirona Medical:
     ats: greenhouse
     slug: sironamedical
@@ -2380,6 +2748,9 @@ companies:
     url: https://soket.ai/careers/jobs
     link: soket.ai/careers/jobs/[a-z0-9_]+$
     default_location: Gurugram, India
+  Solo:
+    ats: yc
+    slug: solo
   Sonatype:
     ats: lever
     slug: sonatype
@@ -2419,6 +2790,11 @@ companies:
   ST Labs:
     ats: ashby
     slug: st-labs
+  STMicroelectronics:
+    ats: eightfold_pcsx
+    host: stmicroelectronics.eightfold.ai
+    domain: stmicroelectronics.com
+    location: India
   Stord:
     ats: workday
     tenant: stord
@@ -2427,6 +2803,10 @@ companies:
   Stownest:
     ats: yc
     slug: stownest
+  Straddle:
+    ats: page
+    url: https://jobs.straddle.com/
+    embedded: lpRow" href="(?P<url>/[^"]+)".*?lpTitle">(?P<title>[^<]+)<.*?lpFacts"><span>(?P<loc>[^<]+)
   Straiker AI:
     ats: page
     url: https://www.straiker.ai/careers
@@ -2492,6 +2872,18 @@ companies:
     tags: h3(?=[^>]*class="m-0 heading")
     heading: .
     default_location: Denver, CO
+  Tacit:
+    ats: ashby
+    slug: tacit
+  Talkiatry:
+    ats: ashby
+    slug: talkiatry
+  Talos:
+    ats: ashby
+    slug: talos-trading
+  Tanium:
+    ats: greenhouse
+    slug: tanium
   Tar:
     ats: ashby
     slug: tar
@@ -2519,6 +2911,12 @@ companies:
   Temporal:
     ats: ashby
     slug: temporal
+  Tenable:
+    ats: greenhouse
+    slug: tenableinc
+  Tennr:
+    ats: ashby
+    slug: tennr
   Tenstorrent:
     ats: greenhouse
     slug: tenstorrent
@@ -2536,6 +2934,12 @@ companies:
   TGS Management:
     ats: lever
     slug: tgsmc
+  Thales:
+    ats: workday
+    tenant: thales
+    dc: wd3
+    site: Careers
+    search: India
   Thatch:
     ats: greenhouse
     slug: thatch
@@ -2552,6 +2956,9 @@ companies:
   Thunder Compute:
     ats: ashby
     slug: thundercompute
+  Thyme Care:
+    ats: ashby
+    slug: thyme-care
   Tines:
     ats: greenhouse
     slug: tines
@@ -2561,12 +2968,18 @@ companies:
   Toloka:
     ats: greenhouse
     slug: toloka
+  Topkey:
+    ats: yc
+    slug: topkey
   Tower Research Capital:
     ats: greenhouse
     slug: towerresearchcapital
   Town AI:
     ats: ashby
     slug: town
+  traceroot:
+    ats: yc
+    slug: traceroot
   Trail of Bits:
     ats: workable
     slug: trailofbits
@@ -2585,6 +2998,9 @@ companies:
   TRM Labs:
     ats: ashby
     slug: trm-labs
+  True Anomaly:
+    ats: greenhouse
+    slug: trueanomalyinc
   TrueFoundry:
     ats: greenhouse
     slug: truefoundry
@@ -2606,6 +3022,9 @@ companies:
   Turquoise Health:
     ats: ashby
     slug: turquoise-health
+  Tutor Intelligence:
+    ats: ashby
+    slug: tutor-intelligence
   Twenty:
     ats: ashby
     slug: twenty
@@ -2653,6 +3072,11 @@ companies:
   Upscale AI:
     ats: lever
     slug: upscale-ai
+  Upstash:
+    ats: page
+    url: https://upstash.com/careers
+    link: upstash\.com/careers/[a-z0-9-]+$
+    default_location: Remote
   Vahan.ai:
     ats: page
     url: https://vahan.ai/careers/
@@ -2672,6 +3096,11 @@ companies:
   Vanta:
     ats: ashby
     slug: vanta
+  Vantage Data Centers:
+    ats: workday
+    tenant: vantagedc
+    dc: wd1
+    site: Vantage
   Vapi:
     ats: ashby
     slug: vapi
@@ -2691,6 +3120,9 @@ companies:
   VectorShift:
     ats: ashby
     slug: vector
+  Veeam:
+    ats: greenhouse
+    slug: veeamsoftware
   Vega:   # vega.io security analytics; ashby "vega" is a London AI startup
     ats: json   # Comeet API
     url: https://www.comeet.co/careers-api/2.0/company/C9.009/positions?token=9C9447F139227241392272430ED30ED04E48
@@ -2708,9 +3140,18 @@ companies:
   Vercel:
     ats: greenhouse
     slug: vercel
+  Verkada:
+    ats: greenhouse
+    slug: verkada
+  Verse Medical:
+    ats: ashby
+    slug: versemedical
   Verto:
     ats: yc
     slug: vertofx
+  Veryfi:
+    ats: yc
+    slug: veryfi-inc
   Vesta:
     ats: ashby
     slug: vesta
@@ -2785,6 +3226,9 @@ companies:
   Warp Sciences:
     ats: ashby
     slug: warp-sciences
+  Wasmer:
+    ats: yc
+    slug: wasmer
   Waymo:
     ats: greenhouse
     slug: waymo
@@ -2811,6 +3255,9 @@ companies:
   WhiteLab Genomics:
     ats: yc
     slug: whitelab-genomics
+  WHOOP:
+    ats: ashby
+    slug: whoop
   Wifi Dabba:
     ats: yc
     slug: wifi-dabba-inc
@@ -2823,6 +3270,9 @@ companies:
   WitnessAI:
     ats: ashby
     slug: witnessai
+  Wiz:
+    ats: greenhouse
+    slug: wizinc
   Wonder Studios:
     ats: greenhouse
     slug: wonderstudios
@@ -2834,6 +3284,12 @@ companies:
     tenant: workday
     dc: wd5
     site: Workday
+  Workers IO:
+    ats: yc
+    slug: workers-io
+  WorkOS:
+    ats: ashby
+    slug: workos
   World Labs:
     ats: ashby
     slug: worldlabs
@@ -2883,6 +3339,12 @@ companies:
     wait_ms: 4000
     block: class="title-section"[^>]*>(.*?)View and Apply
     default_location: Mumbai, India
+  YouShift:
+    ats: yc
+    slug: youshift
+  Yugabyte:
+    ats: greenhouse
+    slug: yugabyte
   Zapier:
     ats: ashby
     slug: zapier
@@ -2907,15 +3369,24 @@ companies:
   zeroheight:
     ats: yc
     slug: zeroheight
+  Ziina:
+    ats: ashby
+    slug: ziina
   Zip:
     ats: ashby
     slug: zip   # ziphq.com procurement (YC S20)
+  Zipline:
+    ats: greenhouse
+    slug: flyzipline
   ZOKO:
     ats: yc
     slug: zoko
   Zoox:
     ats: lever
     slug: zoox
+  Zscaler:
+    ats: greenhouse
+    slug: zscaler
   Zus Health:
     ats: lever
     slug: zushealth
@@ -3223,6 +3694,24 @@ unresolved:
 # spam and can match a different company entity with the same name. Pin the
 # correct id here (find it in the company's LinkedIn /jobs/ URL: ...?f_C=<id>).
 - Sabi
+- NXP
+- Lightspeed India
+- Parsec Aerospace
+- Bitwise
+- LetsDefend
+- Baselabs
+- AutoAce
+- Lime
+- Varonis
+- Accenture
+- EY
+- Silicom
+- SEALSQ
+- WISeKey
+- Z.ai
+- Cal.com
+- Entrepreneurs First
+- ggml
 linkedin_ids:
   Adalat AI: 97202698
   Adnoxy: 105613518
@@ -3461,7 +3950,8 @@ h1b_sponsors:
 us_hubs:
   stages: [research, late, series_c, series_b, series_a, seed, pre_seed, other]
   exclude: [SpaceX, Anduril Industries, Shield AI, Saronic, Hadrian, K2 Space, Northwood Space,
-            Apex Space, Varda Space, Vast Space, General Matter]
+            Apex Space, Varda Space, Vast Space, General Matter, Blue Origin,
+            Quindar, True Anomaly]
   # Their current roles are emailed once (not seeded silently): Cosign Nov 9-13 batch.
   email_backlog: [Mirendil, Fractile, Nominal, Imprint, Rox, Mavria, Daylight Security, Clara,
                   Alta, Garage, Dreeze, SE3 Labs, General Translation, Luminal, ancep, Inkbox]
@@ -3709,6 +4199,37 @@ stages:
   - Arista Networks
   - Texas Instruments
   - Netskope
+  - SentinelOne
+  - Zscaler
+  - Tenable
+  - Mitek
+  - Fortinet
+  - Check Point
+  - BlackBerry
+  - Wiz
+  - F5
+  - Thales
+  - Lattice Semiconductor
+  - Microchip
+  - Infineon
+  - STMicroelectronics
+  - Cisco
+  - HPE
+  - Ciena
+  - Broadcom
+  - Marvell
+  - Arqit
+  - BTQ
+  - NXP
+  - Varonis
+  - Accenture
+  - EY
+  - Silicom
+  - SEALSQ
+  - WISeKey
+  - Z.ai
+  - Kodiak
+  - Opendoor
   late:
   - Anyscale
   - Epic Games
@@ -3815,6 +4336,34 @@ stages:
   - Yotta Data Services
   - Zepto
   - Swimlane
+  - Pocket FM
+  - Talkiatry
+  - Cato Networks
+  - Culture Amp
+  - Productboard
+  - Everlaw
+  - Ironclad
+  - Veeam
+  - Vantage Data Centers
+  - Blue Origin
+  - Zipline
+  - Fanatics
+  - Commonwealth Fusion Systems
+  - SandboxAQ
+  - WHOOP
+  - Verkada
+  - Redwood Materials
+  - Generate Capital
+  - Genesys
+  - Inizio
+  - Sentry
+  - Calendly
+  - Lime
+  - Thyme Care
+  - Pennylane
+  - Tanium
+  - Benchling
+  - True Anomaly
   series_c:
   - Meter
   - n8n
@@ -3860,6 +4409,13 @@ stages:
   - Tines
   - Intezer
   - Metaview
+  - Acceldata
+  - WorkOS
+  - KoBold Metals
+  - Yugabyte
+  - Pomelo Care
+  - Descript
+  - Tennr
   series_b:
   - Boltz
   - Charta Health
@@ -4012,6 +4568,23 @@ stages:
   - Logpresso
   - Confido
   - North.cloud
+  - Pixxel
+  - Aleph
+  - SentiLink
+  - Talos
+  - Railway
+  - Axiom
+  - Kernel
+  - Linq
+  - Tutor Intelligence
+  - Recall.ai
+  - Pine Park Health
+  - Cyble
+  - Karat Financial
+  - Verse Medical
+  - Payhawk
+  - Numeral
+  - Daytona
   series_a:
   - Diode Computers
   - Kindo
@@ -4138,6 +4711,21 @@ stages:
   - Fig Security
   - Pangram
   - Ultra Robotics
+  - Counsel Health
+  - Inductive Bio
+  - Legion Health
+  - Upstash
+  - Resend
+  - Ziina
+  - SiPhox Health
+  - Veryfi
+  - Model ML
+  - Cal.com
+  - Quindar
+  - Astro Mechanica
+  - Fragment
+  - Humble Robotics
+  - BrightAI
   seed:
   - Arcfront
   - Dream
@@ -4305,6 +4893,45 @@ stages:
   - Synthefy
   - Hone
   - Sabi
+  - Airbound
+  - Canary (YC W26)
+  - Inco AI
+  - Perimeter Compute
+  - LatentWorlds
+  - Desert Ant Labs
+  - Freight Company
+  - Beacon Photonics
+  - Concept
+  - Rive
+  - Straddle
+  - Neuralwatt
+  - Kara
+  - Loops
+  - Ollama
+  - LATO
+  - YouShift
+  - InEvent
+  - Laylo
+  - SigNoz
+  - Autostep
+  - Wasmer
+  - Infera
+  - Hellometer
+  - Solo
+  - GoGoGrandparent
+  - Novelcare
+  - GoSats
+  - Omnistrate
+  - Lamar Health
+  - Topkey
+  - Per Diem
+  - Workers IO
+  - Hapi
+  - traceroot
+  - FirstWork
+  - Inlet
+  - Entangl
+  - AutoAce
   pre_seed:
   - ancep
   other:
@@ -4348,3 +4975,21 @@ stages:
   - Launchpoint
   - GoAI
   - Rune Energy
+  - PortSwigger
+  - CyberDefenders
+  - Hetzner
+  - OpenAI Foundation
+  - MATS
+  - Agon
+  - Mytos
+  - Rally
+  - OneChronos
+  - Attack Capital
+  - Lightspeed India
+  - Parsec Aerospace
+  - Bitwise
+  - LetsDefend
+  - Baselabs
+  - Entrepreneurs First
+  - ggml
+  - Tacit
