@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-25T02:03:26Z",
+"last_run": "2026-12-25T05:08:54Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -4338,6 +4338,7 @@
 "BusinessOnBot:71020",
 "Businessonbot (Y Combinator W21):4717798",
 "ByteDance:4909842",
+"C3 AI:4644269",
 "C42:4897481",
 "CARCC:5385738",
 "CARCC:5385745",
@@ -20540,6 +20541,7 @@
 "Jerry.ai:5376724",
 "Jerry.ai:5376725",
 "Jerry.ai:5376726",
+"Jerry.ai:5390486",
 "Jerry:0081a0a9-e34a-4932-bf55-f6737a17b46a",
 "Jerry:0b5be0d0-640f-4ab4-bd71-8ecf4e20eff5",
 "Jerry:116371de-dea9-4aca-9dc5-3cef99ab6ea8",
@@ -28066,6 +28068,7 @@
 "Oracle:355183",
 "Oracle:355307",
 "Oracle:355319",
+"Oracle:355402",
 "Oracle:355406",
 "Orangewood Labs:85857",
 "Orangewood Labs:98324",
@@ -36305,6 +36308,8 @@
 "Topsort:5318638",
 "Topsort:5363649",
 "Topsort:5386781",
+"Topsort:5389443",
+"Topsort:5389444",
 "Tower Research Capital:4357723",
 "Tower Research Capital:6629676",
 "Tower Research Capital:7080209",
@@ -38097,6 +38102,7 @@
 "Wells Fargo:R-594742",
 "Wells Fargo:R-594746",
 "Wells Fargo:R-594747",
+"Wells Fargo:R-594755",
 "Westra:5376793",
 "WhatBytes:4235690",
 "Whatnot:5187015",
@@ -38968,6 +38974,7 @@
 "eBay:R0072836",
 "eBay:R0072843",
 "eBay:R0073026",
+"eBay:R0073091",
 "eBay:R0073146",
 "eBay:R0073565",
 "eBay:R0073601",
@@ -39018,6 +39025,7 @@
 "eBay:R0076449",
 "eBay:R0076451",
 "eBay:R0076460",
+"eBay:R0076463",
 "eBay:R0076495",
 "eBay:R0076497",
 "eBay:R0076563",
@@ -39051,6 +39059,7 @@
 "eBay:R0077026",
 "eBay:R0077052",
 "eBay:R0077106",
+"eBay:R0077152",
 "eBay:R0077155",
 "eBay:R0077189",
 "eBay:R0077220",
@@ -39080,13 +39089,20 @@
 "eBay:R0077651",
 "eBay:R0077661",
 "eBay:R0077730",
+"eBay:R0077741",
 "eBay:R0077771",
 "eBay:R0077773",
 "eBay:R0077774",
 "eBay:R0077809",
 "eBay:R0077917",
 "eBay:R0077961",
+"eBay:R0077963",
+"eBay:R0077994",
+"eBay:R0078074",
 "eBay:R0078082",
+"eBay:R0078098",
+"eBay:R0078113",
+"eBay:R0078115",
 "edxso:4572801",
 "endurace.pro:5373909",
 "endurace.pro:5373930",
@@ -41658,7 +41674,7 @@
 ]
 },
 "4catalyzer": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "6sense": {
@@ -46028,7 +46044,7 @@
 ]
 },
 "astranis": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "augury": {
@@ -46943,7 +46959,7 @@
 ]
 },
 "bitgo": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "BitGo",
@@ -49316,7 +49332,7 @@
 ]
 },
 "cipherschools": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "CipherSchools",
@@ -50718,8 +50734,19 @@
 ]
 },
 "cloaked-inc": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Cloaked",
+"id": "5389516",
+"title": "Product Engineer",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389516-product-engineer",
+"posted": "2026-12-24T00:59:59Z",
+"pay": "$180k \u2013 $215k",
+"no_sponsor": false
+},
 {
 "company": "Cloaked",
 "id": "5379086",
@@ -53607,8 +53634,74 @@
 ]
 },
 "databricks-2": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Databricks",
+"id": "5393923",
+"title": "Sr. Technical Program Manager, FDE - Public Sector",
+"location": "Baltimore",
+"remote": false,
+"url": "https://wellfound.com/jobs/5393923-sr-technical-program-manager-fde-public-sector",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$124k \u2013 $214k",
+"no_sponsor": false
+},
+{
+"company": "Databricks",
+"id": "5391797",
+"title": "AI FDE (Forward Deployed Engineer), Master\u2019s/PhD New Grad (2027)",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5391797-ai-fde-forward-deployed-engineer-master-s-phd-new-grad-2027",
+"posted": "2026-12-23T13:42:43Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Databricks",
+"id": "4059969",
+"title": "Product Marketing Director, AI",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/4059969-product-marketing-director-ai",
+"posted": "2026-12-25T03:11:37Z",
+"pay": "$201k \u2013 $325k",
+"no_sponsor": false
+},
+{
+"company": "Databricks",
+"id": "5385761",
+"title": "Sr. Forward Deployed Engineer",
+"location": "Toronto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5385761-sr-forward-deployed-engineer",
+"posted": "2026-12-18T17:28:52Z",
+"pay": "$145k \u2013 $217k",
+"no_sponsor": false
+},
+{
+"company": "Databricks",
+"id": "5381694",
+"title": "Enterprise Account Executive, State and Local (PA/NJ)",
+"location": "Remote (Pennsylvania, United States); New Jersey",
+"remote": true,
+"url": "https://wellfound.com/jobs/5381694-enterprise-account-executive-state-and-local-pa-nj",
+"posted": "2026-12-17T09:10:42Z",
+"pay": "$272k \u2013 $374k",
+"no_sponsor": false
+},
+{
+"company": "Databricks",
+"id": "5379544",
+"title": "Forward Deployed Product Manager",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5379544-forward-deployed-product-manager",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Databricks",
 "id": "5375602",
@@ -53761,72 +53854,6 @@
 "url": "https://wellfound.com/jobs/5349630-forward-deployed-engineer-toronto-ca",
 "posted": "2026-12-14T17:21:56Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5348983",
-"title": "Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games",
-"location": "Indiana",
-"remote": false,
-"url": "https://wellfound.com/jobs/5348983-forward-deployed-engineer-fde-communications-media-entertainment-games",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$152k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5348447",
-"title": "Sr. AI Operations Specialist \u2014 Sales Operations",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5348447-sr-ai-operations-specialist-sales-operations",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$100k \u2013 $171k",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5347384",
-"title": "Sr. AI Operations Specialist \u2014 Sales Operations",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5347384-sr-ai-operations-specialist-sales-operations",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$100k \u2013 $171k",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5336100",
-"title": "AI Engineer \u2013 Forward Deployed Engineering (AI FDE)",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5336100-ai-engineer-forward-deployed-engineering-ai-fde",
-"posted": "2026-12-14T16:42:19Z",
-"pay": "$182k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5333285",
-"title": "Strategic Core Account Executive - Telco",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/5333285-strategic-core-account-executive-telco",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$311k \u2013 $428k",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5327291",
-"title": "Product Marketing Manager, Machine Learning",
-"location": "Goshen",
-"remote": false,
-"url": "https://wellfound.com/jobs/5327291-product-marketing-manager-machine-learning",
-"posted": "2026-12-14T16:03:53Z",
-"pay": "$106k \u2013 $183k",
 "no_sponsor": false
 }
 ]
@@ -56746,7 +56773,7 @@
 ]
 },
 "emplay-analytics": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Emplay",
@@ -57849,7 +57876,7 @@
 ]
 },
 "fictiv": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "fieldguide": {
@@ -58969,7 +58996,7 @@
 "jobs": []
 },
 "flox-dev": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Flox",
@@ -59378,7 +59405,7 @@
 "jobs": []
 },
 "forushq": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Forus",
@@ -59427,10 +59454,10 @@
 {
 "company": "Forus",
 "id": "5198726",
-"title": "FP&A Analyst",
+"title": "Strategic Finance Associate",
 "location": "New York",
 "remote": false,
-"url": "https://wellfound.com/jobs/5198726-fp-a-analyst",
+"url": "https://wellfound.com/jobs/5198726-strategic-finance-associate",
 "posted": "2026-12-04T00:38:08Z",
 "pay": "$120k \u2013 $160k",
 "no_sponsor": false
@@ -62663,7 +62690,7 @@
 "jobs": []
 },
 "hexmodal-technologies-1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Hexmodal Technologies",
@@ -62756,7 +62783,7 @@
 ]
 },
 "hey-mirza": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Mirza",
@@ -63314,7 +63341,7 @@
 ]
 },
 "inmarket": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "intuit": {
@@ -64541,7 +64568,7 @@
 ]
 },
 "julius-ai": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "juniper-square": {
@@ -67847,7 +67874,7 @@
 ]
 },
 "manufex": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Manufex",
@@ -68569,7 +68596,7 @@
 ]
 },
 "maybern": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Maybern",
@@ -68578,7 +68605,7 @@
 "location": "New York",
 "remote": false,
 "url": "https://wellfound.com/jobs/5137493-office-manager",
-"posted": "2026-12-17T00:00:00Z",
+"posted": "2026-12-23T00:00:00Z",
 "pay": "$95k \u2013 $120k",
 "no_sponsor": false
 },
@@ -68865,7 +68892,7 @@
 ]
 },
 "medidata-solutions": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Medidata Solutions",
@@ -68920,17 +68947,6 @@
 "url": "https://wellfound.com/jobs/5126260-technical-support-engineer",
 "posted": "2026-11-18T05:38:57Z",
 "pay": "$79k \u2013 $106k",
-"no_sponsor": false
-},
-{
-"company": "Medidata Solutions",
-"id": "4895263",
-"title": "Principal Software Engineer, Product Engineering",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/4895263-principal-software-engineer-product-engineering",
-"posted": "2026-10-25T04:00:00Z",
-"pay": "$165k \u2013 $220k",
 "no_sponsor": false
 }
 ]
@@ -70661,11 +70677,11 @@
 ]
 },
 "moab-3": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "mochi-health": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Mochi Health",
@@ -71741,7 +71757,7 @@
 ]
 },
 "neoware-technology-solutions": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Neoware Technology Solutions",
@@ -75480,7 +75496,7 @@
 ]
 },
 "pallet-8": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Pallet",
@@ -76490,7 +76506,7 @@
 ]
 },
 "perfect-venue": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Perfect Venue",
@@ -76506,7 +76522,7 @@
 ]
 },
 "perfectserve-3": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "permitflow": {
@@ -78215,7 +78231,7 @@
 ]
 },
 "pylon-17": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Pylon",
@@ -79203,7 +79219,7 @@
 ]
 },
 "recidiviz": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Recidiviz",
@@ -79543,7 +79559,7 @@
 ]
 },
 "reemoat": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Reemoat",
@@ -79848,7 +79864,7 @@
 "jobs": []
 },
 "revolut-12": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Revolut",
@@ -80028,7 +80044,7 @@
 ]
 },
 "riskified": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "robinhood": {
@@ -80716,7 +80732,7 @@
 ]
 },
 "samara-aerospace": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Samara Aerospace",
@@ -85292,7 +85308,7 @@
 ]
 },
 "steinnlabspvtltd": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Steinn Labs",
@@ -87651,7 +87667,7 @@
 ]
 },
 "tensorpass": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "TensorPass",
@@ -89369,17 +89385,61 @@
 ]
 },
 "topsort": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Topsort",
+"id": "5389444",
+"title": "Senior Frontend Developer",
+"location": "Boston; San Francisco; Palo Alto; Cambridge",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389444-senior-frontend-developer",
+"posted": "2026-12-23T21:20:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Topsort",
+"id": "5389443",
+"title": "Senior Frontend Developer",
+"location": "Boston; San Francisco; Palo Alto; Cambridge",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389443-senior-frontend-developer",
+"posted": "2026-12-23T21:19:58Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Topsort",
+"id": "5386783",
+"title": "Senior Software Engineer",
+"location": "Bogota; Mexico City; Buenos Aires",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386783-senior-software-engineer",
+"posted": "2026-12-22T21:18:32Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Topsort",
+"id": "5386781",
+"title": "Senior Software Engineer",
+"location": "Boston; San Francisco; Palo Alto; Cambridge",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386781-senior-software-engineer",
+"posted": "2026-12-22T21:18:31Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Topsort",
 "id": "5376848",
 "title": "Account Manager",
-"location": "Bogota; Mexico City; Buenos Aires",
-"remote": false,
+"location": "Remote (Argentina, Brazil, Mexico, Colombia); Bogota; Mexico City; Buenos Aires; S\u00e3o Paulo",
+"remote": true,
 "url": "https://wellfound.com/jobs/5376848-account-manager",
 "posted": "2026-12-19T11:19:03Z",
-"pay": "",
+"pay": "$40k \u2013 $70k \u2022 0.01% \u2013 0.05%",
 "no_sponsor": false
 },
 {
@@ -89545,50 +89605,6 @@
 "url": "https://wellfound.com/jobs/5269140-technical-writer",
 "posted": "2026-12-09T21:19:22Z",
 "pay": "$90k \u2013 $120k \u2022 0.01% \u2013 0.1%",
-"no_sponsor": false
-},
-{
-"company": "Topsort",
-"id": "5153988",
-"title": "Software Engineer - Integrations",
-"location": "Boston; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5153988-software-engineer-integrations",
-"posted": "2026-12-01T21:21:52Z",
-"pay": "$80k \u2013 $120k \u2022 0.01% \u2013 0.05%",
-"no_sponsor": false
-},
-{
-"company": "Topsort",
-"id": "5153987",
-"title": "Software Engineer - Integrations",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5153987-software-engineer-integrations",
-"posted": "2026-12-01T21:21:50Z",
-"pay": "$80k \u2013 $120k \u2022 0.01% \u2013 0.05%",
-"no_sponsor": false
-},
-{
-"company": "Topsort",
-"id": "5138185",
-"title": "Senior AI Engineer",
-"location": "Boston; San Francisco; Palo Alto; Cambridge",
-"remote": false,
-"url": "https://wellfound.com/jobs/5138185-senior-ai-engineer",
-"posted": "2026-11-26T21:19:29Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Topsort",
-"id": "5138183",
-"title": "Senior Data Scientist",
-"location": "Boston; San Francisco; Palo Alto; Cambridge",
-"remote": false,
-"url": "https://wellfound.com/jobs/5138183-senior-data-scientist",
-"posted": "2026-11-26T21:19:26Z",
-"pay": "$70k \u2013 $140k \u2022 0.01% \u2013 0.1%",
 "no_sponsor": false
 }
 ]
@@ -90564,11 +90580,11 @@
 ]
 },
 "unite-us": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "upbound": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Upbound",
@@ -91081,7 +91097,7 @@
 ]
 },
 "vannevar-labs": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "vdart-7": {
@@ -92714,7 +92730,7 @@
 ]
 },
 "vidoc-security-lab-1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Vidoc Security Lab",
@@ -92823,7 +92839,7 @@
 ]
 },
 "vitalize-care": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Vitalize Care (YC W23)",
@@ -92943,7 +92959,7 @@
 ]
 },
 "walgreen-co-2": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Walgreen Co.",
@@ -94661,7 +94677,7 @@
 ]
 },
 "xds-5": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "XDS",
@@ -95706,7 +95722,7 @@
 ]
 },
 "zoocad": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Zoo",
@@ -95759,17 +95775,6 @@
 "location": "Remote (United States); Los Angeles",
 "remote": true,
 "url": "https://wellfound.com/jobs/5187707-senior-software-engineer-frontend",
-"posted": "2026-12-07T21:16:26Z",
-"pay": "$145k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Zoo",
-"id": "5187706",
-"title": "Senior Software Engineer, Cloud Infrastructure",
-"location": "Remote (United States); Los Angeles",
-"remote": true,
-"url": "https://wellfound.com/jobs/5187706-senior-software-engineer-cloud-infrastructure",
 "posted": "2026-12-07T21:16:26Z",
 "pay": "$145k \u2013 $210k",
 "no_sponsor": false
