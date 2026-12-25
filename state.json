@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-25T08:15:10Z",
+"last_run": "2026-12-25T11:30:28Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -1630,6 +1630,7 @@
 "Amiseq:4897030",
 "Amplitude:119077",
 "Amtex Software Solutions:5278920",
+"Amtex Software Solutions:5398200",
 "Amura:4851921",
 "Amura:4884512",
 "Andreessen Horowitz:4851210",
@@ -3909,6 +3910,8 @@
 "BlackRock:R266712",
 "BlackRock:R266776",
 "BlackRock:R266803",
+"BlackRock:R266808",
+"BlackRock:R266884",
 "BlackRock:R267010",
 "BlackRock:R267011",
 "BlackRock:R267012",
@@ -3931,6 +3934,7 @@
 "BlackRock:R267299",
 "BlackRock:R267315",
 "BlackRock:R267385",
+"BlackRock:R267415",
 "BlackRock:R267428",
 "BlackRock:R267433",
 "BlackRock:R267439",
@@ -3938,6 +3942,8 @@
 "BlackRock:R267474",
 "BlackRock:R267475",
 "BlackRock:R267480",
+"BlackRock:R267635",
+"BlackRock:R267637",
 "Blacksmith:0536033c-4e6a-4aa5-8418-d412a4ae6374",
 "Blacksmith:22731d9e-a4b7-4f46-afe1-6e0b553dfeec",
 "Blacksmith:365ce100-6b89-4950-a19f-61bfbce35a3c",
@@ -9617,6 +9623,8 @@
 "Eight Sleep:5137896",
 "Eight Sleep:5269741",
 "Eight Sleep:5316360",
+"Eight Sleep:5389503",
+"Eight Sleep:5389504",
 "Eightfold AI:68758162425",
 "Eightfold AI:68759943613",
 "Eightfold AI:68760308055",
@@ -21863,6 +21871,7 @@
 "Mercari:8B94D3A09F",
 "Mercari:9486190DF0",
 "Mercari:94D956E7B1",
+"Mercari:97100E5162",
 "Mercari:A29021CC47",
 "Mercari:A98ACE952E",
 "Mercari:ABCCD64E66",
@@ -28078,6 +28087,7 @@
 "Oracle:355319",
 "Oracle:355402",
 "Oracle:355406",
+"Oracle:355409",
 "Orangewood Labs:85857",
 "Orangewood Labs:98324",
 "OrbitShift:https://orbitshift.zohorecruit.in/jobs/Careers/235055000000403066/Senior-Software-Development-Engineer?source=CareerSite",
@@ -28213,6 +28223,7 @@
 "PLAUD:ecf3e881-5ca7-4b81-9016-9dec4518a620",
 "PLAUD:f44f96c7-5a11-45ba-a252-8104cc4c0e55",
 "Pace:5290430",
+"Pace:5389520",
 "Pair Team:5101895",
 "Pair Team:5308166",
 "Palantir Technologies:00c2c97b-8514-4617-9883-e53e486b6dcd",
@@ -42127,7 +42138,7 @@
 ]
 },
 "accenture-13": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "(Accenture)",
@@ -46595,7 +46606,7 @@
 ]
 },
 "awear-ai": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "azx-2": {
@@ -48123,7 +48134,7 @@
 "jobs": []
 },
 "briidgeone": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Briidge.one",
@@ -48413,7 +48424,7 @@
 ]
 },
 "butterfly-network": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "caci-international": {
@@ -49104,7 +49115,7 @@
 "jobs": []
 },
 "certa-2": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Certa",
@@ -49327,8 +49338,41 @@
 ]
 },
 "checkr": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Checkr",
+"id": "5389618",
+"title": "Software Engineer Technical Leader - Data Acquisition",
+"location": "Santiago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389618-software-engineer-technical-leader-data-acquisition",
+"posted": "2026-12-24T11:06:25Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Checkr",
+"id": "5389617",
+"title": "Staff Software Engineer - Data Acquisition",
+"location": "Santiago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389617-staff-software-engineer-data-acquisition",
+"posted": "2026-12-24T11:06:23Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Checkr",
+"id": "5389409",
+"title": "VP, Mortgage Customer Success, Solutions and Partnerships",
+"location": "Remote (United States)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5389409-vp-mortgage-customer-success-solutions-and-partnerships",
+"posted": "2026-12-23T21:06:03Z",
+"pay": "$310k \u2013 $345k",
+"no_sponsor": false
+},
 {
 "company": "Checkr",
 "id": "5386691",
@@ -49371,28 +49415,6 @@
 "url": "https://wellfound.com/jobs/5376840-director-commercial-sales",
 "posted": "2026-12-19T11:05:56Z",
 "pay": "$383k \u2013 $450k",
-"no_sponsor": false
-},
-{
-"company": "Checkr",
-"id": "4265671",
-"title": "Tech Lead - Data Acquisition",
-"location": "Santiago; Santiago Metropolitan Region",
-"remote": false,
-"url": "https://wellfound.com/jobs/4265671-tech-lead-data-acquisition",
-"posted": "2026-12-18T21:05:34Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Checkr",
-"id": "4265658",
-"title": "Staff Software Engineer - Data Acquisition",
-"location": "Santiago; Santiago Metropolitan Region",
-"remote": false,
-"url": "https://wellfound.com/jobs/4265658-staff-software-engineer-data-acquisition",
-"posted": "2026-12-18T21:05:34Z",
-"pay": "",
 "no_sponsor": false
 },
 {
@@ -49535,17 +49557,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5153961-front-end-engineer",
 "posted": "2026-12-01T21:06:13Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Checkr",
-"id": "5153960",
-"title": "Senior Software Engineer \u2014 Data Sources",
-"location": "Santiago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5153960-senior-software-engineer-data-sources",
-"posted": "2026-12-01T21:06:12Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -50517,7 +50528,7 @@
 ]
 },
 "cleardemandinc": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Clear Demand",
@@ -50526,7 +50537,7 @@
 "location": "Remote (India); Chennai",
 "remote": true,
 "url": "https://wellfound.com/jobs/4701959-machine-learning-engineer-ii-ml-systems-models-and-analysis",
-"posted": "2026-11-17T08:49:30Z",
+"posted": "2026-12-17T09:51:12Z",
 "pay": "\u20b926L \u2013 \u20b935L",
 "no_sponsor": false
 },
@@ -50566,7 +50577,7 @@
 ]
 },
 "clever": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "clio-cloud-based-legal-technology": {
@@ -51261,7 +51272,7 @@
 ]
 },
 "coastpay": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Coast",
@@ -51502,8 +51513,19 @@
 ]
 },
 "code-for-america": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Code for America",
+"id": "5389422",
+"title": "Staff Data Scientist",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5389422-staff-data-scientist",
+"posted": "2026-12-23T21:11:45Z",
+"pay": "$129k \u2013 $158k",
+"no_sponsor": false
+},
 {
 "company": "Code for America",
 "id": "4704065",
@@ -51826,7 +51848,7 @@
 "jobs": []
 },
 "concurrencehq": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Concurrence",
@@ -52144,7 +52166,7 @@
 ]
 },
 "convex_dev": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Convex",
@@ -53443,7 +53465,7 @@
 ]
 },
 "current": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Current",
@@ -55586,7 +55608,7 @@
 ]
 },
 "drivewealth-1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "dropbox": {
@@ -56100,8 +56122,30 @@
 ]
 },
 "eightsleep": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Eight Sleep",
+"id": "5389504",
+"title": "Senior Robotics Engineer \u2014 Autonomous Sleep Systems",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389504-senior-robotics-engineer-autonomous-sleep-systems",
+"posted": "2026-12-24T00:54:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Eight Sleep",
+"id": "5389503",
+"title": "Mechanical Engineer \u2014 Atmospheric & Pressure Systems",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389503-mechanical-engineer-atmospheric-pressure-systems",
+"posted": "2026-12-24T00:53:54Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Eight Sleep",
 "id": "5316360",
@@ -56298,28 +56342,6 @@
 "url": "https://wellfound.com/jobs/5035366-mechanical-engineer-new-grad-2027",
 "posted": "2026-11-12T00:51:22Z",
 "pay": "$100k \u2013 $130k",
-"no_sponsor": false
-},
-{
-"company": "Eight Sleep",
-"id": "5034931",
-"title": "Recruiter (Milan)",
-"location": "Milan",
-"remote": false,
-"url": "https://wellfound.com/jobs/5034931-recruiter-milan",
-"posted": "2026-11-11T01:03:53Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Eight Sleep",
-"id": "4756990",
-"title": "Staff Security Engineer",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4756990-staff-security-engineer",
-"posted": "2026-10-31T00:00:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -57053,7 +57075,7 @@
 ]
 },
 "endor-labs": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "enigma-data": {
@@ -58111,7 +58133,7 @@
 "jobs": []
 },
 "fieldguide": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Fieldguide",
@@ -58632,8 +58654,19 @@
 ]
 },
 "first-gen-financial": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "First Gen Financial",
+"id": "4505677",
+"title": "Director of Finance",
+"location": "Remote (United States); Washington DC",
+"remote": true,
+"url": "https://wellfound.com/jobs/4505677-director-of-finance",
+"posted": "2026-12-16T19:23:55Z",
+"pay": "$150k \u2013 $160k",
+"no_sponsor": false
+},
 {
 "company": "First Gen Financial",
 "id": "5319405",
@@ -58687,17 +58720,6 @@
 "url": "https://wellfound.com/jobs/3535835-account-executive-b2b",
 "posted": "2026-11-21T18:45:57Z",
 "pay": "$105k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "First Gen Financial",
-"id": "4505677",
-"title": "Director of Finance",
-"location": "Remote (United States); Washington DC",
-"remote": true,
-"url": "https://wellfound.com/jobs/4505677-director-of-finance",
-"posted": "2026-11-16T19:22:47Z",
-"pay": "$150k \u2013 $160k",
 "no_sponsor": false
 }
 ]
@@ -59707,7 +59729,7 @@
 ]
 },
 "forward-networks": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "foxo-2": {
@@ -60274,7 +60296,7 @@
 ]
 },
 "garner-health": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Garner Health",
@@ -62363,7 +62385,7 @@
 ]
 },
 "green-usd": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Green",
@@ -65538,8 +65560,63 @@
 ]
 },
 "klaviyo": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Klaviyo",
+"id": "5389427",
+"title": "Senior GTM Partner Systems Engineer (Salesforce)",
+"location": "Denver",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389427-senior-gtm-partner-systems-engineer-salesforce",
+"posted": "2026-12-23T21:13:23Z",
+"pay": "$116k \u2013 $174k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5389426",
+"title": "Senior GTM Partner Systems Engineer (Salesforce)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389426-senior-gtm-partner-systems-engineer-salesforce",
+"posted": "2026-12-23T21:13:22Z",
+"pay": "$116k \u2013 $174k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5389425",
+"title": "Lead Marketing Systems Architect",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389425-lead-marketing-systems-architect",
+"posted": "2026-12-23T21:13:20Z",
+"pay": "$140k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5388991",
+"title": "Large Enterprise Account Executive, Hospitality",
+"location": "Chicago; Los Angeles; New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5388991-large-enterprise-account-executive-hospitality",
+"posted": "2026-12-23T11:12:56Z",
+"pay": "$144k \u2013 $216k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5388989",
+"title": "Medium Enterprise Sales Manager - Southern",
+"location": "Paris",
+"remote": false,
+"url": "https://wellfound.com/jobs/5388989-medium-enterprise-sales-manager-southern",
+"posted": "2026-12-23T11:12:53Z",
+"pay": "\u20ac147k \u2013 \u20ac147k",
+"no_sponsor": false
+},
 {
 "company": "Klaviyo",
 "id": "5386747",
@@ -65703,61 +65780,6 @@
 "url": "https://wellfound.com/jobs/5315002-principal-engineer-enterprise-scalability",
 "posted": "2026-12-14T21:12:53Z",
 "pay": "$244k \u2013 $366k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5315001",
-"title": "Director, Professional Services, EMEA",
-"location": "Dublin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5315001-director-professional-services-emea",
-"posted": "2026-12-14T21:12:51Z",
-"pay": "\u20ac132k \u2013 \u20ac198k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5315000",
-"title": "Sr. Customer Success Manager",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5315000-sr-customer-success-manager",
-"posted": "2026-12-14T21:12:50Z",
-"pay": "$94k \u2013 $141k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5314999",
-"title": "IT Specialist",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5314999-it-specialist",
-"posted": "2026-12-14T21:12:48Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5305506",
-"title": "Customer Success Manager",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5305506-customer-success-manager",
-"posted": "2026-12-11T21:12:14Z",
-"pay": "$72k \u2013 $108k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5303640",
-"title": "Sr. Executive Business Partner",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5303640-sr-executive-business-partner",
-"posted": "2026-12-11T11:13:01Z",
-"pay": "$108k \u2013 $162k",
 "no_sponsor": false
 }
 ]
@@ -67198,8 +67220,30 @@
 ]
 },
 "lilt": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "LILT",
+"id": "5389645",
+"title": "Project Manager, Production, PST working hours",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5389645-project-manager-production-pst-working-hours",
+"posted": "2026-12-24T12:26:43Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "LILT",
+"id": "5130446",
+"title": "Project Manager EMEA, Production",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5130446-project-manager-emea-production",
+"posted": "2026-12-24T12:26:42Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "LILT",
 "id": "5378820",
@@ -67795,7 +67839,7 @@
 ]
 },
 "lunar-systems-inc": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Lunar",
@@ -70963,7 +71007,7 @@
 ]
 },
 "miralabsai": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Mira Labs Ai",
@@ -72278,7 +72322,7 @@
 ]
 },
 "netbox-labs-2": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "NetBox Labs",
@@ -72458,17 +72502,6 @@
 },
 {
 "company": "NetBox Labs",
-"id": "4844585",
-"title": "Senior Product Designer",
-"location": "Remote (United States); New York",
-"remote": true,
-"url": "https://wellfound.com/jobs/4844585-senior-product-designer",
-"posted": "2026-11-20T12:35:44Z",
-"pay": "$175k \u2013 $195k",
-"no_sponsor": false
-},
-{
-"company": "NetBox Labs",
 "id": "4897764",
 "title": "Senior Customer Success Manager - APAC",
 "location": "Remote; Australia",
@@ -72498,6 +72531,17 @@
 "url": "https://wellfound.com/jobs/4965888-director-total-rewards",
 "posted": "2026-11-20T12:35:42Z",
 "pay": "$195k \u2013 $220k",
+"no_sponsor": false
+},
+{
+"company": "NetBox Labs",
+"id": "5126715",
+"title": "Manager, Customer Success - Americas",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5126715-manager-customer-success-americas",
+"posted": "2026-11-10T09:32:46Z",
+"pay": "",
 "no_sponsor": false
 }
 ]
@@ -75694,8 +75738,74 @@
 ]
 },
 "pace-34": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Pace",
+"id": "5389522",
+"title": "Member of GTM Staff, Sales Enablement",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389522-member-of-gtm-staff-sales-enablement",
+"posted": "2026-12-24T01:03:58Z",
+"pay": "$130k \u2013 $190k",
+"no_sponsor": false
+},
+{
+"company": "Pace",
+"id": "5389521",
+"title": "Member of GTM Staff, Revenue Operations Manager",
+"location": "United Kingdom",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389521-member-of-gtm-staff-revenue-operations-manager",
+"posted": "2026-12-24T01:03:56Z",
+"pay": "\u00a375k \u2013 \u00a3100k",
+"no_sponsor": false
+},
+{
+"company": "Pace",
+"id": "5389520",
+"title": "Member of GTM Staff, Head of Business Systems",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389520-member-of-gtm-staff-head-of-business-systems",
+"posted": "2026-12-24T01:03:55Z",
+"pay": "$180k \u2013 $230k",
+"no_sponsor": false
+},
+{
+"company": "Pace",
+"id": "5389519",
+"title": "Member of GTM Staff, Deal Desk Manager",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389519-member-of-gtm-staff-deal-desk-manager",
+"posted": "2026-12-24T01:03:53Z",
+"pay": "$150k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Pace",
+"id": "5389518",
+"title": "Member of GTM Staff, Applied AI Operations",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389518-member-of-gtm-staff-applied-ai-operations",
+"posted": "2026-12-24T01:03:52Z",
+"pay": "$150k \u2013 $175k",
+"no_sponsor": false
+},
+{
+"company": "Pace",
+"id": "5389156",
+"title": "GTM Agent Engineer",
+"location": "United Kingdom",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389156-gtm-agent-engineer",
+"posted": "2026-12-23T13:03:38Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Pace",
 "id": "5165226",
@@ -79436,7 +79546,7 @@
 ]
 },
 "rally-23": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Rally",
@@ -80363,7 +80473,7 @@
 ]
 },
 "rezifi": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Rezifi",
@@ -80964,7 +81074,7 @@
 ]
 },
 "safetykit-1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "salesforce": {
@@ -81220,7 +81330,7 @@
 ]
 },
 "san-francisco-compute-company": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "San Francisco Compute Company",
@@ -82773,7 +82883,7 @@
 ]
 },
 "shield-ai": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Shield AI",
@@ -83830,7 +83940,7 @@
 ]
 },
 "skm-group-2": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "SKM Group",
@@ -84701,7 +84811,7 @@
 ]
 },
 "speechifyapp": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Speechify",
@@ -86303,7 +86413,7 @@
 ]
 },
 "stuut-1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Stuut",
@@ -86334,7 +86444,7 @@
 "location": "Remote (United Kingdom); London",
 "remote": true,
 "url": "https://wellfound.com/jobs/5378975-forward-deployed-engineer",
-"posted": "2026-12-22T00:44:19Z",
+"posted": "2026-12-23T00:00:00Z",
 "pay": "\u20ac150k \u2013 \u20ac200k",
 "no_sponsor": false
 },
@@ -86345,8 +86455,8 @@
 "location": "New York City; San Francisco",
 "remote": false,
 "url": "https://wellfound.com/jobs/5378973-forward-deployed-engineer",
-"posted": "2026-12-22T00:44:18Z",
-"pay": "$150k \u2013 $240k",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$170k \u2013 $240k",
 "no_sponsor": false
 },
 {
@@ -86356,41 +86466,8 @@
 "location": "New York City; San Francisco",
 "remote": false,
 "url": "https://wellfound.com/jobs/5376697-implementation-manager",
-"posted": "2026-12-22T00:00:00Z",
+"posted": "2026-12-23T00:00:00Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "5316294",
-"title": "Field Readiness & Enablement Lead",
-"location": "Remote (United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5316294-field-readiness-enablement-lead",
-"posted": "2026-12-22T00:00:00Z",
-"pay": "$140k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "4995421",
-"title": "EMEA Partnerships Lead",
-"location": "London",
-"remote": false,
-"url": "https://wellfound.com/jobs/4995421-emea-partnerships-lead",
-"posted": "2026-12-22T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "4664647",
-"title": "Private Equity Partnerships, Associate",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4664647-private-equity-partnerships-associate",
-"posted": "2026-12-22T00:00:00Z",
-"pay": "$110k \u2013 $150k",
 "no_sponsor": false
 },
 {
@@ -86400,107 +86477,19 @@
 "location": "New York City; San Francisco",
 "remote": false,
 "url": "https://wellfound.com/jobs/5374955-head-of-growth",
-"posted": "2026-12-21T00:00:00Z",
+"posted": "2026-12-23T00:00:00Z",
 "pay": "$250k \u2013 $310k",
 "no_sponsor": false
 },
 {
 "company": "Stuut",
-"id": "4722457",
-"title": "Enterprise Account Executive",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4722457-enterprise-account-executive",
-"posted": "2026-12-21T00:00:00Z",
-"pay": "$300k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "3363320",
-"title": "Enterprise Account Executive",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/3363320-enterprise-account-executive",
-"posted": "2026-12-21T00:00:00Z",
-"pay": "$310k \u2013 $375k \u2022 0.1% \u2013 0.5%",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "4810148",
-"title": "Business Development Representative (BDR)- SF",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4810148-business-development-representative-bdr-sf",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "4824281",
-"title": "Design Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4824281-design-engineer",
-"posted": "2026-12-15T00:44:48Z",
-"pay": "$190k \u2013 $240k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "4903853",
-"title": "Enterprise Account Executive - London (German or French Speaking Preferred)",
-"location": "Dublin",
-"remote": false,
-"url": "https://wellfound.com/jobs/4903853-enterprise-account-executive-london-german-or-french-speaking-preferred",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$310k \u2013 $375k",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "3405501",
-"title": "Business Development Representative (BDR)- NYC",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/3405501-business-development-representative-bdr-nyc",
-"posted": "2026-12-12T00:44:22Z",
-"pay": "$95k \u2013 $130k \u2022 0.01% \u2013 0.1%",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "3768622",
-"title": "Member of Technical Staff \u2014 Audio and Voice AI",
-"location": "Remote (United States); New York City; San Francisco",
+"id": "5316294",
+"title": "Field Readiness & Enablement Lead",
+"location": "Remote (United States); New York City",
 "remote": true,
-"url": "https://wellfound.com/jobs/3768622-member-of-technical-staff-audio-and-voice-ai",
-"posted": "2026-12-10T00:49:36Z",
-"pay": "$250k \u2013 $320k \u2022 0.01% \u2013 1.0%",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "5101999",
-"title": "SDR Team Lead ( Team Lead, Sales Development Representative)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5101999-sdr-team-lead-team-lead-sales-development-representative",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Stuut",
-"id": "4824915",
-"title": "BDR Team Lead (Team Lead, Buisness Development)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4824915-bdr-team-lead-team-lead-buisness-development",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
+"url": "https://wellfound.com/jobs/5316294-field-readiness-enablement-lead",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$140k \u2013 $200k",
 "no_sponsor": false
 },
 {
@@ -86510,7 +86499,7 @@
 "location": "Remote (United States); New York City",
 "remote": true,
 "url": "https://wellfound.com/jobs/5243636-sales-engineer",
-"posted": "2026-12-08T00:45:17Z",
+"posted": "2026-12-23T00:00:00Z",
 "pay": "$200k \u2013 $240k",
 "no_sponsor": false
 },
@@ -86521,8 +86510,129 @@
 "location": "New York City; San Francisco",
 "remote": false,
 "url": "https://wellfound.com/jobs/5137519-product-engineer-onboarding-automation",
-"posted": "2026-11-30T00:00:00Z",
+"posted": "2026-12-23T00:00:00Z",
 "pay": "$190k \u2013 $220k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "5045005",
+"title": "Marketing Engineer",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5045005-marketing-engineer",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$110k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4995424",
+"title": "Product Marketing Manager",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4995424-product-marketing-manager",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$200k \u2013 $230k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4995423",
+"title": "Content Lead",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4995423-content-lead",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$150k \u2013 $170k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4995421",
+"title": "EMEA Partnerships Lead",
+"location": "London",
+"remote": false,
+"url": "https://wellfound.com/jobs/4995421-emea-partnerships-lead",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4903853",
+"title": "Enterprise Account Executive - London (German or French Speaking Preferred)",
+"location": "Dublin",
+"remote": false,
+"url": "https://wellfound.com/jobs/4903853-enterprise-account-executive-london-german-or-french-speaking-preferred",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$310k \u2013 $375k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4824281",
+"title": "Design Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4824281-design-engineer",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$190k \u2013 $240k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4810148",
+"title": "Business Development Representative (BDR)- SF",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4810148-business-development-representative-bdr-sf",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4722457",
+"title": "Enterprise Account Executive",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4722457-enterprise-account-executive",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$300k \u2013 $400k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4664647",
+"title": "Private Equity Partnerships, Associate",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4664647-private-equity-partnerships-associate",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$110k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "4659072",
+"title": "Partner Marketing Manager",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4659072-partner-marketing-manager",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$180k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Stuut",
+"id": "3834594",
+"title": "Data Engineer",
+"location": "New York City; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/3834594-data-engineer",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$150k \u2013 $220k \u2022 0.01% \u2013 0.2%",
 "no_sponsor": false
 }
 ]
@@ -87620,7 +87730,7 @@
 "jobs": []
 },
 "taskade": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Taskade",
@@ -88391,8 +88501,30 @@
 ]
 },
 "tesla-motors": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Tesla",
+"id": "5385790",
+"title": "Logistics Project Manager, Megafactory",
+"location": "Remote (Brookshire, Waller County); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5385790-logistics-project-manager-megafactory",
+"posted": "2026-12-20T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5381365",
+"title": "Sr. Equipment Engineer, Tabless",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5381365-sr-equipment-engineer-tabless",
+"posted": "2026-12-03T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Tesla",
 "id": "5377558",
@@ -88589,28 +88721,6 @@
 "url": "https://wellfound.com/jobs/5353437-robotaxi-fleet-support-specialist-lexington-day-shift",
 "posted": "2026-12-09T00:00:00Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5353254",
-"title": "Project Manager, Production Control, Energy",
-"location": "Remote (Brookshire, Waller County); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5353254-project-manager-production-control-energy",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5352966",
-"title": "Embedded Firmware Engineer, Battery Management System",
-"location": "Remote (Palo Alto, California); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5352966-embedded-firmware-engineer-battery-management-system",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$140k \u2013 $360k",
 "no_sponsor": false
 }
 ]
@@ -88813,7 +88923,7 @@
 ]
 },
 "the-farmers-dog": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "the-home-depot": {
@@ -90968,7 +91078,7 @@
 ]
 },
 "twin-health": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "uglycash-best-friend-finance": {
@@ -95231,8 +95341,19 @@
 ]
 },
 "xoxoday": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Xoxoday",
+"id": "5384005",
+"title": "Director- Growth Programs",
+"location": "Bengaluru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5384005-director-growth-programs",
+"posted": "2026-12-22T12:36:37Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Xoxoday",
 "id": "5375904",

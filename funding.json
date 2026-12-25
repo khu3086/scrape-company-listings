@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:15+00:00",
+ "updated": "2026-12-25T11:30+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -6401,18 +6401,18 @@
   },
   "bites": {
    "company": "Bites",
-   "round": "seed",
-   "amount_m": 6.0,
-   "date": "2026-12-08",
-   "headline": "Bites raises $6M in seed funding to expand commission-free AI-powered food ordering",
+   "round": "series a",
+   "amount_m": 40.0,
+   "date": "2026-12-25",
+   "headline": "Bites raises $40 million Series A for AI-powered frontline training",
    "india": false,
    "round_guessed": false,
    "founders": [],
    "sources": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxONkc0NEpubElxbWo4VEZNUlpPRG5pZHhyU3B0amZ1Vm1KZlYxazRfbm0xenEyLVFaWFh6Wm53UFdPa29OMk1zZHRwTjBTQ2NDN0tlTHdJdUw3ZFctZWlGcU9aUlFEWlhrOXBNVkJ3Skk0eFFTM1VFSkg2YUZpVFhUQU04YVBtMjZqaWNtOEV4RElhU0t1R243N1VEMWRJQUJkUEU1T3gzQW5DYXF0NlJFNw?oc=5"
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE0tRmxRZUdTUnkxNUgwZnlHdzMxUXpsaFJTeXpraU9ZZy10NWx3bmJiUHpoTk1yTTJfQXJ1LWphbzRDNk9K?oc=5"
    ],
-   "source": "QSR Web",
-   "first_seen": "2026-12-08",
+   "source": "Digg",
+   "first_seen": "2026-12-25",
    "tracked": "",
    "board": null,
    "links": {
@@ -11539,7 +11539,8 @@
    "round_guessed": false,
    "founders": [],
    "sources": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUVvSHF5X3luMnJjX2tGbEtCQ2syLWhLNTM2UDVJb19JZmVLamJ5LUJCa1VaTHNtX0JVdXdSc0c0eGZrRFgxbWQxLU5XMDFobEkwYjZ2MlFKTm5HRGYtQkpwWEtfZFJnRzdxNGtPMVVmVXpJYVdEODlRVXdyTlEtOG1EcUN5X1hXVEZfRjBsUVZDdXBpT1RISjh6Wnk?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUVvSHF5X3luMnJjX2tGbEtCQ2syLWhLNTM2UDVJb19JZmVLamJ5LUJCa1VaTHNtX0JVdXdSc0c0eGZrRFgxbWQxLU5XMDFobEkwYjZ2MlFKTm5HRGYtQkpwWEtfZFJnRzdxNGtPMVVmVXpJYVdEODlRVXdyTlEtOG1EcUN5X1hXVEZfRjBsUVZDdXBpT1RISjh6Wnk?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YbmIydFkzZmROV2dENWRlTUxrT3Y3bUgzXzBGbnFseDFCS2pxSHNIWlZIaXBCLS1UUWl1bUlVd0VYV014QlVFOEU2Ulp2UjFvTWIw?oc=5"
    ],
    "source": "Dealroom",
    "first_seen": "2026-12-21",
@@ -12292,6 +12293,28 @@
     "x": "https://x.com/search?q=Levven%20founder&f=user",
     "web": "https://www.google.com/search?q=Levven%20startup"
    }
+  },
+  "aokefu": {
+   "company": "Aokefu",
+   "round": "seed",
+   "amount_m": null,
+   "date": "2026-12-25",
+   "headline": "Aokefu raises tens of millions of yuan seed round for climbing robots",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdEpWZUgzb1Q4bWJPOEhkOTVaUjN0Z2dScEx3TmQtbm9wLXd4S0pRMjNZdWQ4ZVkybThaQWgxM3NDcEtyb0tNN01EOGU2WVcxaWRTdmEtNWRpNmRsSHhLZDc3THJIamMyYkMycTJhRmxvQjRRcVhGRWpXakE2U1ljZFBFN2RsN3BaTXBUYzRYdnhxN2JQd0VjMUFKOXUta211TUhpd2pB?oc=5"
+   ],
+   "source": "Dealroom",
+   "first_seen": "2026-12-25",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aokefu%20founder",
+    "x": "https://x.com/search?q=Aokefu%20founder&f=user",
+    "web": "https://www.google.com/search?q=Aokefu%20startup"
+   }
   }
  },
  "probes": {
@@ -13017,7 +13040,8 @@
   "propsmadness": null,
   "newtypeindustries": null,
   "h2": null,
-  "levven": null
+  "levven": null,
+  "aokefu": null
  },
  "sec_seen": []
 }
