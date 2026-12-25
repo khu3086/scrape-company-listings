@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:56+00:00",
+ "updated": "2026-12-25T02:02+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -12224,6 +12224,29 @@
     "x": "https://x.com/search?q=PropsMadness%20founder&f=user",
     "web": "https://www.google.com/search?q=PropsMadness%20startup"
    }
+  },
+  "newtypeindustries": {
+   "company": "Newtype Industries",
+   "round": "series a",
+   "amount_m": null,
+   "date": "2026-12-22",
+   "headline": "Defense AI Startup Newtype Industries Raises Pre-Series A, Establishes Finland Base to Target US and European Markets",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5UUw4ajJTcHQwTTZtaExOMUJNY2NJTVpqc19fVXVJY0ZPblluM2JTWGwtR1U3U2EzYk9leFdxRWJNMW43aUdkS0ZhZ0paVDRGdVVHaXVob2liQm9UbjNBdWRrcEdDNGZXdlFsVG9vNDFKcDEyZUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUZFRTdhMDczazZDWWphZGhsLVVFYnE5WlhVdXdLN2Y5d1lnUU90QXhMU1RjM0JONEszQjF2MmRTQmRoZ2pJVTJRX29oVmxkeXEtVHlPd1E3V0tycVplbjFKcmpoWEItMXZ5ZEtqY0gtNURlLXdjbEU3UFVjM2RFckdnM1dnaFlwbl9uY2RObWZaSG9NWktULTB4aVhsakk4Y3c?oc=5"
+   ],
+   "source": "BigGo Finance",
+   "first_seen": "2026-12-25",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Newtype%20Industries%20founder",
+    "x": "https://x.com/search?q=Newtype%20Industries%20founder&f=user",
+    "web": "https://www.google.com/search?q=Newtype%20Industries%20startup"
+   }
   }
  },
  "probes": {
@@ -12946,7 +12969,8 @@
   "canadianinsurtechpolicybook": null,
   "newtype": null,
   "defenseainewtypeindustries": null,
-  "propsmadness": null
+  "propsmadness": null,
+  "newtypeindustries": null
  },
  "sec_seen": []
 }

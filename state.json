@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-24T22:56:32Z",
+"last_run": "2026-12-25T02:03:26Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -3458,6 +3458,7 @@
 "Atlassian:32190",
 "Atlassian:32256",
 "Atlassian:32421",
+"Atomcrest:5389682",
 "Atomic:3f87ac86-4ee5-4f1c-848a-35a8e168dcc4",
 "Atomic:513835d1-bb98-49c7-a494-dbc1da2cc4c5",
 "Atomic:d0821cab-0812-4a92-8bcd-79e2b5e0502b",
@@ -28039,6 +28040,7 @@
 "Oracle:354722",
 "Oracle:354724",
 "Oracle:354731",
+"Oracle:354751",
 "Oracle:354754",
 "Oracle:354800",
 "Oracle:354806",
@@ -36426,6 +36428,9 @@
 "Triumph Arcade:5374930",
 "Triumph Arcade:5376118",
 "Triumph Arcade:5387563",
+"Triumph Arcade:5389116",
+"Triumph Arcade:5389117",
+"Triumph Arcade:5389118",
 "Triumph Arcade:5389119",
 "Troopod:5077455",
 "Troopr.ai:4722422",
@@ -43902,7 +43907,7 @@
 "jobs": []
 },
 "amazon": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Amazon",
@@ -43918,226 +43923,226 @@
 ]
 },
 "amazon-web-services": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Amazon Web Services",
-"id": "5377322",
-"title": "Principal Worldwide Specialist Sales, Amazon Connect (CXE), AWS",
-"location": "Boston",
+"id": "5389064",
+"title": "Senior Supplier Quality Engineer, (Infrastructure Reliability & Quality Engineer)",
+"location": "Austin",
 "remote": false,
-"url": "https://wellfound.com/jobs/5377322-principal-worldwide-specialist-sales-amazon-connect-cxe-aws",
-"posted": "2026-11-16T19:21:46Z",
-"pay": "$170k \u2013 $230k",
+"url": "https://wellfound.com/jobs/5389064-senior-supplier-quality-engineer-infrastructure-reliability-quality-engineer",
+"posted": "2026-12-17T13:22:15Z",
+"pay": "$136k \u2013 $184k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5376746",
-"title": "Principal Worldwide Specialist Sales, Amazon Connect (CXE), AWS",
+"id": "5388001",
+"title": "Principal UX Designer, AWS Quick",
 "location": "Seattle",
 "remote": false,
-"url": "https://wellfound.com/jobs/5376746-principal-worldwide-specialist-sales-amazon-connect-cxe-aws",
-"posted": "2026-11-17T01:44:03Z",
-"pay": "$170k \u2013 $230k",
+"url": "https://wellfound.com/jobs/5388001-principal-ux-designer-aws-quick",
+"posted": "2026-12-09T16:38:11Z",
+"pay": "$164k \u2013 $221k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5376488",
-"title": "Amazon Dedicated Cloud Engineer, ADC DCOSE SysDE, ADC DCOSE SysDE",
-"location": "Denver",
+"id": "5387664",
+"title": "Senior Product Manager - Tech, Power Generation, Electrical Products and Services, Data Center Engineering",
+"location": "Chicago",
 "remote": false,
-"url": "https://wellfound.com/jobs/5376488-amazon-dedicated-cloud-engineer-adc-dcose-sysde-adc-dcose-sysde",
-"posted": "2026-11-17T01:44:03Z",
-"pay": "$99k \u2013 $160k",
+"url": "https://wellfound.com/jobs/5387664-senior-product-manager-tech-power-generation-electrical-products-and-services-data-center-engineering",
+"posted": "2026-12-17T01:20:51Z",
+"pay": "$151k \u2013 $204k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5376275",
-"title": "Software Development Engineer, AWS Simple Storage Service, S3",
+"id": "5386926",
+"title": "Technical Infrastructure Program Manager, Network Engineering",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386926-technical-infrastructure-program-manager-network-engineering",
+"posted": "2026-12-19T13:26:07Z",
+"pay": "$127k \u2013 $171k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5386814",
+"title": "Supply Chain Manager, Data Center Sourcing and Procurement",
 "location": "Seattle",
 "remote": false,
-"url": "https://wellfound.com/jobs/5376275-software-development-engineer-aws-simple-storage-service-s3",
-"posted": "2026-12-11T13:36:59Z",
-"pay": "$143k \u2013 $194k",
+"url": "https://wellfound.com/jobs/5386814-supply-chain-manager-data-center-sourcing-and-procurement",
+"posted": "2026-12-18T01:34:15Z",
+"pay": "$82k \u2013 $139k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5375729",
-"title": "Hardware Lab Operations Manager, AWS Hardware Engineering",
-"location": "Kent",
+"id": "5386618",
+"title": "Principal Customer Solutions Manager, Strategic Accounts",
+"location": "Seattle",
 "remote": false,
-"url": "https://wellfound.com/jobs/5375729-hardware-lab-operations-manager-aws-hardware-engineering",
-"posted": "2026-12-15T13:41:15Z",
-"pay": "$182k \u2013 $272k",
+"url": "https://wellfound.com/jobs/5386618-principal-customer-solutions-manager-strategic-accounts",
+"posted": "2026-12-15T13:41:14Z",
+"pay": "$182k \u2013 $247k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5375528",
-"title": "Amazon Dedicated Cloud Engineer, ADC DCOSE SysDE, ADC DCOSE SysDE",
-"location": "Jessup",
+"id": "5386589",
+"title": "Senior Product Designer, AWS Quick",
+"location": "Seattle",
 "remote": false,
-"url": "https://wellfound.com/jobs/5375528-amazon-dedicated-cloud-engineer-adc-dcose-sysde-adc-dcose-sysde",
-"posted": "2026-11-17T01:44:03Z",
-"pay": "$99k \u2013 $160k",
+"url": "https://wellfound.com/jobs/5386589-senior-product-designer-aws-quick",
+"posted": "2026-12-09T16:38:11Z",
+"pay": "$137k \u2013 $186k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5375466",
-"title": "Software Development Engineer, Quick",
+"id": "5386300",
+"title": "Product Lifecycle Management (PLM) Analyst, Data Center Engineering - Electrical Products and Services",
+"location": "Columbus",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386300-product-lifecycle-management-plm-analyst-data-center-engineering-electrical-products-and-services",
+"posted": "2026-12-16T10:38:07Z",
+"pay": "$116k \u2013 $160k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5386035",
+"title": "Senior Product Manager - Tech, Power Generation, Electrical Products and Services, Data Center Engineering",
+"location": "Columbus",
+"remote": false,
+"url": "https://wellfound.com/jobs/5386035-senior-product-manager-tech-power-generation-electrical-products-and-services-data-center-engineering",
+"posted": "2026-12-17T01:20:51Z",
+"pay": "$151k \u2013 $204k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5385996",
+"title": "Sr. Automation Engineer, Robotic Tooling & Design for Serviceability, Data Center Robotics",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5385996-sr-automation-engineer-robotic-tooling-design-for-serviceability-data-center-robotics",
+"posted": "2026-12-15T13:41:14Z",
+"pay": "$137k \u2013 $185k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5385490",
+"title": "Principal Worldwide Specialist - AI Inference, Data & AI GTM",
 "location": "California",
 "remote": false,
-"url": "https://wellfound.com/jobs/5375466-software-development-engineer-quick",
-"posted": "2026-12-15T01:17:58Z",
-"pay": "$165k \u2013 $223k",
+"url": "https://wellfound.com/jobs/5385490-principal-worldwide-specialist-ai-inference-data-ai-gtm",
+"posted": "2026-12-15T19:22:10Z",
+"pay": "$193k \u2013 $262k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5375318",
-"title": "Amazon Dedicated Cloud Engineer, ADC DCOSE SysDE, ADC DCOSE SysDE",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5375318-amazon-dedicated-cloud-engineer-adc-dcose-sysde-adc-dcose-sysde",
-"posted": "2026-11-17T01:44:03Z",
-"pay": "$99k \u2013 $160k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5375225",
-"title": "Facility Operation Center Engineer, Facility Operations Center",
-"location": "Herndon",
-"remote": false,
-"url": "https://wellfound.com/jobs/5375225-facility-operation-center-engineer-facility-operations-center",
-"posted": "2026-12-15T00:04:45Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5373922",
-"title": "Senior Software Engineer \u2013 Distributed PostgreSQL Engine, Aurora DSQL, Aurora Distributed SQL Query Processing",
+"id": "5385329",
+"title": "Sr. Product Designer - AI/ML, AWS Quick",
 "location": "Seattle",
 "remote": false,
-"url": "https://wellfound.com/jobs/5373922-senior-software-engineer-distributed-postgresql-engine-aurora-dsql-aurora-distributed-sql-query-processing",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$168k \u2013 $227k",
+"url": "https://wellfound.com/jobs/5385329-sr-product-designer-ai-ml-aws-quick",
+"posted": "2026-12-16T01:21:47Z",
+"pay": "$137k \u2013 $186k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5373811",
-"title": "Sr. Product Mgr \u2013 Technical External Services, Amazon FSx",
-"location": "Boston",
+"id": "5385262",
+"title": "Sr. DC Project Engineer",
+"location": "Douglasville",
 "remote": false,
-"url": "https://wellfound.com/jobs/5373811-sr-product-mgr-technical-external-services-amazon-fsx",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$167k \u2013 $226k",
+"url": "https://wellfound.com/jobs/5385262-sr-dc-project-engineer",
+"posted": "2026-12-17T13:22:15Z",
+"pay": "$96k \u2013 $166k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5372817",
-"title": "Senior Solutions Architect, GovTech ISVs",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5372817-senior-solutions-architect-govtech-isvs",
-"posted": "2026-12-09T16:40:39Z",
-"pay": "$153k \u2013 $207k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5372442",
-"title": "Principal Design Technologist, AWS Quick",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5372442-principal-design-technologist-aws-quick",
-"posted": "2026-12-09T16:38:11Z",
-"pay": "$183k \u2013 $248k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5372440",
-"title": "Senior Account Executive, HealthTech, Healthcare and Life Sciences",
-"location": "Minneapolis",
-"remote": false,
-"url": "https://wellfound.com/jobs/5372440-senior-account-executive-healthtech-healthcare-and-life-sciences",
-"posted": "2026-12-12T01:21:33Z",
-"pay": "$142k \u2013 $193k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5372187",
-"title": "Design Technologist, AWS Solutions Design",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5372187-design-technologist-aws-solutions-design",
-"posted": "2026-12-09T16:40:21Z",
-"pay": "$131k \u2013 $178k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5371897",
-"title": "Senior Engagement Manager, WWPS ProServe DoD Shared Delivery Team",
-"location": "Herndon",
-"remote": false,
-"url": "https://wellfound.com/jobs/5371897-senior-engagement-manager-wwps-proserve-dod-shared-delivery-team",
-"posted": "2026-12-09T16:38:23Z",
-"pay": "$153k \u2013 $207k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5371696",
-"title": "Security Industry Specialist I, Data Center Security, US ADC Advanced Security System Engineering Team (ASSET)",
+"id": "5385227",
+"title": "Principal, Solution Architect, Compute AI",
 "location": "Bellevue",
 "remote": false,
-"url": "https://wellfound.com/jobs/5371696-security-industry-specialist-i-data-center-security-us-adc-advanced-security-system-engineering-team-asset",
-"posted": "2026-12-09T16:39:15Z",
-"pay": "$95k \u2013 $166k",
-"no_sponsor": true
-},
-{
-"company": "Amazon Web Services",
-"id": "5371500",
-"title": "Senior Solutions Architect, AWS WWPS DoD, Joint DoD",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5371500-senior-solutions-architect-aws-wwps-dod-joint-dod",
-"posted": "2026-12-10T13:04:55Z",
-"pay": "$153k \u2013 $207k",
+"url": "https://wellfound.com/jobs/5385227-principal-solution-architect-compute-ai",
+"posted": "2026-12-14T12:34:25Z",
+"pay": "$210k \u2013 $284k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5371314",
-"title": "Senior Engagement Manager, AWS Specialist and Partner Prototyping Team, AWS Specialist and Partner Prototyping Team",
-"location": "Herndon",
+"id": "5385175",
+"title": "Supply Chain Manager, Data Centers, Data Center Sourcing & Procurement",
+"location": "Austin",
 "remote": false,
-"url": "https://wellfound.com/jobs/5371314-senior-engagement-manager-aws-specialist-and-partner-prototyping-team-aws-specialist-and-partner-prototyping-team",
-"posted": "2026-12-10T19:02:01Z",
-"pay": "$147k \u2013 $200k",
+"url": "https://wellfound.com/jobs/5385175-supply-chain-manager-data-centers-data-center-sourcing-procurement",
+"posted": "2026-12-17T13:22:15Z",
+"pay": "$79k \u2013 $139k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5371298",
-"title": "Sales Operations Lead, AutoMfg Sales Strategy & Operations",
-"location": "Virginia",
+"id": "5385002",
+"title": "Data Center Chief Engineer",
+"location": "Sparks",
 "remote": false,
-"url": "https://wellfound.com/jobs/5371298-sales-operations-lead-automfg-sales-strategy-operations",
-"posted": "2026-12-09T16:39:39Z",
-"pay": "$133k \u2013 $181k",
+"url": "https://wellfound.com/jobs/5385002-data-center-chief-engineer",
+"posted": "2026-12-16T07:21:57Z",
+"pay": "$96k \u2013 $166k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5384385",
+"title": "TPM, Memory & Storage Qualifications, AWS Infrastructure Supply Chain, Memory and Storage",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5384385-tpm-memory-storage-qualifications-aws-infrastructure-supply-chain-memory-and-storage",
+"posted": "2026-12-19T13:26:07Z",
+"pay": "$148k \u2013 $201k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5384176",
+"title": "Principal Product Engineer, Data Center Eng, Electrical Products & Services",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5384176-principal-product-engineer-data-center-eng-electrical-products-services",
+"posted": "2026-12-15T01:17:58Z",
+"pay": "$162k \u2013 $219k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5383997",
+"title": "Principal Business Development Storage Specialist, Storage Team",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5383997-principal-business-development-storage-specialist-storage-team",
+"posted": "2026-12-15T13:41:15Z",
+"pay": "$176k \u2013 $262k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5383963",
+"title": "Senior Professional Services Sales Executive, AWS Professional Services Healthcare and Life Sciences",
+"location": "Mountain View",
+"remote": false,
+"url": "https://wellfound.com/jobs/5383963-senior-professional-services-sales-executive-aws-professional-services-healthcare-and-life-sciences",
+"posted": "2026-12-16T10:38:07Z",
+"pay": "$142k \u2013 $212k",
 "no_sponsor": false
 }
 ]
@@ -45231,7 +45236,7 @@
 ]
 },
 "artemis-18": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Artemis",
@@ -45859,7 +45864,7 @@
 ]
 },
 "assured-claims": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Assured",
@@ -46336,7 +46341,7 @@
 "jobs": []
 },
 "azx-2": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "AZX",
@@ -46807,7 +46812,7 @@
 ]
 },
 "betacrew-og": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "BotFriday AI",
@@ -47496,13 +47501,13 @@
 ]
 },
 "botsync": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Botsync",
 "id": "5376177",
 "title": "Robotics Engineer (QC) - Shenzhen",
-"location": "Remote; Shenzhen",
+"location": "Remote (Shenzhen, Guangdong); Shenzhen",
 "remote": true,
 "url": "https://wellfound.com/jobs/5376177-robotics-engineer-qc-shenzhen",
 "posted": "2026-12-18T12:54:34Z",
@@ -48176,8 +48181,19 @@
 "jobs": []
 },
 "caci-international": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "CACI International",
+"id": "5389050",
+"title": "FIORI (Mobile Solutions)",
+"location": "Remote (United States); Reston",
+"remote": true,
+"url": "https://wellfound.com/jobs/5389050-fiori-mobile-solutions",
+"posted": "2026-12-08T00:00:00Z",
+"pay": "$75k \u2013 $158k",
+"no_sponsor": false
+},
 {
 "company": "CACI International",
 "id": "5372932",
@@ -48385,17 +48401,6 @@
 "url": "https://wellfound.com/jobs/5360290-network-administrator-ii",
 "posted": "2026-12-09T00:00:00Z",
 "pay": "$72k \u2013 $149k",
-"no_sponsor": false
-},
-{
-"company": "CACI International",
-"id": "5359960",
-"title": "Software Engineering Manager",
-"location": "Belgrade",
-"remote": false,
-"url": "https://wellfound.com/jobs/5359960-software-engineering-manager",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$93k \u2013 $196k",
 "no_sponsor": false
 }
 ]
@@ -51891,231 +51896,6 @@
 }
 ]
 },
-"contentful": {
-"fetched": "2026-12-17",
-"jobs": [
-{
-"company": "Contentful",
-"id": "5150958",
-"title": "Mid Market Account Executive - BNL (f/m/d)",
-"location": "Amsterdam; North Holland",
-"remote": false,
-"url": "https://wellfound.com/jobs/5150958-mid-market-account-executive-bnl-f-m-d",
-"posted": "2026-11-30T21:11:08Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "4811921",
-"title": "Mid Market Account Executive",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/4811921-mid-market-account-executive",
-"posted": "2026-11-20T21:10:06Z",
-"pay": "$100k \u2013 $146k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5101892",
-"title": "Senior Customer Success Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5101892-senior-customer-success-manager",
-"posted": "2026-11-18T21:09:34Z",
-"pay": "$147k \u2013 $203k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5094754",
-"title": "Regional Sales Director, Mid Market",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5094754-regional-sales-director-mid-market",
-"posted": "2026-11-17T11:09:45Z",
-"pay": "$154k \u2013 $226k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5094753",
-"title": "Regional Sales Director, Mid Market",
-"location": "Los Angeles",
-"remote": false,
-"url": "https://wellfound.com/jobs/5094753-regional-sales-director-mid-market",
-"posted": "2026-11-17T11:09:44Z",
-"pay": "$154k \u2013 $226k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5094752",
-"title": "Regional Sales Director, Mid Market",
-"location": "San Diego",
-"remote": false,
-"url": "https://wellfound.com/jobs/5094752-regional-sales-director-mid-market",
-"posted": "2026-11-17T11:09:43Z",
-"pay": "$154k \u2013 $226k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5094751",
-"title": "Regional Sales Director, Mid Market",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5094751-regional-sales-director-mid-market",
-"posted": "2026-11-17T11:09:41Z",
-"pay": "$154k \u2013 $206k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5094750",
-"title": "Regional Sales Director, Mid Market",
-"location": "Denver",
-"remote": false,
-"url": "https://wellfound.com/jobs/5094750-regional-sales-director-mid-market",
-"posted": "2026-11-17T11:09:40Z",
-"pay": "$154k \u2013 $226k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5086206",
-"title": "Customer Success Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5086206-customer-success-manager",
-"posted": "2026-11-16T21:10:22Z",
-"pay": "$118k \u2013 $164k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5086205",
-"title": "Customer Success Manager",
-"location": "Denver",
-"remote": false,
-"url": "https://wellfound.com/jobs/5086205-customer-success-manager",
-"posted": "2026-11-16T21:10:20Z",
-"pay": "$99k \u2013 $137k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5077928",
-"title": "Customer Success Manager, LATAM",
-"location": "Mexico City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5077928-customer-success-manager-latam",
-"posted": "2026-11-14T11:09:40Z",
-"pay": "$912k \u2013 $1254k MXN",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5077927",
-"title": "Customer Success Manager, LATAM",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5077927-customer-success-manager-latam",
-"posted": "2026-11-14T11:09:38Z",
-"pay": "$99k \u2013 $137k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5077926",
-"title": "Customer Success Manager, LATAM",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5077926-customer-success-manager-latam",
-"posted": "2026-11-14T11:09:35Z",
-"pay": "$118k \u2013 $164k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5077925",
-"title": "Customer Success Manager, LATAM",
-"location": "Denver",
-"remote": false,
-"url": "https://wellfound.com/jobs/5077925-customer-success-manager-latam",
-"posted": "2026-11-14T11:09:33Z",
-"pay": "$99k \u2013 $137k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5067505",
-"title": "Mid Market Account Executive",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5067505-mid-market-account-executive",
-"posted": "2026-11-13T21:10:09Z",
-"pay": "$100k \u2013 $146k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5067503",
-"title": "Enterprise Account Executive",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5067503-enterprise-account-executive",
-"posted": "2026-11-13T21:10:00Z",
-"pay": "$135k \u2013 $181k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5044880",
-"title": "Senior Solution Engineer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5044880-senior-solution-engineer",
-"posted": "2026-11-12T21:09:27Z",
-"pay": "$135k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5044879",
-"title": "Senior Solution Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5044879-senior-solution-engineer",
-"posted": "2026-11-12T21:09:25Z",
-"pay": "$135k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5044878",
-"title": "Solution Engineer",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5044878-solution-engineer",
-"posted": "2026-11-12T21:09:23Z",
-"pay": "$113k \u2013 $167k",
-"no_sponsor": false
-},
-{
-"company": "Contentful",
-"id": "5044877",
-"title": "Solution Engineer",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5044877-solution-engineer",
-"posted": "2026-11-12T21:09:22Z",
-"pay": "$113k \u2013 $152k",
-"no_sponsor": false
-}
-]
-},
 "convex_dev": {
 "fetched": "2026-12-23",
 "jobs": [
@@ -53564,7 +53344,7 @@
 ]
 },
 "cyberhaven": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Cyberhaven",
@@ -54974,8 +54754,19 @@
 ]
 },
 "docusign": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "DocuSign",
+"id": "5386537",
+"title": "Platform Engineer, Distributed Systems and Infrastructure",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5386537-platform-engineer-distributed-systems-and-infrastructure",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$137k \u2013 $266k",
+"no_sponsor": false
+},
 {
 "company": "DocuSign",
 "id": "5374844",
@@ -55183,17 +54974,6 @@
 "url": "https://wellfound.com/jobs/5253002-senior-manager-technical-support",
 "posted": "2026-12-03T00:00:00Z",
 "pay": "$137k \u2013 $266k",
-"no_sponsor": false
-},
-{
-"company": "DocuSign",
-"id": "5252495",
-"title": "Senior Treasury Analyst",
-"location": "Remote (San Francisco, California); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5252495-senior-treasury-analyst",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$105k \u2013 $163k",
 "no_sponsor": false
 }
 ]
@@ -57226,7 +57006,7 @@
 "jobs": []
 },
 "fairwai-1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "FairwAI",
@@ -61623,7 +61403,7 @@
 ]
 },
 "glossgenius": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "gomotive": {
@@ -61631,7 +61411,7 @@
 "jobs": []
 },
 "google": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Google",
@@ -64350,7 +64130,7 @@
 ]
 },
 "jatgs": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "JATGS",
@@ -64646,7 +64426,7 @@
 ]
 },
 "jotpsych": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "JotPsych",
@@ -65186,7 +64966,7 @@
 "jobs": []
 },
 "karbonhq": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "kargo-9": {
@@ -65807,7 +65587,7 @@
 ]
 },
 "kyra-creator": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Kyra",
@@ -66284,7 +66064,7 @@
 ]
 },
 "lawnstarter": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "LawnStarter",
@@ -67510,231 +67290,6 @@
 "logicmonitor": {
 "fetched": "2026-12-24",
 "jobs": []
-},
-"lowe-s": {
-"fetched": "2026-12-17",
-"jobs": [
-{
-"company": "Lowe's",
-"id": "5363859",
-"title": "Full Time - Sales Associate - Hardware - Closing",
-"location": "Fairbanks",
-"remote": false,
-"url": "https://wellfound.com/jobs/5363859-full-time-sales-associate-hardware-closing",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5363183",
-"title": "Sales Floor Dept Supervisor - Appliances-Cabinets-Millwork",
-"location": "Illinois",
-"remote": false,
-"url": "https://wellfound.com/jobs/5363183-sales-floor-dept-supervisor-appliances-cabinets-millwork",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5361646",
-"title": "Full Time - Sales Associate - Millwork - Day",
-"location": "Remote (Fort Wayne, Indiana); Mooresville",
-"remote": true,
-"url": "https://wellfound.com/jobs/5361646-full-time-sales-associate-millwork-day",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5361185",
-"title": "Full Time - Sales Associate - Flooring - Day",
-"location": "Lincolnton",
-"remote": false,
-"url": "https://wellfound.com/jobs/5361185-full-time-sales-associate-flooring-day",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5360968",
-"title": "Full Time - Sales Associate - Plumbing - Closing",
-"location": "Raleigh",
-"remote": false,
-"url": "https://wellfound.com/jobs/5360968-full-time-sales-associate-plumbing-closing",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5360789",
-"title": "Full Time - Sales Associate - Flooring - Day",
-"location": "Waynesville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5360789-full-time-sales-associate-flooring-day",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5360746",
-"title": "Full Time - Sales Associate - Paint - Opening",
-"location": "Arlington",
-"remote": false,
-"url": "https://wellfound.com/jobs/5360746-full-time-sales-associate-paint-opening",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5360613",
-"title": "Full Time - Sales Associate - ProServices - Day",
-"location": "Florida",
-"remote": false,
-"url": "https://wellfound.com/jobs/5360613-full-time-sales-associate-proservices-day",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5360340",
-"title": "Full Time - Sales Specialist - Appliances - Closing",
-"location": "South Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5360340-full-time-sales-specialist-appliances-closing",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5359980",
-"title": "Full Time - Sales Associate - Paint - Opening",
-"location": "South Burlington",
-"remote": false,
-"url": "https://wellfound.com/jobs/5359980-full-time-sales-associate-paint-opening",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5359193",
-"title": "Full Time - Sales Associate - Millwork - Day",
-"location": "Littleton",
-"remote": false,
-"url": "https://wellfound.com/jobs/5359193-full-time-sales-associate-millwork-day",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5359157",
-"title": "Full Time - Sales Specialist - Appliances - Day",
-"location": "Framingham",
-"remote": false,
-"url": "https://wellfound.com/jobs/5359157-full-time-sales-specialist-appliances-day",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5358971",
-"title": "Full Time - Sales Associate - Plumbing - Day",
-"location": "Greensburg",
-"remote": false,
-"url": "https://wellfound.com/jobs/5358971-full-time-sales-associate-plumbing-day",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5357822",
-"title": "Full Time - Sales Associate - Millwork - Day",
-"location": "Ruckersville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5357822-full-time-sales-associate-millwork-day",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5357474",
-"title": "Sales Floor Dept Supervisor - Pro Services",
-"location": "Oakland",
-"remote": false,
-"url": "https://wellfound.com/jobs/5357474-sales-floor-dept-supervisor-pro-services",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5357010",
-"title": "Full Time - Sales Associate - Building Materials - Day",
-"location": "Columbus",
-"remote": false,
-"url": "https://wellfound.com/jobs/5357010-full-time-sales-associate-building-materials-day",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5356863",
-"title": "Full Time - Sales Specialist - ProServices - Day",
-"location": "Milford",
-"remote": false,
-"url": "https://wellfound.com/jobs/5356863-full-time-sales-specialist-proservices-day",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5356777",
-"title": "Full Time - Sales Associate - Hardware - Day",
-"location": "Kailua",
-"remote": false,
-"url": "https://wellfound.com/jobs/5356777-full-time-sales-associate-hardware-day",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5356459",
-"title": "Full Time - Sales Associate - Building Materials - Opening",
-"location": "Anchorage",
-"remote": false,
-"url": "https://wellfound.com/jobs/5356459-full-time-sales-associate-building-materials-opening",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lowe's",
-"id": "5356156",
-"title": "Full Time - Sales Specialist - Appliances - Closing",
-"location": "Espa\u00f1ola",
-"remote": false,
-"url": "https://wellfound.com/jobs/5356156-full-time-sales-specialist-appliances-closing",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-}
-]
 },
 "ltk-2": {
 "fetched": "2026-12-24",
@@ -68996,6 +68551,22 @@
 "mavenclinic": {
 "fetched": "2026-12-24",
 "jobs": []
+},
+"maximustribe": {
+"fetched": "2026-12-25",
+"jobs": [
+{
+"company": "Maximus",
+"id": "5376870",
+"title": "Manager, Customer Support (Remote)",
+"location": "Remote (United States); New York",
+"remote": true,
+"url": "https://wellfound.com/jobs/5376870-manager-customer-support-remote",
+"posted": "2026-12-19T12:30:36Z",
+"pay": "$0k \u2013 $110k \u2022 0.01% \u2013 0.1%",
+"no_sponsor": false
+}
+]
 },
 "maybern": {
 "fetched": "2026-12-23",
@@ -70953,7 +70524,7 @@
 ]
 },
 "mixpanel": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Mixpanel",
@@ -71213,7 +70784,7 @@
 "jobs": []
 },
 "mongodb": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "MongoDB",
@@ -71454,7 +71025,7 @@
 ]
 },
 "moog-4": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "MOOG",
@@ -72905,7 +72476,7 @@
 ]
 },
 "new-york-times": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "The New York Times",
@@ -76337,7 +75908,7 @@
 ]
 },
 "palo-alto-networks": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Palo Alto Networks",
@@ -77087,7 +76658,7 @@
 ]
 },
 "pinion1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "PINION",
@@ -77417,7 +76988,7 @@
 "jobs": []
 },
 "point72-asset-management-l-p-1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Point72 Asset Management L.P.",
@@ -78808,7 +78379,7 @@
 ]
 },
 "quilter-3": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Quilter",
@@ -79747,7 +79318,7 @@
 ]
 },
 "reddit": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Reddit",
@@ -80920,8 +80491,19 @@
 "jobs": []
 },
 "salesforce": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Salesforce",
+"id": "5385479",
+"title": "Account Executive - SLED (Province of Ontario)",
+"location": "Old Toronto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5385479-account-executive-sled-province-of-ontario",
+"posted": "2026-12-18T09:50:01Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Salesforce",
 "id": "5373916",
@@ -81130,17 +80712,6 @@
 "posted": "2026-12-10T00:00:00Z",
 "pay": "",
 "no_sponsor": true
-},
-{
-"company": "Salesforce",
-"id": "5361654",
-"title": "VP, Head of Engineering, Listen Labs",
-"location": "Remote (San Francisco, California); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5361654-vp-head-of-engineering-listen-labs",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$310k \u2013 $496k",
-"no_sponsor": false
 }
 ]
 },
@@ -82215,8 +81786,19 @@
 ]
 },
 "sentilink": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "SentiLink",
+"id": "5387617",
+"title": "Strategic Account Executive, FCC & AML",
+"location": "Remote (United States); United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/5387617-strategic-account-executive-fcc-aml",
+"posted": "2026-12-23T00:51:49Z",
+"pay": "$320k \u2013 $390k",
+"no_sponsor": false
+},
 {
 "company": "SentiLink",
 "id": "5308454",
@@ -82390,7 +81972,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5215077-senior-commercial-counsel",
 "posted": "2026-12-05T00:55:24Z",
-"pay": "$220k \u2013 $250k",
+"pay": "$230k \u2013 $270k",
 "no_sponsor": false
 },
 {
@@ -82424,17 +82006,6 @@
 "url": "https://wellfound.com/jobs/4640014-senior-software-engineer-platform-backend",
 "posted": "2026-12-01T17:30:41Z",
 "pay": "$170k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "SentiLink",
-"id": "5127377",
-"title": "Staff Software Engineer, Product Security",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5127377-staff-software-engineer-product-security",
-"posted": "2026-11-21T00:50:45Z",
-"pay": "$210k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -83048,7 +82619,7 @@
 ]
 },
 "shopnavi": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "ShopNavi",
@@ -85612,7 +85183,7 @@
 ]
 },
 "starbridge-ai": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Starbridge.AI",
@@ -86803,7 +86374,7 @@
 ]
 },
 "sweep360": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Sweep",
@@ -86819,7 +86390,7 @@
 ]
 },
 "switchon": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "swivl-ai": {
@@ -88568,7 +88139,7 @@
 ]
 },
 "the-agency-fund-1": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "The Agency Fund",
@@ -89316,8 +88887,206 @@
 "jobs": []
 },
 "tiktok-7": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "TikTok",
+"id": "5389348",
+"title": "Senior Data Product Manager - Experimentation (Mandarin Speaker)",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389348-senior-data-product-manager-experimentation-mandarin-speaker",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$176k \u2013 $280k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5389327",
+"title": "Research Engineer, Video Processing and Codec(Realtime Codec Optimizations)",
+"location": "San Diego",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389327-research-engineer-video-processing-and-codec-realtime-codec-optimizations",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$153k \u2013 $300k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5389322",
+"title": "Senior Product Manager-POI-TikTok Local Service",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389322-senior-product-manager-poi-tiktok-local-service",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$228k \u2013 $374k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5389260",
+"title": "TikTok Shop - Data Analyst (Production & Quality Improvement)",
+"location": "Fontana",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389260-tiktok-shop-data-analyst-production-quality-improvement",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$109k \u2013 $187k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5389051",
+"title": "Senior Software Engineering Manager, Global E-commerce - Global E-Commerce Core Shopping & Experience",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389051-senior-software-engineering-manager-global-e-commerce-global-e-commerce-core-shopping-experience",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$308k \u2013 $588k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5388962",
+"title": "TikTok Shop - Data Analyst (Supply Chain & Network Optimization)",
+"location": "Fontana",
+"remote": false,
+"url": "https://wellfound.com/jobs/5388962-tiktok-shop-data-analyst-supply-chain-network-optimization",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$109k \u2013 $187k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5388599",
+"title": "TikTok Shop - Staff Logistics Settlement Solution Manager",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5388599-tiktok-shop-staff-logistics-settlement-solution-manager",
+"posted": "2026-12-17T18:33:35Z",
+"pay": "$151k \u2013 $258k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5387740",
+"title": "Creator Partnership Manager - TikTok Local Services",
+"location": "Los Angeles",
+"remote": false,
+"url": "https://wellfound.com/jobs/5387740-creator-partnership-manager-tiktok-local-services",
+"posted": "2026-12-18T18:14:27Z",
+"pay": "$102k \u2013 $143k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5387666",
+"title": "Senior Product Manager, API Developer Platform",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5387666-senior-product-manager-api-developer-platform",
+"posted": "2026-12-07T00:00:00Z",
+"pay": "$185k \u2013 $374k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5387591",
+"title": "Senior Key Account Manager (Travel) - TikTok Local Services",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5387591-senior-key-account-manager-travel-tiktok-local-services",
+"posted": "2026-12-15T18:26:50Z",
+"pay": "$151k \u2013 $258k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5387258",
+"title": "TikTok Shop - Partner Development Manager, ISV Commerce Partnerships",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5387258-tiktok-shop-partner-development-manager-isv-commerce-partnerships",
+"posted": "2026-12-17T17:58:32Z",
+"pay": "$115k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5382568",
+"title": "Machine Learning Engineer, AI Agent",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5382568-machine-learning-engineer-ai-agent",
+"posted": "2026-12-07T18:43:58Z",
+"pay": "$162k \u2013 $387k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5382240",
+"title": "Sales and A&R Manager (SoundOn) - TikTok Music (Los Angeles)",
+"location": "Los Angeles",
+"remote": false,
+"url": "https://wellfound.com/jobs/5382240-sales-and-a-r-manager-soundon-tiktok-music-los-angeles",
+"posted": "2026-12-16T21:28:36Z",
+"pay": "$151k \u2013 $258k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5381523",
+"title": "Creator Support Specialist - Trust and Safety, Customer Support",
+"location": "Los Angeles",
+"remote": false,
+"url": "https://wellfound.com/jobs/5381523-creator-support-specialist-trust-and-safety-customer-support",
+"posted": "2026-12-19T19:20:32Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5380386",
+"title": "TikTok Shop - Business Development and Partnership Manager (Collectibles)",
+"location": "Los Angeles",
+"remote": false,
+"url": "https://wellfound.com/jobs/5380386-tiktok-shop-business-development-and-partnership-manager-collectibles",
+"posted": "2026-12-19T19:30:54Z",
+"pay": "$102k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5380171",
+"title": "Network Engineer - IT Infrastructure - United States",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5380171-network-engineer-it-infrastructure-united-states",
+"posted": "2026-12-12T20:02:10Z",
+"pay": "$162k \u2013 $387k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5379991",
+"title": "Senior Strategic Partnerships Manager - TikTok Local Services",
+"location": "San Jose",
+"remote": false,
+"url": "https://wellfound.com/jobs/5379991-senior-strategic-partnerships-manager-tiktok-local-services",
+"posted": "2026-12-15T06:32:20Z",
+"pay": "$159k \u2013 $272k",
+"no_sponsor": false
+},
+{
+"company": "TikTok",
+"id": "5378635",
+"title": "Product Marketing Lead, GTM - NA ECommerce (Ad-Sales)",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5378635-product-marketing-lead-gtm-na-ecommerce-ad-sales",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$159k \u2013 $360k",
+"no_sponsor": false
+},
 {
 "company": "TikTok",
 "id": "5375714",
@@ -89338,204 +89107,6 @@
 "url": "https://wellfound.com/jobs/5371420-brand-partnerships-manager-gaming-los-angeles-gbs",
 "posted": "2026-12-09T00:00:00Z",
 "pay": "$93k \u2013 $166k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5368241",
-"title": "TikTok Shop - Senior Analytics & Strategy Associate, Logistics",
-"location": "Los Angeles",
-"remote": false,
-"url": "https://wellfound.com/jobs/5368241-tiktok-shop-senior-analytics-strategy-associate-logistics",
-"posted": "2026-12-11T18:21:01Z",
-"pay": "$115k \u2013 $258k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5364655",
-"title": "TikTok Shop - Head of Product, Content & Creator Governance",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5364655-tiktok-shop-head-of-product-content-creator-governance",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$270k \u2013 $462k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5364256",
-"title": "Site Reliability Engineer, Compute Platform",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5364256-site-reliability-engineer-compute-platform",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$162k \u2013 $387k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5363020",
-"title": "Client Solutions Manager - GBS",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5363020-client-solutions-manager-gbs",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$88k \u2013 $181k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5361974",
-"title": "Global Account Director - GBS",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5361974-global-account-director-gbs",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$121k \u2013 $208k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5358715",
-"title": "Brand Partnerships Manager - Beauty - New York - GBS",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5358715-brand-partnerships-manager-beauty-new-york-gbs",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$70k \u2013 $105k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5358062",
-"title": "TikTok Shop - Senior Business Development Manager (Home & Lifestyle)",
-"location": "Los Angeles",
-"remote": false,
-"url": "https://wellfound.com/jobs/5358062-tiktok-shop-senior-business-development-manager-home-lifestyle",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$115k \u2013 $258k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5357539",
-"title": "TikTok Shop - Seller Content LIVE Account Manager",
-"location": "Los Angeles",
-"remote": false,
-"url": "https://wellfound.com/jobs/5357539-tiktok-shop-seller-content-live-account-manager",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$115k \u2013 $258k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5355934",
-"title": "Client Solutions Manager, Amazon - GBS",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5355934-client-solutions-manager-amazon-gbs",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$84k \u2013 $135k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5352748",
-"title": "Brand Partnerships Manager - Gaming - Austin - GBS",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5352748-brand-partnerships-manager-gaming-austin-gbs",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5352467",
-"title": "Senior Partner Manager - Global AdTech Partnerships",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5352467-senior-partner-manager-global-adtech-partnerships",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$121k \u2013 $272k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5350935",
-"title": "Brand Partnerships Manager - Food & Bev (New York) - GBS",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5350935-brand-partnerships-manager-food-bev-new-york-gbs",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$87k \u2013 $141k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5344694",
-"title": "Product Operations Manager (Account Security) \u2013 TikTok",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5344694-product-operations-manager-account-security-tiktok",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$108k \u2013 $208k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5344121",
-"title": "Senior Finance Manager - US (E-commerce)",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5344121-senior-finance-manager-us-e-commerce",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$151k \u2013 $258k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5336342",
-"title": "TikTok Shop - FBT Logistics Key Account Solution Manager",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5336342-tiktok-shop-fbt-logistics-key-account-solution-manager",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$115k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5331535",
-"title": "Senior Software Engineer, Video Streaming Algorithms",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5331535-senior-software-engineer-video-streaming-algorithms",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$218k \u2013 $480k",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5330130",
-"title": "Brand Partnerships Manager - Beauty - Global Business Solutions - Austin",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5330130-brand-partnerships-manager-beauty-global-business-solutions-austin",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "TikTok",
-"id": "5327464",
-"title": "Product Strategy and Narratives, Risk Manager - TikTok Platform Responsibility",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5327464-product-strategy-and-narratives-risk-manager-tiktok-platform-responsibility",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$121k \u2013 $272k",
 "no_sponsor": false
 }
 ]
@@ -90383,8 +89954,52 @@
 "jobs": []
 },
 "triumph-arcade": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
+{
+"company": "Triumph Arcade",
+"id": "5389119",
+"title": "Senior Software Engineer (Rips)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389119-senior-software-engineer-rips",
+"posted": "2026-12-23T12:37:33Z",
+"pay": "$200k \u2013 $400k",
+"no_sponsor": false
+},
+{
+"company": "Triumph Arcade",
+"id": "5389118",
+"title": "Senior Software Engineer (Product Platform)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389118-senior-software-engineer-product-platform",
+"posted": "2026-12-23T12:37:32Z",
+"pay": "$200k \u2013 $400k",
+"no_sponsor": false
+},
+{
+"company": "Triumph Arcade",
+"id": "5389117",
+"title": "Senior Software Engineer (Operations Technology & Automation)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389117-senior-software-engineer-operations-technology-automation",
+"posted": "2026-12-23T12:37:31Z",
+"pay": "$200k \u2013 $400k",
+"no_sponsor": false
+},
+{
+"company": "Triumph Arcade",
+"id": "5389116",
+"title": "Senior Software Engineer (AI Tooling)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389116-senior-software-engineer-ai-tooling",
+"posted": "2026-12-23T12:37:28Z",
+"pay": "$200k \u2013 $400k",
+"no_sponsor": false
+},
 {
 "company": "Triumph Arcade",
 "id": "5387563",
@@ -90409,88 +90024,33 @@
 },
 {
 "company": "Triumph Arcade",
-"id": "5376118",
-"title": "Software Engineer (Operations Technology & Automation)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5376118-software-engineer-operations-technology-automation",
-"posted": "2026-12-18T12:35:44Z",
-"pay": "$200k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Triumph Arcade",
-"id": "5374930",
-"title": "Senior Software Engineer (AI Tooling)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5374930-senior-software-engineer-ai-tooling",
-"posted": "2026-12-18T00:36:13Z",
-"pay": "$200k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Triumph Arcade",
 "id": "5374929",
-"title": "Senior Data Engineer",
+"title": "Senior Software Engineer (Data)",
 "location": "San Francisco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5374929-senior-data-engineer",
+"url": "https://wellfound.com/jobs/5374929-senior-software-engineer-data",
 "posted": "2026-12-18T00:36:11Z",
 "pay": "$200k \u2013 $400k",
 "no_sponsor": false
 },
 {
 "company": "Triumph Arcade",
-"id": "5374928",
-"title": "Data Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5374928-data-engineer",
-"posted": "2026-12-18T00:36:07Z",
-"pay": "$200k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Triumph Arcade",
-"id": "5373396",
-"title": "Senior Software Engineer, Rips (Web)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5373396-senior-software-engineer-rips-web",
-"posted": "2026-12-17T12:36:32Z",
-"pay": "$200k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Triumph Arcade",
 "id": "5373395",
-"title": "Senior Software Engineer, Rips (Mobile)",
+"title": "Senior Software Engineer (Mobile)",
 "location": "San Francisco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5373395-senior-software-engineer-rips-mobile",
+"url": "https://wellfound.com/jobs/5373395-senior-software-engineer-mobile",
 "posted": "2026-12-17T12:36:31Z",
 "pay": "$200k \u2013 $400k",
 "no_sponsor": false
 },
 {
 "company": "Triumph Arcade",
-"id": "5373394",
-"title": "Senior Software Engineer, Product Platform (Fullstack)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5373394-senior-software-engineer-product-platform-fullstack",
-"posted": "2026-12-17T12:36:30Z",
-"pay": "$200k \u2013 $400k",
-"no_sponsor": false
-},
-{
-"company": "Triumph Arcade",
 "id": "5373393",
-"title": "Senior Software Engineer, Arcade (Backend)",
+"title": "Senior Software Engineer (Arcade)",
 "location": "San Francisco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5373393-senior-software-engineer-arcade-backend",
+"url": "https://wellfound.com/jobs/5373393-senior-software-engineer-arcade",
 "posted": "2026-12-17T12:36:29Z",
 "pay": "$200k \u2013 $400k",
 "no_sponsor": false
@@ -90603,6 +90163,17 @@
 "url": "https://wellfound.com/jobs/5067567-creator-partnerships-manager",
 "posted": "2026-11-14T00:38:17Z",
 "pay": "$100k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Triumph Arcade",
+"id": "5034887",
+"title": "Senior Accountant, Intercompany & Consolidation",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5034887-senior-accountant-intercompany-consolidation",
+"posted": "2026-11-11T00:42:26Z",
+"pay": "$120k \u2013 $160k",
 "no_sponsor": false
 }
 ]
@@ -93180,110 +92751,6 @@
 }
 ]
 },
-"virta-health": {
-"fetched": "2026-12-17",
-"jobs": [
-{
-"company": "Virta Health",
-"id": "5101966",
-"title": "Senior Manager, Payroll and Benefits",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5101966-senior-manager-payroll-and-benefits",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$129k \u2013 $166k",
-"no_sponsor": false
-},
-{
-"company": "Virta Health",
-"id": "4792075",
-"title": "Senior Health Economics and Outcomes Scientist",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4792075-senior-health-economics-and-outcomes-scientist",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$172k \u2013 $222k",
-"no_sponsor": false
-},
-{
-"company": "Virta Health",
-"id": "5137331",
-"title": "Contract Enrollment Nurse",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5137331-contract-enrollment-nurse",
-"posted": "2026-11-24T12:31:27Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Virta Health",
-"id": "5127354",
-"title": "Senior Content Designer",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/5127354-senior-content-designer",
-"posted": "2026-11-24T00:00:00Z",
-"pay": "$111k \u2013 $144k",
-"no_sponsor": false
-},
-{
-"company": "Virta Health",
-"id": "5127355",
-"title": "Senior Manager, Applied AI & Machine Learning",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5127355-senior-manager-applied-ai-machine-learning",
-"posted": "2026-11-21T00:30:55Z",
-"pay": "$250k \u2013 $270k",
-"no_sponsor": false
-},
-{
-"company": "Virta Health",
-"id": "4589664",
-"title": "Senior Engineering Manager - Client Group",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4589664-senior-engineering-manager-client-group",
-"posted": "2026-11-16T17:30:51Z",
-"pay": "$230k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Virta Health",
-"id": "4536719",
-"title": "Senior Software Engineer II",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4536719-senior-software-engineer-ii",
-"posted": "2026-11-02T17:31:12Z",
-"pay": "$176k \u2013 $228k",
-"no_sponsor": false
-},
-{
-"company": "Virta Health",
-"id": "4943359",
-"title": "Senior Revenue Accountant I",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4943359-senior-revenue-accountant-i",
-"posted": "2026-10-30T23:30:50Z",
-"pay": "$91k \u2013 $111k",
-"no_sponsor": false
-},
-{
-"company": "Virta Health",
-"id": "4844800",
-"title": "Director, Enterprise Security",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4844800-director-enterprise-security",
-"posted": "2026-10-23T00:00:00Z",
-"pay": "$161k \u2013 $209k",
-"no_sponsor": false
-}
-]
-},
 "virtuous-2": {
 "fetched": "2026-12-19",
 "jobs": [
@@ -93701,225 +93168,225 @@
 ]
 },
 "walgreens-5": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Walgreens",
-"id": "5376537",
+"id": "5388297",
 "title": "Customer Service Associate",
-"location": "Hurricane",
+"location": "Manchester",
 "remote": false,
-"url": "https://wellfound.com/jobs/5376537-customer-service-associate",
-"posted": "2026-12-11T16:56:34Z",
+"url": "https://wellfound.com/jobs/5388297-customer-service-associate",
+"posted": "2026-12-10T16:56:39Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5376316",
-"title": "Customer Service Associate",
-"location": "Boise",
-"remote": false,
-"url": "https://wellfound.com/jobs/5376316-customer-service-associate",
-"posted": "2026-11-28T17:11:34Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5374490",
-"title": "Customer Service Associate",
-"location": "Eufaula",
-"remote": false,
-"url": "https://wellfound.com/jobs/5374490-customer-service-associate",
-"posted": "2026-12-10T16:56:42Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5373122",
+"id": "5388134",
 "title": "Pharmacy Customer Service Associate",
-"location": "Clemson",
+"location": "Springdale",
 "remote": false,
-"url": "https://wellfound.com/jobs/5373122-pharmacy-customer-service-associate",
-"posted": "2026-12-15T16:57:05Z",
+"url": "https://wellfound.com/jobs/5388134-pharmacy-customer-service-associate",
+"posted": "2026-12-18T16:57:23Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5372300",
+"id": "5387428",
 "title": "Pharmacy Customer Service Associate",
-"location": "Thornton",
+"location": "Suffolk",
 "remote": false,
-"url": "https://wellfound.com/jobs/5372300-pharmacy-customer-service-associate",
-"posted": "2026-12-10T16:56:55Z",
+"url": "https://wellfound.com/jobs/5387428-pharmacy-customer-service-associate",
+"posted": "2026-12-16T16:57:13Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5371948",
+"id": "5387255",
 "title": "Pharmacy Customer Service Associate",
-"location": "Elgin",
+"location": "Fayetteville",
 "remote": false,
-"url": "https://wellfound.com/jobs/5371948-pharmacy-customer-service-associate",
-"posted": "2026-12-12T16:57:05Z",
+"url": "https://wellfound.com/jobs/5387255-pharmacy-customer-service-associate",
+"posted": "2026-12-12T16:57:09Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5371783",
-"title": "Customer Service Associate",
-"location": "Newtown",
-"remote": false,
-"url": "https://wellfound.com/jobs/5371783-customer-service-associate",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5370746",
+"id": "5386648",
 "title": "Pharmacy Customer Service Associate",
-"location": "Broomfield",
+"location": "London",
 "remote": false,
-"url": "https://wellfound.com/jobs/5370746-pharmacy-customer-service-associate",
-"posted": "2026-12-12T17:14:04Z",
+"url": "https://wellfound.com/jobs/5386648-pharmacy-customer-service-associate",
+"posted": "2026-12-15T16:57:24Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5370137",
-"title": "Customer Service Associate",
-"location": "Mesquite",
-"remote": false,
-"url": "https://wellfound.com/jobs/5370137-customer-service-associate",
-"posted": "2026-12-09T16:56:29Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5368556",
+"id": "5386639",
 "title": "Pharmacy Customer Service Associate",
-"location": "Loveland",
+"location": "Farmington",
 "remote": false,
-"url": "https://wellfound.com/jobs/5368556-pharmacy-customer-service-associate",
-"posted": "2026-12-08T16:58:18Z",
+"url": "https://wellfound.com/jobs/5386639-pharmacy-customer-service-associate",
+"posted": "2026-12-16T17:20:46Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5366786",
+"id": "5386418",
 "title": "Pharmacy Customer Service Associate",
-"location": "Westminster",
+"location": "Cromwell",
 "remote": false,
-"url": "https://wellfound.com/jobs/5366786-pharmacy-customer-service-associate",
-"posted": "2026-12-10T16:57:02Z",
+"url": "https://wellfound.com/jobs/5386418-pharmacy-customer-service-associate",
+"posted": "2026-12-18T16:57:29Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5366512",
-"title": "Customer Service Associate",
-"location": "Somerset",
-"remote": false,
-"url": "https://wellfound.com/jobs/5366512-customer-service-associate",
-"posted": "2026-12-09T16:56:36Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5366241",
+"id": "5386326",
 "title": "Pharmacy Customer Service Associate",
-"location": "Worth",
+"location": "Glastonbury",
 "remote": false,
-"url": "https://wellfound.com/jobs/5366241-pharmacy-customer-service-associate",
-"posted": "2026-12-12T17:11:55Z",
+"url": "https://wellfound.com/jobs/5386326-pharmacy-customer-service-associate",
+"posted": "2026-12-19T16:56:51Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5363321",
-"title": "Customer Service Associate",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5363321-customer-service-associate",
-"posted": "2026-12-06T16:57:39Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5362593",
-"title": "Pharmacy Customer Service Associate",
-"location": "Wahiawa",
-"remote": false,
-"url": "https://wellfound.com/jobs/5362593-pharmacy-customer-service-associate",
-"posted": "2026-12-06T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5360262",
-"title": "Customer Service Associate",
-"location": "Puyallup",
-"remote": false,
-"url": "https://wellfound.com/jobs/5360262-customer-service-associate",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Walgreens",
-"id": "5360159",
-"title": "Senior Director, Data & AI Governance",
+"id": "5385970",
+"title": "Senior Software Engineer",
 "location": "Deerfield",
 "remote": false,
-"url": "https://wellfound.com/jobs/5360159-senior-director-data-ai-governance",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$175k \u2013 $284k",
+"url": "https://wellfound.com/jobs/5385970-senior-software-engineer",
+"posted": "2026-12-18T17:27:09Z",
+"pay": "$100k \u2013 $175k",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5357688",
-"title": "Customer Service Associate",
-"location": "Kennewick",
+"id": "5385701",
+"title": "Principal Product Manager",
+"location": "Deerfield",
 "remote": false,
-"url": "https://wellfound.com/jobs/5357688-customer-service-associate",
-"posted": "2026-12-05T00:00:00Z",
+"url": "https://wellfound.com/jobs/5385701-principal-product-manager",
+"posted": "2026-12-16T16:57:15Z",
+"pay": "$125k \u2013 $218k",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5385676",
+"title": "Customer Service Associate",
+"location": "Schenectady",
+"remote": false,
+"url": "https://wellfound.com/jobs/5385676-customer-service-associate",
+"posted": "2026-12-18T16:58:04Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5357295",
+"id": "5385044",
 "title": "Customer Service Associate",
-"location": "Loveland",
+"location": "Memphis",
 "remote": false,
-"url": "https://wellfound.com/jobs/5357295-customer-service-associate",
-"posted": "2026-12-08T00:00:00Z",
+"url": "https://wellfound.com/jobs/5385044-customer-service-associate",
+"posted": "2026-12-05T16:56:59Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Walgreens",
-"id": "5357119",
-"title": "Pharmacy Customer Service Assoc. Cert",
-"location": "Naguabo",
+"id": "5383427",
+"title": "Pharmacy Customer Service Associate",
+"location": "Highlands Ranch",
 "remote": false,
-"url": "https://wellfound.com/jobs/5357119-pharmacy-customer-service-assoc-cert",
-"posted": "2026-12-08T00:00:00Z",
+"url": "https://wellfound.com/jobs/5383427-pharmacy-customer-service-associate",
+"posted": "2026-12-18T16:57:27Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5383338",
+"title": "Pharmacy Customer Service Associate",
+"location": "Siloam Springs",
+"remote": false,
+"url": "https://wellfound.com/jobs/5383338-pharmacy-customer-service-associate",
+"posted": "2026-12-19T16:57:06Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5382081",
+"title": "Pharmacy Customer Service Associate",
+"location": "Township of Hanover",
+"remote": false,
+"url": "https://wellfound.com/jobs/5382081-pharmacy-customer-service-associate",
+"posted": "2026-12-15T17:19:37Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5381836",
+"title": "Pharmacy Customer Service Associate",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5381836-pharmacy-customer-service-associate",
+"posted": "2026-12-16T17:20:37Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5381379",
+"title": "Engineering Manager, Site Development and Compliance",
+"location": "Deerfield",
+"remote": false,
+"url": "https://wellfound.com/jobs/5381379-engineering-manager-site-development-and-compliance",
+"posted": "2026-12-18T16:57:28Z",
+"pay": "$100k \u2013 $175k",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5381250",
+"title": "Customer Service Associate",
+"location": "Wilmington",
+"remote": false,
+"url": "https://wellfound.com/jobs/5381250-customer-service-associate",
+"posted": "2026-12-03T17:01:13Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5381166",
+"title": "Customer Service Associate",
+"location": "Chino Valley",
+"remote": false,
+"url": "https://wellfound.com/jobs/5381166-customer-service-associate",
+"posted": "2026-12-16T16:56:22Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Walgreens",
+"id": "5380866",
+"title": "Customer Service Associate",
+"location": "Peru",
+"remote": false,
+"url": "https://wellfound.com/jobs/5380866-customer-service-associate",
+"posted": "2026-12-11T16:56:36Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -94259,7 +93726,7 @@
 ]
 },
 "withglide": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": [
 {
 "company": "Glide",
@@ -95857,7 +95324,7 @@
 ]
 },
 "zenefits": {
-"fetched": "2026-12-23",
+"fetched": "2026-12-25",
 "jobs": []
 },
 "zentrades-3": {
