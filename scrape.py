@@ -1072,7 +1072,9 @@ def main():
                   f"company board(s) without emailing.", file=sys.stderr)
         # Only once a board actually returned roles: a flaky board (Apple) that comes back empty
         # on its first scan would otherwise have its whole backlog emailed on the next run.
-        company_seeded |= {j["company"] for j in matches if j["company"] in registry}
+        # Any role counts, not just matching ones: otherwise the first matching role at a company
+        # with none so far would itself be recorded silently instead of emailed.
+        company_seeded |= set(registry) & ANSWERED
         # The YC board counts as one source: its current roles are recorded silently once.
         if YC_BOARD not in company_seeded and not fresh_state:
             backlog = [j for j in matches if j.get("yc_board")]
