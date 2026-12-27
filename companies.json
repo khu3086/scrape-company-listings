@@ -143,6 +143,23 @@
 "confidence": "low"
 },
 {
+"name": "Abundant",
+"what": "Simulation environments and data for AI agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Jesse Hu",
+"Ke Huang",
+"Meji Abidoye"
+],
+"hq": "San Francisco, US",
+"website": "https://abundant.ai",
+"confidence": "low"
+},
+{
 "name": "Acceldata",
 "what": "Data observability platform",
 "sector": "Data & databases",
@@ -215,6 +232,19 @@
 "hq": "Bengaluru, India",
 "website": "https://adalat.ai",
 "confidence": "medium"
+},
+{
+"name": "Adamo",
+"what": "Teleoperation and deployment layer for robots",
+"sector": "Robotics",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://adamohq.com",
+"confidence": "low"
 },
 {
 "name": "Adaptive Security",
@@ -339,6 +369,19 @@
 "hq": "San Francisco, US",
 "website": "https://afterquery.com",
 "confidence": "medium"
+},
+{
+"name": "Agent 37",
+"what": "Low-cost sandboxes for AI agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://www.agent37.com",
+"confidence": "low"
 },
 {
 "name": "AgentCollect",
@@ -735,6 +778,19 @@
 "confidence": "low"
 },
 {
+"name": "Alterra Labs (ChartR)",
+"what": "Healthcare RL environments and evals",
+"sector": "Health & bio",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "New York, US",
+"website": "https://www.alterralabs.com",
+"confidence": "low"
+},
+{
 "name": "Amazon",
 "what": "E-commerce, AWS cloud and devices",
 "sector": "Big tech",
@@ -863,6 +919,35 @@
 "hq": "New York, US",
 "website": "https://andela.com",
 "confidence": "high"
+},
+{
+"name": "Andon Labs",
+"what": "Real-world AI agent evals (Vending-Bench)",
+"sector": "AI research & models",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Lukas Petersson",
+"Axel Backlund"
+],
+"hq": "San Francisco, US",
+"website": "https://andonlabs.com",
+"confidence": "low"
+},
+{
+"name": "Andromeda Security",
+"what": "Identity security and governance for people and agents",
+"sector": "Security",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco Bay Area, US",
+"website": "https://www.andromedasecurity.com",
+"confidence": "low"
 },
 {
 "name": "Anduril Industries",
@@ -1097,6 +1182,19 @@
 "confidence": "low"
 },
 {
+"name": "Arcanum (Arx Labs)",
+"what": "Evals and model systems for enterprise agents",
+"sector": "AI research & models",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://arcanumlabs.com",
+"confidence": "low"
+},
+{
 "name": "Arcfront",
 "what": "Expert-decision training data and RL environments for AI labs",
 "sector": "AI infra & compute",
@@ -1129,6 +1227,19 @@
 "confidence": "medium"
 },
 {
+"name": "Archil",
+"what": "Sandboxes and durable disks for AI",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://archil.com",
+"confidence": "low"
+},
+{
 "name": "Architect Labs",
 "what": "AI that designs and verifies custom chips end to end",
 "sector": "Hardware & chips",
@@ -1143,6 +1254,19 @@
 "hq": "Palo Alto, US",
 "website": "https://architectlabs.com",
 "confidence": "high"
+},
+{
+"name": "arcverex",
+"what": "RL environments for chip design",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://arcverex.io",
+"confidence": "low"
 },
 {
 "name": "Arda Industries",
@@ -1222,6 +1346,19 @@
 "hq": "Berkeley, US",
 "website": "https://arize.com",
 "confidence": "high"
+},
+{
+"name": "Arker",
+"what": "Fast durable VMs for agents",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://arker.ai",
+"confidence": "low"
 },
 {
 "name": "Armadin",
@@ -1323,6 +1460,19 @@
 "hq": "San Francisco, US",
 "website": "https://asana.com",
 "confidence": "high"
+},
+{
+"name": "Ascent",
+"what": "Game recorder; listed as an AI data startup",
+"sector": "Consumer",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://tryascent.gg",
+"confidence": "low"
 },
 {
 "name": "Ashby",
@@ -1832,6 +1982,19 @@
 "confidence": "low"
 },
 {
+"name": "Beam",
+"what": "Sandboxes, VMs and GPUs for agents and models",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "New York, US",
+"website": "https://www.beam.cloud",
+"confidence": "low"
+},
+{
 "name": "Bedrock Robotics",
 "what": "Autonomy kits for construction equipment (excavators)",
 "sector": "Robotics & autonomy",
@@ -2231,6 +2394,19 @@
 "confidence": "medium"
 },
 {
+"name": "Boat",
+"what": "Persistent cloud VMs for AI agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "Paris, France",
+"website": "https://boat.dev",
+"confidence": "low"
+},
+{
 "name": "Bolna",
 "what": "Voice AI agent platform for Indian enterprises",
 "sector": "AI apps & agents",
@@ -2481,6 +2657,22 @@
 "hq": "San Francisco, US (remote)",
 "website": "https://buffer.com",
 "confidence": "high"
+},
+{
+"name": "Build AI",
+"what": "First-person work video data for physical AI",
+"sector": "Robotics",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Eddy Xu",
+"Jonathan Jia"
+],
+"hq": "San Francisco, US",
+"website": "https://build.ai",
+"confidence": "low"
 },
 {
 "name": "BukuWarung",
@@ -3097,6 +3289,19 @@
 "hq": "Kirkland, US",
 "website": "https://www.chainguard.dev",
 "confidence": "high"
+},
+{
+"name": "Chakra",
+"what": "Task factories and benchmarks for frontier models",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "New York, US",
+"website": "https://chakra.dev",
+"confidence": "low"
 },
 {
 "name": "Chalk",
@@ -4458,6 +4663,22 @@
 "confidence": "medium"
 },
 {
+"name": "Datacurve",
+"what": "Coding and reasoning data for frontier AI labs",
+"sector": "AI infra & compute",
+"stage": "series_a",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Serena Ge",
+"Charley Lee"
+],
+"hq": "San Francisco, US",
+"website": "https://datacurve.ai",
+"confidence": "low"
+},
+{
 "name": "Datadog",
 "what": "Cloud monitoring, observability and security",
 "sector": "Dev tools",
@@ -4503,6 +4724,23 @@
 "hq": "New York, US",
 "website": "https://www.dataiku.com",
 "confidence": "medium"
+},
+{
+"name": "Datology",
+"what": "Automated training-data curation",
+"sector": "AI infra & compute",
+"stage": "series_a",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Ari Morcos",
+"Bogdan Gaza",
+"Matthew Leavitt"
+],
+"hq": "Redwood City, US",
+"website": "https://datologyai.com",
+"confidence": "low"
 },
 {
 "name": "David AI",
@@ -4605,6 +4843,19 @@
 "hq": "Mountain View, US",
 "website": "https://deccan.ai",
 "confidence": "medium"
+},
+{
+"name": "Dedalus Labs",
+"what": "Persistent virtual machines for agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://www.dedaluslabs.ai",
+"confidence": "low"
 },
 {
 "name": "Deed",
@@ -4746,6 +4997,23 @@
 "confidence": "low"
 },
 {
+"name": "Design Arena",
+"what": "Human-preference benchmarks for AI design (company: Intelligence)",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Grace Li",
+"Jayden Personnat",
+"Kamryn Ohly"
+],
+"hq": "San Francisco, US",
+"website": "https://intelligence.ai",
+"confidence": "low"
+},
+{
 "name": "DevRev",
 "what": "AI-native support, product and CRM platform",
 "sector": "Enterprise software",
@@ -4873,6 +5141,22 @@
 "hq": "San Francisco, US",
 "website": "https://distyl.ai",
 "confidence": "medium"
+},
+{
+"name": "dmodel",
+"what": "Interpretability research and RL environments",
+"sector": "AI research & models",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Anish Tondwalkar",
+"Daniel Moon"
+],
+"hq": "San Francisco, US",
+"website": "https://dmodel.ai",
+"confidence": "low"
 },
 {
 "name": "Docbot",
@@ -5368,6 +5652,19 @@
 "confidence": "low"
 },
 {
+"name": "Enable Medicine",
+"what": "Biological data platform for drug discovery",
+"sector": "Health & bio",
+"stage": "series_a",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://enablemedicine.com",
+"confidence": "low"
+},
+{
 "name": "Encord",
 "what": "Data infrastructure for multimodal and physical AI",
 "sector": "AI infra & compute",
@@ -5409,6 +5706,19 @@
 ],
 "hq": "Denver, US",
 "website": "https://engine.com",
+"confidence": "low"
+},
+{
+"name": "Engram",
+"what": "Models that learn from your context",
+"sector": "AI research & models",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://engram.com",
 "confidence": "low"
 },
 {
@@ -6396,6 +6706,19 @@
 "confidence": "medium"
 },
 {
+"name": "Freestyle",
+"what": "VMs for AI agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://www.freestyle.sh",
+"confidence": "low"
+},
+{
 "name": "Freight Company",
 "what": "Freight and trucking startup",
 "sector": "Commerce & logistics",
@@ -7022,6 +7345,22 @@
 "hq": "San Francisco, US",
 "website": "https://golf.dev",
 "confidence": "high"
+},
+{
+"name": "Good Start Labs",
+"what": "Game-based training and evaluation for AI models",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Alex Duffy",
+"Tyler Marques"
+],
+"hq": "Brooklyn, US",
+"website": "https://goodstartlabs.com",
+"confidence": "low"
 },
 {
 "name": "Goodfire",
@@ -7752,6 +8091,22 @@
 "confidence": "medium"
 },
 {
+"name": "hillclimb",
+"what": "Environments and evals for AI research agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Ibrakhim Ustelbay",
+"Jun Park"
+],
+"hq": "San Francisco, US",
+"website": "https://hillclimb.com",
+"confidence": "low"
+},
+{
 "name": "Hippocratic AI",
 "what": "Safety-focused generative AI healthcare agents",
 "sector": "Health & bio",
@@ -7974,6 +8329,19 @@
 "confidence": "medium"
 },
 {
+"name": "Human Archive",
+"what": "Human motion and embodied data for AI",
+"sector": "Robotics",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://humanarchive.ai",
+"confidence": "low"
+},
+{
 "name": "Humanoid",
 "what": "Wheeled and bipedal humanoid robots for factories and logistics",
 "sector": "Robotics & autonomy",
@@ -8133,6 +8501,19 @@
 "hq": "Armonk, US",
 "website": "https://www.ibm.com",
 "confidence": "high"
+},
+{
+"name": "Idler",
+"what": "Evals and RL environments for frontier labs",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://idler.ai",
+"confidence": "low"
 },
 {
 "name": "IMC Trading",
@@ -8440,6 +8821,21 @@
 "confidence": "medium"
 },
 {
+"name": "Inheritance",
+"what": "Human video turned into structured robotics data",
+"sector": "Robotics",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Astrid Wilde"
+],
+"hq": "San Francisco, US",
+"website": "https://inheritance.ai",
+"confidence": "low"
+},
+{
 "name": "Inito",
 "what": "At-home fertility and hormone tracking monitor",
 "sector": "Health & bio",
@@ -8528,6 +8924,19 @@
 ],
 "hq": "US",
 "website": "https://insanecyber.com",
+"confidence": "low"
+},
+{
+"name": "InstaBox",
+"what": "Cloud computers for AI agents",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://instabox.sh",
 "confidence": "low"
 },
 {
@@ -8650,6 +9059,19 @@
 "hq": "London, UK",
 "website": "https://www.isomorphiclabs.com",
 "confidence": "medium"
+},
+{
+"name": "Isorun",
+"what": "Millisecond microVM sandboxes for agents",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://isorun.ai",
+"confidence": "low"
 },
 {
 "name": "Ivy Homes",
@@ -9447,6 +9869,23 @@
 "confidence": "low"
 },
 {
+"name": "Latch",
+"what": "Data platform and AI agents for biology R&D",
+"sector": "Health & bio",
+"stage": "series_a",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Alfredo Andere",
+"Kenny Workman",
+"Kyle Giffin"
+],
+"hq": "San Francisco, US",
+"website": "https://latch.bio",
+"confidence": "low"
+},
+{
 "name": "Latent Labs",
 "what": "Generative AI models for protein design",
 "sector": "Health & bio",
@@ -10093,6 +10532,19 @@
 "confidence": "high"
 },
 {
+"name": "machine0",
+"what": "Persistent VMs for AI agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://machine0.io",
+"confidence": "low"
+},
+{
 "name": "Mad Street Den",
 "what": "Computer-vision AI for retail (Vue.ai)",
 "sector": "AI apps & agents",
@@ -10387,6 +10839,41 @@
 "confidence": "medium"
 },
 {
+"name": "Mechanize",
+"what": "RL environments that train AI coding models",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Tamay Besiroglu",
+"Ege Erdil",
+"Matthew Barnett"
+],
+"hq": "San Francisco, US",
+"website": "https://mechanize.work",
+"confidence": "low"
+},
+{
+"name": "Mecka",
+"what": "Data and deployment layer for physical AI",
+"sector": "Robotics",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Josh Gao",
+"Duy Nguyen",
+"Jason Chong",
+"Mogen Cheng"
+],
+"hq": "Toronto, Canada",
+"website": "https://mecka.ai",
+"confidence": "low"
+},
+{
 "name": "Meesho",
 "what": "Low-cost social e-commerce marketplace in India",
 "sector": "Commerce & logistics",
@@ -10553,6 +11040,23 @@
 "confidence": "high"
 },
 {
+"name": "Metadome.ai",
+"what": "AI geometry model turning drawings and photos into 3D assets",
+"sector": "AI apps & agents",
+"stage": "series_a",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Kanav Singla",
+"Shorya Mahajan",
+"Kartik Kanaujia"
+],
+"hq": "Gurugram, India",
+"website": "https://metadome.ai",
+"confidence": "low"
+},
+{
 "name": "Metaview",
 "what": "AI recruiting agents",
 "sector": "Edtech & HR",
@@ -10618,6 +11122,25 @@
 "confidence": "medium"
 },
 {
+"name": "microagi",
+"what": "Physical-work data research and robot deployment",
+"sector": "Robotics",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Bercan Kilic",
+"Anton Poletaev",
+"Artjem Weissbeck",
+"Nico Nussbaum",
+"Yoan Iliev"
+],
+"hq": "Munich, Germany",
+"website": "https://microagi.ai",
+"confidence": "low"
+},
+{
 "name": "Microchip",
 "what": "Microcontrollers and embedded chips",
 "sector": "Hardware & chips",
@@ -10628,6 +11151,19 @@
 "founders": [],
 "hq": "Chandler, US",
 "website": "https://microchip.com",
+"confidence": "low"
+},
+{
+"name": "microsandbox",
+"what": "Open-source microVM sandboxes",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://microsandbox.dev",
 "confidence": "low"
 },
 {
@@ -11201,6 +11737,19 @@
 "confidence": "low"
 },
 {
+"name": "Nascent",
+"what": "AI data startup (nascent.so)",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://nascent.so",
+"confidence": "low"
+},
+{
 "name": "Neko Health",
 "what": "AI-powered full-body health scans",
 "sector": "Health & bio",
@@ -11488,6 +12037,19 @@
 "hq": "Bengaluru, India",
 "website": "https://www.niramai.com",
 "confidence": "high"
+},
+{
+"name": "Nlink",
+"what": "4D capture data for world models and robots",
+"sector": "Robotics",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://nlink.ai",
+"confidence": "low"
 },
 {
 "name": "Noma Security",
@@ -11950,6 +12512,19 @@
 "confidence": "high"
 },
 {
+"name": "Olam Labs",
+"what": "Simulations for training and evaluating frontier models",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://olamlabs.ai",
+"confidence": "low"
+},
+{
 "name": "OLIX",
 "what": "Optical AI inference chips",
 "sector": "Hardware & chips",
@@ -12259,6 +12834,32 @@
 "confidence": "low"
 },
 {
+"name": "Orgo",
+"what": "Desktop computers for AI agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://www.orgo.ai",
+"confidence": "low"
+},
+{
+"name": "Originator",
+"what": "Data for computer-use agents",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://originator.inc",
+"confidence": "low"
+},
+{
 "name": "Orion Sleep",
 "what": "AI-powered smart cooling mattress cover",
 "sector": "Consumer",
@@ -12463,6 +13064,19 @@
 "confidence": "low"
 },
 {
+"name": "Pantograph",
+"what": "General models for scalable robots",
+"sector": "Robotics",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://pantograph.com",
+"confidence": "low"
+},
+{
 "name": "Paradev",
 "what": "Desktop workspace for running many AI coding agents in parallel",
 "sector": "Dev tools",
@@ -12578,6 +13192,19 @@
 "founders": [],
 "hq": "",
 "website": "https://parsecaerospace.com",
+"confidence": "low"
+},
+{
+"name": "Parsewave",
+"what": "Expert-written training data and RL environments",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://parsewave.ai",
 "confidence": "low"
 },
 {
@@ -12868,6 +13495,19 @@
 "hq": "Redwood City, US",
 "website": "https://phiar.net",
 "confidence": "medium"
+},
+{
+"name": "Phinity Labs",
+"what": "RL environments for chip design agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://phinity.ai",
+"confidence": "low"
 },
 {
 "name": "PhonePe",
@@ -13224,6 +13864,19 @@
 "confidence": "medium"
 },
 {
+"name": "Polymath",
+"what": "Simulation environments for long-horizon agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://polymathlabs.ai",
+"confidence": "low"
+},
+{
 "name": "Pomelo Care",
 "what": "Virtual maternity and newborn care",
 "sector": "Health & bio",
@@ -13420,6 +14073,35 @@
 "confidence": "high"
 },
 {
+"name": "Precigenetics",
+"what": "Label-free live-cell imaging for drug response",
+"sector": "Health & bio",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://precigenetics.com",
+"confidence": "low"
+},
+{
+"name": "Preference Model",
+"what": "RL environments for training capable, aligned models",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Jennifer Zhou",
+"Ning Cao"
+],
+"hq": "San Francisco, US",
+"website": "https://preferencemodel.com",
+"confidence": "low"
+},
+{
 "name": "Prescera Labs",
 "what": "Foundation models",
 "sector": "AI research & models",
@@ -13556,6 +14238,19 @@
 "hq": "San Francisco, US",
 "website": "",
 "confidence": "medium"
+},
+{
+"name": "Prolific",
+"what": "Human data platform for AI and research",
+"sector": "AI infra & compute",
+"stage": "series_a",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "London, UK",
+"website": "https://prolific.com",
+"confidence": "low"
 },
 {
 "name": "Prompt Security",
@@ -13762,6 +14457,19 @@
 "founders": [],
 "hq": "London, UK",
 "website": "https://www.playquell.com",
+"confidence": "low"
+},
+{
+"name": "Quesma",
+"what": "Coding-agent analytics and benchmarks",
+"sector": "Dev tools",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://quesma.com",
 "confidence": "low"
 },
 {
@@ -16304,6 +17012,32 @@
 "confidence": "high"
 },
 {
+"name": "Standard Data",
+"what": "Real-world enterprise evals",
+"sector": "AI infra & compute",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://standarddata.io",
+"confidence": "low"
+},
+{
+"name": "Standard Machines",
+"what": "Autonomous systems for chip design",
+"sector": "AI research & models",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://standardmachines.com",
+"confidence": "low"
+},
+{
 "name": "Steno",
 "what": "Court reporting and AI litigation tech",
 "sector": "AI apps & agents",
@@ -16603,6 +17337,19 @@
 "founders": [],
 "hq": "San Francisco, US",
 "website": "https://www.supermove.com",
+"confidence": "low"
+},
+{
+"name": "Superserve",
+"what": "Virtual machines for long-running agents",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://superserve.ai",
 "confidence": "low"
 },
 {
@@ -16906,6 +17653,21 @@
 "confidence": "high"
 },
 {
+"name": "Taste Labs",
+"what": "Data and infrastructure for taste in AI models",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Thais Castello Branco"
+],
+"hq": "New York, US",
+"website": "https://tastelabs.com",
+"confidence": "low"
+},
+{
 "name": "Tavily",
 "what": "Web search and extraction API for AI agents",
 "sector": "AI infra & compute",
@@ -17182,6 +17944,19 @@
 "confidence": "medium"
 },
 {
+"name": "Theta Software",
+"what": "Simulation environments built from real workspaces",
+"sector": "AI infra & compute",
+"stage": "seed",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://thetasoftware.com",
+"confidence": "low"
+},
+{
 "name": "Thinking Machines Lab",
 "what": "Frontier AI research lab (Tinker fine-tuning API)",
 "sector": "AI labs & models",
@@ -17200,6 +17975,19 @@
 "hq": "San Francisco, US",
 "website": "https://thinkingmachines.ai",
 "confidence": "medium"
+},
+{
+"name": "Thoughtful",
+"what": "Self-improving AI for cybersecurity",
+"sector": "Security",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "",
+"website": "https://thoughtfullab.com",
+"confidence": "low"
 },
 {
 "name": "Thoughtworks",
@@ -17423,6 +18211,19 @@
 "hq": "San Francisco, US",
 "website": "https://trajectory.ai",
 "confidence": "medium"
+},
+{
+"name": "Trajectory Labs",
+"what": "AI safety evaluations",
+"sector": "AI research & models",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "Berkeley, US",
+"website": "https://trajectorylabs.com",
+"confidence": "low"
 },
 {
 "name": "TrashLab",
@@ -17941,6 +18742,19 @@
 "hq": "Bengaluru, India",
 "website": "https://vahan.ai",
 "confidence": "medium"
+},
+{
+"name": "Valen",
+"what": "Autonomous biofactory generating drug-design data",
+"sector": "Health & bio",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [],
+"hq": "San Francisco, US",
+"website": "https://usevalen.com",
+"confidence": "low"
 },
 {
 "name": "Valk AI",
@@ -19235,6 +20049,23 @@
 "hq": "Seattle, US",
 "website": "https://xbow.com",
 "confidence": "medium"
+},
+{
+"name": "XDOF",
+"what": "Teleoperation and egocentric data for robotics labs",
+"sector": "Robotics",
+"stage": "unknown",
+"last_round": "",
+"last_round_date": "",
+"total_raised": "",
+"founders": [
+"Philipp Wu",
+"Nemo Jin",
+"Yide Shentu"
+],
+"hq": "San Mateo, US",
+"website": "https://xdof.ai",
+"confidence": "low"
 },
 {
 "name": "Xlue",
