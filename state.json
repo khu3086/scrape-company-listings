@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-27T14:27:58Z",
+"last_run": "2026-12-27T17:36:47Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -31020,6 +31020,7 @@
 "Qualcomm:3094690",
 "Qualcomm:3094745",
 "Qualcomm:3094760",
+"Qualcomm:3094763",
 "Qualcomm:3094815",
 "Qualcomm:3094845",
 "Qualcomm:3094848",
@@ -32097,6 +32098,7 @@
 "Rippling:c6081fd6-f501-4d76-86b9-ffc41f3aab5a",
 "Rippling:c649158e-f29f-4aba-a40c-8ed3ecfddafe",
 "Rippling:c76d498b-2df8-47d0-8a9e-f59fa2543f29",
+"Rippling:c8520457-bbd2-4482-bb0c-0bf131822da9",
 "Rippling:ca0e0fad-019c-4a52-850d-2e6588aa5ff8",
 "Rippling:cc0eefda-be66-4d5d-8718-e849a54c71b8",
 "Rippling:cdf1b3f4-e746-4f35-986a-b1eb2a70a628",
@@ -37744,6 +37746,8 @@
 "UGLYCASH - BEST FRIEND FINANCE:5159761",
 "ULOOK Technologies:4851929",
 "USAI:5314852",
+"USAI:5314958",
+"USAI:5314963",
 "USAI:5314966",
 "USTech Solutions:5273670",
 "Udacity:8285011002",
@@ -44386,7 +44390,7 @@
 ]
 },
 "actioneer-hq": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Actioneer",
@@ -45114,7 +45118,7 @@
 ]
 },
 "afresh-technologies": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "agave-api": {
@@ -47536,7 +47540,7 @@
 ]
 },
 "apolo-p2p-crypto-learning": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "APOLO - P2P CRYPTO LEARNING",
@@ -48176,7 +48180,7 @@
 ]
 },
 "arize-ai": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Arize AI",
@@ -48573,7 +48577,7 @@
 "jobs": []
 },
 "ashbyhq": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Ashby",
@@ -51164,7 +51168,7 @@
 ]
 },
 "breezeway": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "brex": {
@@ -52619,7 +52623,7 @@
 ]
 },
 "checkr": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Checkr",
@@ -54476,7 +54480,7 @@
 ]
 },
 "coastpay": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Coast",
@@ -55728,7 +55732,7 @@
 "jobs": []
 },
 "counsel-health": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Counsel Health",
@@ -56252,8 +56256,118 @@
 ]
 },
 "crowdstrike": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "CrowdStrike",
+"id": "5426920",
+"title": "Sr. Product Manager - TDP Sensor (Hybrid)",
+"location": "Redmond",
+"remote": false,
+"url": "https://wellfound.com/jobs/5426920-sr-product-manager-tdp-sensor-hybrid",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$140k \u2013 $220k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5420958",
+"title": "HR Operations Product Manager",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5420958-hr-operations-product-manager",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$125k \u2013 $180k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5418665",
+"title": "Engineer II - CICD Code Signing Automation (Remote)",
+"location": "Colorado",
+"remote": false,
+"url": "https://wellfound.com/jobs/5418665-engineer-ii-cicd-code-signing-automation-remote",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$100k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5418046",
+"title": "Principal AI Security Scientist (Remote)",
+"location": "Remote (United States); Sunnyvale",
+"remote": true,
+"url": "https://wellfound.com/jobs/5418046-principal-ai-security-scientist-remote",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$195k \u2013 $310k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5412264",
+"title": "Sr. AI Security Scientist II (Remote)",
+"location": "Remote (United States); Sunnyvale",
+"remote": true,
+"url": "https://wellfound.com/jobs/5412264-sr-ai-security-scientist-ii-remote",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$160k \u2013 $260k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5405951",
+"title": "Senior Threat Hunting Intelligence Analyst - CAO Elite  (Remote \u2013 US East / Central)",
+"location": "Texas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5405951-senior-threat-hunting-intelligence-analyst-cao-elite-remote-us-east-central",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$85k \u2013 $120k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5403517",
+"title": "HR Operations Product Manager",
+"location": "Remote (Austin, Texas); Sunnyvale",
+"remote": true,
+"url": "https://wellfound.com/jobs/5403517-hr-operations-product-manager",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$125k \u2013 $180k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5402936",
+"title": "Regional Services Sales Manager - Incident Response Triage (Remote)",
+"location": "Remote (California, United States); Sunnyvale",
+"remote": true,
+"url": "https://wellfound.com/jobs/5402936-regional-services-sales-manager-incident-response-triage-remote",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "$105k \u2013 $170k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5401500",
+"title": "Sr. Product Manager - TDP Sensor (Hybrid)",
+"location": "Sunnyvale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5401500-sr-product-manager-tdp-sensor-hybrid",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$140k \u2013 $240k",
+"no_sponsor": false
+},
+{
+"company": "CrowdStrike",
+"id": "5400948",
+"title": "Regional Sales Director, New Accounts (Remote)",
+"location": "Remote (District of Columbia, United States); Sunnyvale",
+"remote": true,
+"url": "https://wellfound.com/jobs/5400948-regional-sales-director-new-accounts-remote",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$160k \u2013 $215k",
+"no_sponsor": false
+},
 {
 "company": "CrowdStrike",
 "id": "5395783",
@@ -56362,116 +56476,6 @@
 "url": "https://wellfound.com/jobs/5356937-senior-threat-hunting-intelligence-analyst-ii-cao-elite-remote-us-est-cst",
 "posted": "2026-12-11T00:00:00Z",
 "pay": "$100k \u2013 $155k",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5355355",
-"title": "Customer Success Launch Intern - TAM (Summer 2027)",
-"location": "Remote (Virginia, United States); Sunnyvale",
-"remote": true,
-"url": "https://wellfound.com/jobs/5355355-customer-success-launch-intern-tam-summer-2027",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5353343",
-"title": "Principal Product Manager \u2013 Asset Platform (Hybrid)",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5353343-principal-product-manager-asset-platform-hybrid",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$160k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5348389",
-"title": "Corporate Account Manager - LATAM (Remote)",
-"location": "Remote (Texas, United States); Sunnyvale",
-"remote": true,
-"url": "https://wellfound.com/jobs/5348389-corporate-account-manager-latam-remote",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5340990",
-"title": "Sr. Intelligence Analyst, GTAC Russia Mission (Remote)",
-"location": "Remote (United States); Sunnyvale",
-"remote": true,
-"url": "https://wellfound.com/jobs/5340990-sr-intelligence-analyst-gtac-russia-mission-remote",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$85k \u2013 $120k",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5339399",
-"title": "Cloud Sales Engineer \u2013 Enterprise & Public Sector",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5339399-cloud-sales-engineer-enterprise-public-sector",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$135k \u2013 $205k",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5336268",
-"title": "Senior Intelligence Analyst, Recon+ (Remote, US East)",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5336268-senior-intelligence-analyst-recon-remote-us-east",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$85k \u2013 $120k",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5334712",
-"title": "UI Engineering Manager - Asset and Risk Platform (Hybrid, NYC)",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5334712-ui-engineering-manager-asset-and-risk-platform-hybrid-nyc",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$165k \u2013 $240k",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5330151",
-"title": "Sr. Business Tech Engineer II (Remote)",
-"location": "Remote (California, United States); Sunnyvale",
-"remote": true,
-"url": "https://wellfound.com/jobs/5330151-sr-business-tech-engineer-ii-remote",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$125k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5326435",
-"title": "Sr. Threat Hunting Intelligence Analyst - CAO Elite (Remote)",
-"location": "Remote (Virginia, United States); Sunnyvale",
-"remote": true,
-"url": "https://wellfound.com/jobs/5326435-sr-threat-hunting-intelligence-analyst-cao-elite-remote",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$85k \u2013 $120k",
-"no_sponsor": false
-},
-{
-"company": "CrowdStrike",
-"id": "5325608",
-"title": "Principal Product Manager \u2013 Asset Platform (Hybrid)",
-"location": "Remote (Redmond, Washington); Sunnyvale",
-"remote": true,
-"url": "https://wellfound.com/jobs/5325608-principal-product-manager-asset-platform-hybrid",
-"posted": "2026-12-05T00:00:00Z",
-"pay": "$160k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -58529,7 +58533,7 @@
 ]
 },
 "domino-data-lab": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Domino Data Lab",
@@ -58562,17 +58566,6 @@
 "url": "https://wellfound.com/jobs/4953777-account-manager-life-sciences",
 "posted": "2026-10-31T10:06:34Z",
 "pay": "$250k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Domino Data Lab",
-"id": "4897469",
-"title": "Technical Program Manager",
-"location": "Remote (United States)",
-"remote": true,
-"url": "https://wellfound.com/jobs/4897469-technical-program-manager",
-"posted": "2026-10-27T08:06:32Z",
-"pay": "$135k \u2013 $160k",
 "no_sponsor": false
 }
 ]
@@ -60428,7 +60421,7 @@
 ]
 },
 "eveo": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "EveoAI",
@@ -61864,7 +61857,7 @@
 ]
 },
 "firecrawl": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Firecrawl",
@@ -62110,7 +62103,7 @@
 ]
 },
 "flagler-health": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Flagler Health",
@@ -63456,7 +63449,7 @@
 ]
 },
 "fx31-labs-ahmedabad-1": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Fx31 Labs Ahmedabad",
@@ -66687,7 +66680,7 @@
 ]
 },
 "housecall": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "hyperproof": {
@@ -67299,7 +67292,7 @@
 ]
 },
 "isomorph-ai": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Isomorph AI",
@@ -70116,7 +70109,7 @@
 "jobs": []
 },
 "lead-bank-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Lead Bank",
@@ -70226,17 +70219,6 @@
 "url": "https://wellfound.com/jobs/5045042-branch-banker",
 "posted": "2026-11-13T00:53:24Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Lead Bank",
-"id": "4133728",
-"title": "Senior Security Analyst",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4133728-senior-security-analyst",
-"posted": "2026-10-27T23:54:11Z",
-"pay": "$143k \u2013 $171k",
 "no_sponsor": false
 }
 ]
@@ -71148,7 +71130,7 @@
 "jobs": []
 },
 "ltk-2": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "luna-24": {
@@ -72180,7 +72162,7 @@
 ]
 },
 "mastercard": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Mastercard",
@@ -74227,7 +74209,7 @@
 ]
 },
 "mintlify-2": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Mintlify",
@@ -78448,7 +78430,7 @@
 ]
 },
 "optum": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Optum",
@@ -78848,8 +78830,41 @@
 ]
 },
 "oscar-insurance": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "Oscar Health",
+"id": "5416715",
+"title": "Account Executive",
+"location": "Phoenix",
+"remote": false,
+"url": "https://wellfound.com/jobs/5416715-account-executive",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$55k \u2013 $73k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5413188",
+"title": "Bilingual Registered Nurse - Oscar Virtual Care",
+"location": "Remote (Arizona, United States, Arkansas, United States, California, United States, Colorado, United States, District of Columbia, United States, Florida, United States, Georgia, United States, Illinois, United States, Massachusetts, United States, Michigan, United States, Nevada, United States, New Hampshire, United States, New Jersey, United States, New York City, New York, North Carolina, United States, Ohio, United States, Pennsylvania, United States, Tennessee, United States, Texas, United States, Virginia, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5413188-bilingual-registered-nurse-oscar-virtual-care",
+"posted": "2026-12-22T15:51:12Z",
+"pay": "$72k \u2013 $103k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5406491",
+"title": "Senior Director, Lucie Strategy & Marketplace Growth",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5406491-senior-director-lucie-strategy-marketplace-growth",
+"posted": "2026-12-22T17:27:46Z",
+"pay": "$240k \u2013 $315k",
+"no_sponsor": false
+},
 {
 "company": "Oscar Health",
 "id": "5388340",
@@ -79036,28 +79051,6 @@
 "posted": "2026-12-04T17:43:08Z",
 "pay": "$163k \u2013 $215k",
 "no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5236024",
-"title": "Senior Analyst, Payment Integrity",
-"location": "Remote (Minneapolis, Minnesota); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5236024-senior-analyst-payment-integrity",
-"posted": "2026-11-19T00:00:00Z",
-"pay": "$66k \u2013 $87k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5234990",
-"title": "Group Product Manager, Lucie Platform",
-"location": "Remote (Boston, Massachusetts); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5234990-group-product-manager-lucie-platform",
-"posted": "2026-12-01T13:39:17Z",
-"pay": "$180k \u2013 $236k",
-"no_sponsor": false
 }
 ]
 },
@@ -79177,7 +79170,7 @@
 ]
 },
 "palantir-technologies": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Palantir Technologies",
@@ -80891,7 +80884,7 @@
 "jobs": []
 },
 "plato-so": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "podium": {
@@ -82066,7 +82059,7 @@
 ]
 },
 "pylon-17": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Pylon",
@@ -85533,7 +85526,7 @@
 ]
 },
 "sent-dm": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Sent",
@@ -86920,7 +86913,7 @@
 ]
 },
 "siena-ai": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Siena AI",
@@ -88563,8 +88556,63 @@
 ]
 },
 "stackadapt": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "StackAdapt",
+"id": "5428190",
+"title": "Senior User Researcher (18 month contract)",
+"location": "Remote (Canada); Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5428190-senior-user-researcher-18-month-contract",
+"posted": "2026-12-21T12:08:00Z",
+"pay": "$134k \u2013 $184k",
+"no_sponsor": false
+},
+{
+"company": "StackAdapt",
+"id": "5409978",
+"title": "RVP, Client Services - Central US",
+"location": "Remote (Richmond County, United States, Toronto, Ontario); Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5409978-rvp-client-services-central-us",
+"posted": "2026-12-21T14:32:21Z",
+"pay": "$212k \u2013 $291k",
+"no_sponsor": false
+},
+{
+"company": "StackAdapt",
+"id": "5406340",
+"title": "Engineering Manager I, Creatives AI",
+"location": "Remote (Canada, United States); Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5406340-engineering-manager-i-creatives-ai",
+"posted": "2026-12-22T12:51:11Z",
+"pay": "$228k \u2013 $313k",
+"no_sponsor": false
+},
+{
+"company": "StackAdapt",
+"id": "5404121",
+"title": "Account Manager, Quebec",
+"location": "Remote (Qu\u00e9bec City, Qu\u00e9bec); Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5404121-account-manager-quebec",
+"posted": "2026-12-17T19:17:11Z",
+"pay": "$88k \u2013 $121k",
+"no_sponsor": false
+},
+{
+"company": "StackAdapt",
+"id": "5395454",
+"title": "Lead Sales Engineer",
+"location": "Remote (United States); Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5395454-lead-sales-engineer",
+"posted": "2026-12-22T03:50:55Z",
+"pay": "$129k \u2013 $178k",
+"no_sponsor": false
+},
 {
 "company": "StackAdapt",
 "id": "5380297",
@@ -88728,61 +88776,6 @@
 "url": "https://wellfound.com/jobs/5214777-director-performance-marketing",
 "posted": "2026-11-19T00:00:00Z",
 "pay": "$168k \u2013 $247k",
-"no_sponsor": false
-},
-{
-"company": "StackAdapt",
-"id": "5182584",
-"title": "Enterprise Account Executive, Travel",
-"location": "United States",
-"remote": false,
-"url": "https://wellfound.com/jobs/5182584-enterprise-account-executive-travel",
-"posted": "2026-11-30T15:32:36Z",
-"pay": "$108k \u2013 $148k",
-"no_sponsor": false
-},
-{
-"company": "StackAdapt",
-"id": "5181928",
-"title": "Enterprise Account Director, FinTech",
-"location": "United States",
-"remote": false,
-"url": "https://wellfound.com/jobs/5181928-enterprise-account-director-fintech",
-"posted": "2026-11-30T15:41:12Z",
-"pay": "$121k \u2013 $167k",
-"no_sponsor": false
-},
-{
-"company": "StackAdapt",
-"id": "5140480",
-"title": "Account Executive - Southwest",
-"location": "Remote (Arizona, United States, Nevada, United States, New Mexico, United States); Toronto",
-"remote": true,
-"url": "https://wellfound.com/jobs/5140480-account-executive-southwest",
-"posted": "2026-11-24T17:50:39Z",
-"pay": "$92k \u2013 $126k",
-"no_sponsor": false
-},
-{
-"company": "StackAdapt",
-"id": "5140477",
-"title": "Director, Data Partnerships",
-"location": "Remote (United States); Toronto",
-"remote": true,
-"url": "https://wellfound.com/jobs/5140477-director-data-partnerships",
-"posted": "2026-11-24T11:54:47Z",
-"pay": "$180k \u2013 $247k",
-"no_sponsor": false
-},
-{
-"company": "StackAdapt",
-"id": "5134799",
-"title": "Staff Software Engineer",
-"location": "Remote (Canada, United States); Toronto",
-"remote": true,
-"url": "https://wellfound.com/jobs/5134799-staff-software-engineer",
-"posted": "2026-11-19T14:25:53Z",
-"pay": "$182k \u2013 $269k",
 "no_sponsor": false
 }
 ]
@@ -89204,7 +89197,7 @@
 ]
 },
 "stealth-323": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Stealth",
@@ -89516,7 +89509,7 @@
 ]
 },
 "stepsecurity": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "StepSecurity",
@@ -90121,7 +90114,7 @@
 ]
 },
 "supraway": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Supraway",
@@ -91186,7 +91179,7 @@
 ]
 },
 "tasklet": {
-"fetched": "2026-12-24",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Tasklet",
@@ -94721,7 +94714,7 @@
 ]
 },
 "upclear": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "UpClear",
@@ -95350,7 +95343,7 @@
 ]
 },
 "valthos": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Valthos",
@@ -95880,7 +95873,7 @@
 ]
 },
 "veeva-systems": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Veeva Systems",
@@ -96078,17 +96071,6 @@
 "url": "https://wellfound.com/jobs/4982357-senior-data-scientist",
 "posted": "2026-10-30T00:00:00Z",
 "pay": "$95k \u2013 $175k",
-"no_sponsor": false
-},
-{
-"company": "Veeva Systems",
-"id": "4956869",
-"title": "Head of Customer Success and Implementation Delivery - Veeva Ostro",
-"location": "United States",
-"remote": false,
-"url": "https://wellfound.com/jobs/4956869-head-of-customer-success-and-implementation-delivery-veeva-ostro",
-"posted": "2026-10-27T00:00:00Z",
-"pay": "$200k \u2013 $270k",
 "no_sponsor": false
 }
 ]
@@ -98569,7 +98551,7 @@
 ]
 },
 "workday-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Workday",
@@ -99023,7 +99005,7 @@
 ]
 },
 "xds-5": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "XDS",
@@ -99116,7 +99098,7 @@
 ]
 },
 "xoxoday": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Xoxoday",
@@ -99259,17 +99241,6 @@
 "url": "https://wellfound.com/jobs/4463090-events-field-marketing-executive",
 "posted": "2026-11-09T10:07:04Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Xoxoday",
-"id": "4897444",
-"title": "Finance Manager",
-"location": "Bangalore Urban",
-"remote": false,
-"url": "https://wellfound.com/jobs/4897444-finance-manager",
-"posted": "2026-10-27T06:37:30Z",
-"pay": "\u20b914L \u2013 \u20b925L",
 "no_sponsor": false
 }
 ]
@@ -99761,8 +99732,52 @@
 ]
 },
 "zillow": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "Zillow",
+"id": "5430070",
+"title": "Market Manager, Listing Marketing Adoption",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5430070-market-manager-listing-marketing-adoption",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$116k \u2013 $195k",
+"no_sponsor": false
+},
+{
+"company": "Zillow",
+"id": "5423318",
+"title": "Engineering Manager, Usage and Delivery",
+"location": "Remote (United States); Seattle",
+"remote": true,
+"url": "https://wellfound.com/jobs/5423318-engineering-manager-usage-and-delivery",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "$168k \u2013 $283k",
+"no_sponsor": false
+},
+{
+"company": "Zillow",
+"id": "5418584",
+"title": "Director, Listing Marketing Adoption GTM",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5418584-director-listing-marketing-adoption-gtm",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$183k \u2013 $308k",
+"no_sponsor": false
+},
+{
+"company": "Zillow",
+"id": "5405169",
+"title": "Director, Engineering \u2013 Monetization (Agent & Broker)",
+"location": "Remote (United States); Seattle",
+"remote": true,
+"url": "https://wellfound.com/jobs/5405169-director-engineering-monetization-agent-broker",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$238k \u2013 $401k",
+"no_sponsor": false
+},
 {
 "company": "Zillow",
 "id": "5392695",
@@ -99937,50 +99952,6 @@
 "url": "https://wellfound.com/jobs/5193607-sales-manager-major-market-rentals",
 "posted": "2026-11-16T00:00:00Z",
 "pay": "$98k \u2013 $166k",
-"no_sponsor": false
-},
-{
-"company": "Zillow",
-"id": "5193271",
-"title": "Principal Product Manager, Workflow Automation",
-"location": "Remote (United States); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5193271-principal-product-manager-workflow-automation",
-"posted": "2026-11-17T00:00:00Z",
-"pay": "$173k \u2013 $290k",
-"no_sponsor": false
-},
-{
-"company": "Zillow",
-"id": "5176856",
-"title": "Director, Software Engineering, Big Data",
-"location": "Remote (United States); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5176856-director-software-engineering-big-data",
-"posted": "2026-11-21T00:00:00Z",
-"pay": "$238k \u2013 $401k",
-"no_sponsor": false
-},
-{
-"company": "Zillow",
-"id": "5176797",
-"title": "Customer Success Manager",
-"location": "Remote (Massachusetts, United States); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5176797-customer-success-manager",
-"posted": "2026-11-23T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Zillow",
-"id": "5163637",
-"title": "Senior Product Designer, Home Details Page",
-"location": "Remote (United States); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5163637-senior-product-designer-home-details-page",
-"posted": "2026-11-24T00:00:00Z",
-"pay": "$144k \u2013 $242k",
 "no_sponsor": false
 }
 ]
