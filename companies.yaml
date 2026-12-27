@@ -255,7 +255,7 @@ companies:
     ats: ashby
     slug: arena
   Arga Labs:
-    ats: yc
+    ats: ashby
     slug: arga-labs
   Arista Networks:
     ats: smartrecruiters
@@ -492,8 +492,12 @@ companies:
     ats: ashby
     slug: build-ai
   BukuWarung:
-    ats: yc
-    slug: bukuwarung
+    ats: page
+    url: https://careers.kula.ai/bukuwarung
+    render: false
+    link: careers\.kula\.ai/bukuwarung/\d+
+    strip: ^\d+\s+
+    default_location: Indonesia
   BusinessOnBot:
     ats: yc
     slug: businessonbot
@@ -594,10 +598,6 @@ companies:
   Chalk:
     ats: ashby
     slug: chalk
-  Chargebee:
-    ats: page
-    url: https://jobs.chargebee.com/search/?q=&sortColumn=referencedate&sortDirection=desc
-    block: class="jobTitle visible-phone">(.*?)</span></span>
   Charta Health:
     ats: ashby
     slug: chartahealth
@@ -703,8 +703,10 @@ companies:
     ats: yc
     slug: combinely
   Comet:
-    ats: greenhouse
-    slug: comet
+    ats: page
+    url: https://www.comet.com/site/about-us/careers/
+    heading: engineer|scientist|developer|manager
+    default_location: Remote
   Commonwealth Fusion Systems:
     ats: lever
     slug: cfsenergy
@@ -1771,8 +1773,8 @@ companies:
     block: class="title-section"[^>]*>(.*?)View and Apply
     default_location: Bengaluru, India
   Lokal:
-    ats: yc
-    slug: lokal
+    ats: workable
+    slug: lokal-app
   Loops:
     ats: yc
     slug: loops
@@ -1824,7 +1826,7 @@ companies:
     link: /careers/[\w-]+$
     default_location: Bengaluru, India
   MarqVision:
-    ats: greenhouse
+    ats: gem
     slug: marqvision
   Marvell:
     ats: workday
@@ -2511,8 +2513,10 @@ companies:
     ats: yc
     slug: raven
   Raycast:
-    ats: yc
-    slug: raycast
+    ats: page
+    url: https://www.raycast.com/careers
+    link: raycast\.com/careers/[a-z0-9-]+$
+    default_location: Remote - Europe
   Razorpay:
     ats: greenhouse
     slug: razorpaysoftwareprivatelimited
@@ -2617,8 +2621,10 @@ companies:
     ats: yc
     slug: rivia-ai
   Roark:
-    ats: yc
-    slug: roark
+    ats: page
+    url: https://roark.ai/careers
+    link: roark\.ai/careers/[a-z0-9-]+$
+    default_location: San Francisco, CA
   Robinhood:
     ats: greenhouse
     slug: robinhood
@@ -2626,8 +2632,10 @@ companies:
     ats: greenhouse
     slug: roblox
   Robocurve:
-    ats: yc
-    slug: robocurve
+    ats: page
+    url: https://robocurve.org/careers/
+    link: robocurve\.org/careers/[a-z0-9-]+/
+    default_location: San Francisco, CA
   Rogo:
     ats: ashby
     slug: rogo
@@ -2635,8 +2643,8 @@ companies:
     ats: ashby
     slug: rollstack
   Rose Rocket:
-    ats: yc
-    slug: rose-rocket
+    ats: ashby
+    slug: Rose Rocket
   Rowboat Labs:
     ats: yc
     slug: rowboat-labs
@@ -2750,9 +2758,6 @@ companies:
   ServiceNow:
     ats: smartrecruiters
     slug: servicenow
-  SFOX:
-    ats: greenhouse
-    slug: sfox
   Shaped:
     ats: smartrecruiters
     slug: shaped
@@ -2786,14 +2791,13 @@ companies:
     slug: simile
   Simplismart:
     ats: json
-    url: https://api.pyjamahr.com/api/career/jobs/?company_slug=simplismart
-    page_param: page
-    items: results
+    url: https://simplismarttech.keka.com/careers/api/embedjobs/default/active/b237ba03-bfe0-4a0c-b767-fde11970db07
+    items: ''
     id: id
     title: title
-    location: location
+    location: jobLocations.0.city
     default_location: Bengaluru, India
-    link: https://jobs.pyjamahr.com/simplismart?job_uuid={slug}-{id}
+    link: https://simplismarttech.keka.com/careers/jobdetails/{id}
   SiPhox Health:
     ats: yc
     slug: siphox-health
@@ -3276,8 +3280,8 @@ companies:
     ats: ashby
     slug: versemedical
   Verto:
-    ats: yc
-    slug: vertofx
+    ats: ashby
+    slug: verto
   Veryfi:
     ats: yc
     slug: veryfi-inc
@@ -3491,13 +3495,6 @@ companies:
     title: name
     location: location.name
     link: url_comeet_hosted_page
-  Zepto:
-    ats: page
-    url: https://zepto.darwinbox.in/ms/candidatev2/main/careers/allJobs
-    render: true
-    wait_ms: 4000
-    block: class="title-section"[^>]*>(.*?)View and Apply
-    default_location: Bengaluru, India
   zeroheight:
     ats: yc
     slug: zeroheight
@@ -3520,8 +3517,8 @@ companies:
     ats: greenhouse
     slug: zscaler
   Zus Health:
-    ats: lever
-    slug: zushealth
+    ats: ashby
+    slug: zus-health
   Zymbly:
     ats: yc
     slug: zymbly
@@ -3863,6 +3860,9 @@ unresolved:
 - microsandbox
 - Isorun
 - Arker
+- Chargebee
+- Zepto
+- SFOX
 linkedin_ids:
   Adalat AI: 97202698
   Adnoxy: 105613518
