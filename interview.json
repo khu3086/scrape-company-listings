@@ -738,6 +738,76 @@
    "who": "Nutanix MTS-2",
    "link": null,
    "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Fibonacci trees: T_0 is empty, T_1 is one node, T_n is a root with T_(n-2) as left child and T_(n-1) as right child. Nodes are numbered in DFS pre-order. Given order n and nodes s and e, return the shortest path as moves U / L / R, e.g. fibPath(5, 3, 7) = \"UURLR\".",
+   "who": "Databricks SDE-2",
+   "link": "https://leetcode.com/discuss/post/7614788/databricks-sde-ii-interview-experience-b-6n8v/",
+   "note": "The examples number nodes from 0. Precompute subtree sizes (Fibonacci-like), then use them to locate s and e without building the tree."
+  },
+  {
+   "c": "dsa",
+   "q": "Follow-up to Fibonacci trees: what changes in the solution if the nodes are numbered in in-order instead of pre-order?",
+   "who": "Databricks SDE-2",
+   "link": "https://leetcode.com/discuss/post/7614788/databricks-sde-ii-interview-experience-b-6n8v/",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Given an ordered list of ALLOW / DENY rules (single IPs or CIDR blocks like 192.168.100.0/24), implement access_ok(rules, ip). Also print the index of the rule that decided it; deny if no rule matches.",
+   "who": "Databricks SDE-2",
+   "link": "https://leetcode.com/discuss/post/7614788/databricks-sde-ii-interview-experience-b-6n8v/",
+   "note": "Candidate converted each CIDR to a numeric start-end range (64-bit integers) and checked whether the IP falls inside."
+  },
+  {
+   "c": "dsa",
+   "q": "Design Tic Tac Toe on an n x m board where k consecutive tokens win. Follow-up: an is_robot flag that lets an AI player make random moves.",
+   "who": "Databricks SDE-2",
+   "link": "https://leetcode.com/discuss/post/7614788/databricks-sde-ii-interview-experience-b-6n8v/",
+   "note": null
+  },
+  {
+   "c": "be",
+   "q": "LLD: given a StorageClient with getFileSize(uri) and fetch(uri, offset, length, buffer), design a CachedFile class that serves arbitrary start-end reads of a remote file, makes repeated reads fast and minimizes network calls.",
+   "who": "Databricks SDE-2",
+   "link": "https://leetcode.com/discuss/post/7614788/databricks-sde-ii-interview-experience-b-6n8v/",
+   "note": "Candidate split the file into fixed-size chunks cached on disk, fetched each chunk only once, and used a thread pool for parallel fetches. Discussed duplicate chunk fetches across threads and failure scenarios."
+  },
+  {
+   "c": "beh",
+   "q": "Team matching: several rounds with different hiring managers, with common leadership questions and past-scenario questions.",
+   "who": "Databricks SDE-2",
+   "link": "https://leetcode.com/discuss/post/7614788/databricks-sde-ii-interview-experience-b-6n8v/",
+   "note": null
+  },
+  {
+   "c": "dsa",
+   "q": "Implement SluggishArray: map(fn) registers a function to apply to every element (calls can be chained), and getIndexOf(value) returns the index of value as if all mapped functions had been applied.",
+   "who": "Databricks L5",
+   "link": "https://leetcode.com/discuss/post/4254781/databricks-india-interview-experience-l5-lf3b/",
+   "note": "Fully working code expected, then list all the test cases you can think of (candidate missed an important one)."
+  },
+  {
+   "c": "dsa",
+   "q": "Follow-up to SluggishArray: do only the work needed to find the first match. For [1,2,3,2] with map(x*2), getIndexOf(4) should apply the function only up to index 1.",
+   "who": "Databricks L5",
+   "link": "https://leetcode.com/discuss/post/4254781/databricks-india-interview-experience-l5-lf3b/",
+   "note": "Lazy evaluation: store the functions and apply them element by element, stopping at the first match."
+  },
+  {
+   "c": "dsa",
+   "q": "Given a DAG as parent-to-children edges, process it level by level starting from the nodes with 0 children. Return all nodes that were the only one executed at their level.",
+   "who": "Databricks L5",
+   "link": "https://leetcode.com/discuss/post/4254781/databricks-india-interview-experience-l5-lf3b/",
+   "note": "Invert the DAG, then BFS topological sort. Fully working code expected; candidate ran out of time to add a visited set to the inversion step."
+  },
+  {
+   "c": "be",
+   "q": "Web crawler: given a starting page and a max depth, crawl using provided functions that fetch a page's HTML and extract its URLs. Start single-threaded, explain how you know multi-threading would help, then write the multi-threaded version.",
+   "who": "Databricks L5",
+   "link": "https://leetcode.com/discuss/post/4254781/databricks-india-interview-experience-l5-lf3b/",
+   "note": "Algorithm design round, fully working code not required. Candidate used BFS; pages can be handled independently and threads sit idle waiting on fetches, so parallel threads help."
   }
  ],
  "loops": [
@@ -910,6 +980,32 @@
     "Techno-managerial / hiring manager: project deep dive, OS fundamentals, quick DSA, behavioral"
    ],
    "out": "No trick LeetCode Hards: the loop tests real-world systems, OS internals and debugging."
+  },
+  {
+   "co": "Databricks: SDE-2",
+   "meta": "Verdict pending · posted Feb 2026",
+   "link": "https://leetcode.com/discuss/post/7614788/databricks-sde-ii-interview-experience-b-6n8v/",
+   "rounds": [
+    "Technical screen: shortest path between two nodes in a Fibonacci tree, with an in-order follow-up",
+    "DSA: IP allow / deny rules with CIDR blocks",
+    "DSA: Tic Tac Toe on an n x m board with k in a row, random-move robot follow-up",
+    "LLD: CachedFile class over a remote storage client",
+    "Team matching: multiple hiring managers, leadership and past-scenario questions"
+   ],
+   "out": "Applied on the careers site via LinkedIn; a recruiter reached out a couple of days later. The LLD round went into concurrency, caching and failure trade-offs."
+  },
+  {
+   "co": "Databricks: L5 (India)",
+   "meta": "Rejected after round 3 · 6 YOE · posted Nov 2023",
+   "link": "https://leetcode.com/discuss/post/4254781/databricks-india-interview-experience-l5-lf3b/",
+   "rounds": [
+    "Coding: SluggishArray with lazy map and getIndexOf, fully working code",
+    "Coding: topological sort on an inverted DAG, find nodes that run alone at their level",
+    "Algorithm design: web crawler with max depth, single-threaded then multi-threaded",
+    "System design (HLD): planned, not reached",
+    "Hiring manager: planned, not reached"
+   ],
+   "out": "Rejected after the first three rounds, no reason given. Coding rounds want fully working code, and you're asked to list test cases."
   }
  ],
  "prep": [
