@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-27T20:44:06Z",
+"last_run": "2026-12-27T23:53:09Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -4192,6 +4192,7 @@
 "Block:5517097008",
 "Bloomberg:5265280",
 "Bloomerang:5044310",
+"BluCypher:5389352",
 "Blue Origin:R76430",
 "BlueVoyant:4840069",
 "BlueVoyant:5130854",
@@ -21805,6 +21806,7 @@
 "LangChain:f07c1416-f126-4925-8606-5dd7c5a90f6f",
 "LangChain:f5217646-e988-4060-8363-49ab93ba9fe4",
 "LangChain:f71210f9-12e1-4726-88b9-ebafa194d5b2",
+"LangChain:f7ac2b20-e069-420c-89a3-3e17efe1483b",
 "LangChain:f7de4819-e7aa-4dfb-9acd-8b81ad8caf2c",
 "LangChain:faeb56fd-e7d6-47d6-babe-e35315969206",
 "LangChain:fc868832-3865-4f4a-8222-33422a7d3d96",
@@ -25911,6 +25913,7 @@
 "NVIDIA:JR2032252",
 "NVIDIA:JR2032305",
 "NVIDIA:JR2032376",
+"NYB.AI:5389577",
 "Naijaluxemart:4632591",
 "Naijaluxemart:4662932",
 "Namespace Labs:168f6c0b-a28c-4b04-9432-228a297aeedc",
@@ -37769,6 +37772,7 @@
 "UGLYCASH - BEST FRIEND FINANCE:4829582",
 "UGLYCASH - BEST FRIEND FINANCE:5159761",
 "ULOOK Technologies:4851929",
+"USAI:5314850",
 "USAI:5314852",
 "USAI:5314958",
 "USAI:5314963",
@@ -43694,7 +43698,7 @@
 ],
 "wellfound_companies": {
 "360dialog": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "360Dialog",
@@ -45234,7 +45238,7 @@
 ]
 },
 "ai-sales-2": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "aios-tech": {
@@ -46125,7 +46129,7 @@
 ]
 },
 "alpaca-health-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Alpaca Health",
@@ -49123,7 +49127,7 @@
 ]
 },
 "astoria-ai-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Astoria AI",
@@ -50038,7 +50042,7 @@
 ]
 },
 "big-leap-health": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Big Leap Health",
@@ -53718,7 +53722,7 @@
 ]
 },
 "citizenapp": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Citizen",
@@ -55099,7 +55103,7 @@
 "jobs": []
 },
 "commercehub-2": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "concurrencehq": {
@@ -55457,8 +55461,107 @@
 ]
 },
 "coreweave-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "CoreWeave",
+"id": "5430257",
+"title": "Software Developer Manager, AI Engineering",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5430257-software-developer-manager-ai-engineering",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$182k \u2013 $242k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5428579",
+"title": "Staff Technical Program Manager - Product Security",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5428579-staff-technical-program-manager-product-security",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$177k \u2013 $237k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5424240",
+"title": "Technical Deployment Lead East - Tiger Team",
+"location": "Lowell; Allentown; Lithia Springs; Chester; Kenilworth",
+"remote": false,
+"url": "https://wellfound.com/jobs/5424240-technical-deployment-lead-east-tiger-team",
+"posted": "2026-12-23T13:14:20Z",
+"pay": "$90k \u2013 $102k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5421364",
+"title": "Senior Business Systems Engineer - Demand & Supply Planning Systems",
+"location": "Sunnyvale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5421364-senior-business-systems-engineer-demand-supply-planning-systems",
+"posted": "2026-12-22T17:13:45Z",
+"pay": "$182k \u2013 $242k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5418100",
+"title": "Senior Security Engineer, OT Security Operations",
+"location": "Bellevue",
+"remote": false,
+"url": "https://wellfound.com/jobs/5418100-senior-security-engineer-ot-security-operations",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$134k \u2013 $179k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5418073",
+"title": "Staff Product Manager - Data Center Hardware Platforms",
+"location": "Sunnyvale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5418073-staff-product-manager-data-center-hardware-platforms",
+"posted": "2026-12-22T10:40:34Z",
+"pay": "$188k \u2013 $275k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5417204",
+"title": "Program Manager, Preconstruction - DC Provider",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5417204-program-manager-preconstruction-dc-provider",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$157k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5416303",
+"title": "Business Systems Engineer, PLM",
+"location": "Sunnyvale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5416303-business-systems-engineer-plm",
+"posted": "2026-12-21T15:06:31Z",
+"pay": "$182k \u2013 $242k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5412474",
+"title": "Senior Security Engineer, Production Engineering",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5412474-senior-security-engineer-production-engineering",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$182k \u2013 $242k",
+"no_sponsor": false
+},
 {
 "company": "CoreWeave",
 "id": "5408541",
@@ -55578,105 +55681,6 @@
 "url": "https://wellfound.com/jobs/5388895-account-executive-greenfield-chicago",
 "posted": "2026-12-17T15:07:07Z",
 "pay": "$187k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5386961",
-"title": "Staff Software Engineer, Security",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5386961-staff-software-engineer-security",
-"posted": "2026-12-18T15:26:45Z",
-"pay": "$207k \u2013 $275k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5386742",
-"title": "Program Manager, Preconstruction Self Development",
-"location": "New Jersey; Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/5386742-program-manager-preconstruction-self-development",
-"posted": "2026-12-18T11:33:09Z",
-"pay": "$177k \u2013 $237k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5386324",
-"title": "Analyst & Developer Relations Program Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5386324-analyst-developer-relations-program-manager",
-"posted": "2026-12-18T16:22:47Z",
-"pay": "$177k \u2013 $237k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5385362",
-"title": "Account Executive",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5385362-account-executive",
-"posted": "2026-12-17T15:06:53Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5382171",
-"title": "Senior Systems Engineer II, Facilities Command Center",
-"location": "Kenilworth",
-"remote": false,
-"url": "https://wellfound.com/jobs/5382171-senior-systems-engineer-ii-facilities-command-center",
-"posted": "2026-12-20T19:11:53Z",
-"pay": "$165k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5381992",
-"title": "Account Executive - Greenfield - Los Angeles",
-"location": "Los Angeles",
-"remote": false,
-"url": "https://wellfound.com/jobs/5381992-account-executive-greenfield-los-angeles",
-"posted": "2026-12-17T15:08:17Z",
-"pay": "$187k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5381877",
-"title": "Account Executive - Greenfield - Seattle",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5381877-account-executive-greenfield-seattle",
-"posted": "2026-12-17T15:08:31Z",
-"pay": "$187k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5381020",
-"title": "Chief of Staff, IaaS and Compute Architecture",
-"location": "Sunnyvale",
-"remote": false,
-"url": "https://wellfound.com/jobs/5381020-chief-of-staff-iaas-and-compute-architecture",
-"posted": "2026-12-17T16:13:26Z",
-"pay": "$182k \u2013 $242k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5380958",
-"title": "Senior Controls Systems Engineer, Facilities Command Center",
-"location": "Kenilworth",
-"remote": false,
-"url": "https://wellfound.com/jobs/5380958-senior-controls-systems-engineer-facilities-command-center",
-"posted": "2026-12-17T15:27:14Z",
-"pay": "$122k \u2013 $163k",
 "no_sponsor": false
 }
 ]
@@ -58889,8 +58893,41 @@
 "jobs": []
 },
 "dropbox": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "Dropbox",
+"id": "5426038",
+"title": "Backend Product Software Engineer, Product Trust",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5426038-backend-product-software-engineer-product-trust",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$163k \u2013 $248k",
+"no_sponsor": false
+},
+{
+"company": "Dropbox",
+"id": "5414641",
+"title": "Chief of Staff to CTO",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5414641-chief-of-staff-to-cto",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$154k \u2013 $234k",
+"no_sponsor": false
+},
+{
+"company": "Dropbox",
+"id": "5394437",
+"title": "Business Development Representative, DBX Agent Cloud",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5394437-business-development-representative-dbx-agent-cloud",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$81k \u2013 $124k",
+"no_sponsor": false
+},
 {
 "company": "Dropbox",
 "id": "5384117",
@@ -59077,39 +59114,6 @@
 "posted": "2026-12-03T00:00:00Z",
 "pay": "$127k \u2013 $194k",
 "no_sponsor": false
-},
-{
-"company": "Dropbox",
-"id": "5261801",
-"title": "Finance Transformation Project Manager, Order to Cash",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5261801-finance-transformation-project-manager-order-to-cash",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$104k \u2013 $158k",
-"no_sponsor": false
-},
-{
-"company": "Dropbox",
-"id": "5261333",
-"title": "Customer Success Business Operations Manager",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5261333-customer-success-business-operations-manager",
-"posted": "2026-12-04T00:00:00Z",
-"pay": "$127k \u2013 $194k",
-"no_sponsor": false
-},
-{
-"company": "Dropbox",
-"id": "5260016",
-"title": "Senior Business Development Manager",
-"location": "Remote (San Francisco, California); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5260016-senior-business-development-manager",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$210k \u2013 $285k",
-"no_sponsor": false
 }
 ]
 },
@@ -59207,7 +59211,7 @@
 ]
 },
 "earnin": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "EarnIn",
@@ -60078,7 +60082,7 @@
 "jobs": []
 },
 "embedding-vc": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Embedding VC",
@@ -61428,7 +61432,7 @@
 ]
 },
 "fictiv": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "fieldguide": {
@@ -61657,7 +61661,7 @@
 ]
 },
 "figma-com": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Figma",
@@ -63699,7 +63703,7 @@
 ]
 },
 "garner-health": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Garner Health",
@@ -65101,11 +65105,11 @@
 "jobs": []
 },
 "gomotive": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "google": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Google",
@@ -65761,20 +65765,8 @@
 ]
 },
 "greedygame": {
-"fetched": "2026-12-26",
-"jobs": [
-{
-"company": "GreedyGame",
-"id": "4897418",
-"title": "Fullstack Engineer",
-"location": "Bengaluru",
-"remote": false,
-"url": "https://wellfound.com/jobs/4897418-fullstack-engineer",
-"posted": "2026-10-27T04:39:45Z",
-"pay": "",
-"no_sponsor": false
-}
-]
+"fetched": "2026-12-27",
+"jobs": []
 },
 "green-usd": {
 "fetched": "2026-12-27",
@@ -66331,7 +66323,7 @@
 ]
 },
 "hashi-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "hexmodal-technologies-1": {
@@ -68869,7 +68861,7 @@
 "jobs": []
 },
 "kitab": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Kitab",
@@ -70265,7 +70257,7 @@
 ]
 },
 "leaflink": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "leantaas": {
@@ -70273,7 +70265,7 @@
 "jobs": []
 },
 "learntube-ai": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "LearnTube.ai (backed by Google)",
@@ -70922,7 +70914,7 @@
 "jobs": []
 },
 "livelyhsa": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "liveramp": {
@@ -73616,7 +73608,7 @@
 ]
 },
 "metriport-2": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Metriport",
@@ -73764,7 +73756,7 @@
 ]
 },
 "metropolistech": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "microcom-technologies-1": {
@@ -74551,7 +74543,7 @@
 ]
 },
 "moab-3": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "mochi-health": {
@@ -76163,7 +76155,7 @@
 ]
 },
 "netskope": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Netskope",
@@ -76388,7 +76380,7 @@
 ]
 },
 "new-york-times": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "The New York Times",
@@ -76498,28 +76490,6 @@
 "url": "https://wellfound.com/jobs/4973935-senior-analytics-engineer-people-data-and-insights",
 "posted": "2026-11-02T16:31:54Z",
 "pay": "$160k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "The New York Times",
-"id": "4914924",
-"title": "Engineering Manager, Analytics Data Products",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4914924-engineering-manager-analytics-data-products",
-"posted": "2026-10-27T12:26:31Z",
-"pay": "$160k \u2013 $190k",
-"no_sponsor": false
-},
-{
-"company": "The New York Times",
-"id": "4899130",
-"title": "Technical Product Manager II, Content Data Products",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4899130-technical-product-manager-ii-content-data-products",
-"posted": "2026-10-27T09:40:06Z",
-"pay": "$120k \u2013 $142k",
 "no_sponsor": false
 }
 ]
@@ -80669,8 +80639,63 @@
 ]
 },
 "pinterest": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "Pinterest",
+"id": "5423084",
+"title": "Manager II, Engineering \u2013 Conversion Ingestion",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5423084-manager-ii-engineering-conversion-ingestion",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$208k \u2013 $364k",
+"no_sponsor": false
+},
+{
+"company": "Pinterest",
+"id": "5422314",
+"title": "Manager II, Engineering \u2013 Conversion Ingestion",
+"location": "Remote (San Francisco, California); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5422314-manager-ii-engineering-conversion-ingestion",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$208k \u2013 $364k",
+"no_sponsor": false
+},
+{
+"company": "Pinterest",
+"id": "5413827",
+"title": "Manager II, Engineering \u2013 Conversion Ingestion",
+"location": "Palo Alto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5413827-manager-ii-engineering-conversion-ingestion",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$208k \u2013 $364k",
+"no_sponsor": false
+},
+{
+"company": "Pinterest",
+"id": "5398189",
+"title": "Staff Machine Learning Engineer, Content Understanding",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5398189-staff-machine-learning-engineer-content-understanding",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$189k \u2013 $389k",
+"no_sponsor": false
+},
+{
+"company": "Pinterest",
+"id": "5397736",
+"title": "Marketing Operations Manager (tvScientific)",
+"location": "Remote (San Francisco, California); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5397736-marketing-operations-manager-tvscientific",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$115k \u2013 $202k",
+"no_sponsor": false
+},
 {
 "company": "Pinterest",
 "id": "5387965",
@@ -80835,66 +80860,11 @@
 "posted": "2026-12-03T00:00:00Z",
 "pay": "$189k \u2013 $389k",
 "no_sponsor": false
-},
-{
-"company": "Pinterest",
-"id": "5290799",
-"title": "Sr. Software Engineer, Big Data, tvScientific",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5290799-sr-software-engineer-big-data-tvscientific",
-"posted": "2026-12-08T14:20:39Z",
-"pay": "$183k \u2013 $320k",
-"no_sponsor": false
-},
-{
-"company": "Pinterest",
-"id": "5290749",
-"title": "Principal Machine Learning Engineer, Ads Quality",
-"location": "Remote (Palo Alto, California); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5290749-principal-machine-learning-engineer-ads-quality",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$285k \u2013 $499k",
-"no_sponsor": false
-},
-{
-"company": "Pinterest",
-"id": "5281690",
-"title": "Sr. Industry Manager, Food",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5281690-sr-industry-manager-food",
-"posted": "2026-12-03T11:51:09Z",
-"pay": "$148k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "Pinterest",
-"id": "5279743",
-"title": "Staff Product Manager, Privacy",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5279743-staff-product-manager-privacy",
-"posted": "2026-12-01T00:00:00Z",
-"pay": "$164k \u2013 $339k",
-"no_sponsor": false
-},
-{
-"company": "Pinterest",
-"id": "5275000",
-"title": "Software Engineer Intern, AI Enablement (USA)",
-"location": "Remote (San Francisco, California, Seattle, Washington); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5275000-software-engineer-intern-ai-enablement-usa",
-"posted": "2026-12-07T12:07:52Z",
-"pay": "$8k \u2013 $11k",
-"no_sponsor": false
 }
 ]
 },
 "platform-science": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "plato-so": {
@@ -81427,7 +81397,7 @@
 ]
 },
 "poulina": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Poulina",
@@ -82341,7 +82311,7 @@
 ]
 },
 "quixta": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Quixta",
@@ -87444,7 +87414,7 @@
 ]
 },
 "singlestore": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "siro-ai": {
@@ -92014,7 +91984,7 @@
 ]
 },
 "tenvyro-tech": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Tenvyro Tech",
@@ -93475,7 +93445,7 @@
 ]
 },
 "toggleglobal": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Toggle",
@@ -94564,7 +94534,7 @@
 ]
 },
 "trunk-tools": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Trunk Tools",
@@ -94591,7 +94561,7 @@
 ]
 },
 "tulip-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Tulip Interfaces",
@@ -95598,225 +95568,225 @@
 ]
 },
 "vanguard-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Vanguard",
-"id": "5369421",
-"title": "Chief of Staff, Chief Information Security Officer",
-"location": "Malvern",
-"remote": false,
-"url": "https://wellfound.com/jobs/5369421-chief-of-staff-chief-information-security-officer",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5365730",
-"title": "Manager, IT Delivery \u2013 IAM/IGA Engineering",
-"location": "Remote (Malvern, Pennsylvania); Schuylkill County",
-"remote": true,
-"url": "https://wellfound.com/jobs/5365730-manager-it-delivery-iam-iga-engineering",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5362786",
-"title": "Product Manager, Specialist",
-"location": "Remote (Malvern, Pennsylvania); Schuylkill County",
-"remote": true,
-"url": "https://wellfound.com/jobs/5362786-product-manager-specialist",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5359317",
-"title": "Manager, IT Delivery \u2013 IAM/IGA Engineering",
+"id": "5430558",
+"title": "Data Analyst, Specialist",
 "location": "Dallas",
 "remote": false,
-"url": "https://wellfound.com/jobs/5359317-manager-it-delivery-iam-iga-engineering",
-"posted": "2026-12-11T00:00:00Z",
+"url": "https://wellfound.com/jobs/5430558-data-analyst-specialist",
+"posted": "2026-12-16T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Vanguard",
-"id": "5358095",
-"title": "Portfolio Control Equity Project Manager",
-"location": "Malvern",
-"remote": false,
-"url": "https://wellfound.com/jobs/5358095-portfolio-control-equity-project-manager",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5353724",
-"title": "Market Director \u2013 Large Market RIA, New England",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5353724-market-director-large-market-ria-new-england",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5353679",
-"title": "Full Stack Engineer - III",
-"location": "Malvern",
-"remote": false,
-"url": "https://wellfound.com/jobs/5353679-full-stack-engineer-iii",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5352559",
-"title": "Full Stack Engineer - III",
-"location": "Charlotte",
-"remote": false,
-"url": "https://wellfound.com/jobs/5352559-full-stack-engineer-iii",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5352217",
-"title": "Network Engineering Automation",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5352217-network-engineering-automation",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5351450",
-"title": "Market Director \u2013 Large Market RIA, New England",
-"location": "Concord",
-"remote": false,
-"url": "https://wellfound.com/jobs/5351450-market-director-large-market-ria-new-england",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5343299",
-"title": "Data Scientist, Specialist",
-"location": "Charlotte",
-"remote": false,
-"url": "https://wellfound.com/jobs/5343299-data-scientist-specialist",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5342412",
-"title": "Product Manager, Specialist",
+"id": "5429971",
+"title": "Data Engineer, Specialist",
 "location": "Scottsdale",
 "remote": false,
-"url": "https://wellfound.com/jobs/5342412-product-manager-specialist",
-"posted": "2026-12-10T00:00:00Z",
+"url": "https://wellfound.com/jobs/5429971-data-engineer-specialist",
+"posted": "2026-12-18T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Vanguard",
-"id": "5339398",
-"title": "Network Engineering Automation",
-"location": "Remote (Pennsylvania, United States); Schuylkill County",
-"remote": true,
-"url": "https://wellfound.com/jobs/5339398-network-engineering-automation",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5337309",
-"title": "Data Engineer Specialist (AWS)",
-"location": "Remote (Malvern, Pennsylvania); Schuylkill County",
-"remote": true,
-"url": "https://wellfound.com/jobs/5337309-data-engineer-specialist-aws",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5336874",
-"title": "AI/ML Engineer",
-"location": "Remote (Malvern, Pennsylvania); Schuylkill County",
-"remote": true,
-"url": "https://wellfound.com/jobs/5336874-ai-ml-engineer",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5334872",
-"title": "Kubernetes Platform Junior Engineer",
-"location": "Malvern",
-"remote": false,
-"url": "https://wellfound.com/jobs/5334872-kubernetes-platform-junior-engineer",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5334722",
-"title": "Data Scientist, Specialist",
-"location": "Malvern",
-"remote": false,
-"url": "https://wellfound.com/jobs/5334722-data-scientist-specialist",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5333643",
-"title": "Technical Project Manager",
-"location": "Malvern",
-"remote": false,
-"url": "https://wellfound.com/jobs/5333643-technical-project-manager",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Vanguard",
-"id": "5333134",
-"title": "Network Engineering Automation",
+"id": "5429248",
+"title": "Full Stack Technical Lead (AWS/Java)",
 "location": "Charlotte",
 "remote": false,
-"url": "https://wellfound.com/jobs/5333134-network-engineering-automation",
-"posted": "2026-12-10T00:00:00Z",
+"url": "https://wellfound.com/jobs/5429248-full-stack-technical-lead-aws-java",
+"posted": "2026-12-19T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Vanguard",
-"id": "5332960",
-"title": "Data Product Manager, Participant Financial Success",
-"location": "Remote (Charlotte, North Carolina); Schuylkill County",
+"id": "5427850",
+"title": "Business Project Manager, Specialist",
+"location": "Malvern",
+"remote": false,
+"url": "https://wellfound.com/jobs/5427850-business-project-manager-specialist",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5426868",
+"title": "Data Engineer, Specialist",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/5426868-data-engineer-specialist",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5423987",
+"title": "Senior Developer",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/5423987-senior-developer",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5423834",
+"title": "Sales Executive",
+"location": "Remote (Malvern, Pennsylvania); Pennsylvania",
 "remote": true,
-"url": "https://wellfound.com/jobs/5332960-data-product-manager-participant-financial-success",
-"posted": "2026-12-10T00:00:00Z",
+"url": "https://wellfound.com/jobs/5423834-sales-executive",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5423083",
+"title": "Lead AI Engineer",
+"location": "Malvern",
+"remote": false,
+"url": "https://wellfound.com/jobs/5423083-lead-ai-engineer",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5422667",
+"title": "AI Engineer",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/5422667-ai-engineer",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5422186",
+"title": "College to Corporate IT Internship - Technical Product Manager",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5422186-college-to-corporate-it-internship-technical-product-manager",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5420552",
+"title": "Institutional Sales Executive - Small Market",
+"location": "Scottsdale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5420552-institutional-sales-executive-small-market",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5418148",
+"title": "Data Engineer, Specialist",
+"location": "Remote (Malvern, Pennsylvania); Pennsylvania",
+"remote": true,
+"url": "https://wellfound.com/jobs/5418148-data-engineer-specialist",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5417034",
+"title": "Lead AI Engineer",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/5417034-lead-ai-engineer",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5416270",
+"title": "College to Corporate IT Internship - Technical Product Manager",
+"location": "Remote (Malvern, Pennsylvania); Pennsylvania",
+"remote": true,
+"url": "https://wellfound.com/jobs/5416270-college-to-corporate-it-internship-technical-product-manager",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5414853",
+"title": "Product Manager, Senior Specialist",
+"location": "Malvern",
+"remote": false,
+"url": "https://wellfound.com/jobs/5414853-product-manager-senior-specialist",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5412926",
+"title": "AI Engineer",
+"location": "Remote (Malvern, Pennsylvania); Pennsylvania",
+"remote": true,
+"url": "https://wellfound.com/jobs/5412926-ai-engineer",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5408197",
+"title": "Senior Full Stack Engineer",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/5408197-senior-full-stack-engineer",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5406048",
+"title": "Product Manager, Senior Specialist",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/5406048-product-manager-senior-specialist",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5403155",
+"title": "Institutional Sales Executive - Small Market",
+"location": "Remote (Malvern, Pennsylvania); Pennsylvania",
+"remote": true,
+"url": "https://wellfound.com/jobs/5403155-institutional-sales-executive-small-market",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Vanguard",
+"id": "5403010",
+"title": "Senior Data Engineering Manager - Advice & Wealth Management",
+"location": "Charlotte",
+"remote": false,
+"url": "https://wellfound.com/jobs/5403010-senior-data-engineering-manager-advice-wealth-management",
+"posted": "2026-12-19T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -98086,7 +98056,7 @@
 ]
 },
 "watney-robotics": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Watney Robotics",
@@ -99485,7 +99455,7 @@
 ]
 },
 "yipitdata": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "YipitData",
@@ -99836,7 +99806,7 @@
 ]
 },
 "zaniaai": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Zania",
