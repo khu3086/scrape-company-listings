@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-27T08:11:15Z",
+"last_run": "2026-12-27T11:18:31Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -4293,6 +4293,7 @@
 "Botsync:4670274",
 "Bounce:4387655",
 "Braintrust Data:5207950",
+"Braintrust Data:5410430",
 "Braintrust:0a099dbd-0972-426c-ba10-fc280135de43",
 "Braintrust:0dd5a2cc-ad52-491a-a77a-777454ad12da",
 "Braintrust:103dc439-307b-4fa7-9c40-efd19d457653",
@@ -9256,6 +9257,7 @@
 "DeepL:7c913163-e90d-4ef7-bfaf-99e89af41dec",
 "DeepL:b4166ee6-5fab-4d97-afd2-7d2f3d29848f",
 "DeepL:fb25de9d-3b6f-4c5f-8b33-41aba66ba997",
+"DeepLumina:5389740",
 "DeepRunner:4092833",
 "Deepgram:1278975c-e0d8-45be-82dd-8d0d1f2774e5",
 "Deepgram:1645ceac-3ef9-45ba-8386-49c7c43b14f0",
@@ -17493,6 +17495,7 @@
 "IBM:858f72dd0c6dedf437350a1c5ff0d82274ad78a3e66553bd20f50322c017314d",
 "IBM:858fc45e990771ce50f962fe863450ba66a99d155ced62e051467d40dee2ce15",
 "IBM:85918bc1220e780507afd7ac2b1d62995b2dc294b461dc65fce0957f567eaa78",
+"IBM:859a9b142099aa5c5d23ee77b1b3d342f789ab882d89fe51a5d09caf0f445f09",
 "IBM:85a5c842f5d4e438212d74cbe5f11934fd7a550c0dcdc44181aee3adc2bf1485",
 "IBM:85c9b020adc747f8f3d70ee85ed9eeebecb7abe3d2abcb65bf74b1545b831cc7",
 "IBM:863cf2ee6114add294249206cf3be7a7ab1ad0ba6d0dafe21909d9b7cee51b34",
@@ -31971,6 +31974,7 @@
 "Rippling:2d295b7b-d8d4-4358-8149-0718d33c677c",
 "Rippling:2fb83da9-3f6f-4253-8c70-5edf8f663b86",
 "Rippling:30ecc735-369a-429f-8df5-585b1516cef7",
+"Rippling:3151b598-1767-4602-84e9-777d67868c92",
 "Rippling:32503612-d702-4274-bab0-127c2196f683",
 "Rippling:348cb132-86ec-4e93-9010-6a9114bf1eb2",
 "Rippling:34c9af5f-e70c-4923-95db-31524cbb665a",
@@ -32012,6 +32016,7 @@
 "Rippling:742ae211-c34b-4eb1-b33f-ffb327f88112",
 "Rippling:75ca1554-7a93-4c72-9842-aaca854c5bf6",
 "Rippling:76af5c78-5db5-4104-8916-f3f216f1a607",
+"Rippling:77396877-0339-4c92-930a-d35f4ddc074f",
 "Rippling:77f68cc2-5bf9-4748-9643-aef46aa2ea53",
 "Rippling:78904b0c-6ae7-4f2e-a985-52461d4699c0",
 "Rippling:7933da5c-86a8-4ec9-8974-e69e5ed2d76d",
@@ -45326,7 +45331,7 @@
 ]
 },
 "aiplanethub": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "AI Planet",
@@ -48331,7 +48336,7 @@
 ]
 },
 "artemis-18": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Artemis",
@@ -48789,7 +48794,7 @@
 ]
 },
 "assemblyai-1": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "AssemblyAI",
@@ -49432,7 +49437,7 @@
 ]
 },
 "awear-ai": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "azx-2": {
@@ -49452,7 +49457,7 @@
 ]
 },
 "basis-36": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Basis AI",
@@ -49574,22 +49579,11 @@
 "posted": "2026-11-17T00:34:13Z",
 "pay": "$130k \u2013 $210k",
 "no_sponsor": false
-},
-{
-"company": "Basis AI",
-"id": "4897762",
-"title": "Deal Desk Lead",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4897762-deal-desk-lead",
-"posted": "2026-10-27T23:33:57Z",
-"pay": "$130k \u2013 $210k",
-"no_sponsor": false
 }
 ]
 },
 "bask-health": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Bask Health",
@@ -51174,7 +51168,7 @@
 "jobs": []
 },
 "briidgeone": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Briidge.one",
@@ -52165,7 +52159,7 @@
 ]
 },
 "carbon-direct-1": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "casca-3": {
@@ -54730,7 +54724,7 @@
 ]
 },
 "code-for-america": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Code for America",
@@ -55772,7 +55766,7 @@
 "jobs": []
 },
 "courier-health": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Courier Health",
@@ -56029,41 +56023,8 @@
 ]
 },
 "crossk-worldwide": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5143373",
-"title": "Co-Founder \u2013 Enterprise Technology Markets, Discovery, Commercialisation & Intelligence | Domain Leadership | Build, Productise & Scale",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5143373-co-founder-enterprise-technology-markets-discovery-commercialisation-intelligence-domain-leadership-build-productise-scale",
-"posted": "2026-12-22T21:18:19Z",
-"pay": "0.75% \u2013 1.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5377005",
-"title": "Co-Founder & Chief Operating Officer (COO) \u2013 Enterprise Delivery, Customer Success & Business Operations",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5377005-co-founder-chief-operating-officer-coo-enterprise-delivery-customer-success-business-operations",
-"posted": "2026-12-21T10:25:51Z",
-"pay": "0.75% \u2013 1.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5376899",
-"title": "Co-Founder & Chief Enterprise Architect (CEA) \u2013 Enterprise Integration, Middleware & Interoperability | TOGAF Certified | 15+ Years | Equity Only",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5376899-co-founder-chief-enterprise-architect-cea-enterprise-integration-middleware-interoperability-togaf-certified-15-years-equity-only",
-"posted": "2026-12-19T16:28:33Z",
-"pay": "0.75% \u2013 1.5%",
-"no_sponsor": false
-},
 {
 "company": "CROSSK - Creator of Whitebrinjal",
 "id": "5376884",
@@ -56071,19 +56032,30 @@
 "location": "Remote; Gurugram",
 "remote": true,
 "url": "https://wellfound.com/jobs/5376884-founding-mobile-application-architect-react-native-cross-platform-mobile-systems-on-device-ai-15-years-equity-only",
-"posted": "2026-12-19T14:26:00Z",
+"posted": "2026-12-26T16:37:13Z",
 "pay": "0.5% \u2013 1.0%",
 "no_sponsor": false
 },
 {
 "company": "CROSSK - Creator of Whitebrinjal",
-"id": "5376873",
-"title": "Co-Founder & Chief AI Officer \u2013 LLM Intelligence, Model Engineering & Optimization",
+"id": "5137755",
+"title": "Founding Frontend Developer Intern \u2013 React.js & TypeScript | Unpaid, Remote | Worldwide | Build a Real Product from Day One",
 "location": "Remote; Gurugram",
 "remote": true,
-"url": "https://wellfound.com/jobs/5376873-co-founder-chief-ai-officer-llm-intelligence-model-engineering-optimization",
-"posted": "2026-12-19T13:13:50Z",
-"pay": "1.0% \u2013 2.0%",
+"url": "https://wellfound.com/jobs/5137755-founding-frontend-developer-intern-react-js-typescript-unpaid-remote-worldwide-build-a-real-product-from-day-one",
+"posted": "2026-12-26T16:36:43Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "4824377",
+"title": "Founding Frontend Engineer - React.js & TypeScript | 10+ Years | Equity Only (Gurugram, Sector39)",
+"location": "Remote; Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/4824377-founding-frontend-engineer-react-js-typescript-10-years-equity-only-gurugram-sector39",
+"posted": "2026-12-26T16:35:20Z",
+"pay": "0.5% \u2013 1.0%",
 "no_sponsor": false
 },
 {
@@ -56093,8 +56065,162 @@
 "location": "Remote; Gurugram",
 "remote": true,
 "url": "https://wellfound.com/jobs/5376862-founding-backend-engineer-python-node-js-enterprise-platform-architecture-12-years-equity-only",
-"posted": "2026-12-19T12:26:41Z",
+"posted": "2026-12-26T16:34:43Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5101714",
+"title": "Executive Assistant to the Founder | Founder\u2019s Office, Executive Operations & AI Intelligence",
+"location": "Remote; Delhi; Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/5101714-executive-assistant-to-the-founder-founder-s-office-executive-operations-ai-intelligence",
+"posted": "2026-12-26T16:34:01Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5149801",
+"title": "Co-founder: Enterprise AI & Customer Intelligence Systems | Build, Integrate & Scale",
+"location": "Remote; Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/5149801-co-founder-enterprise-ai-customer-intelligence-systems-build-integrate-scale",
+"posted": "2026-12-26T16:33:14Z",
 "pay": "1.0% \u2013 2.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5149791",
+"title": "Co-founder: AI Systems & Intelligence Engineering | Build, Productise & Scale",
+"location": "Remote; Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/5149791-co-founder-ai-systems-intelligence-engineering-build-productise-scale",
+"posted": "2026-12-26T16:32:36Z",
+"pay": "1.0% \u2013 2.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "4849737",
+"title": "Co-founder, Market Intelligence, Research & Strategy | Market Thesis, Commercial Validation & Institutional Growth | Equity Only",
+"location": "Remote; Dubai; New York City; San Francisco; London; Mumbai; Bangalore Urban; Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/4849737-co-founder-market-intelligence-research-strategy-market-thesis-commercial-validation-institutional-growth-equity-only",
+"posted": "2026-12-26T16:31:28Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "4823699",
+"title": "Co-founder, Market Development & Ecosystem | GTM Engineering & Strategic Partnerships | Equity Only (Gurugram, Sector 39)",
+"location": "Remote; Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/4823699-co-founder-market-development-ecosystem-gtm-engineering-strategic-partnerships-equity-only-clone",
+"posted": "2026-12-26T16:29:57Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "4797093",
+"title": "Co-founder, Market Development & Ecosystem | GTM Engineering & Strategic Partnerships | Equity Only",
+"location": "Remote; Austin; Boston; Chicago; Dubai; Miami; New York City; Seattle; Toronto; Amsterdam; Washington; Bengaluru; Shanghai; Sydney; Delhi; Manila; Shenzhen; Hyderabad; Hangzhou; Guangzhou; Mumbai; Beijing; Dumaguete; San Francisco Bay Area; Hong Kong; Los Angeles County; Singapore; Abu Dhabi; Gurugram; Chennai; London",
+"remote": true,
+"url": "https://wellfound.com/jobs/4797093-co-founder-market-ecosystem-gtm-engineer-equity-only-clone",
+"posted": "2026-12-26T16:29:31Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5101783",
+"title": "Co-founder, Global Strategic Alliances & Enterprise Intelligence | North America Focus | Equity Only",
+"location": "Remote; Austin; Boston; New York City; Seattle; San Francisco; Vancouver; Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5101783-co-founder-global-strategic-alliances-enterprise-intelligence-equity-only-clone",
+"posted": "2026-12-26T16:28:50Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5101795",
+"title": "Co-founder, Global Strategic Alliances & Enterprise Intelligence | Middle East Focus | Equity Only",
+"location": "Remote; Dubai; Doha; Abu Dhabi; Manama; Riyadh; Jeddah; Muscat",
+"remote": true,
+"url": "https://wellfound.com/jobs/5101795-co-founder-global-strategic-alliances-enterprise-intelligence-north-america-focus-equity-only-clone",
+"posted": "2026-12-26T16:25:48Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5127121",
+"title": "Co-founder, Global Strategic Alliances & Enterprise Intelligence | Latin America Focus | Equity Only",
+"location": "Remote; Buenos Aires Province; Santiago; Bogota; Panama City; Mexico City; San Jose; Montevideo; S\u00e3o Paulo; Lima",
+"remote": true,
+"url": "https://wellfound.com/jobs/5127121-co-founder-global-strategic-alliances-enterprise-intelligence-north-america-focus-equity-only-clone",
+"posted": "2026-12-26T16:24:45Z",
+"pay": "1.0% \u2013 2.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5101791",
+"title": "Co-founder, Global Strategic Alliances & Enterprise Intelligence | Europe Focus | Equity Only",
+"location": "Remote; London; Amsterdam; Zurich; Paris; Berlin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5101791-co-founder-global-strategic-alliances-enterprise-intelligence-north-america-focus-equity-only-clone",
+"posted": "2026-12-26T16:24:03Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "4897612",
+"title": "Co-founder, Global Strategic Alliances & Enterprise Intelligence | Equity Only",
+"location": "Remote (Boston, Massachusetts, Dubai, United Arab Emirates, Hong Kong, New York City, New York, Singapore, San Francisco, California, London, Greater London, Toronto, Ontario, Amsterdam, Netherlands, Washington, United States, Paris, France, Zurich, Switzerland, Bengaluru, Karnataka, Tokyo, Japan, Geneva, Switzerland, Doha, Qatar, Abu Dhabi, United Arab Emirates, Mumbai, Maharashtra, San Francisco Bay Area, United States, New Delhi, India, Riyadh Province, Saudi Arabia, Gurugram, Haryana, Shanghai, China, Shenzhen, Guangdong, Hangzhou, Zhejiang, Guangzhou, Guangdong, Beijing, China, Hong Kong); Gurugram",
+"remote": true,
+"url": "https://wellfound.com/jobs/4897612-co-founder-global-strategic-alliances-enterprise-intelligence-equity-only",
+"posted": "2026-12-26T16:20:11Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5127123",
+"title": "Co-founder, Global Strategic Alliances & Enterprise Intelligence | Central Asia & Eastern Europe Focus | Equity Only",
+"location": "Remote; Bucharest; Prague; Budapest; Belgrade; Warsaw; Tbilisi; Yerevan; Baku; Astana; Sofia City Province; Zagreb County; Taskent",
+"remote": true,
+"url": "https://wellfound.com/jobs/5127123-co-founder-global-strategic-alliances-enterprise-intelligence-north-america-focus-equity-only-clone-clone",
+"posted": "2026-12-26T16:13:38Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5105888",
+"title": "Co-founder, Global Strategic Alliances & Enterprise Intelligence | Asia-Pacific Focus | Equity Only",
+"location": "Remote; Manila; Tokyo; Taipei; Bangkok; Wellington; Australian Capital Territory; Jakarta; Hong Kong; Ho Chi Minh; Singapore; Seoul; Kuala Lumpur",
+"remote": true,
+"url": "https://wellfound.com/jobs/5105888-co-founder-global-strategic-alliances-enterprise-intelligence-north-america-focus-equity-only-clone",
+"posted": "2026-12-26T16:12:02Z",
+"pay": "0.5% \u2013 1.0%",
+"no_sponsor": false
+},
+{
+"company": "CROSSK - Creator of Whitebrinjal",
+"id": "5127028",
+"title": "Co-founder, Global Strategic Alliances & Enterprise Intelligence | Africa Focus | Equity Only",
+"location": "Remote; Johannesburg; Kampala; Nairobi; Lagos; Cairo Governorate; Accra; Casablanca; Dakar; Port Louis; Kigali; Abidjan; Abuja; Uganda; Tanzania",
+"remote": true,
+"url": "https://wellfound.com/jobs/5127028-co-founder-global-strategic-alliances-enterprise-intelligence-north-america-focus-equity-only-clone",
+"posted": "2026-12-26T16:10:48Z",
+"pay": "0.5% \u2013 1.0%",
 "no_sponsor": false
 },
 {
@@ -56104,151 +56230,19 @@
 "location": "Remote; Gurugram",
 "remote": true,
 "url": "https://wellfound.com/jobs/5138147-co-founder-global-security-devsecops-devops-ai-infrastructure-emerging-technology-equity-only",
-"posted": "2026-12-18T16:39:36Z",
-"pay": "2.5% \u2013 3.5%",
+"posted": "2026-12-26T16:10:09Z",
+"pay": "0.5% \u2013 1.5%",
 "no_sponsor": false
 },
 {
 "company": "CROSSK - Creator of Whitebrinjal",
-"id": "5376311",
-"title": "Co-Founder \u2013 Enterprise Innovation Demand, Technology Discovery & Adoption",
+"id": "5138151",
+"title": "Co-founder, Chief Design & Experience Officer | Product Experience, Brand Strategy & Creative Direction | Equity Only",
 "location": "Remote; Gurugram",
 "remote": true,
-"url": "https://wellfound.com/jobs/5376311-co-founder-enterprise-innovation-demand-technology-discovery-adoption",
-"posted": "2026-12-18T15:23:14Z",
-"pay": "2.0% \u2013 3.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5376273",
-"title": "Co-Founder \u2013 Innovation Supply, Catalogue & Ecosystem Operations | Equity only",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5376273-co-founder-innovation-supply-catalogue-ecosystem-operations-equity-only",
-"posted": "2026-12-18T14:32:37Z",
-"pay": "1.0% \u2013 2.5%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "4823697",
-"title": "Co-founder, Capital, Institutional Development & Strategic Partnerships | Commercial Strategy & Company Building | Equity Only (Gurugram, Sector 39)",
-"location": "Gurgaon",
-"remote": false,
-"url": "https://wellfound.com/jobs/4823697-co-founder-capital-institutional-development-strategic-partnerships-commercial-strategy-company-building-equity-only-gurugram-sector-39",
-"posted": "2026-12-17T22:19:37Z",
-"pay": "4.0% \u2013 5.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "4823695",
-"title": "Co-founder \u2013 Technology & Engineering | Equity Only (Gurugram, Sector 39)",
-"location": "Gurugram",
-"remote": false,
-"url": "https://wellfound.com/jobs/4823695-co-founder-technology-engineering-equity-only-clone",
-"posted": "2026-12-17T22:19:28Z",
-"pay": "4.0% \u2013 5.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "4762824",
-"title": "Co-founder \u2013 Technology & Engineering | Equity Only",
-"location": "Remote; Coimbatore; Bengaluru; Shanghai; Manila; Tokyo; Seoul; Osaka; Taipei; Shenzhen; Pune; Hyderabad; Chandigarh; Chennai; Hangzhou; Bangkok; Bandung; Guangzhou; Mumbai; Beijing; Davao City; Hanoi; Mangaluru; Cebu City; Bhubaneswar; Dumaguete; Noida; Ho Chi Minh City; Can Tho; Penang; New Delhi; Jakarta; Hong Kong; Kuala Lumpur; Busan; Yogyakarta; Mysuru; Da Nang; Surabaya; Singapore; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/4762824-co-founder-technology-engineering-equity-only",
-"posted": "2026-12-17T22:19:20Z",
-"pay": "4.0% \u2013 5.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5314550",
-"title": "Co-founder \u2013 Service Design, Ecosystem & Operating Model Architecture | Experience & Programme Architecture | Equity Only",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5314550-co-founder-service-design-ecosystem-operating-model-architecture-experience-programme-architecture-equity-only",
-"posted": "2026-12-17T22:18:58Z",
-"pay": "1.0% \u2013 1.5%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "4875007",
-"title": "Co-founder \u2013 Product Strategy & Execution | Enterprise Platforms & Business Operations | Equity Only",
-"location": "Remote; Boston; Dubai; New York City; San Francisco; London; Toronto; Amsterdam; Bengaluru; Berlin; Delhi; Mumbai; Singapore; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/4875007-co-founder-product-strategy-execution-enterprise-platforms-business-operations-equity-only",
-"posted": "2026-12-17T22:18:50Z",
-"pay": "3.0% \u2013 4.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5308929",
-"title": "Co-founder \u2013 Market Economics, Pricing & Monetisation Strategy | Quantitative & Market Network Economics | Equity Only",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5308929-co-founder-market-economics-pricing-monetisation-strategy-quantitative-market-network-economics-equity-only",
-"posted": "2026-12-17T22:18:42Z",
-"pay": "1.5% \u2013 2.5%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5236407",
-"title": "Co-Founder \u2013 Learning, Innovation, Research, Training, Leadership & Capability Development",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5236407-co-founder-learning-innovation-research-training-leadership-capability-development",
-"posted": "2026-12-17T22:18:31Z",
-"pay": "0.75% \u2013 1.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5147909",
-"title": "Co-founder \u2013 Enterprise Technology Ontology & Knowledge Architect",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5147909-co-founder-enterprise-technology-ontology-knowledge-architect",
-"posted": "2026-12-17T22:18:23Z",
+"url": "https://wellfound.com/jobs/5138151-co-founder-chief-design-experience-officer-product-experience-brand-strategy-creative-direction-equity-only",
+"posted": "2026-12-26T16:09:30Z",
 "pay": "0.5% \u2013 1.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "5147907",
-"title": "Co-founder \u2013 Data Acquisition & Intelligence Engineering | Build, Automate & Scale",
-"location": "Remote; Gurugram",
-"remote": true,
-"url": "https://wellfound.com/jobs/5147907-co-founder-data-acquisition-intelligence-engineering-build-automate-scale",
-"posted": "2026-12-17T22:18:07Z",
-"pay": "1.0% \u2013 2.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "4844684",
-"title": "Co-founder \u2013 Capital, Strategic Finance, Fundraising & Institutional Partnerships | Commercial Strategy & Company Building | Equity Only",
-"location": "Remote (Dubai, United Arab Emirates, New York City, New York, Singapore, San Francisco, California, United Kingdom, New York, United States); New York City; San Francisco; London; San Francisco Bay Area; Bangalore Urban; Singapore",
-"remote": true,
-"url": "https://wellfound.com/jobs/4844684-co-founder-capital-strategic-finance-fundraising-institutional-partnerships-commercial-strategy-company-building-equity-only",
-"posted": "2026-12-17T22:17:58Z",
-"pay": "4.0% \u2013 5.0%",
-"no_sponsor": false
-},
-{
-"company": "CROSSK - Creator of Whitebrinjal",
-"id": "4791958",
-"title": "Co-founder \u2013 Capital, Strategic Finance, Fundraising & Institutional Partnerships | Commercial Strategy & Company Building | Equity Only",
-"location": "Remote; Dubai; New York City; San Francisco; London; Gurgaon; Shenzhen; Hangzhou; Guangzhou; Mumbai; San Francisco Bay Area; Hong Kong; Bangalore Urban; Singapore; Shanghai; Beijing",
-"remote": true,
-"url": "https://wellfound.com/jobs/4791958-co-founder-capital-strategic-finance-fundraising-institutional-partnerships-commercial-strategy-company-building-equity-only",
-"posted": "2026-12-17T22:17:47Z",
-"pay": "4.0% \u2013 5.0%",
 "no_sponsor": false
 }
 ]
@@ -57477,8 +57471,63 @@
 ]
 },
 "datadog": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "Datadog",
+"id": "5413663",
+"title": "Enterprise Sales Engineer - TOLA",
+"location": "Remote (Texas, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5413663-enterprise-sales-engineer-tola",
+"posted": "2026-12-21T14:30:44Z",
+"pay": "$118k \u2013 $157k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5406633",
+"title": "Manager, Business Recruiting - Enterprise Sales",
+"location": "Denver",
+"remote": false,
+"url": "https://wellfound.com/jobs/5406633-manager-business-recruiting-enterprise-sales",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$143k \u2013 $190k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5405133",
+"title": "Enterprise Sales Engineer - Canada",
+"location": "Ontario",
+"remote": false,
+"url": "https://wellfound.com/jobs/5405133-enterprise-sales-engineer-canada",
+"posted": "2026-12-22T09:58:48Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5397879",
+"title": "Director, Technical Program Management - Technical Solutions Operations",
+"location": "Remote (San Francisco, California); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5397879-director-technical-program-management-technical-solutions-operations",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$264k \u2013 $330k",
+"no_sponsor": false
+},
+{
+"company": "Datadog",
+"id": "5392158",
+"title": "Strategic Account Executive (SLED)",
+"location": "Remote (Utah, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5392158-strategic-account-executive-sled",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$113k \u2013 $150k",
+"no_sponsor": false
+},
 {
 "company": "Datadog",
 "id": "5387377",
@@ -57642,61 +57691,6 @@
 "url": "https://wellfound.com/jobs/5312144-director-enterprise-security-sales",
 "posted": "2026-12-10T16:13:11Z",
 "pay": "$158k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5310576",
-"title": "Director, Enterprise Sales",
-"location": "Remote (Remote); Texas",
-"remote": true,
-"url": "https://wellfound.com/jobs/5310576-director-enterprise-sales",
-"posted": "2026-12-10T16:12:54Z",
-"pay": "$158k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5295690",
-"title": "Customer Success Associate - Boston",
-"location": "Remote (Boston, Massachusetts); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5295690-customer-success-associate-boston",
-"posted": "2026-12-02T00:00:00Z",
-"pay": "$54k \u2013 $72k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5292614",
-"title": "Senior Partner Manager - Channels (PubSec Distribution)",
-"location": "Remote (District of Columbia, United States, Maryland, United States, Virginia, United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5292614-senior-partner-manager-channels-pubsec-distribution",
-"posted": "2026-12-08T10:22:46Z",
-"pay": "$113k \u2013 $150k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5284370",
-"title": "Director, Enterprise Security Sales",
-"location": "Boston; New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5284370-director-enterprise-security-sales",
-"posted": "2026-12-08T12:44:18Z",
-"pay": "$158k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Datadog",
-"id": "5281023",
-"title": "Senior Partner Manager - Channels (PubSec Resellers)",
-"location": "Remote (District of Columbia, United States, Maryland, United States, Virginia, United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5281023-senior-partner-manager-channels-pubsec-resellers",
-"posted": "2026-12-08T10:22:56Z",
-"pay": "$113k \u2013 $150k",
 "no_sponsor": false
 }
 ]
@@ -59405,7 +59399,7 @@
 ]
 },
 "eightsleep": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Eight Sleep",
@@ -60309,7 +60303,7 @@
 ]
 },
 "emplay-analytics": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Emplay",
@@ -60591,7 +60585,7 @@
 "jobs": []
 },
 "fairwai-1": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "FairwAI",
@@ -63100,7 +63094,7 @@
 "jobs": []
 },
 "forushq": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Forus",
@@ -64012,226 +64006,226 @@
 ]
 },
 "general-motors": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "General Motors",
-"id": "5387935",
-"title": "Staff Security Software Engineer - Identity and Access Management",
-"location": "Remote (United States); Detroit",
+"id": "5430983",
+"title": "Quality Engineer - LDT",
+"location": "Remote (Lansing, Michigan); Detroit",
 "remote": true,
-"url": "https://wellfound.com/jobs/5387935-staff-security-software-engineer-identity-and-access-management",
-"posted": "2026-12-13T00:00:00Z",
-"pay": "$160k \u2013 $246k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5387625",
-"title": "Manufacturing Project Execution Engineer",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5387625-manufacturing-project-execution-engineer",
-"posted": "2026-12-18T00:00:00Z",
+"url": "https://wellfound.com/jobs/5430983-quality-engineer-ldt",
+"posted": "2026-12-17T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "General Motors",
-"id": "5387352",
-"title": "Staff Software Engineer",
-"location": "Pennsylvania",
+"id": "5430091",
+"title": "Industrial Engineer",
+"location": "Romulus",
 "remote": false,
-"url": "https://wellfound.com/jobs/5387352-staff-software-engineer",
-"posted": "2026-12-17T23:25:45Z",
-"pay": "$164k \u2013 $227k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5386251",
-"title": "Principal HPC Engineer",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5386251-principal-hpc-engineer",
-"posted": "2026-12-16T05:18:55Z",
-"pay": "$207k \u2013 $463k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5384600",
-"title": "Senior Teamcenter Deployment Engineer",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5384600-senior-teamcenter-deployment-engineer",
-"posted": "2026-12-14T23:20:19Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5384494",
-"title": "CX Customer Experience Research Analyst",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5384494-cx-customer-experience-research-analyst",
-"posted": "2026-12-16T23:28:52Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5384168",
-"title": "Quality Engineer",
-"location": "Buffalo",
-"remote": false,
-"url": "https://wellfound.com/jobs/5384168-quality-engineer",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5383470",
-"title": "Senior Controls Engineer - Digital Systems (Battery Cell Development Center)",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5383470-senior-controls-engineer-digital-systems-battery-cell-development-center",
-"posted": "2026-12-17T23:25:45Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5382215",
-"title": "Industrial Engineer - Lockport",
-"location": "Lockport",
-"remote": false,
-"url": "https://wellfound.com/jobs/5382215-industrial-engineer-lockport",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$107k \u2013 $156k",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5381435",
-"title": "Design Release Engineer - Seating Structure",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5381435-design-release-engineer-seating-structure",
-"posted": "2026-12-16T23:28:52Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5380886",
-"title": "Reliability Engineer",
-"location": "Buffalo",
-"remote": false,
-"url": "https://wellfound.com/jobs/5380886-reliability-engineer",
-"posted": "2026-12-16T23:28:52Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5380796",
-"title": "Launch Excellence Engineer",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5380796-launch-excellence-engineer",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5380524",
-"title": "Senior Incident Response Specialist - AV Development",
-"location": "Remote (United States); Detroit",
-"remote": true,
-"url": "https://wellfound.com/jobs/5380524-senior-incident-response-specialist-av-development",
+"url": "https://wellfound.com/jobs/5430091-industrial-engineer",
 "posted": "2026-12-16T00:00:00Z",
-"pay": "$105k \u2013 $165k",
+"pay": "",
 "no_sponsor": false
 },
 {
 "company": "General Motors",
-"id": "5380473",
-"title": "Staff Data Engineer \u2013 Agentic AI & Databricks",
+"id": "5429103",
+"title": "Senior Software Engineer - Android",
 "location": "Pennsylvania",
 "remote": false,
-"url": "https://wellfound.com/jobs/5380473-staff-data-engineer-agentic-ai-databricks",
-"posted": "2026-12-18T05:21:45Z",
-"pay": "$165k \u2013 $270k",
+"url": "https://wellfound.com/jobs/5429103-senior-software-engineer-android",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$190k \u2013 $205k",
 "no_sponsor": false
 },
 {
 "company": "General Motors",
-"id": "5379410",
-"title": "Senior ML/AI Engineer \u2014 Optimization and AI Applications",
+"id": "5428577",
+"title": "Senior Software Engineer - Android",
+"location": "Remote (Austin, Texas); Detroit",
+"remote": true,
+"url": "https://wellfound.com/jobs/5428577-senior-software-engineer-android",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$190k \u2013 $205k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5427706",
+"title": "Senior Teamcenter Integration Engineer",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5427706-senior-teamcenter-integration-engineer",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5427308",
+"title": "Senior Teamcenter Deployment Engineer",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5427308-senior-teamcenter-deployment-engineer",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5426968",
+"title": "Senior Teamcenter Integration Engineer",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5426968-senior-teamcenter-integration-engineer",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5426567",
+"title": "Senior/Staff AI Agent Software Engineer",
 "location": "Remote (Pennsylvania, United States); Detroit",
 "remote": true,
-"url": "https://wellfound.com/jobs/5379410-senior-ml-ai-engineer-optimization-and-ai-applications",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "",
+"url": "https://wellfound.com/jobs/5426567-senior-staff-ai-agent-software-engineer",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$129k \u2013 $246k",
 "no_sponsor": false
 },
 {
 "company": "General Motors",
-"id": "5378945",
-"title": "Principal Systems Engineer, Autonomy",
-"location": "Remote (Sunnyvale, California); Detroit",
-"remote": true,
-"url": "https://wellfound.com/jobs/5378945-principal-systems-engineer-autonomy",
-"posted": "2026-12-19T00:00:00Z",
-"pay": "$238k \u2013 $365k",
+"id": "5425959",
+"title": "Principal Platform Engineer, Cloud Platform",
+"location": "Sunnyvale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5425959-principal-platform-engineer-cloud-platform",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$222k \u2013 $463k",
 "no_sponsor": false
 },
 {
 "company": "General Motors",
-"id": "5378499",
-"title": "ACDelco Market Area Manager",
-"location": "Remote (Arkansas, United States); Detroit",
-"remote": true,
-"url": "https://wellfound.com/jobs/5378499-acdelco-market-area-manager",
-"posted": "2026-12-19T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5376647",
-"title": "Controls Engineer - Digital Systems (Battery Cell Development Center)",
+"id": "5422977",
+"title": "Sr. Field Deployed Engineer - Manufacturing IT",
 "location": "Pennsylvania",
 "remote": false,
-"url": "https://wellfound.com/jobs/5376647-controls-engineer-digital-systems-battery-cell-development-center",
-"posted": "2026-12-16T23:28:52Z",
+"url": "https://wellfound.com/jobs/5422977-sr-field-deployed-engineer-manufacturing-it",
+"posted": "2026-12-15T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "General Motors",
-"id": "5375347",
-"title": "Senior/Data Scientist",
-"location": "Pennsylvania",
-"remote": false,
-"url": "https://wellfound.com/jobs/5375347-senior-data-scientist",
-"posted": "2026-12-11T23:26:52Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "General Motors",
-"id": "5374147",
-"title": "Design Release Engineer - Steering Wheel and Driver Airbag",
+"id": "5421850",
+"title": "Senior Manager, Hardware AI Tools",
 "location": "Remote (Pennsylvania, United States); Detroit",
 "remote": true,
-"url": "https://wellfound.com/jobs/5374147-design-release-engineer-steering-wheel-and-driver-airbag",
-"posted": "2026-12-15T17:28:40Z",
+"url": "https://wellfound.com/jobs/5421850-senior-manager-hardware-ai-tools",
+"posted": "2026-12-16T00:00:00Z",
 "pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5421656",
+"title": "Engineering Design Leader Technical - Structures",
+"location": "Pennsylvania",
+"remote": false,
+"url": "https://wellfound.com/jobs/5421656-engineering-design-leader-technical-structures",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5418652",
+"title": "Senior Software Engineer - Android",
+"location": "Mountain View",
+"remote": false,
+"url": "https://wellfound.com/jobs/5418652-senior-software-engineer-android",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$190k \u2013 $205k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5417606",
+"title": "Senior Engineering Manager (OFI), Commercial Software",
+"location": "Sunnyvale",
+"remote": false,
+"url": "https://wellfound.com/jobs/5417606-senior-engineering-manager-ofi-commercial-software",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5414504",
+"title": "Senior Software Engineer",
+"location": "Remote (Mountain View, California); Detroit",
+"remote": true,
+"url": "https://wellfound.com/jobs/5414504-senior-software-engineer",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$157k \u2013 $205k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5414430",
+"title": "Maintenance Reliability Engineer- 3rd shift",
+"location": "Bay City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5414430-maintenance-reliability-engineer-3rd-shift",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5414198",
+"title": "Principal Platform Engineer, Cloud Platform",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5414198-principal-platform-engineer-cloud-platform",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$222k \u2013 $463k",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5409298",
+"title": "Principal Software Engineer \u2013 Developer Experience",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5409298-principal-software-engineer-developer-experience",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5408933",
+"title": "Sr. Field Deployed Engineer - Manufacturing IT",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5408933-sr-field-deployed-engineer-manufacturing-it",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "General Motors",
+"id": "5406893",
+"title": "Automation Integration Engineer - HR Technology",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5406893-automation-integration-engineer-hr-technology",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$80k \u2013 $109k",
 "no_sponsor": false
 }
 ]
@@ -65603,7 +65597,7 @@
 ]
 },
 "gray-swan-ai": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Gray Swan AI",
@@ -66352,7 +66346,7 @@
 "jobs": []
 },
 "hexmodal-technologies-1": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Hexmodal Technologies",
@@ -68411,7 +68405,7 @@
 ]
 },
 "julius-ai": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "juniper-square": {
@@ -69457,7 +69451,7 @@
 ]
 },
 "kyra-creator": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Kyra",
@@ -71199,7 +71193,7 @@
 "jobs": []
 },
 "luna-24": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "LUNA",
@@ -71242,17 +71236,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5094782-firmware-engineer-wearables",
 "posted": "2026-11-18T05:18:11Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "LUNA",
-"id": "4424597",
-"title": "Firmware Engineer (Wearables) -",
-"location": "Delhi; Gurgaon; Noida; Gurugram",
-"remote": false,
-"url": "https://wellfound.com/jobs/4424597-firmware-engineer-wearables",
-"posted": "2026-10-27T13:36:13Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -71750,7 +71733,7 @@
 ]
 },
 "manufex": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Manufex",
@@ -72779,7 +72762,7 @@
 ]
 },
 "medidata-solutions": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Medidata Solutions",
@@ -74225,8 +74208,19 @@
 ]
 },
 "mimica-automation": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "Mimica Automation",
+"id": "5390840",
+"title": "Senior/Lead Solutions Engineer (Pre-Sales)",
+"location": "Remote (New York City, New York); London",
+"remote": true,
+"url": "https://wellfound.com/jobs/5390840-senior-lead-solutions-engineer-pre-sales",
+"posted": "2026-12-15T18:41:45Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Mimica Automation",
 "id": "5377662",
@@ -74710,7 +74704,7 @@
 ]
 },
 "modemobile": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "mongodb": {
@@ -75693,7 +75687,7 @@
 ]
 },
 "neoware-technology-solutions": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Neoware Technology Solutions",
@@ -77004,7 +76998,7 @@
 ]
 },
 "niuro": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Niuro",
@@ -78210,7 +78204,7 @@
 ]
 },
 "openai": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "OpenAI",
@@ -81867,7 +81861,7 @@
 ]
 },
 "procurify": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Procurify",
@@ -87089,7 +87083,7 @@
 "jobs": []
 },
 "simplismart": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Simplismart",
@@ -87233,17 +87227,6 @@
 "posted": "2026-10-29T10:54:07Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "Simplismart",
-"id": "3870954",
-"title": "Technical Support Engineer",
-"location": "Bengaluru",
-"remote": false,
-"url": "https://wellfound.com/jobs/3870954-technical-support-engineer",
-"posted": "2026-10-26T17:30:58Z",
-"pay": "",
-"no_sponsor": false
 }
 ]
 },
@@ -87350,7 +87333,7 @@
 ]
 },
 "skm-group-2": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "SKM Group",
@@ -89605,7 +89588,7 @@
 "jobs": []
 },
 "stockx": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "stripe": {
@@ -91423,7 +91406,7 @@
 ]
 },
 "tennr-2": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "tennr",
@@ -91621,28 +91604,6 @@
 "url": "https://wellfound.com/jobs/4943376-engineering-manager-hands-on",
 "posted": "2026-10-30T23:41:26Z",
 "pay": "$200k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "tennr",
-"id": "4897774",
-"title": "Forward Deployed Engineering Team Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4897774-forward-deployed-engineering-team-manager",
-"posted": "2026-10-27T23:44:33Z",
-"pay": "$190k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "tennr",
-"id": "4897773",
-"title": "Accounting Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4897773-accounting-manager",
-"posted": "2026-10-27T23:44:31Z",
-"pay": "$130k \u2013 $170k",
 "no_sponsor": false
 }
 ]
@@ -92136,7 +92097,7 @@
 ]
 },
 "the-agency-fund-1": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "The Agency Fund",
@@ -92787,7 +92748,7 @@
 ]
 },
 "thresh-consulting": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Thresh Consulting",
@@ -92864,17 +92825,6 @@
 "url": "https://wellfound.com/jobs/5008644-product-manager-rapid-experimentation-ai",
 "posted": "2026-11-06T18:39:00Z",
 "pay": "$125k \u2013 $155k",
-"no_sponsor": false
-},
-{
-"company": "Thresh Consulting",
-"id": "3886043",
-"title": "Product Designer",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/3886043-product-designer",
-"posted": "2026-10-27T16:11:49Z",
-"pay": "$115k \u2013 $145k",
 "no_sponsor": false
 }
 ]
@@ -93109,7 +93059,7 @@
 ]
 },
 "toast-inc": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Toast",
@@ -94752,7 +94702,7 @@
 "jobs": []
 },
 "upbound": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Upbound",
@@ -94894,7 +94844,7 @@
 ]
 },
 "upstart": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Upstart",
@@ -100170,7 +100120,7 @@
 ]
 },
 "zoocad": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Zoo",
