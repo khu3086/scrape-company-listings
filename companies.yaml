@@ -191,7 +191,7 @@ companies:
   Andon Labs:
     ats: page
     url: https://andonlabs.com/join
-    embedded: href="(?P<url>#[a-z0-9-]+)"[^>]*>\s*<span[^>]*>\s*<span[^>]*>(?P<title>[^<]+)</span>\s*<span[^>]*>(?P<loc>[^<·]+)
+    embedded: href="(?P<url>#[a-z0-9-]+)"[^>]*>\s*<span[^>]*>\s*<span[^>]*>(?P<title>[^<]+)</span>\s*<span[^>]*>(?P<loc>[^<·Â]+)
   Andromeda Security:
     ats: page
     url: https://www.andromedasecurity.com/careers
@@ -1893,7 +1893,7 @@ companies:
   Metadome.ai:
     ats: page
     url: https://www.metadome.ai/careers
-    embedded: <p[^>]*>(?P<id>(?P<title>[^<]+))</p><p[^>]*>[^<]*·\s*(?P<loc>[^<·]+?)\s*·[^<·]*</p>
+    embedded: <p[^>]*>(?P<id>(?P<title>[^<]+))</p><p[^>]*>[^<]*·\s*(?P<loc>[^<·Â]+?)\s*·[^<·]*</p>
   Metaview:
     ats: ashby
     slug: metaview
