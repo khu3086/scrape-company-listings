@@ -572,9 +572,6 @@ companies:
   Cerebras Systems:
     ats: ashby
     slug: cerebras
-  Cerebrium:
-    ats: yc
-    slug: cerebrium
   CERN:
     ats: smartrecruiters
     slug: CERN
@@ -773,9 +770,6 @@ companies:
     location: jobLocations.0.name
     default_location: Bengaluru, India
     link: https://cropinhrms.keka.com/careers/jobdetails/{id}
-  CrowdAI:
-    ats: yc
-    slug: crowdai
   CrowdStrike:
     ats: workday
     tenant: crowdstrike
@@ -866,9 +860,6 @@ companies:
   Dedalus Labs:
     ats: ashby
     slug: dedalus-labs
-  Deed:
-    ats: yc
-    slug: deed
   Deel:
     ats: page
     url: https://www.deel.com/careers/
@@ -914,9 +905,6 @@ companies:
   Distyl AI:
     ats: ashby
     slug: distyl
-  Docbot:
-    ats: yc
-    slug: docbot
   DocVita:
     ats: yc
     slug: docvita
@@ -1860,9 +1848,6 @@ companies:
   Meesho:
     ats: lever
     slug: meesho
-  Memfault:
-    ats: yc
-    slug: memfault
   Mercari:
     ats: workable
     slug: mercari
@@ -2007,9 +1992,6 @@ companies:
   Multiply Labs:
     ats: lever
     slug: multiplylabs
-  Multis:
-    ats: yc
-    slug: multis
   Mytos:
     ats: yc
     slug: cytera-cellworks
@@ -2025,9 +2007,6 @@ companies:
   NanoNets:
     ats: ashby
     slug: nanonets
-  Narrator:
-    ats: yc
-    slug: narrator
   Neko Health:
     ats: ashby
     slug: neko-health
@@ -2379,9 +2358,6 @@ companies:
   Poolside:
     ats: ashby
     slug: poolside
-  PopSQL:
-    ats: yc
-    slug: popsql
   Porter:
     ats: lever
     slug: porter
@@ -4580,8 +4556,6 @@ stages:
   - Ataraxis
   - Bot MD
   - Centaur Labs
-  - CrowdAI
-  - Docbot
   - Dyno Therapeutics
   - Ema
   - Jerry
@@ -4599,7 +4573,6 @@ stages:
   - BukuWarung
   - Clerk
   - CoinTracker
-  - Deed
   - Doppler
   - Duffel
   - evervault
@@ -4607,17 +4580,13 @@ stages:
   - Fondeadora
   - Lokal
   - ManyChat
-  - Memfault
   - Meru Health
   - Multiply Labs
-  - Multis
   - Nabis
-  - Narrator
   - Ophelia
   - Paragon
   - Passport
   - PayMongo
-  - PopSQL
   - Prodigal
   - Pyka
   - QuestDB
