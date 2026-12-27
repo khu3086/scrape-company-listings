@@ -1893,7 +1893,7 @@ companies:
   Metadome.ai:
     ats: page
     url: https://www.metadome.ai/careers
-    embedded: <p[^>]*>(?P<id>(?P<title>[^<]+))</p><p[^>]*>[^<]*·\s*(?P<loc>[^<·Â]+?)\s*·[^<·]*</p>
+    embedded: <p[^>]*>(?P<id>(?P<title>[^<]+))</p><p[^>]*>[^<]*·\s*(?P<loc>[^<·Â]+?)\s*Â?·[^<·]*</p>
   Metaview:
     ats: ashby
     slug: metaview
