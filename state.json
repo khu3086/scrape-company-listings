@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-27T17:36:47Z",
+"last_run": "2026-12-27T20:44:06Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -21710,6 +21710,8 @@
 "Lambda:5336185",
 "Lambda:5342145",
 "Lambda:5379000",
+"Lambda:5411039",
+"Lambda:5411046",
 "LanceDB:0ecdfb7f-a6cb-4ee2-b4c0-a3163539a265",
 "LanceDB:7fe25cf2-3bb8-4d05-8715-b22d72c22bd7",
 "LanceDB:915fc2e1-a124-410e-b98b-8f56a06ca1ce",
@@ -33504,6 +33506,22 @@
 "Scopex:4970149",
 "Scorecard:https://www.scorecard.io/careers/research-engineer",
 "Scorecard:https://www.scorecard.io/careers/software-engineer",
+"Scrini Ai:4875182",
+"Scrini Ai:5431599",
+"Scrini Ai:5431600",
+"Scrini Ai:5431601",
+"Scrini Ai:5431603",
+"Scrini Ai:5431604",
+"Scrini Ai:5431605",
+"Scrini Ai:5431607",
+"Scrini Ai:5431608",
+"Scrini Ai:5431609",
+"Scrini Ai:5431610",
+"Scrini Ai:5431611",
+"Scrini Ai:5431612",
+"Scrini Ai:5431613",
+"Scrini Ai:5431614",
+"Scrini Ai:5431615",
 "ScriptChain Health:498141",
 "Seal:88455",
 "SeatGeek:4923379",
@@ -33936,6 +33954,11 @@
 "ShopNavi:5423248",
 "ShopNavi:5423290",
 "ShopNavi:5423561",
+"ShopNavi:5431642",
+"ShopNavi:5431643",
+"ShopNavi:5431644",
+"ShopNavi:5431645",
+"ShopNavi:5431646",
 "Shortcut:5405230",
 "SiGaN:4867076",
 "SiPhox Health:100104",
@@ -35923,6 +35946,7 @@
 "TRM Labs:c887dc78-8009-47a6-809c-3e75148a70b6",
 "TRM Labs:c97e44bb-bb04-458b-86aa-dc79376a740f",
 "TRM Labs:d8498fe0-1f86-46e6-805a-626489ddd0cb",
+"TRM Labs:d90d2ac3-d58d-4b63-b229-d2b09a4d8385",
 "TRM Labs:db211fc3-b7d2-4834-a696-99b03baf9ad1",
 "TRM Labs:db8831de-af2d-4c74-a6d7-2652984e176f",
 "TRM Labs:dc7f3f21-1057-4f61-adb7-3cb34367c912",
@@ -38216,6 +38240,7 @@
 "Vanta:988bc3ad-5136-4b64-88dc-b3c75029d8f9",
 "Vanta:a2371f65-5777-47b7-9f4e-bcb260ce70a4",
 "Vanta:d38e7474-2b44-415c-824a-3debb757c9af",
+"Vantage Data Centers:R25596",
 "Vantage:4903663",
 "Vantage:5111503",
 "Vantrix Ventures:4867199",
@@ -48076,7 +48101,7 @@
 "jobs": []
 },
 "ariveguru-technology-solutions": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Ariveguru Technology Solutions",
@@ -49136,7 +49161,7 @@
 ]
 },
 "astranis": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "augury": {
@@ -49144,8 +49169,19 @@
 "jobs": []
 },
 "auxoai-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "AuxoAI",
+"id": "5389604",
+"title": "Senior - AWS Data Engineer",
+"location": "Bangalore Rural; Bangalore Urban",
+"remote": false,
+"url": "https://wellfound.com/jobs/5389604-senior-aws-data-engineer",
+"posted": "2026-12-24T10:09:27Z",
+"pay": "\u20b915L \u2013 \u20b980L",
+"no_sponsor": false
+},
 {
 "company": "AuxoAI",
 "id": "5137940",
@@ -49160,7 +49196,7 @@
 ]
 },
 "avalon-healthcare-solutions-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Avalon Healthcare Solutions",
@@ -49684,7 +49720,7 @@
 ]
 },
 "beacon-holdings": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Beacon Holdings",
@@ -50380,7 +50416,7 @@
 ]
 },
 "blend": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "bobyard": {
@@ -51717,7 +51753,7 @@
 ]
 },
 "capgemini": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Capgemini",
@@ -52848,7 +52884,7 @@
 ]
 },
 "cipherschools": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "CipherSchools",
@@ -54255,7 +54291,7 @@
 ]
 },
 "cloudflare": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Cloudflare",
@@ -60316,7 +60352,7 @@
 ]
 },
 "endor-labs": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "enigma-data": {
@@ -60328,7 +60364,7 @@
 "jobs": []
 },
 "ethos": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Ethos",
@@ -60977,7 +61013,7 @@
 ]
 },
 "farther-finance": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Farther Finance",
@@ -61120,17 +61156,6 @@
 "url": "https://wellfound.com/jobs/3032742-advisor-lead-generation-specialist",
 "posted": "2026-11-04T21:20:52Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Farther Finance",
-"id": "4897686",
-"title": "Advisor Business Development Representative",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/4897686-advisor-business-development-representative",
-"posted": "2026-10-27T20:21:34Z",
-"pay": "$50k \u2013 $75k",
 "no_sponsor": false
 }
 ]
@@ -63149,7 +63174,7 @@
 ]
 },
 "fpjs": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "frequency-cx-1": {
@@ -65336,7 +65361,7 @@
 "jobs": []
 },
 "grafana-labs-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Grafana Labs",
@@ -67651,7 +67676,7 @@
 ]
 },
 "january-tech": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "January",
@@ -68254,39 +68279,28 @@
 ]
 },
 "jotpsych": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
-{
-"company": "JotPsych",
-"id": "5189047",
-"title": "Medical Biller (Remote)",
-"location": "Remote (Philippines, Latin America); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5189047-product-engineer-remote-clone",
-"posted": "2026-12-03T20:06:41Z",
-"pay": "$24k \u2013 $42k",
-"no_sponsor": false
-},
 {
 "company": "JotPsych",
 "id": "5101936",
 "title": "Product Builder (Remote)",
-"location": "Remote (India, Latin America); New York City",
+"location": "Remote (Latin America); New York City",
 "remote": true,
 "url": "https://wellfound.com/jobs/5101936-product-engineer-remote-clone",
-"posted": "2026-11-18T22:57:40Z",
-"pay": "$42k \u2013 $96k",
+"posted": "2026-12-26T16:37:32Z",
+"pay": "$60k \u2013 $96k",
 "no_sponsor": false
 },
 {
 "company": "JotPsych",
 "id": "5101935",
 "title": "Product Engineer (Remote)",
-"location": "Remote (India, Latin America); New York City",
+"location": "Remote (Latin America); New York City",
 "remote": true,
 "url": "https://wellfound.com/jobs/5101935-product-engineer-clone",
-"posted": "2026-11-18T22:55:45Z",
-"pay": "$42k \u2013 $96k",
+"posted": "2026-12-26T16:37:28Z",
+"pay": "$60k \u2013 $96k",
 "no_sponsor": false
 },
 {
@@ -68296,7 +68310,7 @@
 "location": "New York City",
 "remote": false,
 "url": "https://wellfound.com/jobs/5101933-product-engineer-clone",
-"posted": "2026-11-18T22:51:28Z",
+"posted": "2026-12-26T16:35:30Z",
 "pay": "$170k \u2013 $210k",
 "no_sponsor": false
 },
@@ -68307,8 +68321,30 @@
 "location": "New York City",
 "remote": false,
 "url": "https://wellfound.com/jobs/5101931-recruiter-clone",
-"posted": "2026-11-18T22:50:13Z",
+"posted": "2026-12-26T16:35:18Z",
 "pay": "$170k \u2013 $210k",
+"no_sponsor": false
+},
+{
+"company": "JotPsych",
+"id": "4493257",
+"title": "Chief of Staff",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/4493257-chief-of-staff",
+"posted": "2026-12-26T16:34:15Z",
+"pay": "$130k \u2013 $160k",
+"no_sponsor": false
+},
+{
+"company": "JotPsych",
+"id": "5189047",
+"title": "Medical Biller (Remote)",
+"location": "Remote (Philippines, Latin America); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5189047-product-engineer-remote-clone",
+"posted": "2026-12-03T20:06:41Z",
+"pay": "$24k \u2013 $42k",
 "no_sponsor": false
 },
 {
@@ -68331,17 +68367,6 @@
 "url": "https://wellfound.com/jobs/4718757-customer-support-specialist",
 "posted": "2026-11-15T14:20:02Z",
 "pay": "$52k \u2013 $104k",
-"no_sponsor": false
-},
-{
-"company": "JotPsych",
-"id": "4493257",
-"title": "Chief of Staff",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4493257-chief-of-staff",
-"posted": "2026-11-15T14:17:56Z",
-"pay": "$130k \u2013 $160k",
 "no_sponsor": false
 },
 {
@@ -69562,8 +69587,30 @@
 ]
 },
 "lambdalabs": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "Lambda",
+"id": "5411046",
+"title": "Product & Engineering Program Manager",
+"location": "San Francisco; Bellevue",
+"remote": false,
+"url": "https://wellfound.com/jobs/5411046-product-engineering-program-manager",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$226k \u2013 $335k",
+"no_sponsor": false
+},
+{
+"company": "Lambda",
+"id": "5411039",
+"title": "Senior Software Development Manager",
+"location": "Bellevue",
+"remote": false,
+"url": "https://wellfound.com/jobs/5411039-senior-software-development-manager",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$324k \u2013 $432k",
+"no_sponsor": false
+},
 {
 "company": "Lambda",
 "id": "5386669",
@@ -69760,28 +69807,6 @@
 "url": "https://wellfound.com/jobs/5295388-senior-financial-reporting-analyst",
 "posted": "2026-12-08T00:00:00Z",
 "pay": "$135k \u2013 $158k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5291431",
-"title": "Enterprise Acount Executive - BFSI, Public Cloud",
-"location": "San Francisco; Bellevue; Nueva Ecija",
-"remote": false,
-"url": "https://wellfound.com/jobs/5291431-enterprise-acount-executive-bfsi-public-cloud",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$145k \u2013 $188k",
-"no_sponsor": false
-},
-{
-"company": "Lambda",
-"id": "5289403",
-"title": "Sourcing Manager, ODM/OEM Systems",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5289403-sourcing-manager-odm-oem-systems",
-"posted": "2026-12-04T04:29:05Z",
-"pay": "$203k \u2013 $271k",
 "no_sponsor": false
 }
 ]
@@ -70224,7 +70249,7 @@
 ]
 },
 "leading-bird-company": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Leading Bird Company",
@@ -70473,7 +70498,7 @@
 ]
 },
 "ledgy": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "lestolabs-com": {
@@ -70575,7 +70600,7 @@
 ]
 },
 "lilt": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "LILT",
@@ -72080,7 +72105,7 @@
 ]
 },
 "marketeq-digital": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Marketeq Digital",
@@ -72134,28 +72159,6 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/4522858-frontend-developer-intern",
 "posted": "2026-10-29T17:31:17Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Marketeq Digital",
-"id": "4897618",
-"title": "Quality Assurance Internship",
-"location": "Remote (United States); Miami",
-"remote": true,
-"url": "https://wellfound.com/jobs/4897618-quality-assurance-internship",
-"posted": "2026-10-27T16:51:22Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Marketeq Digital",
-"id": "4897616",
-"title": "AI Product Engineer Internship",
-"location": "Remote (United States); Miami",
-"remote": true,
-"url": "https://wellfound.com/jobs/4897616-ai-product-engineer-internship",
-"posted": "2026-10-27T16:47:45Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -74247,7 +74250,7 @@
 ]
 },
 "mirage-app": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Mirage",
@@ -75710,7 +75713,7 @@
 ]
 },
 "netbox-labs-2": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "NetBox Labs",
@@ -76736,7 +76739,7 @@
 ]
 },
 "nextdoor": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Nextdoor",
@@ -77186,8 +77189,19 @@
 ]
 },
 "nivoda-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
+{
+"company": "Nivoda",
+"id": "5431752",
+"title": "Junior Financial Controller",
+"location": "Remote (Spain); Amsterdam; United Kingdom; Sweden; Madrid",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431752-junior-financial-controller",
+"posted": "2026-12-27T00:33:12Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Nivoda",
 "id": "5378884",
@@ -77438,7 +77452,7 @@
 ]
 },
 "northrop-grumman-33": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Northrop Grumman",
@@ -80037,7 +80051,7 @@
 ]
 },
 "pandadoc": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "PandaDoc",
@@ -82409,7 +82423,7 @@
 ]
 },
 "qumulo": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Qumulo",
@@ -85254,7 +85268,7 @@
 ]
 },
 "scope-labs": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Scope Labs",
@@ -85328,8 +85342,233 @@
 "fetched": "2026-12-26",
 "jobs": []
 },
+"scrini-ai-1": {
+"fetched": "2026-12-27",
+"jobs": [
+{
+"company": "Scrini Ai",
+"id": "5431612",
+"title": "Software Developer (AI Evaluation)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431612-software-developer-ai-evaluation",
+"posted": "2026-12-27T18:11:10Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431607",
+"title": "Senior Software Engineer (AI Training)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431607-senior-software-engineer-ai-training",
+"posted": "2026-12-27T17:47:57Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431599",
+"title": "Senior ML Engineer (AI Training)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431599-senior-ml-engineer-ai-training",
+"posted": "2026-12-27T17:47:29Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431614",
+"title": "Software Engineer (Technical Evaluation)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431614-software-engineer-technical-evaluation",
+"posted": "2026-12-27T17:47:05Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431600",
+"title": "Junior Machine Learning Engineer (AI Training)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431600-junior-machine-learning-engineer-ai-training",
+"posted": "2026-12-27T17:45:54Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431615",
+"title": "GPU Programming Software Engineer",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431615-gpu-programming-software-engineer",
+"posted": "2026-12-27T17:45:27Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431611",
+"title": "Full Stack Developer (AI Evaluation)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431611-full-stack-developer-ai-evaluation",
+"posted": "2026-12-27T17:45:00Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431610",
+"title": "Frontend Engineer (AI Evaluation)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431610-frontend-engineer-ai-evaluation",
+"posted": "2026-12-27T17:44:34Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "4875182",
+"title": "Electrical and Electronics Engineering AI Evaluator",
+"location": "Remote (United States, Australia, Canada, London, Greater London); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/4875182-electrical-and-electronics-engineering-ai-evaluator",
+"posted": "2026-12-27T17:37:22Z",
+"pay": "$60k \u2013 $100k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431609",
+"title": "Data Scientist (AI Evaluation)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431609-data-scientist-ai-evaluation",
+"posted": "2026-12-27T17:34:06Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431604",
+"title": "Cybersecurity Expert (AI Training)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431604-cybersecurity-expert-ai-training",
+"posted": "2026-12-27T17:33:32Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431605",
+"title": "Cybersecurity Challenge Expert (TryHackMe)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431605-cybersecurity-challenge-expert-tryhackme",
+"posted": "2026-12-27T17:32:58Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431606",
+"title": "Cryptanalysis Expert (AI Training)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431606-cryptanalysis-expert-ai-training",
+"posted": "2026-12-27T17:31:17Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431603",
+"title": "Competitive Data Scientist (Kaggle)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431603-competitive-data-scientist-kaggle",
+"posted": "2026-12-27T17:30:17Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431613",
+"title": "Backend Engineer (AI Evaluation)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431613-backend-engineer-ai-evaluation",
+"posted": "2026-12-27T17:29:37Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431608",
+"title": "AI Trainer (Software Engineering)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431608-ai-trainer-software-engineering",
+"posted": "2026-12-27T17:28:15Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431601",
+"title": "AI Trainer (ML Engineering)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431601-ai-trainer-ml-engineering",
+"posted": "2026-12-26T19:54:13Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5431602",
+"title": "AI Trainer (Mathematics & Statistics)",
+"location": "Remote; Noida",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431602-ai-trainer-mathematics-statistics",
+"posted": "2026-12-26T19:53:36Z",
+"pay": "$120k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5389727",
+"title": "Investment Finance Analyst",
+"location": "Remote (Australia, Canada, United States, London, Greater London, New Zealand); Seattle; Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/5389727-investment-finance-analyst",
+"posted": "2026-12-24T18:57:21Z",
+"pay": "$60k \u2013 $100k",
+"no_sponsor": false
+},
+{
+"company": "Scrini Ai",
+"id": "5135524",
+"title": "Data Science AI Trainer",
+"location": "Remote (Canada, United States, Australia, United Kingdom, Ireland, New Zealand); San Francisco; London; Toronto",
+"remote": true,
+"url": "https://wellfound.com/jobs/5135524-data-science-ai-trainer",
+"posted": "2026-11-23T22:53:16Z",
+"pay": "$70k \u2013 $130k",
+"no_sponsor": false
+}
+]
+},
 "secfix": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Secfix",
@@ -86463,226 +86702,226 @@
 ]
 },
 "shopnavi": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "ShopNavi",
-"id": "5423620",
-"title": "Reporting Manager",
-"location": "Remote; Bengaluru",
+"id": "5431657",
+"title": "Business Support Manager",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423620-software-development-team-manager-clone",
-"posted": "2026-12-25T16:37:43Z",
+"url": "https://wellfound.com/jobs/5431657-business-support-manager",
+"posted": "2026-12-26T06:34:10Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431655",
+"title": "Procurement Manager",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431655-procurement-manager",
+"posted": "2026-12-26T06:32:03Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431654",
+"title": "Insurance Manager",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431654-insurance-manager",
+"posted": "2026-12-26T06:30:00Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431653",
+"title": "Market Research Manager",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431653-market-research-manager",
+"posted": "2026-12-26T06:27:55Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431652",
+"title": "IT Support Manager",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431652-it-support-manager",
+"posted": "2026-12-26T06:25:59Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431650",
+"title": "Brand Marketing Manager",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431650-brand-marketing-manager",
+"posted": "2026-12-26T06:24:05Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431649",
+"title": "Key Account Manager",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431649-key-account-manager",
+"posted": "2026-12-26T06:22:18Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431648",
+"title": "Customer Support Team Manager",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431648-customer-support-team-manager",
+"posted": "2026-12-26T06:20:19Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431647",
+"title": "Employee Engagement Manager",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431647-employee-engagement-manager",
+"posted": "2026-12-26T06:18:13Z",
+"pay": "\u20b913.2L \u2013 \u20b913.2L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431646",
+"title": "IT Support Engineer",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431646-it-support-engineer",
+"posted": "2026-12-26T06:16:17Z",
+"pay": "\u20b913.8L \u2013 \u20b913.8L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431645",
+"title": "React Developer",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431645-react-developer",
+"posted": "2026-12-26T06:14:21Z",
+"pay": "\u20b913.8L \u2013 \u20b913.8L",
+"no_sponsor": false
+},
+{
+"company": "ShopNavi",
+"id": "5431644",
+"title": "AI Engineer",
+"location": "Remote (India); Bengaluru",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431644-ai-engineer",
+"posted": "2026-12-26T06:12:26Z",
 "pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 },
 {
 "company": "ShopNavi",
-"id": "5423561",
-"title": "Software Development Team Manager",
-"location": "Remote; Bengaluru",
+"id": "5431643",
+"title": "Technical Support Engineer",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423561-advertising-manager-clone",
-"posted": "2026-12-25T16:36:24Z",
+"url": "https://wellfound.com/jobs/5431643-technical-support-engineer",
+"posted": "2026-12-26T06:10:33Z",
 "pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 },
 {
 "company": "ShopNavi",
-"id": "5423485",
-"title": "Advertising Manager",
-"location": "Remote; Bengaluru",
+"id": "5431642",
+"title": "Node.js Developer",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423485-digital-marketing-manager-clone",
-"posted": "2026-12-25T16:34:58Z",
+"url": "https://wellfound.com/jobs/5431642-node-js-developer",
+"posted": "2026-12-26T06:08:36Z",
 "pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 },
 {
 "company": "ShopNavi",
-"id": "5423440",
-"title": "Digital Marketing Manager",
-"location": "Remote; Bengaluru",
+"id": "5431640",
+"title": "Nonprofit Operations Manager",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423440-customer-success-manager-clone",
-"posted": "2026-12-25T16:33:08Z",
+"url": "https://wellfound.com/jobs/5431640-nonprofit-operations-manager",
+"posted": "2026-12-26T06:06:56Z",
 "pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 },
 {
 "company": "ShopNavi",
-"id": "5423403",
-"title": "Customer Success Manager",
-"location": "Remote; Bengaluru",
+"id": "5431638",
+"title": "Property Manager",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423403-training-manager-clone",
-"posted": "2026-12-25T16:31:48Z",
+"url": "https://wellfound.com/jobs/5431638-property-manager",
+"posted": "2026-12-26T06:05:05Z",
 "pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 },
 {
 "company": "ShopNavi",
-"id": "5423347",
-"title": "Training Manager",
-"location": "Remote; Bengaluru",
+"id": "5431637",
+"title": "Patient Services Manager",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423347-php-developer-clone",
-"posted": "2026-12-25T16:30:27Z",
+"url": "https://wellfound.com/jobs/5431637-patient-services-manager",
+"posted": "2026-12-26T06:03:09Z",
 "pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 },
 {
 "company": "ShopNavi",
-"id": "5423290",
-"title": "PHP Developer",
-"location": "Remote; Bengaluru",
+"id": "5431636",
+"title": "Education Manager",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423290-data-engineering-manager-clone",
-"posted": "2026-12-25T16:28:58Z",
-"pay": "\u20b915L \u2013 \u20b915L",
+"url": "https://wellfound.com/jobs/5431636-education-manager",
+"posted": "2026-12-26T06:01:06Z",
+"pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 },
 {
 "company": "ShopNavi",
-"id": "5423248",
-"title": "Data Engineering Manager",
-"location": "Remote; Bengaluru",
+"id": "5431634",
+"title": "Supply Chain Manager",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423248-fundraising-manager-clone",
-"posted": "2026-12-25T16:27:42Z",
-"pay": "\u20b915L \u2013 \u20b915L",
+"url": "https://wellfound.com/jobs/5431634-supply-chain-manager",
+"posted": "2026-12-26T05:59:08Z",
+"pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 },
 {
 "company": "ShopNavi",
-"id": "5423213",
-"title": "Fundraising Manager",
-"location": "Remote; Bengaluru",
+"id": "5431633",
+"title": "Claims Processing Manager",
+"location": "Remote (India); Bengaluru",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423213-media-manager-clone",
-"posted": "2026-12-25T16:26:07Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5423162",
-"title": "Media Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5423162-health-and-wellness-manager-clone",
-"posted": "2026-12-25T16:24:50Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5423102",
-"title": "Health and Wellness Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5423102-online-learning-manager-clone",
-"posted": "2026-12-25T16:23:30Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5423076",
-"title": "Online Learning Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5423076-logistics-manager-clone",
-"posted": "2026-12-25T16:22:07Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5423075",
-"title": "Logistics Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5423075-loan-processing-manager-clone",
-"posted": "2026-12-25T16:20:49Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5423039",
-"title": "Loan Processing Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5423039-finance-team-manager-clone",
-"posted": "2026-12-25T16:19:32Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5422989",
-"title": "Finance Team Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5422989-web-development-manager-clone",
-"posted": "2026-12-25T16:18:08Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5422936",
-"title": "Web Development Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5422936-public-relations-manager-clone",
-"posted": "2026-12-25T16:16:59Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5422885",
-"title": "Public Relations Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5422885-social-media-manager-clone",
-"posted": "2026-12-25T16:15:41Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5422884",
-"title": "Social Media Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5422884-client-relations-manager-clone",
-"posted": "2026-12-25T16:14:24Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5422855",
-"title": "Client Relations Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5422855-administration-manager-clone",
-"posted": "2026-12-25T16:13:07Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
-"no_sponsor": false
-},
-{
-"company": "ShopNavi",
-"id": "5422789",
-"title": "Administration Manager",
-"location": "Remote; Bengaluru",
-"remote": true,
-"url": "https://wellfound.com/jobs/5422789-manufacturing-support-manager-clone",
-"posted": "2026-12-25T16:11:54Z",
-"pay": "\u20b915.6L \u2013 \u20b915.6L",
+"url": "https://wellfound.com/jobs/5431633-claims-processing-manager",
+"posted": "2026-12-26T05:56:41Z",
+"pay": "\u20b914.4L \u2013 \u20b914.4L",
 "no_sponsor": false
 }
 ]
@@ -86982,7 +87221,7 @@
 "jobs": []
 },
 "signifyd": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Signifyd",
@@ -87383,7 +87622,7 @@
 ]
 },
 "smartly-io": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Smartly.io",
@@ -90339,7 +90578,7 @@
 ]
 },
 "sweep360": {
-"fetched": "2026-12-25",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Sweep",
@@ -91824,226 +92063,226 @@
 ]
 },
 "tesla-motors": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Tesla",
-"id": "5385790",
-"title": "Logistics Project Manager, Megafactory",
-"location": "Remote (Brookshire, Waller County); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5385790-logistics-project-manager-megafactory",
-"posted": "2026-12-20T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5381365",
-"title": "Sr. Equipment Engineer, Tabless",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5381365-sr-equipment-engineer-tabless",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5377558",
-"title": "Customer Support Specialist",
-"location": "Hayward",
-"remote": false,
-"url": "https://wellfound.com/jobs/5377558-customer-support-specialist",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5373416",
-"title": "Infrastructure Design Manager, Infrastructure Programs",
-"location": "Remote (Brookshire, Waller County); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5373416-infrastructure-design-manager-infrastructure-programs",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5373152",
-"title": "Design Manager",
-"location": "Remote (Hawthorne, Los Angeles County); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5373152-design-manager",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$91k \u2013 $153k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5372331",
-"title": "Robotics CAE Engineer, Material Modeling & Characterization, Optimus",
+"id": "5431214",
+"title": "Network Planning Engineer, Charging",
 "location": "Remote (Palo Alto, California); Austin",
 "remote": true,
-"url": "https://wellfound.com/jobs/5372331-robotics-cae-engineer-material-modeling-characterization-optimus",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$108k \u2013 $312k",
+"url": "https://wellfound.com/jobs/5431214-network-planning-engineer-charging",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$112k \u2013 $217k",
 "no_sponsor": false
 },
 {
 "company": "Tesla",
-"id": "5370955",
-"title": "Analyst, FP&A Business Operations, Energy Storage",
-"location": "Remote (Brookshire, Waller County); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5370955-analyst-fp-a-business-operations-energy-storage",
-"posted": "2026-12-09T00:00:00Z",
+"id": "5430896",
+"title": "Customer Service Representative",
+"location": "Portland",
+"remote": false,
+"url": "https://wellfound.com/jobs/5430896-customer-service-representative",
+"posted": "2026-12-18T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Tesla",
-"id": "5370530",
-"title": "Application Support Engineer, HR Operations & Systems",
+"id": "5430627",
+"title": "Sales Operations Team Lead, Megapack",
+"location": "Palo Alto",
+"remote": false,
+"url": "https://wellfound.com/jobs/5430627-sales-operations-team-lead-megapack",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$80k \u2013 $204k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5430589",
+"title": "MDM Engineer, IT Operations",
 "location": "Remote (Fremont, California); Austin",
 "remote": true,
-"url": "https://wellfound.com/jobs/5370530-application-support-engineer-hr-operations-systems",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$112k \u2013 $270k",
+"url": "https://wellfound.com/jobs/5430589-mdm-engineer-it-operations",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$100k \u2013 $360k",
 "no_sponsor": false
 },
 {
 "company": "Tesla",
-"id": "5367969",
-"title": "Robotaxi Fleet Support Specialist, Democracy (Night Shift)",
-"location": "Remote (Plano, Texas); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5367969-robotaxi-fleet-support-specialist-democracy-night-shift",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5366320",
-"title": "Staff Product Engineer, Supply Chain Systems",
-"location": "Remote (Fremont, California); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5366320-staff-product-engineer-supply-chain-systems",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$176k \u2013 $264k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5364437",
-"title": "Sr. Quality Manager, Data Center Manufacturing",
-"location": "Remote (Brookshire, Waller County); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5364437-sr-quality-manager-data-center-manufacturing",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5362243",
-"title": "Sr. Counsel, Commercial Vehicle Sales",
+"id": "5430477",
+"title": "Internship, Thermal Controls Engineer, Vehicle Controls (Summer 2027)",
 "location": "Remote (Palo Alto, California); Austin",
 "remote": true,
-"url": "https://wellfound.com/jobs/5362243-sr-counsel-commercial-vehicle-sales",
+"url": "https://wellfound.com/jobs/5430477-internship-thermal-controls-engineer-vehicle-controls-summer-2027",
 "posted": "2026-12-12T00:00:00Z",
-"pay": "$212k \u2013 $342k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5361652",
-"title": "Sr. Equipment Engineer, Powdercoat, Data Center Manufacturing",
-"location": "Remote (Brookshire, Waller County); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5361652-sr-equipment-engineer-powdercoat-data-center-manufacturing",
-"posted": "2026-12-10T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Tesla",
-"id": "5361510",
-"title": "Industrial Engineering Design Manager, Infrastructure Programs",
-"location": "Remote (Brookshire, Waller County); Austin",
+"id": "5430346",
+"title": "Internship, Motor Controls Engineer, Vehicle Controls (Summer 2027)",
+"location": "Remote (Palo Alto, California); Austin",
 "remote": true,
-"url": "https://wellfound.com/jobs/5361510-industrial-engineering-design-manager-infrastructure-programs",
-"posted": "2026-12-10T00:00:00Z",
+"url": "https://wellfound.com/jobs/5430346-internship-motor-controls-engineer-vehicle-controls-summer-2027",
+"posted": "2026-12-17T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Tesla",
-"id": "5360786",
-"title": "Manufacturing Controls Engineer, LFP Cell Manufacturing",
+"id": "5429256",
+"title": "Internship, Software Engineer, Torque Path & Chassis Controls (Summer 2027)",
+"location": "Remote (Palo Alto, California); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5429256-internship-software-engineer-torque-path-chassis-controls-summer-2027",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5428767",
+"title": "Mechanical Reliability Engineer",
 "location": "Remote (Sparks, Nevada); Austin",
 "remote": true,
-"url": "https://wellfound.com/jobs/5360786-manufacturing-controls-engineer-lfp-cell-manufacturing",
-"posted": "2026-12-08T00:00:00Z",
+"url": "https://wellfound.com/jobs/5428767-mechanical-reliability-engineer",
+"posted": "2026-12-15T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Tesla",
-"id": "5360656",
-"title": "Quality Engineer, Hot Stamping",
+"id": "5428379",
+"title": "Internship, Product Support Engineer, Service Engineering (Summer 2027)",
+"location": "Remote (Palo Alto, California); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5428379-internship-product-support-engineer-service-engineering-summer-2027",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5428270",
+"title": "Internship, Data Engineer, Fleet Data, Self-Driving (Summer 2027)",
+"location": "Remote (Palo Alto, California); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5428270-internship-data-engineer-fleet-data-self-driving-summer-2027",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5428128",
+"title": "Internship, Software Engineer, Maps & Navigation Validation (Summer 2027)",
+"location": "Remote (Palo Alto, California); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5428128-internship-software-engineer-maps-navigation-validation-summer-2027",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5427889",
+"title": "Internship, Designer, Visualization, Design Studio (Summer 2027)",
+"location": "Remote (Hawthorne, Los Angeles County); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5427889-internship-designer-visualization-design-studio-summer-2027",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5427668",
+"title": "Production Engineering Manager, Body In White, Energy",
+"location": "Remote (Brookshire, Waller County); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5427668-production-engineering-manager-body-in-white-energy",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5427563",
+"title": "Knowledge Engineer Intern, Diagnostic Content  (Summer 2027)",
+"location": "Remote (Palo Alto, California); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5427563-knowledge-engineer-intern-diagnostic-content-summer-2027",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5427371",
+"title": "Systems Design Architecture Engineer, Semi",
+"location": "Remote (Palo Alto, California); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5427371-systems-design-architecture-engineer-semi",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$112k \u2013 $192k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5426548",
+"title": "Engineering Manager, General Assembly, Data Center Manufacturing",
+"location": "Brookshire",
+"remote": false,
+"url": "https://wellfound.com/jobs/5426548-engineering-manager-general-assembly-data-center-manufacturing",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5426389",
+"title": "Manufacturing Test Engineer, Factory Launch",
 "location": "Remote (Austin, Texas); Austin",
 "remote": true,
-"url": "https://wellfound.com/jobs/5360656-quality-engineer-hot-stamping",
+"url": "https://wellfound.com/jobs/5426389-manufacturing-test-engineer-factory-launch",
 "posted": "2026-12-11T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Tesla",
-"id": "5357358",
-"title": "Plumbing Engineer, Infrastructure Programs",
-"location": "Remote (Austin, Texas); Austin",
+"id": "5425962",
+"title": "Internship, Software Engineer, Automated Diagnostics Intern (Summer 2027)",
+"location": "Remote (Palo Alto, California); Austin",
 "remote": true,
-"url": "https://wellfound.com/jobs/5357358-plumbing-engineer-infrastructure-programs",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5355310",
-"title": "Process Engineer, Powdercoat",
-"location": "Remote (Buffalo, New York); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5355310-process-engineer-powdercoat",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$93k \u2013 $140k",
-"no_sponsor": false
-},
-{
-"company": "Tesla",
-"id": "5354956",
-"title": "Robotaxi Fleet Support Specialist, Lexington (Afternoon Shift)",
-"location": "Remote (Plano, Texas); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5354956-robotaxi-fleet-support-specialist-lexington-afternoon-shift",
+"url": "https://wellfound.com/jobs/5425962-internship-software-engineer-automated-diagnostics-intern-summer-2027",
 "posted": "2026-12-09T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 },
 {
 "company": "Tesla",
-"id": "5353437",
-"title": "Robotaxi Fleet Support Specialist, Lexington (Day Shift)",
-"location": "Remote (Plano, Texas); Austin",
+"id": "5425807",
+"title": "Data Analyst, Residential Energy",
+"location": "Remote (Palo Alto, California); Austin",
 "remote": true,
-"url": "https://wellfound.com/jobs/5353437-robotaxi-fleet-support-specialist-lexington-day-shift",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
+"url": "https://wellfound.com/jobs/5425807-data-analyst-residential-energy",
+"posted": "2026-12-12T00:00:00Z",
+"pay": "$80k \u2013 $150k",
+"no_sponsor": false
+},
+{
+"company": "Tesla",
+"id": "5425636",
+"title": "Electrical Hardware Validation Engineer, Optimus",
+"location": "Remote (Palo Alto, California); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5425636-electrical-hardware-validation-engineer-optimus",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "$91k \u2013 $195k",
 "no_sponsor": false
 }
 ]
@@ -92246,7 +92485,7 @@
 ]
 },
 "the-farmers-dog": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": []
 },
 "the-home-depot": {
@@ -97069,7 +97308,7 @@
 ]
 },
 "vibe-co-2": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Vibe.co",
@@ -98137,7 +98376,7 @@
 ]
 },
 "weknow-group": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "WeKnow Group",
@@ -99471,7 +99710,7 @@
 ]
 },
 "yuzuhealth": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-27",
 "jobs": [
 {
 "company": "Yuzu Health",
