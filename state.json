@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-28T12:39:42Z",
+"last_run": "2026-12-28T15:44:47Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -10156,6 +10156,7 @@
 "EPAM Systems:blta1ezcglmngw0io0l",
 "EPAM Systems:bltaa550b2b52b6ec25",
 "EPAM Systems:bltahvoyp6ivmlauxl8",
+"EPAM Systems:bltai7sabllbuk4wvcf",
 "EPAM Systems:bltaj4ygoa02e5mrxzv",
 "EPAM Systems:bltb3a3p8pvh253qj46",
 "EPAM Systems:bltb41b586631bbecbf",
@@ -10212,6 +10213,7 @@
 "EPAM Systems:bltmc4frvxjnl3y8h99",
 "EPAM Systems:bltmqcdiewzl0xccmtm",
 "EPAM Systems:bltmrghfbf7s6l1tkbj",
+"EPAM Systems:bltmx2kew2kbp6afp8x",
 "EPAM Systems:bltmzn6dr8ah8wv73li",
 "EPAM Systems:bltn3m6g8s7t3dump87",
 "EPAM Systems:bltndyc04zwjjc9c0fm",
@@ -10255,6 +10257,7 @@
 "EPAM Systems:bltxgx0e1k31fbjcalc",
 "EPAM Systems:blty5d9dddejezq7sah",
 "EPAM Systems:bltyecviz1xouavr4ba",
+"EPAM Systems:bltygcsl2zdf3pdsbdz",
 "EPAM Systems:bltz6fsvi9nodaz1hv6",
 "EPAM Systems:bltzanggbbsul4qstgh",
 "EPAM Systems:bltzbc5f7h5laords4o",
@@ -13703,6 +13706,7 @@
 "Google:133679366251913926",
 "Google:133698236190728902",
 "Google:133750920407065286",
+"Google:133756746261766854",
 "Google:133761892706329286",
 "Google:133763672970273478",
 "Google:133766083789103814",
@@ -17176,6 +17180,7 @@
 "IBM:33a77d7c1b245e717d8e7b3a8af3c6280304ad7c1d32df2c3ebd70561a0b58f2",
 "IBM:33cf66535f9ff5c93e1ce56a9581c3988f4d2b1d709bfb0bdf4634a36b33605a",
 "IBM:33d60df819222aa37fcc09a9a317b5ca4e8cd877d95da1f792f7913d490856f0",
+"IBM:33db1a641cef839abcbe35e176c1bf94ed8e9b633381145cb66b7c5360e2b314",
 "IBM:33dd1c4dab35313ff464008d5b1b80702190dd53fa817e506abcb9274464208e",
 "IBM:33de6fd55c8780b2ff9d04786be13447ca93a6f3011c15f5432993f1343e57c8",
 "IBM:33e9ec17ca186f8fd632a05010a75bd7ed32a94d18648eff47af81d595b9a503",
@@ -24643,6 +24648,7 @@
 "Morgan Stanley:PT-JR042539",
 "Morgan Stanley:PT-JR042573",
 "Morgan Stanley:PT-JR042669",
+"Morgan Stanley:PT-JR042732",
 "Morgan Stanley:PT-JR042809",
 "Morgan Stanley:PT-JR042853",
 "Morgan Stanley:PT-JR042861",
@@ -30100,6 +30106,8 @@
 "Oracle:355402",
 "Oracle:355406",
 "Oracle:355409",
+"Oracle:355423",
+"Oracle:355425",
 "Orangewood Labs:85857",
 "Orangewood Labs:98324",
 "OrbitShift:https://orbitshift.zohorecruit.in/jobs/Careers/235055000000403066/Senior-Software-Development-Engineer?source=CareerSite",
@@ -34505,6 +34513,7 @@
 "Salesforce:JR368588",
 "Salesforce:JR368623",
 "Salesforce:JR368679",
+"Salesforce:JR368736",
 "Salesforce:JR368804",
 "Salesforce:JR368805",
 "Salesforce:JR368806",
@@ -39733,6 +39742,7 @@
 "Veeam:5081372101",
 "Veeam:5083266101",
 "Veeam:5085159101",
+"Veeam:5085588101",
 "Veeam:5085663101",
 "Veeam:5087929101",
 "Veersa Technologies:4965442",
@@ -42078,6 +42088,7 @@
 "eBay:R0077773",
 "eBay:R0077774",
 "eBay:R0077809",
+"eBay:R0077831",
 "eBay:R0077917",
 "eBay:R0077961",
 "eBay:R0077963",
@@ -42087,6 +42098,7 @@
 "eBay:R0078098",
 "eBay:R0078113",
 "eBay:R0078115",
+"eBay:R0078131",
 "edxso:4572801",
 "endurace.pro:5373909",
 "endurace.pro:5373930",
@@ -44545,6 +44557,7 @@
 "Infera",
 "Inferact",
 "Infineon",
+"Infinite Uptime",
 "Infinity",
 "Infisical",
 "Inflection AI",
@@ -46293,12 +46306,23 @@
 ]
 },
 "aavaz": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "abbott-laboratories": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
+{
+"company": "Abbott Laboratories",
+"id": "5431901",
+"title": "Senior Quality Engineer",
+"location": "Remote (Plymouth, Minnesota); Illinois City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5431901-senior-quality-engineer",
+"posted": "2026-12-04T00:00:00Z",
+"pay": "$78k \u2013 $156k",
+"no_sponsor": false
+},
 {
 "company": "Abbott Laboratories",
 "id": "5430809",
@@ -46506,17 +46530,6 @@
 "url": "https://wellfound.com/jobs/5408508-senior-financial-analyst-fp-a-us-commercial-apoc",
 "posted": "2026-12-15T00:00:00Z",
 "pay": "$78k \u2013 $156k",
-"no_sponsor": false
-},
-{
-"company": "Abbott Laboratories",
-"id": "5408406",
-"title": "Environmental Health, Safety & Security Manager",
-"location": "Columbus",
-"remote": false,
-"url": "https://wellfound.com/jobs/5408406-environmental-health-safety-security-manager",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$99k \u2013 $198k",
 "no_sponsor": false
 }
 ]
@@ -46796,7 +46809,7 @@
 ]
 },
 "activelyai": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "acv-auctions": {
@@ -48446,7 +48459,7 @@
 ]
 },
 "alpaca-health-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Alpaca Health",
@@ -49968,7 +49981,7 @@
 ]
 },
 "applied-work": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Applied Work",
@@ -51822,7 +51835,7 @@
 ]
 },
 "basis-36": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Basis AI",
@@ -52556,7 +52569,7 @@
 ]
 },
 "bitwarden": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Bitwarden",
@@ -52721,17 +52734,6 @@
 "url": "https://wellfound.com/jobs/4627493-senior-software-engineer-web-platforms",
 "posted": "2026-11-03T11:13:46Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Bitwarden",
-"id": "4901591",
-"title": "Mid-Market Sales Leader",
-"location": "Remote (United States)",
-"remote": true,
-"url": "https://wellfound.com/jobs/4901591-mid-market-sales-leader",
-"posted": "2026-10-28T20:13:02Z",
-"pay": "$160k \u2013 $160k",
 "no_sponsor": false
 }
 ]
@@ -56131,7 +56133,7 @@
 ]
 },
 "clever": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "clio-cloud-based-legal-technology": {
@@ -56897,7 +56899,7 @@
 ]
 },
 "codal-5": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Codal",
@@ -58067,11 +58069,11 @@
 ]
 },
 "coupang-2": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "courier-health": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Courier Health",
@@ -58553,7 +58555,7 @@
 ]
 },
 "crowdstrike": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "CrowdStrike",
@@ -59140,7 +59142,7 @@
 ]
 },
 "cyberhaven": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Cyberhaven",
@@ -61071,7 +61073,7 @@
 ]
 },
 "dorsia_": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "doss-com": {
@@ -61627,7 +61629,7 @@
 ]
 },
 "eightsleep": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Eight Sleep",
@@ -62719,7 +62721,7 @@
 ]
 },
 "evonaireinc": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Evonaire",
@@ -64352,7 +64354,7 @@
 ]
 },
 "flagler-health": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Flagler Health",
@@ -65686,7 +65688,7 @@
 ]
 },
 "fx31-labs-ahmedabad-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Fx31 Labs Ahmedabad",
@@ -67966,7 +67968,7 @@
 "jobs": []
 },
 "green-usd": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Green",
@@ -68637,8 +68639,19 @@
 "jobs": []
 },
 "horizon3-ai-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
+{
+"company": "Horizon3.ai",
+"id": "5432499",
+"title": "Sales Engineer (Great Lakes Region)",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5432499-sales-engineer-great-lakes-region",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$195k \u2013 $270k",
+"no_sponsor": false
+},
 {
 "company": "Horizon3.ai",
 "id": "5424663",
@@ -68648,6 +68661,17 @@
 "url": "https://wellfound.com/jobs/5424663-senior-sales-engineer-ohio-valley",
 "posted": "2026-12-21T00:00:00Z",
 "pay": "$240k \u2013 $270k",
+"no_sponsor": false
+},
+{
+"company": "Horizon3.ai",
+"id": "4874569",
+"title": "Senior Marketing Operations & Analytics Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4874569-senior-marketing-operations-analytics-manager",
+"posted": "2026-12-28T06:40:15Z",
+"pay": "$145k \u2013 $185k",
 "no_sponsor": false
 },
 {
@@ -68813,28 +68837,6 @@
 "url": "https://wellfound.com/jobs/4944295-senior-firewall-engineer-autonomous-defense",
 "posted": "2026-12-12T10:20:13Z",
 "pay": "$175k \u2013 $230k",
-"no_sponsor": false
-},
-{
-"company": "Horizon3.ai",
-"id": "5240622",
-"title": "Cloud Security Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5240622-cloud-security-engineer",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Horizon3.ai",
-"id": "5240298",
-"title": "Federal Business Development & Capture Director",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5240298-federal-business-development-capture-director",
-"posted": "2026-12-03T00:00:00Z",
-"pay": "$250k \u2013 $280k",
 "no_sponsor": false
 }
 ]
@@ -70620,7 +70622,7 @@
 ]
 },
 "kaizen-labs-2": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Kaizen Labs",
@@ -70816,7 +70818,7 @@
 "jobs": []
 },
 "karbonhq": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "kargo-9": {
@@ -72131,7 +72133,7 @@
 "jobs": []
 },
 "lead-bank-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Lead Bank",
@@ -73141,7 +73143,7 @@
 "jobs": []
 },
 "ltk-2": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "luna-24": {
@@ -76351,7 +76353,7 @@
 ]
 },
 "miralabsai": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Mira Labs Ai",
@@ -76656,7 +76658,7 @@
 ]
 },
 "modemobile": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "mongodb": {
@@ -77321,8 +77323,74 @@
 ]
 },
 "natera-3": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
+{
+"company": "Natera",
+"id": "5426997",
+"title": "Senior Scientist IVD Product Development",
+"location": "San Carlos",
+"remote": false,
+"url": "https://wellfound.com/jobs/5426997-senior-scientist-ivd-product-development",
+"posted": "2026-12-11T00:00:00Z",
+"pay": "$121k \u2013 $151k",
+"no_sponsor": false
+},
+{
+"company": "Natera",
+"id": "5424996",
+"title": "Rare Disease Specialist",
+"location": "San Francisco; Sacramento",
+"remote": false,
+"url": "https://wellfound.com/jobs/5424996-rare-disease-specialist",
+"posted": "2026-12-21T17:34:53Z",
+"pay": "$195k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Natera",
+"id": "5421042",
+"title": "Sr Regulatory Affairs Specialist",
+"location": "Remote (United States); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5421042-sr-regulatory-affairs-specialist",
+"posted": "2026-12-23T15:44:34Z",
+"pay": "$100k \u2013 $125k",
+"no_sponsor": false
+},
+{
+"company": "Natera",
+"id": "5411125",
+"title": "Rare Disease Specialist",
+"location": "Denver; Salt Lake City; Mountain Village",
+"remote": false,
+"url": "https://wellfound.com/jobs/5411125-rare-disease-specialist",
+"posted": "2026-12-21T17:49:21Z",
+"pay": "$195k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Natera",
+"id": "5405727",
+"title": "Clinical Laboratory Scientist II",
+"location": "Remote (United States); Austin",
+"remote": true,
+"url": "https://wellfound.com/jobs/5405727-clinical-laboratory-scientist-ii",
+"posted": "2026-12-21T16:26:13Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Natera",
+"id": "4276455",
+"title": "Machine Learning Scientist, Multimodal AI",
+"location": "Remote (United States); San Carlos",
+"remote": true,
+"url": "https://wellfound.com/jobs/4276455-machine-learning-scientist-multimodal-ai",
+"posted": "2026-12-28T05:57:58Z",
+"pay": "$124k \u2013 $156k",
+"no_sponsor": false
+},
 {
 "company": "Natera",
 "id": "4923930",
@@ -77475,72 +77543,6 @@
 "url": "https://wellfound.com/jobs/5312856-senior-field-translational-scientist-oncology",
 "posted": "2026-12-11T11:26:09Z",
 "pay": "$109k \u2013 $136k",
-"no_sponsor": false
-},
-{
-"company": "Natera",
-"id": "5312186",
-"title": "Senior Director of Research, Molecular Biology (Early Cancer Detection)",
-"location": "San Carlos",
-"remote": false,
-"url": "https://wellfound.com/jobs/5312186-senior-director-of-research-molecular-biology-early-cancer-detection",
-"posted": "2026-12-11T18:08:05Z",
-"pay": "$268k \u2013 $335k",
-"no_sponsor": false
-},
-{
-"company": "Natera",
-"id": "5311689",
-"title": "Automation Engineer",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5311689-automation-engineer",
-"posted": "2026-12-10T18:35:08Z",
-"pay": "$106k \u2013 $133k",
-"no_sponsor": false
-},
-{
-"company": "Natera",
-"id": "5303009",
-"title": "Senior Data Analyst for Lab Production Support, Extended-Hours Support (ExHS)",
-"location": "Remote (United States); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5303009-senior-data-analyst-for-lab-production-support-extended-hours-support-exhs",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "$113k \u2013 $142k",
-"no_sponsor": false
-},
-{
-"company": "Natera",
-"id": "5301705",
-"title": "Organ Health Specialist",
-"location": "Connecticut; Hartford; Agawam",
-"remote": false,
-"url": "https://wellfound.com/jobs/5301705-organ-health-specialist",
-"posted": "2026-12-09T12:14:41Z",
-"pay": "$180k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "Natera",
-"id": "5300252",
-"title": "QC Reagent Associate I",
-"location": "San Carlos",
-"remote": false,
-"url": "https://wellfound.com/jobs/5300252-qc-reagent-associate-i",
-"posted": "2026-12-09T17:09:59Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Natera",
-"id": "5273108",
-"title": "Sr Scientist Product Development",
-"location": "Remote (San Carlos, California); Austin",
-"remote": true,
-"url": "https://wellfound.com/jobs/5273108-sr-scientist-product-development",
-"posted": "2026-11-30T00:00:00Z",
-"pay": "$138k \u2013 $172k",
 "no_sponsor": false
 }
 ]
@@ -79619,7 +79621,7 @@
 ]
 },
 "nova-intelligence": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Nova Intelligence",
@@ -82064,7 +82066,7 @@
 ]
 },
 "pantheon": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "pave-3": {
@@ -83955,7 +83957,7 @@
 ]
 },
 "prospyr": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Prospyr",
@@ -84042,7 +84044,7 @@
 ]
 },
 "pylon-18": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Pylon",
@@ -85622,7 +85624,7 @@
 ]
 },
 "rentableapts": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": []
 },
 "revolut-12": {
@@ -87696,7 +87698,7 @@
 ]
 },
 "sent-dm": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Sent",
@@ -89477,7 +89479,7 @@
 ]
 },
 "skm-group-2": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "SKM Group",
@@ -92197,7 +92199,7 @@
 ]
 },
 "sunset-4": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Sunset",
@@ -93115,7 +93117,7 @@
 ]
 },
 "tabs-8": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Tabs",
@@ -95395,7 +95397,7 @@
 ]
 },
 "toggleglobal": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Toggle",
@@ -96813,7 +96815,7 @@
 "jobs": []
 },
 "upbound": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Upbound",
@@ -97387,7 +97389,7 @@
 "jobs": []
 },
 "usepepper": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Pepper",
@@ -99973,7 +99975,7 @@
 ]
 },
 "watney-robotics": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-28",
 "jobs": [
 {
 "company": "Watney Robotics",
