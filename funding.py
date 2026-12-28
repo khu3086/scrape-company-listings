@@ -14,9 +14,14 @@ already on the watch list, and a job board found by probing Ashby / Greenhouse /
 Lever. A probed board can belong to a different company with the same name, so
 it is shown as a lead, never added to companies.yaml automatically.
 
-State lives in funding.json (committed by CI): rounds from the last 90 days, the
-Form D filings already read, and board probes. scrape.py emails rounds that are
-new since the last run; board.py shows them all in a "Funded" tab.
+Google News sometimes gives an old article a new date, and headlines don't always say what
+the company does or which round it was. So every new round is looked up by company name
+first (LookUps): one already reported weeks earlier gets that date (or is dropped if it is
+over 90 days old), one that another outlet also reports is marked confirmed, and the other headlines fill in the missing details.
+
+State lives in funding.json (committed by CI): rounds from the last 90 days, rounds
+rejected by that check, the Form D filings already read, and board probes. scrape.py emails
+rounds that are new since the last run; board.py shows them all in a "Funded" tab.
 """
 from __future__ import annotations
 
@@ -41,7 +46,8 @@ TIMEOUT = 30
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 
 ROUNDS = ("pre-seed", "seed", "series a", "series b", "series c")
-ROUND_LABEL = {"pre-seed": "Pre-seed", "seed": "Seed", "series a": "Series A",
+UNNAMED = "unnamed"  # a raise whose coverage never says which round it was
+ROUND_LABEL = {UNNAMED: "Round not named", "pre-seed": "Pre-seed", "seed": "Seed", "series a": "Series A",
                "series b": "Series B", "series c": "Series C"}
 
 
@@ -54,6 +60,11 @@ def _gnews(q, india=False):
 FEEDS = [(_gnews(f'"raises" "{r}"', india), india)
          for r in ("pre-seed", "seed round", "seed funding", "Series A", "Series B", "Series C")
          for india in (False, True)] + [
+    # Raises that don't name the round ("Rox raises $100M at $1.3B valuation").
+    (_gnews("intitle:raises (startup OR AI OR platform) million"), False),
+    (_gnews("intitle:raises AI valuation"), False),
+    (_gnews("intitle:raises cybersecurity million"), False),
+    (_gnews("intitle:raises crore startup", True), True),
     ("https://techcrunch.com/feed/", False),
     ("https://news.crunchbase.com/feed/", False),
     ("https://inc42.com/feed/", True),
@@ -68,16 +79,34 @@ AMOUNT_RE = re.compile(
 # Words that mark the end of a descriptor before the company name:
 # "Agentic AI regulatory startup Reversa raises ..." -> "Reversa".
 DESCRIPTOR_RE = re.compile(r"^.*\b(startup|start-up|company|firm|platform|maker|provider|unicorn|"
-                           r"developer|specialist|player|venture|app|co\.|protocol|spinout|spin-off|"
+                           r"developer|specialist|creator|issuer|player|venture|app|co\.|protocol|spinout|spin-off|"
                            r"lab|network|marketplace|tool|solution|brand)\s+", re.I)
 PREFIX_RE = re.compile(r"^(exclusive|first look|funding|breaking|scoop|report|news|watch)\s*[:|-]\s*", re.I)
 TECH_RE = re.compile(r"\b(ai|a\.i\.|agents?|agentic|llms?|genai|software|saas|developer|devtools?|data|cloud|"
                      r"security|cyber|fintech|api|robot\w*|ml|machine learning|automation|infra\w*|platform|"
                      r"compute|gpu|chips?|semiconductor|analytics|observability|database|search|voice|"
                      r"coding|code|open[- ]source|model|inference|quantum|web3|crypto|blockchain|edtech|"
-                     r"healthtech|insurtech|legaltech|proptech|deeptech|tech)\b", re.I)
+                     r"healthtech|insurtech|legaltech|proptech|deeptech|tech|defen[cs]e|drones?|satellites?|"
+                     r"spacecraft|photonics?|autonomous|cryptography)\b", re.I)
 NOT_STARTUP_RE = re.compile(r"\b(fund (i{1,3}|iv|v|\d)|launches .*fund|first close|corpus|vc firm|venture fund|"
                             r"debt fund|ipo|acquires|acquired|merger)\b", re.I)
+# "raises" that isn't a startup round, for headlines that don't name one.
+NOT_ROUND_RE = re.compile(r"\b(price target|stock|shares?|bonds?|rights issue|spending|refinanc\w*|preferred|spac|"
+                          r"offering|guidance|quarterly|lease|loan|debt|credit facility|private placement|concerns?|"
+                          r"fund|funds|etf|nasdaq|nyse|recap|charity|campaign|gst|penalty|tax demand|subsidiary|unit|grants?|bank of|wrap|weekly|biggest)\b", re.I)
+# Clearer tech words, for judging a company by other headlines about it ("platform" or
+# "tech" alone would let in an ice cream brand's distribution network).
+CLEAR_TECH_RE = re.compile(r"\b(ai|agents?|agentic|llms?|genai|software|saas|cloud|cyber\w*|fintech|robot\w*|"
+                           r"machine learning|gpus?|semiconductors?|wafers?|quantum|developers?|blockchain|crypto|"
+                           r"stablecoins?|defen[cs]e|drones?|satellites?|data (?:platform|infra\w*|security))\b", re.I)
+TECH_NAME_RE = re.compile(r"\b(ai|labs|robotics|semiconductors?|quantum|software|cyber\w*)$|\.ai$|silicon$", re.I)
+LATE_RE = re.compile(r"\bseries [d-k]\b|\bpre-ipo\b", re.I)
+FUNDED_RE = re.compile(r"\b(rais\w+|secur(?:es|ed)|funding|financing|lands|closes|bags|nets|series [a-k]|seed)\b", re.I)
+UNNAMED_MAX_M = 150    # a bigger raise with no round named is almost always past Series C
+OLD_GAP_DAYS = 14      # coverage this much older than the article means the article is re-dated
+LOOKUPS_PER_RUN = 15   # searches (6 companies each); Google News refuses after a few dozen
+# Outlets whose old articles Google News is known to re-date: need another outlet to back them up.
+REDATED_SOURCES = {"the robot report"}
 INDIA_RE = re.compile(r"\b(india|indian|bengaluru|bangalore|mumbai|delhi|gurugram|gurgaon|noida|hyderabad|pune|"
                       r"chennai|kolkata|ahmedabad|crore|lakh|inc42|entrackr|yourstory|economic times|"
                       r"moneycontrol|business standard|livemint|mint|vccircle|the hindu)\b|₹|\brs\.?\s?\d", re.I)
@@ -124,6 +153,11 @@ def amount_usd_m(text):
     return None
 
 
+PLACE = (r"(?:UAE|US|UK|EU|Saudi|Indian|Israeli|Egyptian|Turkish|Serbian|Canadian|Chinese|Japanese|Korean|German|"
+         r"French|British|Irish|Finnish|Swedish|Dutch|Spanish|Italian|Polish|Brazilian|Mexican|Nigerian|Kenyan|"
+         r"Moroccan|Pakistani|Singaporean|Australian|American|European|African|Swiss|Danish|Norwegian|Estonian)")
+
+
 def company_from_title(title):
     """'Agentic AI regulatory startup Reversa raises €750k in pre-seed' -> 'Reversa'."""
     t = PREFIX_RE.sub("", title.strip())
@@ -131,19 +165,31 @@ def company_from_title(title):
     if not m:
         return ""
     co = m.group("co").strip(" ,:;-'\"‘’“”")
+    # "Personal AI Agent 'Pickle", "“Defense AI” Newtype Industries", "Top News Today: SynSense"
+    co = re.sub(r"^.*[”\"]\s+(?=[A-Z0-9])|^.*[‘'][^’']+['’]\s+(?=[A-Z])|^.*\s[‘'“\"](?=[A-Z])|^.*\b(?:news|today|exclusive|security|business):\s+", "", co, flags=re.I)
+    left, comma, right = co.partition(", ")
+    if comma and (DESCRIPTOR_RE.search(right) or re.match(r"(backed|built|founded|led) by\b|after\b|following\b", left, re.I)):
+        co = right  # "Four months after founding, Israeli cyber startup Kora"
+    co = re.sub(r"[«»]", "", co)
+    co = re.sub(r",.*$|\s+(?:pre-)?series [a-k]$", "", co, flags=re.I)  # "Vuon, founded by ...", "Crux Series C"
     co = DESCRIPTOR_RE.sub("", co)
     # "Sebastian Thrun's Dulo", "Egypt's Chipverse" -> the name after the possessive
     if re.search(r"['’]s\s+\S", co):
         co = re.split(r"['’]s\s+", co)[-1]
     co = re.sub(r"^(the|how|why|india'?s|us-based|uk-based|[a-z]+-based)\s+", "", co, flags=re.I)
     # "Nvidia-backed Genesis AI", "Fintech Payhawk", "YC-backed Foo" -> the company itself
-    co = re.sub(r"^([\w.&-]+-(backed|founded|led|owned)\s+)+", "", co, flags=re.I)
+    co = re.sub(r"^(?:.*-(backed|founded|led|owned|chaired|inspired|featured)\s+)+", "", co, flags=re.I)
+    # "UAE Fintech Byzanlink", "Jaipur healthtech Zoomedo", "Serbian Petrichor AI"
+    co = re.sub(rf"^(?:{PLACE}|[A-Z]\w+(?=\s+\w+tech\s))\s+(?=\S)", "", co)
+    co = re.sub(r"^(?:[A-Z]?[a-z]+\s+)?(?:[a-z]+tech|[a-z]+maker|ai|edge)\s+(?=[A-Z0-9]|[a-z]+[A-Z])", "", co)
     co = re.sub(r"^(fintech|edtech|healthtech|insurtech|proptech|agritech|agtech|deeptech|cleantech|climate ?tech|"
                 r"legaltech|saas|b2b|d2c|ai|gen ?ai|crypto|web3|robotics|quantum|biotech|defen[cs]e ?tech|"
-                r"cybersecurity|logistics|ev|spacetech|healthcare|insurance|payments?)\s+(?=[A-Z0-9])", "", co, flags=re.I)
+                r"cybersecurity|logistics|ev|spacetech|healthcare|insurance|payments?|adtech)\s+(?=[A-Z0-9])", "", co, flags=re.I)
     co = re.sub(r"['’]s$", "", co).strip(" ,:;-")
     words = co.split()
-    if not words or len(words) > 5 or not re.match(r"[A-Z0-9]", words[0]):
+    if not words or len(words) > 5 or not re.match(r"[A-Z0-9]|[a-z]+[A-Z]", words[0]):
+        return ""
+    if re.match(r"(built|backed|founded|led) by\b", co, re.I):
         return ""
     if re.search(r"\b(startup|start-up|company|firm|platform|maker|provider|unicorn|startups|founders?|it|this|"
                  r"report|sources?)$", co, re.I):
@@ -173,8 +219,18 @@ def parse_feed(xml, india_edition):
             source = title.rsplit(" - ", 1)[1]
         headline = re.sub(r"\s+-\s+[^-]{2,60}$", "", title) if "news.google.com" in link else title
         rnd = round_of(headline) or round_of(desc[:300])
-        if not rnd or NOT_STARTUP_RE.search(headline):
+        if NOT_STARTUP_RE.search(headline):
             continue
+        if not rnd:
+            # No round named: only a plain "X raises $100M ..." about something that isn't clearly
+            # a late-stage round, a fund, a bond, a share sale, ...
+            amt = amount_usd_m(headline)
+            if (not amt or not 0.1 <= amt <= UNNAMED_MAX_M or LATE_RE.search(f"{headline} {desc[:300]}")
+                    or NOT_ROUND_RE.search(headline)
+                    or not re.search(rf"\b{VERB}\s+(?:about |over |more than |nearly |another |additional )?"
+                                     r"(?:[A-Z]{0,3}[$€£₹]|rs\b|inr|usd)", headline, re.I)):
+                continue
+            rnd = UNNAMED
         co = company_from_title(headline)
         if not co:
             continue
@@ -187,7 +243,7 @@ def parse_feed(xml, india_edition):
             "company": co, "round": rnd, "amount_m": amount_usd_m(headline) or amount_usd_m(desc[:300]),
             "date": date, "headline": headline, "url": link, "source": source,
             "india": bool(INDIA_RE.search(f"{text} {source}")) or (india_edition and "₹" in text),
-            "tech": bool(TECH_RE.search(text)),
+            "tech": bool(TECH_RE.search(text) or TECH_NAME_RE.search(co)),
         })
     return out
 
@@ -293,6 +349,186 @@ def from_form_d(seen_filings, days=7):
     return [r for r in rounds if r["round"]], done
 
 
+# --- checking a round against other coverage ----------------------------------
+def same_amount(a, b):
+    return bool(a and b) and abs(a - b) <= 0.12 * max(a, b)
+
+
+def _days(a, b):
+    return abs((dt.date.fromisoformat(a) - dt.date.fromisoformat(b)).days)
+
+
+def _google_titles(query):
+    """[(date, headline, outlet)] for a Google News search."""
+    url = f"https://news.google.com/rss/search?q={urllib.parse.quote(query)}&hl=en-US&gl=US&ceid=US:en"
+    out = []
+    for item in re.findall(r"<item>(.*?)</item>", _get(url).text, re.S):
+        t = re.search(r"<title>(.*?)</title>", item, re.S)
+        d = re.search(r"<pubDate>(.*?)</pubDate>", item)
+        if not (t and d):
+            continue
+        title, _, outlet = html.unescape(t.group(1)).rpartition(" - ")
+        try:
+            out.append((email.utils.parsedate_to_datetime(d.group(1)).date().isoformat(), title, outlet.strip()))
+        except (TypeError, ValueError):
+            pass
+    return out
+
+
+def judge(r, coverage):
+    """What other headlines about the company say about round `r`:
+    older (date it was first reported, if weeks before r's date), confirmed (another outlet
+    reported it around then), tech, round (if r doesn't name one) and late (Series D or later)."""
+    name = re.compile(rf"(?<!\w){re.escape(r['company'])}(?!\w)", re.I)
+    start = (dt.date.fromisoformat(r["date"]) - dt.timedelta(days=OLD_GAP_DAYS)).isoformat()
+    v = {"older": "", "confirmed": False, "tech": False, "round": "", "late": False}
+    about = []
+    for date, title, outlet in sorted(coverage):
+        if not name.search(title) or not FUNDED_RE.search(title):
+            continue
+        # What the company does can come from any recent funding headline, not just this round's.
+        if date >= (dt.date.fromisoformat(r["date"]) - dt.timedelta(days=400)).isoformat():
+            about.append(bool(CLEAR_TECH_RE.search(name.sub(" ", title))))
+        amt, rnd = amount_usd_m(title), round_of(title)
+        if amt and r.get("amount_m"):
+            same = same_amount(amt, r["amount_m"]) and (not rnd or r["round"] in (rnd, UNNAMED) or date >= start)
+            # An old raise of roughly this size with no round named may be an earlier round.
+            if same and not rnd and date < start and abs(amt - r["amount_m"]) > 0.02 * amt:
+                same = False
+        else:
+            same = bool(rnd) and rnd == r["round"]
+        if not same:
+            continue
+        if date < start:
+            # Calling a round old needs a headline about this very company ("Cost-effective AI ..."
+            # isn't Effective AI) that gives the same amount, if we know ours.
+            subject = title.startswith(r["company"]) or norm(company_from_title(title)) == norm(r["company"])
+            if not subject or (r.get("amount_m") and not amt):
+                continue
+            v["older"] = v["older"] or date
+            continue
+        v["late"] = v["late"] or bool(LATE_RE.search(title))
+        v["round"] = v["round"] or rnd
+        if outlet.lower() != (r.get("source") or "").lower():
+            v["confirmed"] = True
+    v["tech"] = sum(about) >= max(1, 0.2 * len(about))  # not just one stray mention
+    return v
+
+
+class LookUps:
+    """judge() for many rounds with few Google News searches: up to BATCH companies share one
+    search, `pause` seconds apart. A search holds at most 100 headlines, so a full one is
+    split in two. Stops for this run once `budget` searches are spent or Google refuses."""
+    BATCH = 6
+
+    def __init__(self, budget, pause):
+        self.budget, self.pause, self.refused = budget, pause, False
+
+    def _search(self, batch):
+        if self.budget <= 0:
+            return None
+        self.budget -= 1
+        time.sleep(self.pause)
+        names = " OR ".join(f'intitle:"{r["company"]}"' for r in batch)
+        try:
+            return _google_titles(f"({names}) (raises OR raised OR funding OR secures)")
+        except requests.RequestException:
+            self.budget, self.refused = 0, True
+            return None
+
+    def run(self, rounds):
+        """Yield (round, verdict); verdict is None if it couldn't be looked up this run."""
+        queue = [rounds[i:i + self.BATCH] for i in range(0, len(rounds), self.BATCH)]
+        while queue:
+            batch = queue.pop(0)
+            coverage = self._search(batch)
+            if coverage is not None and len(coverage) >= 95 and len(batch) > 1:
+                half = len(batch) // 2
+                queue[:0] = [batch[:half], batch[half:]]
+                continue
+            for r in batch:
+                yield r, (None if coverage is None else judge(r, coverage))
+
+
+def reject_reason(r, v):
+    """Why a looked-up round shouldn't be listed, or ""."""
+    if v["older"] and v["older"] < (dt.date.today() - dt.timedelta(days=KEEP_DAYS)).isoformat():
+        return f"old: first reported {v['older']}"
+    if v["late"] and r["round"] == UNNAMED:
+        return "Series D or later"
+    if not (r.get("tech", True) or v["tech"]):
+        return "not tech"
+    if (r.get("source") or "").lower() in REDATED_SOURCES and not (v["older"] or v["confirmed"] or r.get("confirmed")):
+        return "date can't be trusted: only outlet is one Google News re-dates"
+    return ""
+
+
+def apply_lookup(r, v):
+    """Record what the look-up settled: the date it was first reported, whether that's
+    backed by another report, and the round if the headline didn't name it."""
+    if v["older"]:
+        r["date"] = v["older"]
+    r["checked"], r["confirmed"] = True, bool(r.get("confirmed") or v["confirmed"] or v["older"])
+    if r["round"] == UNNAMED and v["round"]:
+        r["round"] = v["round"]
+
+
+def _words(name):
+    return re.findall(r"\w+", name.lower())
+
+
+def same_deal(a, b):
+    """Two records of one raise: same company, or one name inside the other ("Orca" / "ORCA
+    Computing"), announced within a month, with the same amount (or round, if either has none)."""
+    wa, wb = sorted((_words(a["company"]), _words(b["company"])), key=len)
+    if not wa or _days(a["date"], b["date"]) > 31:
+        return False
+    if norm(a["company"]) != norm(b["company"]):
+        if len("".join(wa)) < 3 or not any(wb[i:i + len(wa)] == wa for i in range(len(wb))):
+            return False
+    if a.get("amount_m") and b.get("amount_m"):
+        return same_amount(a["amount_m"], b["amount_m"])
+    return a["round"] == b["round"] or UNNAMED in (a["round"], b["round"])
+
+
+def absorb(cur, r):
+    """Fold another report of the same raise into `cur`."""
+    if norm(cur["company"]) != norm(r["company"]):
+        short, long = sorted((cur["company"], r["company"]), key=len)
+        # "Orca" + "ORCA Computing" -> the full name; "Pickle" + "AI Agent Pickle" -> the short one
+        full = _words(long)[:len(_words(short))] == _words(short) and not re.search(r"\bby\b|[:,]", long)
+        cur["company"] = long if full else short
+    if cur["round"] == UNNAMED and r["round"] != UNNAMED:
+        cur["round"], cur["headline"] = r["round"], r["headline"]
+    cur["date"] = min(cur["date"], r["date"])
+    cur["india"] = cur["india"] or r["india"]
+    cur["amount_m"] = cur.get("amount_m") or r.get("amount_m")
+    if r.get("founders") and not cur.get("founders"):
+        cur["founders"] = r["founders"]
+    if (r.get("source") or "") != (cur.get("source") or "") or r.get("confirmed"):
+        cur["confirmed"] = True
+    cur["checked"] = cur.get("checked", False) or r.get("checked", False)
+    for u in r.get("sources") or [r["url"]]:
+        if u not in cur["sources"]:
+            cur["sources"].append(u)
+
+
+def merge_duplicates(rounds):
+    """One record per raise. The key (which outreach notes hang on) seen first is kept."""
+    for r in rounds.values():  # names saved before company_from_title learned to strip a prefix
+        clean = company_from_title(r["headline"])
+        if clean and clean != r["company"] and re.search(rf"\s\W?{re.escape(clean)}$|^{re.escape(clean)}(,| Series )", r["company"]):
+            r["company"] = clean
+    out = {}
+    for k, r in sorted(rounds.items(), key=lambda kv: (kv[1]["first_seen"], kv[1]["date"], kv[0])):
+        twin = next((c for c in out.values() if same_deal(c, r)), None)
+        if twin:
+            absorb(twin, r)
+        else:
+            out[k] = r
+    return out
+
+
 # --- enrich -----------------------------------------------------------------
 def tracked_names():
     with open(os.path.join(HERE, "companies.yaml")) as f:
@@ -343,42 +579,89 @@ def load_state(path=STATE):
         return {}
 
 
-def update(path=STATE):
+def update(path=STATE, lookups=LOOKUPS_PER_RUN, pause=3):
     """Fetch, merge into funding.json, and return the rounds that are new since the last run
     (empty on the very first run, which only records what is out there)."""
     state = load_state(path)
     first_run = not state
-    rounds = state.get("rounds", {})
+    today = dt.date.today()
+    rejected = {k: v for k, v in (state.get("rejected") or {}).items()
+                if v["on"] >= (today - dt.timedelta(days=KEEP_DAYS)).isoformat()}
+    rounds = merge_duplicates({k: r for k, r in state.get("rounds", {}).items()
+                               if f"{k}|{r['round']}" not in rejected})
     sec_seen = set(state.get("sec_seen", []))
     probes = state.get("probes", {})
 
-    found = [r for r in from_news() if r["tech"]]
     sec, read = from_form_d(sec_seen)
     sec_seen.update(read)
-    found += sec
+    # Named rounds first, so an unnamed report of the same raise folds into the named one.
+    found = sorted(from_news() + sec, key=lambda r: (r["round"] == UNNAMED, r["date"]))
+
+    look = LookUps(lookups, pause)
+
+    def reject(key, r, why):
+        rejected[f"{key}|{r['round']}"] = {"on": today.isoformat(), "why": why, "headline": r["headline"][:140]}
 
     tracked = tracked_names()
-    new = []
+    new, fresh = [], []
     for r in found:
+        if len(norm(r["company"])) < 2:
+            continue
+        r["sources"] = [r["url"]]
+        twin = next((c for c in fresh if same_deal(c, r)), None)
+        if twin:
+            twin["tech"] = twin["tech"] or r["tech"]
+            absorb(twin, r)
+        else:
+            fresh.append({**r, "confirmed": False})
+    todo = []
+    for r in fresh:
         key = norm(r["company"])
-        if len(key) < 2:
-            continue
-        cur = rounds.get(key)
-        if cur and cur["round"] == r["round"]:
-            # Same round seen again: keep the earliest date, add founders / amount / India if missing.
-            cur["date"] = min(cur["date"], r["date"])
-            cur["india"] = cur["india"] or r["india"]
-            cur["amount_m"] = cur.get("amount_m") or r.get("amount_m")
-            if r.get("founders") and not cur.get("founders"):
-                cur["founders"] = r["founders"]
-            if r["url"] not in cur["sources"]:
-                cur["sources"].append(r["url"])
-            continue
+        cur = next((c for c in rounds.values() if same_deal(c, r)), None)
+        old = rounds.get(key)
+        if cur:
+            absorb(cur, r)
+        elif f"{key}|{r['round']}" in rejected:
+            pass
+        elif old and (r["round"] == UNNAMED or old["round"] != UNNAMED
+                      and ROUNDS.index(r["round"]) <= ROUNDS.index(old["round"])):
+            pass  # a recap of an earlier round
+        else:
+            todo.append(r)
+    filings = [r for r in todo if r["source"] == "SEC Form D"]
+    for r, v in [(r, None) for r in filings] + list(look.run([r for r in todo if r["source"] != "SEC Form D"])):
+        key, checked = norm(r["company"]), r["source"] == "SEC Form D"
+        if v:
+            why = reject_reason(r, v)
+            if why:
+                reject(key, r, why)
+                continue
+            checked = True
+            apply_lookup(r, v)
+        elif not checked and (not r["tech"] or r["round"] == UNNAMED or _days(r["date"], today.isoformat()) < 3):
+            continue  # still in the feeds next run; look it up then
         rec = {k: r[k] for k in ("company", "round", "amount_m", "date", "headline", "india")}
         rec.update(round_guessed=r.get("round_guessed", False), founders=r.get("founders", []),
-                   sources=[r["url"]], source=r["source"], first_seen=dt.date.today().isoformat())
+                   sources=r["sources"], source=r["source"], first_seen=today.isoformat(),
+                   confirmed=r["confirmed"], checked=checked)
         rounds[key] = rec
         new.append(rec)
+
+    # Spend what's left of the budget on rounds not looked up yet.
+    keys = {id(r): k for k, r in rounds.items()}
+    left = sorted((r for r in rounds.values() if not r.get("checked") and r.get("source") != "SEC Form D"),
+                  key=lambda r: (not r.get("confirmed"), r["date"]), reverse=True)  # single-outlet ones first
+    for r, v in look.run(left):
+        if v is None:
+            break
+        why = reject_reason(r, v)
+        if why:
+            reject(keys[id(r)], r, why)
+            del rounds[keys[id(r)]]
+        else:
+            apply_lookup(r, v)
+    if look.refused:
+        print("[funding] Google News refused more look-ups; the rest wait for the next run.", file=sys.stderr)
 
     # Watch-list status and job-board probes (probe each company once).
     to_probe = [k for k, r in rounds.items() if k not in probes and k not in tracked]
@@ -395,10 +678,12 @@ def update(path=STATE):
     probes = {k: v for k, v in probes.items() if k in rounds}
     with open(path, "w") as f:
         json.dump({"updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
-                   "rounds": rounds, "probes": probes, "sec_seen": sorted(sec_seen)[-20000:]},
+                   "rounds": rounds, "rejected": rejected, "probes": probes, "sec_seen": sorted(sec_seen)[-20000:]},
                   f, indent=1, ensure_ascii=False)
     # A company seen twice in one run (e.g. "seed" then "Series A") keeps only the last record.
-    new = [r for r in new if rounds.get(norm(r["company"])) is r]
+    # One whose date turned out to be over a month ago is listed but isn't news.
+    recent = (dt.date.today() - dt.timedelta(days=30)).isoformat()
+    new = [r for r in new if r["date"] >= recent and any(c is r for c in rounds.values())]
     return [] if first_run else sorted(new, key=lambda r: (not r["india"], r["company"].lower()))
 
 
@@ -409,7 +694,9 @@ def render_email(new):
         r.setdefault("sources", [""])
         amt = f"${r['amount_m']:g}M" if r.get("amount_m") else "amount n/a"
         rnd = ROUND_LABEL.get(r["round"], r["round"]) + (" (guess from amount)" if r.get("round_guessed") else "")
-        tags = [t for t in ("India" if r["india"] else "", "on watch list" if r.get("tracked") else "") if t]
+        tags = [t for t in ("India" if r["india"] else "", "on watch list" if r.get("tracked") else "",
+                            "date not confirmed" if r.get("confirmed") is False and r.get("source") != "SEC Form D"
+                            else "") if t]
         when = dt.date.fromisoformat(r["date"]).strftime("%d %b %Y")
         lines.append(f"== {r['company']} · {rnd} · {amt} · funded {when}{' · ' + ', '.join(tags) if tags else ''}")
         lines.append(f"  {r['headline']}")

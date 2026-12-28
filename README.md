@@ -295,12 +295,16 @@ public, so the hosted page is too.
 
 `funding.py` collects pre-seed to Series C rounds every run from Google News
 (US and India editions), TechCrunch, Crunchbase News, Inc42 and Entrackr, and keeps
-the last 90 days in `funding.json`.
+the last 90 days in `funding.json`. Each new round is looked up on Google News by company
+name: re-dated old articles are dropped (kept under `rejected`), a second outlet marks the
+date as confirmed, and duplicates ("Orca" / "ORCA Computing") become one entry. Raises whose
+coverage never names the round are listed as "Round not named" (up to $150M).
 
 - **Email:** a "Recently funded" section lists rounds that are new since the last run
   (every round, no profile filter): company, round, amount in USD, headline + link,
   India flag, founders when known, and a LinkedIn search for the founders.
-- **Board:** a "Recently funded" tab with Messaged / Replied / Hide tracking, notes,
+- **Board:** a "Recently funded" tab (last 30 days, older on request; the hand-picked
+  `watchlist.json` startups have their own "Startup watch list" tab) with Messaged / Replied / Hide tracking, notes,
   round and India filters, and a **Fits my experience** filter that tags each startup
   with the areas of your background it touches (`funding_fit` in `profile.yaml`).
 - **Job boards:** each company is probed on Ashby / Greenhouse / Lever. A match is shown

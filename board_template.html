@@ -149,6 +149,7 @@ mark{background:var(--goods);color:inherit;border-radius:3px}
   <nav class="nav">
     <a data-p="cos"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-4h6v4M9 10h.01M15 10h.01M9 14h.01M15 14h.01"/></svg>All companies<span class="n" id="n-cos"></span></a>
     <a data-p="fund"><svg viewBox="0 0 24 24"><path d="M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>Recently funded<span class="n" id="n-fund"></span></a>
+    <a data-p="watch"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Startup watch list<span class="n" id="n-watch"></span></a>
   </nav>
   <div class="sec">Prep</div>
   <nav class="nav"><a data-p="iq"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 012-2h12v16H6a2 2 0 00-2 2zm0 0a2 2 0 002 2h12"/></svg>Interview prep<span class="n" id="n-iq"></span></a></nav>
@@ -168,7 +169,7 @@ const REG={india:"India & Remote",us_h1b:"US · H-1B sponsors",us_hub:"US startu
 const KIND={engineering:"Engineering",fde:"Forward deployed",science:"Scientist",security:"Security",product:"Product management"};
 const STG={research:"Research lab",public:"Public / big co",late:"Late stage",series_c:"Series C",series_b:"Series B",series_a:"Series A",seed:"Seed",pre_seed:"Pre-seed",contract:"Contract platform",other:"Other"};
 const CSTG={public:"Public",late:"Late stage (Series D+)",series_c:"Series C",series_b:"Series B",series_a:"Series A",seed:"Seed",pre_seed:"Pre-seed",bootstrapped:"Bootstrapped / no VC",subsidiary:"Part of a bigger company",acquired:"Acquired",nonprofit_research:"Research / non-profit",unknown:"Unknown"};
-const ROUND={"pre-seed":"Pre-seed",seed:"Seed","series a":"Series A","series b":"Series B","series c":"Series C",watch:"Watch list"};
+const ROUND={"pre-seed":"Pre-seed",seed:"Seed","series a":"Series A","series b":"Series B","series c":"Series C",unnamed:"Round not named",watch:"Watch list"};
 const JSTATUS={saved:"Saved",applied:"Applied",interview:"Interviewing",offer:"Offer",rejected:"Rejected",hidden:"Hidden"};
 const FSTATUS={messaged:"Messaged",replied:"Replied",hidden:"Hidden"};
 const DONE=new Set(["applied","interview","offer","rejected"]);
@@ -361,22 +362,31 @@ const FF=[{key:"status",label:"Outreach",vals:f=>[stOf(f.key)||"todo"],order:["t
  {key:"where",label:"Where",vals:f=>[f.india?"India":"Rest of world"],order:["India","Rest of world"]},
  {key:"when",label:"Announced",vals:f=>{if(f.watch)return["Watch list (no date)"];const n=(tnum(TODAY)-tnum(f.date))/DAY;return[n<=1?"Past 24 hours":n<=7?"Past week":n<=30?"Past month":n<=90?"Past 3 months":"Older"]},order:["Past 24 hours","Past week","Past month","Past 3 months","Older","Watch list (no date)"]},
  {key:"fit",label:"Fits my areas",vals:f=>(f.fit&&f.fit.length?f.fit:["No match"]),limit:8}];
-let FS={q:"",sort:"new",f:mkSel(FF),shown:60};FS.f.status.add("todo");
-function renderFund(){const q=FS.q.toLowerCase();const base=F.filter(f=>!q||[f.company,f.headline,f.category||"",(f.founders||[]).join(" "),noteOf(f.key)].join(" ").toLowerCase().includes(q));
- const rows=base.filter(f=>passFacets(f,FF,FS.f)),counts=facetCounts(base,FF,FS.f);
+// Two pages share this view: fresh rounds (last FUND_DAYS days unless "older" is on) and the
+// hand-picked watch list, which has no announcement dates. FS is the state of the open one.
+const FUND_DAYS=30,FSS={};["fund","watch"].forEach(p=>{FSS[p]={q:"",sort:p==="watch"?"amount":"new",older:false,f:mkSel(FF),shown:60};FSS[p].f.status.add("todo")});
+let FS=FSS.fund;
+const isFund=()=>page==="fund"||page==="watch",fundAge=f=>(tnum(TODAY)-tnum(f.date))/DAY;
+// Form D dates come from the filing itself; news dates count once a second outlet reports the round.
+const dateSure=f=>f.watch||f.confirmed||f.source==="SEC Form D";
+function renderFund(){const W=page==="watch";FS=FSS[W?"watch":"fund"];const q=FS.q.toLowerCase();
+ const pool=F.filter(f=>!!f.watch===W),nOld=W?0:pool.filter(f=>fundAge(f)>FUND_DAYS).length,shown=W||FS.older?pool:pool.filter(f=>fundAge(f)<=FUND_DAYS);
+ const facets=FF.filter(f=>!W||!["round","when"].includes(f.key));
+ const base=shown.filter(f=>!q||[f.company,f.headline,f.category||"",(f.founders||[]).join(" "),noteOf(f.key)].join(" ").toLowerCase().includes(q));
+ const rows=base.filter(f=>passFacets(f,facets,FS.f)),counts=facetCounts(base,facets,FS.f);
  rows.sort(FS.sort==="amount"?(a,b)=>(b.amount_m||0)-(a.amount_m||0)||(b.date||"").localeCompare(a.date||""):FS.sort==="fit"?(a,b)=>(b.fit||[]).length-(a.fit||[]).length||(b.date||"").localeCompare(a.date||""):(a,b)=>(b.date||"").localeCompare(a.date||""));
  CHIPS=[];FF.forEach(f=>FS.f[f.key].forEach(v=>CHIPS.push([f.label+": "+(f.lab?f.lab(v):v),()=>FS.f[f.key].delete(v)])));if(FS.q)CHIPS.push([`“${FS.q}”`,()=>FS.q=""]);
- $("main").innerHTML=`<div class="head"><div><h1>Recently funded</h1><p>Fresh pre-seed to Series C rounds, plus your watch list · message founders early</p></div></div>
- <div class="lp"><aside class="card filters">${FF.map(f=>facetHTML(f,counts,FS.f,true)).join("")}</aside>
+ $("main").innerHTML=`<div class="head"><div><h1>${W?"Startup watch list":"Recently funded"}</h1><p>${W?"Startups you picked by hand · their last raise may be years old":`Pre-seed to Series C rounds from the last ${FS.older?"90":FUND_DAYS} days · message founders early`}</p></div></div>
+ <div class="lp"><aside class="card filters">${facets.map(f=>facetHTML(f,counts,FS.f,true)).join("")}${nOld?`<div class="fg fixed"><summary>Options</summary><label class="opt"><input type="checkbox" id="folder"${FS.older?" checked":""}><span>Show older rounds</span><em>${fmt(nOld)}</em></label></div>`:""}</aside>
  <section class="card" style="overflow:hidden;min-width:0"><div class="toolbar">${searchBox("fq","Search startups, headlines, founders, notes…",FS.q)}
-  <select class="sel" id="fsort"><option value="new">Sort: newest</option><option value="fit">Sort: best fit</option><option value="amount">Sort: biggest round</option></select><span class="count">${fmt(rows.length)} of ${fmt(F.length)}</span></div>
+  <select class="sel" id="fsort">${W?"":`<option value="new">Sort: newest</option>`}<option value="fit">Sort: best fit</option><option value="amount">${W?"Sort: most raised":"Sort: biggest round"}</option></select><span class="count">${fmt(rows.length)} of ${fmt(shown.length)}</span></div>
   ${chipBar(CHIPS,"fclear")}
   ${rows.length?`<table><thead><tr><th>Startup</th><th>Round</th><th class="hide-s">Announced</th><th style="text-align:right">Reach out</th></tr></thead><tbody>
   ${rows.slice(0,FS.shown).map(f=>{const s=stOf(f.key),L=f.links||{},amt=f.amount_m?`$${f.amount_m>=1?f.amount_m:f.amount_m.toFixed(2)}M`:"";return `<tr class="r${s==="replied"?" done":s==="messaged"?" saved":""}" data-f="${esc(f.key)}">
    <td style="max-width:480px"><div class="tt">${esc(f.company)} ${f.india?`<span class="tag">India</span>`:""} ${s?`<span class="tag ${s==="hidden"?"bad":"done"}">${esc(FSTATUS[s])}</span>`:""}</div>
     <div class="tc">${esc(f.headline||"")}</div><div class="tc">${esc(f.sector||"")}${(f.fit||[]).length?` · <span style="color:var(--good)">fits ${esc(f.fit.join(", "))}</span>`:""}${noteOf(f.key)?` · 📝 ${esc(noteOf(f.key))}`:""}</div></td>
    <td style="white-space:nowrap"><span class="tag">${esc(f.watch?"Watch list":(ROUND[f.round]||f.round)+(f.round_guessed?" (est.)":""))}</span><div class="tc">${esc(f.watch?(f.total_text?f.total_text+" raised":""):amt)}</div></td>
-   <td class="hide-s tc" style="white-space:nowrap">${f.watch?esc(f.latest||"—"):`${fmtDate(f.date)}<br>${esc(ago(f.date))}`}</td>
+   <td class="hide-s tc" style="white-space:nowrap">${f.watch?esc(f.latest||"—"):`${fmtDate(f.date)}<br>${esc(ago(f.date))}${dateSure(f)?"":`<br><span class="tag warn" title="Only one outlet reported this round, so the date could be wrong">Date not confirmed</span>`}`}</td>
    <td><div class="acts"><a class="btn sm" href="${esc(L.linkedin||"#")}" target="_blank" rel="noopener" title="Founders on LinkedIn">in</a><a class="btn sm" href="${esc(L.x||"#")}" target="_blank" rel="noopener" title="Founders on X">X</a>
     <button class="ib${s==="messaged"?" on":""}" data-fa="messaged" title="Messaged">✉</button><button class="ib${s==="replied"?" on":""}" data-fa="replied" title="Replied">↩</button><button class="ib" data-fa="hidden" title="Hide">✕</button></div></td></tr>`}).join("")}</tbody></table>
   ${rows.length>FS.shown?`<div class="foot2"><button class="btn" id="fmore">Show 60 more</button></div>`:""}`:`<div class="empty">Nothing here with these filters.</div>`}</section></div>`;
@@ -389,7 +399,7 @@ function openFund(f){const s=stOf(f.key),L=f.links||{},src=(f.sources||[])[0];
   ${L.company_linkedin?`<a class="btn" href="${esc(L.company_linkedin)}" target="_blank" rel="noopener">Company LinkedIn ↗</a>`:""}
   <a class="btn" href="${esc(L.linkedin||"#")}" target="_blank" rel="noopener">Founders on LinkedIn ↗</a><a class="btn" href="${esc(L.x||"#")}" target="_blank" rel="noopener">Founders on X ↗</a>
   ${L.web?`<a class="btn" href="${esc(L.web)}" target="_blank" rel="noopener">Website ↗</a>`:""}${f.board?`<a class="btn" href="${esc(f.board.url)}" target="_blank" rel="noopener">Job board (${f.board.jobs}) ↗</a>`:""}</div>
- <dl class="kv">${f.watch?`<dt>Total raised</dt><dd>${esc(f.total_text||"unknown")}</dd>${f.latest?`<dt>Latest</dt><dd>${esc(f.latest)}</dd>`:""}`:`<dt>${f.round_guessed?"Filed":"Announced"}</dt><dd>${fmtDate(f.date)} (${esc(ago(f.date))})${f.source?" · "+esc(f.source):""}</dd>${f.amount_m?`<dt>Amount</dt><dd>$${f.amount_m}M</dd>`:""}`}
+ <dl class="kv">${f.watch?`<dt>Total raised</dt><dd>${esc(f.total_text||"unknown")}</dd>${f.latest?`<dt>Latest</dt><dd>${esc(f.latest)}</dd>`:""}`:`<dt>${f.round_guessed?"Filed":"Announced"}</dt><dd>${fmtDate(f.date)} (${esc(ago(f.date))}${dateSure(f)?"":", date not confirmed"})${f.source?" · "+esc(f.source):""}</dd>${f.amount_m?`<dt>Amount</dt><dd>$${f.amount_m}M</dd>`:""}`}
  ${(f.founders||[]).length?`<dt>Founders</dt><dd>${f.founders.map(esc).join(", ")}</dd>`:""}${(f.fit||[]).length?`<dt>Fits</dt><dd>${f.fit.map(esc).join(", ")}</dd>`:""}${f.india?`<dt>Where</dt><dd>India</dd>`:""}</dl>
  <span class="lbl">Notes</span><textarea data-note="${esc(f.key)}" data-nk="fund" placeholder="Who you messaged, when, reply…">${esc(noteOf(f.key))}</textarea>`;
  openDrawer({kind:"fund",key:f.key})}
@@ -457,19 +467,19 @@ function renderDash(){
   <div class="card ch"><h3>Good matches by sector</h3><div class="sub">Roles scoring 50+ · click to filter</div>
    ${secTop.map(([s,n])=>`<div class="hbar" data-sec="${esc(s)}"><span class="nm">${esc(s)}</span><span class="bar"><i style="width:${n/secMax*100}%"></i></span><span class="ct">${fmt(n)}</span></div>`).join("")}</div>
   <div class="card ch"><h3>Just funded</h3><div class="sub">Latest rounds · founders are often hiring</div>
-   ${fund.map(f=>`<div class="mini" data-fk="${esc(f.key)}"><div class="sc lo" style="font-size:11px">${esc((ROUND[f.round]||f.round).replace("Series ","S"))}</div><div style="min-width:0"><div class="t">${esc(f.company)}${f.amount_m?` · $${f.amount_m}M`:""}</div><div class="m">${esc(f.headline||"")}</div></div><span class="tc">${esc(ago(f.date))}</span></div>`).join("")}</div>
+   ${fund.map(f=>`<div class="mini" data-fk="${esc(f.key)}"><div class="sc lo" style="font-size:11px">${esc(f.round==="unnamed"?"New":(ROUND[f.round]||f.round).replace("Series ","S"))}</div><div style="min-width:0"><div class="t">${esc(f.company)}${f.amount_m?` · $${f.amount_m}M`:""}</div><div class="m">${esc(f.headline||"")}</div></div><span class="tc">${esc(ago(f.date))}</span></div>`).join("")}</div>
  </div>`}
 /* ---------- routing, drawer, events ---------- */
 let page="dash",drawerFor=null;
 function counts(){const c={review:0,saved:0,applied:0,hidden:0,contract:0};J.forEach(j=>{const s=stOf(j.key);if(j.region==="contract"){if(s!=="hidden")c.contract++}else if(s!=="hidden")c.review++;if(s==="saved")c.saved++;if(DONE.has(s))c.applied++;if(s==="hidden")c.hidden++});
- Object.entries(c).forEach(([k,v])=>$("n-"+k).textContent=fmt(v));$("n-cos").textContent=fmt(CO.length);$("n-fund").textContent=fmt(F.filter(f=>!stOf(f.key)).length);$("n-iq").textContent=fmt(IQ.questions.length)}
-const RENDER={dash:renderDash,jobs:renderJobs,cos:renderCos,fund:renderFund,iq:renderIQ};
+ Object.entries(c).forEach(([k,v])=>$("n-"+k).textContent=fmt(v));$("n-cos").textContent=fmt(CO.length);$("n-fund").textContent=fmt(F.filter(f=>!f.watch&&fundAge(f)<=FUND_DAYS&&!stOf(f.key)).length);$("n-watch").textContent=fmt(F.filter(f=>f.watch&&!stOf(f.key)).length);$("n-iq").textContent=fmt(IQ.questions.length)}
+const RENDER={dash:renderDash,jobs:renderJobs,cos:renderCos,fund:renderFund,watch:renderFund,iq:renderIQ};
 function route(){counts();document.querySelectorAll(".nav a").forEach(a=>a.classList.toggle("on",a.dataset.p===page&&(page!=="jobs"||a.dataset.s===JS.status)));RENDER[page]()}
 function go(p,s){page=p;if(s)JS.status=s;JS.shown=50;closeDrawer();route();scrollTo(0,0);lsSet("board-page",JSON.stringify([p,JS.status]))}
 function openDrawer(d){drawerFor=d;$("drawer").classList.add("open")}
 function closeDrawer(){drawerFor=null;$("drawer").classList.remove("open")}
 function refreshDrawer(){if(!drawerFor)return;if(drawerFor.kind==="job")openJob(JBY.get(drawerFor.key));else if(drawerFor.kind==="fund")openFund(FBY.get(drawerFor.key));else openCo(COBY[drawerFor.key.slice(3)])}
-const STATE=()=>page==="jobs"?[JF,JS.f]:page==="cos"?[CF,CS.f]:page==="fund"?[FF,FS.f]:[QF,QS.f];
+const STATE=()=>page==="jobs"?[JF,JS.f]:page==="cos"?[CF,CS.f]:isFund()?[FF,FS.f]:[QF,QS.f];
 const jobObj=j=>({key:j.key,company:j.company,title:j.title,url:j.url});
 const fundObj=f=>({key:f.key,company:f.company,title:f.watch?"Watch list":`${ROUND[f.round]||f.round} round`,url:(f.sources||[])[0]||(f.links||{}).web||""});
 function toggleJob(k,s){const j=JBY.get(k);setStatus(jobObj(j),stOf(k)===s?"":s)}
@@ -477,7 +487,7 @@ document.querySelector(".side").addEventListener("click",e=>{const a=e.target.cl
 $("drawer").addEventListener("click",e=>{const t=e.target;if(t.closest("[data-dx]"))return closeDrawer();
  const da=t.closest("[data-da]");if(da&&drawerFor){const k=drawerFor.key;if(da.dataset.da==="go"){if(!stOf(k))setStatus(jobObj(JBY.get(k)),"saved");setTimeout(()=>{counts();refreshDrawer();if(page==="jobs")renderJobs()},250);return}
   toggleJob(k,da.dataset.da);counts();refreshDrawer();if(page==="jobs")renderJobs();return}
- const fd=t.closest("[data-fda]");if(fd&&drawerFor){const f=FBY.get(drawerFor.key);setStatus(fundObj(f),stOf(f.key)===fd.dataset.fda?"":fd.dataset.fda);counts();refreshDrawer();if(page==="fund")renderFund();return}
+ const fd=t.closest("[data-fda]");if(fd&&drawerFor){const f=FBY.get(drawerFor.key);setStatus(fundObj(f),stOf(f.key)===fd.dataset.fda?"":fd.dataset.fda);counts();refreshDrawer();if(isFund())renderFund();return}
  const cj=t.closest("[data-cojobs]");if(cj){showCompanyJobs(cj.dataset.cojobs)}});
 $("drawer").addEventListener("change",e=>{const t=e.target;if(!t.dataset.note)return;const k=t.dataset.note;
  const nk=t.dataset.nk,o=nk==="job"?jobObj(JBY.get(k)):nk==="fund"?fundObj(FBY.get(k)):{key:k,company:t.dataset.coNote,title:"Company note",url:""};
@@ -511,7 +521,7 @@ $("main").addEventListener("toggle",e=>{const d=e.target;if(d.matches&&d.matches
 $("main").addEventListener("change",e=>{const t=e.target;
  if(t.dataset.fv){const[,S]=STATE(),s=S[t.dataset.fv];t.checked?s.add(t.value):s.delete(t.value);JS.shown=50;CS.shown=60;FS.shown=60;return RENDER[page]()}
  const m={jsen:"hideSenior",jpay:"pay",jfresh:"fresh",jli:"linkedin"}[t.id];if(m){JS[m]=t.checked;JS.shown=50;return renderJobs()}
- if(t.id==="jsort"){JS.sort=t.value;return renderJobs()}if(t.id==="csort"){CS.sort=t.value;return renderCos()}if(t.id==="fsort"){FS.sort=t.value;return renderFund()}});
+ if(t.id==="jsort"){JS.sort=t.value;return renderJobs()}if(t.id==="csort"){CS.sort=t.value;return renderCos()}if(t.id==="fsort"){FS.sort=t.value;return renderFund()}if(t.id==="folder"){FS.older=t.checked;FS.shown=60;return renderFund()}});
 let deb;$("main").addEventListener("input",e=>{const t=e.target;
  if(t.id==="jmin"){JS.min=+t.value;clearTimeout(deb);deb=setTimeout(()=>{JS.shown=50;renderJobs()},120);return}
  const refocus=(sel,pos)=>{const el=document.querySelector(sel);if(el){el.focus();el.setSelectionRange(pos,pos)}};

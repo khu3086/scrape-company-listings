@@ -146,10 +146,13 @@ def funded_rows(profile, path=None):
     if not os.path.exists(path):
         return []
     with open(path) as f:
-        rounds = (json.load(f) or {}).get("rounds", {})
+        state = json.load(f) or {}
+    rounds, rejected = state.get("rounds", {}), state.get("rejected", {})
     areas = [(a["label"], re.compile(a["re"], re.I)) for a in profile.get("funding_fit") or []]
     out = []
     for key, r in rounds.items():
+        if f"{key}|{r['round']}" in rejected:  # re-dated old news etc. (funding.py)
+            continue
         text = f"{r['company']} {r.get('headline', '')}"
         fit = [label for label, rx in areas if rx.search(text)]
         out.append({**r, "key": "fund|" + key, "fit": fit})
@@ -374,7 +377,8 @@ def funded_companies(funded, companies):
     return list(out.values())
 
 
-ROUND = {"pre-seed": "Pre-seed", "seed": "Seed", "series a": "Series A", "series b": "Series B", "series c": "Series C"}
+ROUND = {"pre-seed": "Pre-seed", "seed": "Seed", "series a": "Series A", "series b": "Series B", "series c": "Series C",
+         "unnamed": "(round not named)"}
 
 
 def company_rows(rows, nojob, areas):
