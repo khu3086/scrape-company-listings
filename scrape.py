@@ -403,7 +403,7 @@ def load_contract_seeded(path):
 
 def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contract_seeded=None,
                role_seeded=ROLE_TYPES, company_seeded=None, europe_seeded=False,
-               us_wide_seeded=(), title_seeded=()):
+               us_wide_seeded=(), title_seeded=(), mac_seeded=()):
     # last_run: the workflow's hourly gate reads it to keep real scrapes ~3 hours apart.
     data = {"last_run": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "seen": sorted(seen), "us_seeded": sorted(us_seeded),
@@ -416,6 +416,8 @@ def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contra
         data["us_wide_seeded"] = sorted(us_wide_seeded)
     if title_seeded:
         data["title_seeded"] = sorted(title_seeded)
+    if mac_seeded:
+        data["mac_seeded"] = sorted(mac_seeded)
     if contract_seeded is not None:
         data["contract_seeded"] = sorted(contract_seeded)
     if company_seeded is not None:
@@ -554,41 +556,89 @@ def publish_linkedin(found, local_contracts=None):
                        "contracts": sorted(contracts_now, key=lambda j: (j["company"].lower(), j["title"]))},
                       indent=0) + "\n"
 
+    _push_to_main(LINKEDIN_PUBLISHED, body, f"{len(cache)} LinkedIn roles and {len(contracts_now)} Mac-only contract roles",
+                  f"Update LinkedIn roles ({len(cache)}) and Mac-only contracts ({len(contracts_now)}) [skip ci]")
+
+
+def _push_to_main(path, body, what, message):
+    """Commit one file to origin/main without touching the working tree (see publish_linkedin)."""
     def git(*a, **kw):
         return subprocess.run(["git", "-C", REPO, *a], check=True, capture_output=True, text=True, **kw).stdout.strip()
 
-    idx = f"{REPO}/.git/linkedin-publish.index"
+    idx = f"{git('rev-parse', '--absolute-git-dir')}/publish.index"
     try:
         for attempt in range(3):
             git("fetch", "-q", "origin", "main")
             try:
-                current = git("show", f"origin/main:{LINKEDIN_PUBLISHED}")
+                current = git("show", f"origin/main:{path}")
             except subprocess.CalledProcessError:
                 current = None
             if current is not None and current.strip() == body.strip():
-                print("LinkedIn board file unchanged; nothing to push.", file=sys.stderr)
+                print(f"{path} unchanged; nothing to push.", file=sys.stderr)
                 return
             blob = git("hash-object", "-w", "--stdin", input=body)
             env = {**os.environ, "GIT_INDEX_FILE": idx}
             subprocess.run(["git", "-C", REPO, "read-tree", "origin/main"], check=True, env=env)
             subprocess.run(["git", "-C", REPO, "update-index", "--add", "--cacheinfo",
-                            f"100644,{blob},{LINKEDIN_PUBLISHED}"], check=True, env=env)
+                            f"100644,{blob},{path}"], check=True, env=env)
             tree = subprocess.run(["git", "-C", REPO, "write-tree"], check=True, env=env,
                                   capture_output=True, text=True).stdout.strip()
             commit = git("commit-tree", tree, "-p", "origin/main",
-                         "-m", f"Update LinkedIn roles ({len(cache)}) and Mac-only contracts ({len(contracts_now)}) [skip ci]")
+                         "-m", message)
             if subprocess.run(["git", "-C", REPO, "push", "-q", "origin", f"{commit}:refs/heads/main"],
                               capture_output=True).returncode == 0:
-                print(f"Pushed {len(cache)} LinkedIn roles and {len(contracts_now)} Mac-only contract roles "
-                      f"to the hosted board.", file=sys.stderr)
+                print(f"Pushed {what} to the hosted board.", file=sys.stderr)
                 return
             time.sleep(5 * (attempt + 1))
-        print("! Could not push LinkedIn roles (will retry next run).", file=sys.stderr)
+        print(f"! Could not push {path} (will retry next run).", file=sys.stderr)
     except (subprocess.CalledProcessError, OSError) as e:
-        print(f"! LinkedIn publish failed: {e}", file=sys.stderr)
+        print(f"! Publishing {path} failed: {e}", file=sys.stderr)
     finally:
         if os.path.exists(idx):
             os.remove(idx)
+
+
+# Workday refuses GitHub's servers (Cloudflare challenge on every request, however slow), so the
+# Mac reads those boards and pushes their matching roles here for the cloud run to use.
+WORKDAY_PUBLISHED = "workday_jobs.json"
+WORKDAY_KEEP_DAYS = 14   # if the Mac hasn't refreshed a board for this long, stop showing its roles
+
+
+def publish_workday(sponsors, hubs, registry):
+    """Read every Workday board from the Mac and push the matching roles. A board that fails
+    keeps the roles from its last good read."""
+    boards = {c: cfg for c, cfg in registry.items() if cfg.get("ats") == "workday"}
+    found = gather_matches(boards, workers=6, h1b_sponsors=sponsors, hub_companies=hubs)
+    subprocess.run(["git", "-C", REPO, "fetch", "-q", "origin", "main"], capture_output=True)
+    old = subprocess.run(["git", "-C", REPO, "show", f"origin/main:{WORKDAY_PUBLISHED}"],
+                         capture_output=True, text=True)
+    old = json.loads(old.stdout) if old.returncode == 0 else {}
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = {}
+    for c in sorted(boards, key=str.lower):
+        if c in FAILED:
+            if c in old:
+                out[c] = old[c]
+            continue
+        jobs = [j for j in found if j["company"] == c and not too_old(j)]
+        out[c] = {"fetched": now, "answered": c in ANSWERED, "jobs": sorted(jobs, key=lambda j: str(j["id"]))}
+    n = sum(len(b["jobs"]) for b in out.values())
+    print(f"Workday: read {len(boards) - len(FAILED & set(boards))} of {len(boards)} boards, {n} matching roles.",
+          file=sys.stderr)
+    _push_to_main(WORKDAY_PUBLISHED, json.dumps(out, indent=0) + "\n", f"{n} Workday roles",
+                  f"Update Workday roles from the Mac ({n}) [skip ci]")
+
+
+def load_workday(registry):
+    """{company: board} from the Mac's last push, for the Workday boards still tracked."""
+    try:
+        with open(f"{REPO}/{WORKDAY_PUBLISHED}") as f:
+            boards = json.load(f)
+    except (OSError, ValueError):
+        return {}
+    cutoff = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=WORKDAY_KEEP_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    return {c: b for c, b in boards.items()
+            if (registry.get(c) or {}).get("ats") == "workday" and b["fetched"] >= cutoff}
 
 
 def fetch_company(company, cfg):
@@ -632,6 +682,7 @@ def load_stages():
 # Boards that returned any job at all in this run. A failed fetch looks like an empty board, so
 # only these may be marked as seeded (else the backlog is emailed once the board recovers).
 ANSWERED = set()
+FAILED = set()  # boards whose fetch raised
 
 
 def gather_matches(registry, workers=12, h1b_sponsors=(), hub_companies=()):
@@ -645,6 +696,7 @@ def gather_matches(registry, workers=12, h1b_sponsors=(), hub_companies=()):
                 jobs = fut.result()
             except Exception as e:  # noqa: BLE001 - never let one board kill the run
                 print(f"  ! {company}: {e}", file=sys.stderr)
+                FAILED.add(company)
                 continue
             if jobs:
                 ANSWERED.add(company)
@@ -989,7 +1041,8 @@ def send_email(subject, body):
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=30) as server:
         server.login(sender, password)
         server.sendmail(sender, recipients, msg.as_string())
-    print(f"Emailed {', '.join(recipients)}: {subject}", file=sys.stderr)
+    # No addresses here: the repo is public, and so are its Actions logs.
+    print(f"Emailed {len(recipients)} recipient(s): {subject}", file=sys.stderr)
     return True
 
 
@@ -1008,6 +1061,9 @@ def main():
                     help="send the queued digest now instead of waiting for the next email slot")
     ap.add_argument("--linkedin", action="store_true",
                     help="ALSO scrape LinkedIn for unresolved companies (LOCAL ONLY; against LinkedIn ToS)")
+    ap.add_argument("--workday", action="store_true",
+                    help="read the Workday boards and push their roles for the cloud run "
+                         "(LOCAL ONLY: Workday blocks GitHub's servers)")
     ap.add_argument("--linkedin-location", default="India",
                     help="LinkedIn location filter for the --linkedin pass (default: India)")
     ap.add_argument("--no-ats", action="store_true",
@@ -1021,17 +1077,32 @@ def main():
     matches = []
     sponsors = set()
     hubs = set()
+    from_mac = {}
+    if args.workday and not args.dry_run:
+        registry = load_registry()
+        try:
+            publish_workday(load_h1b_sponsors(), load_us_hub_companies(registry), registry)
+        except Exception as e:  # noqa: BLE001 - never let this stop the LinkedIn pass
+            print(f"! Workday pass failed: {e}", file=sys.stderr)
     if not args.no_ats:
         registry = load_registry()
         print(f"Scanning {len(registry)} companies...", file=sys.stderr)
         sponsors = load_h1b_sponsors()
-        untagged = sorted((c for c in registry if c not in load_stages()), key=str.lower)
+        staged = load_stages()
+        untagged = sorted((c for c in registry if c not in staged), key=str.lower)
         if untagged:
             print(f"Note: {len(untagged)} companies have no stage tag (grouped under Other): "
                   f"{', '.join(untagged)}", file=sys.stderr)
         hubs = load_us_hub_companies(registry)
-        matches = gather_matches(registry, workers=args.workers, h1b_sponsors=sponsors,
-                                 hub_companies=hubs)
+        if os.environ.get("GITHUB_ACTIONS"):
+            from_mac = load_workday(registry)
+        matches = gather_matches({c: cfg for c, cfg in registry.items() if c not in from_mac},
+                                 workers=args.workers, h1b_sponsors=sponsors, hub_companies=hubs)
+        if from_mac:
+            matches += [j for b in from_mac.values() for j in b["jobs"]]
+            ANSWERED.update(c for c, b in from_mac.items() if b["answered"])
+            print(f"Workday: {sum(len(b['jobs']) for b in from_mac.values())} roles at {len(from_mac)} boards "
+                  f"read by the Mac (oldest read {min(b['fetched'] for b in from_mac.values())}).", file=sys.stderr)
         yc = gather_yc_board(registry)
         print(f"YC jobs board: {len(yc)} matching roles at YC companies not tracked directly.",
               file=sys.stderr)
@@ -1091,6 +1162,15 @@ def main():
     # its other US roles already open are recorded silently, so only new postings get emailed.
     us_wide_seeded = set(_read_state(args.state).get("us_wide_seeded") or [])
     title_seeded = set(_read_state(args.state).get("title_seeded") or [])
+    # Workday boards mostly failed in the cloud until 2026-12-28. The first time the Mac supplies
+    # one, its open roles are recorded silently instead of being emailed all at once.
+    mac_seeded = set(_read_state(args.state).get("mac_seeded") or [])
+    backlog = [j for c, b in from_mac.items() if c not in mac_seeded for j in b["jobs"]]
+    if backlog and not fresh_state:
+        new = {job_key(j["company"], j) for j in backlog} - seen
+        seen.update(new)
+        print(f"Seeding {len(new)} open Workday roles the cloud run had missed, without emailing.", file=sys.stderr)
+    mac_seeded |= {c for c, b in from_mac.items() if b["answered"]}
     if not args.no_ats:
         def us_source(j):
             return YC_BOARD if j.get("yc_board") else WELLFOUND_BOARD if j.get("wellfound") else j["company"]
@@ -1250,7 +1330,7 @@ def main():
         try:
             ok = send_email(subject, render_email(q_jobs, q_labs, q_contracts, q_funded))
         except Exception as e:  # noqa: BLE001
-            print(f"ERROR sending email: {e}", file=sys.stderr)
+            print(f"ERROR sending email: {re.sub(r'[^ <>:{(]+@[^ <>:})]+', '<address>', str(e))}", file=sys.stderr)
             ok = False
         if ok:
             queue = {"jobs": {}, "contracts": {}, "labs": {}, "funded": {}, "last_sent": now.isoformat()}
@@ -1269,7 +1349,7 @@ def main():
     save_state(seen, args.state, us_seeded, lab_state,
                hub_seeded if not args.no_ats else load_hub_seeded(args.state), contract_seeded,
                company_seeded=company_seeded, europe_seeded=europe_seeded,
-               us_wide_seeded=us_wide_seeded, title_seeded=title_seeded)
+               us_wide_seeded=us_wide_seeded, title_seeded=title_seeded, mac_seeded=mac_seeded)
     print(f"State now tracks {len(seen)} job ids.", file=sys.stderr)
     if email_failed:
         sys.exit(1)

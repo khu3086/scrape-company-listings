@@ -205,7 +205,9 @@ def workday(cfg):
     """Workday CXS endpoint. cfg needs: tenant, dc (wd1/wd3/wd5/...), site.
     Optional: search (e.g. India), to read only matching roles of a huge employer.
 
-    Paginates by offset; normalizes the externalPath into an apply URL.
+    Paginates by offset; normalizes the externalPath into an apply URL. Raises if any
+    page fails. Workday refuses GitHub's servers, so the cloud run reads these boards
+    from workday_jobs.json, which the Mac pushes (scrape.py --workday).
     """
     tenant, dc, site = cfg.get("tenant"), cfg.get("dc"), cfg.get("site")
     if not (tenant and site and (dc or cfg.get("host"))):
@@ -220,10 +222,8 @@ def workday(cfg):
     link_base = base if cfg.get("host") else f"{base}/{site}"
     out, offset, total = [], 0, None
     while offset < 3000:  # safety cap
-        data = _post_json(api, {"appliedFacets": {}, "limit": 20,
-                                "offset": offset, "searchText": _s(cfg.get("search"))})
-        if not isinstance(data, dict):
-            break
+        data = _workday_page(api, {"appliedFacets": {}, "limit": 20,
+                                   "offset": offset, "searchText": _s(cfg.get("search"))})
         if total is None:  # Workday only reports the real total on page 1
             total = data.get("total") or 0
         postings = data.get("jobPostings") or []
@@ -250,6 +250,31 @@ def workday(cfg):
         if offset >= total:
             break
     return out
+
+
+def _workday_page(url, payload):
+    """One page of a Workday board. Raises on failure, so a refused request is reported
+    instead of passing for an empty (or shorter) board."""
+    why = ""
+    for attempt in range(3):
+        if attempt:
+            time.sleep(5 * attempt)
+        try:
+            r = requests.post(url, headers={**HEADERS, "Content-Type": "application/json",
+                                            "Accept": "application/json"}, json=payload, timeout=TIMEOUT)
+            if r.status_code == 200:
+                data = r.json()
+                if isinstance(data, dict):
+                    return data
+            why = f"HTTP {r.status_code}"
+            if r.headers.get("cf-mitigated"):  # refused as a bot: asking again doesn't help
+                why += " (Cloudflare challenge)"
+                break
+            if r.status_code in (403, 404, 422):
+                break
+        except (requests.RequestException, ValueError) as e:
+            why = type(e).__name__
+    raise RuntimeError(f"Workday: {why} at offset {payload['offset']}")
 
 
 # --- Eightfold ---------------------------------------------------------------
