@@ -112,7 +112,7 @@ SECURITY_RE = re.compile(
     r"administrator|champion|automation|compliance|assurance|risk)|"
     r"(application|product|cloud|network|platform|infrastructure|data|endpoint|mobile|web|"
     r"offensive|defensive|ai|llm|identity|enterprise|ot|ics|iot|hardware) security|"
-    r"appsec|prodsec|devsecops|secops|soc|siem|soar|edr|xdr|vapt|"
+    r"appsec|prodsec|devsecops|secops|siem|soar|edr|xdr|vapt|"
     r"penetration test\w*|pen ?test\w*|ethical hack\w*|bug bounty|"
     r"red team\w*|blue team\w*|purple team\w*|"
     r"threat (intel\w*|hunt\w*|research\w*|detection|analyst|model\w*)|"
@@ -130,16 +130,72 @@ NOT_SECURITY_RE = re.compile(
     r"sales|account (executive|manager)|business development|marketing|recruit\w*)\b", re.I)
 
 
+# "SOC" is a security operations center or a chip (system-on-chip). It's read as a chip when
+# the title has chip-design wording, or is spelled "SoC" and isn't an analyst / operations job.
+SOC_RE = re.compile(r"\bsoc\b", re.I)
+CHIP_RE = re.compile(
+    r"\b(design|designer|verification|validation|rtl|dft|dv|silicon|physical|asic|fpga|gpu|cpu|ip|"
+    r"chips?|hsio|pcie|micro-?architect\w*|architect|architecture|integration|firmware|emulation|"
+    r"prototyping|power|performance|modeling|modelling|debug|bring-?up|layout|timing|synthesis|"
+    r"embedded|hardware|kernel|bsp)\b", re.I)
+SOC_OPS_RE = re.compile(r"\b(analysts?|operations?|operators?|incident|threat|siem|l[123]|tier)\b", re.I)
+# Security work inside a plain engineering title ("Engineering Manager - Ubuntu Security",
+# "Software Engineer - IAM"): only used when the title is an engineering one.
+SECURITY_ENG_RE = re.compile(r"\b(security|iam|threats?)\b", re.I)
+# Security titles with no "engineer" in them, added 2026-12-28 (see newly_tracked_title).
+SECURITY_MORE_RE = re.compile(
+    r"\b("
+    r"security (research\w*|incident|program|technical program|deployment|technology consultant|"
+    r"and compliance|& compliance|hire)|"
+    r"(program|project) manager\b.{0,30}\bsecurity|"
+    r"insider (risk|threat)|incident handler|"
+    r"threat (prevention|exposure|investigat\w*)|threat-informed"
+    r")\b",
+    re.I,
+)
+# "Security" that isn't cybersecurity, or isn't technical work.
+OTHER_SECURITY_RE = re.compile(
+    r"\b(physical security|data ?center security|national security|social security|corporate security|"
+    r"global security|security and safety|safety and security|global safety|security clearance|"
+    r"security subsystem|technician|violent|legal|counsel|policy|fraud|cbrn\w*|"
+    r"presales|pre-sales|pmo)\b", re.I)
+
+
+def is_security_soc(title):
+    """The title's "SOC" means security operations center (or SOC 2), not system-on-chip."""
+    if not SOC_RE.search(title):
+        return False
+    if SOC_OPS_RE.search(title):
+        return True
+    return not CHIP_RE.search(title) and "SoC" not in title
+
+
+def newly_tracked_title(title):
+    """A title tracked only because of SECURITY_MORE_RE. Each board's existing ones are
+    recorded silently once (see main), so widening the filter doesn't email old listings."""
+    t = title or ""
+    return (_known_role(t) is None and bool(SECURITY_MORE_RE.search(t))
+            and not NOT_SECURITY_RE.search(t) and not OTHER_SECURITY_RE.search(t))
+
+
 def role_type(title):
     """"product" | "science" | "security" | "engineering" | None (not a role we track)."""
+    return _known_role(title) or ("security" if newly_tracked_title(title) else None)
+
+
+def _known_role(title):
     t = title or ""
     if PRODUCT_RE.search(t) and not NOT_PRODUCT_RE.search(t):
         return "product"
     if SCIENCE_RE.search(t):
         return "science"
-    if SECURITY_RE.search(t) and not NOT_SECURITY_RE.search(t):
-        return "security"
-    if ENGINEERING_RE.search(t):
+    eng = bool(ENGINEERING_RE.search(t))
+    if not NOT_SECURITY_RE.search(t):
+        if SECURITY_RE.search(t) or is_security_soc(t):
+            return "security"
+        if eng and SECURITY_ENG_RE.search(t) and not OTHER_SECURITY_RE.search(t):
+            return "security"
+    if eng:
         return "engineering"
     return None
 
@@ -347,7 +403,7 @@ def load_contract_seeded(path):
 
 def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contract_seeded=None,
                role_seeded=ROLE_TYPES, company_seeded=None, europe_seeded=False,
-               us_wide_seeded=()):
+               us_wide_seeded=(), title_seeded=()):
     # last_run: the workflow's hourly gate reads it to keep real scrapes ~3 hours apart.
     data = {"last_run": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "seen": sorted(seen), "us_seeded": sorted(us_seeded),
@@ -358,6 +414,8 @@ def save_state(seen, path, us_seeded=(), lab_watch=None, hub_seeded=None, contra
         data["europe_seeded"] = True
     if us_wide_seeded:
         data["us_wide_seeded"] = sorted(us_wide_seeded)
+    if title_seeded:
+        data["title_seeded"] = sorted(title_seeded)
     if contract_seeded is not None:
         data["contract_seeded"] = sorted(contract_seeded)
     if company_seeded is not None:
@@ -1032,9 +1090,21 @@ def main():
     # Startup roles were SF/CA/NYC only until 2026-12. The first time each source answers since,
     # its other US roles already open are recorded silently, so only new postings get emailed.
     us_wide_seeded = set(_read_state(args.state).get("us_wide_seeded") or [])
+    title_seeded = set(_read_state(args.state).get("title_seeded") or [])
     if not args.no_ats:
         def us_source(j):
             return YC_BOARD if j.get("yc_board") else WELLFOUND_BOARD if j.get("wellfound") else j["company"]
+        # Security titles added to the filter 2026-12-28: likewise, once per source.
+        backlog = [j for j in matches if us_source(j) not in title_seeded and newly_tracked_title(j["title"])]
+        if backlog and not fresh_state:
+            seen.update(job_key(j["company"], j) for j in backlog)
+            print(f"Seeding {len(backlog)} existing roles with newly tracked security titles without emailing.",
+                  file=sys.stderr)
+        title_seeded |= set(registry) & ANSWERED
+        if yc:
+            title_seeded.add(YC_BOARD)
+        if wf and wf_complete:
+            title_seeded.add(WELLFOUND_BOARD)
         backlog = [j for j in matches if j.get("us_hub") and not is_us_hub(j)
                    and us_source(j) not in us_wide_seeded]
         if backlog and not fresh_state:
@@ -1199,7 +1269,7 @@ def main():
     save_state(seen, args.state, us_seeded, lab_state,
                hub_seeded if not args.no_ats else load_hub_seeded(args.state), contract_seeded,
                company_seeded=company_seeded, europe_seeded=europe_seeded,
-               us_wide_seeded=us_wide_seeded)
+               us_wide_seeded=us_wide_seeded, title_seeded=title_seeded)
     print(f"State now tracks {len(seen)} job ids.", file=sys.stderr)
     if email_failed:
         sys.exit(1)

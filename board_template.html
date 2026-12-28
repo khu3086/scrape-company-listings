@@ -172,7 +172,7 @@ const ROUND={"pre-seed":"Pre-seed",seed:"Seed","series a":"Series A","series b":
 const JSTATUS={saved:"Saved",applied:"Applied",interview:"Interviewing",offer:"Offer",rejected:"Rejected",hidden:"Hidden"};
 const FSTATUS={messaged:"Messaged",replied:"Replied",hidden:"Hidden"};
 const DONE=new Set(["applied","interview","offer","rejected"]);
-const SENIOR=new Set(["Senior (often 5+ yrs)","Too senior","Lead role","Architect (often senior)","Non-eng / support","Hardware","Intern","Needs another language","Security ops"]);
+const SENIOR=new Set(["Senior (often 5+ yrs)","Too senior","Lead role","Architect (often senior)","Non-eng / support","Hardware","Intern","Needs another language"]);
 const DAY=864e5, TODAY=DATA.meta.today, tnum=d=>Date.parse(String(d).slice(0,10)+"T00:00:00");
 const J=DATA.jobs, F=DATA.funded||[], CO=DATA.companies||[], IQ=Object.assign({cats:[],questions:[],loops:[],prep:[],tips:[]},DATA.interview||{});
 const COBY={};CO.forEach(c=>COBY[c.name]=c);

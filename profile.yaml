@@ -59,6 +59,9 @@ skills:
   - {label: Scientist, weight: 12, re: 'scientist|deployment strategist'}
   - {label: Product manager, weight: 12, re: 'product (manager|management|owner|lead)|\bapm\b'}
   - {label: AI product, weight: 10, re: 'product.{0,40}\b(ai|ml|llm|genai|agents?|platform|developer|infra)|(ai|ml|llm|agent|platform|developer).{0,30}product'}
+  # Not on either resume, but Khushi is applying for security roles too (2026-12-28). Matches
+  # every title the scraper classes as Security (SECURITY_RE etc. in scrape.py).
+  - {label: Security, weight: 40, role: security}
 
 general_skills:
   # Any software role (stacked, capped at general_cap, so these alone never outrank your specialty)
@@ -91,11 +94,8 @@ off_profile:
   - {label: PM role (not on resumes), weight: -15, re: 'product (manager|management|owner)|\bapm\b'}
   - {label: Mobile, weight: -30, re: '\bios\b|android|mobile|flutter|react native'}
   - {label: Frontend-only, weight: -20, re: 'front.?end|\bui\b|web developer|design engineer'}
-  - {label: Hardware, weight: -45, re: 'hardware|embedded|firmware|fpga|asic|\brtl\b|verification|analog|silicon|physical design|electrical|mechanical|layout|\bdft\b|\bsoc\b|circuit|thermal|manufactur'}
-  - {label: Non-eng / support, weight: -45, re: '\bsales\b|account executive|account manag|support engineer|customer (success|support|service)|solutions consultant|recruit|marketing|\bqa\b|test engineer|test automation|automation test|\bsdet\b|quality|technician|it support|helpdesk|salesforce|\bsap\b|servicenow developer|mainframe|cobol'}
-  # Security roles are scraped for everyone (shared scraper); pure security-ops work is
-  # off-profile here. AI / LLM security and compliance still score via "AI safety / governance".
-  - {label: Security ops, weight: -30, re: 'security operations|\bsoc\b|\bsiem\b|penetration|pen ?test|vapt|ethical hack|red team|blue team|threat (intel|hunt)|incident respon|forensic|malware|security analyst|cyber ?security analyst|network security|endpoint security|firewall'}
+  - {label: Hardware, weight: -45, re: 'hardware|embedded|firmware|fpga|asic|\brtl\b|verification|analog|silicon|physical design|electrical|mechanical|layout|\bdft\b|(?-i:\bSoC\b)(?!.*analyst)|\bsoc\b.{0,3}(architect|model|performance|validation)|circuit|thermal|manufactur'}
+  - {label: Non-eng / support, weight: -45, re: '\bsales\b|account executive|account manag|support engineer|customer (success|support|service)|solutions consultant|recruit|marketing|\bqa\b|(?<!penetration )(?<!pen )(?<!security )test engineer|test automation|automation test|\bsdet\b|quality|technician|it support|helpdesk|salesforce|\bsap\b|servicenow developer|mainframe|cobol'}
   # Needs fluency in a language other than English / Hindi ("Bilingual Spanish ... AI Safety").
   - {label: Needs another language, weight: -60, re: '^(?!.*\bhindi\b).*\b(bilingual|spanish|chinese|mandarin|cantonese|japanese|korean|german|french|portuguese|italian|arabic|russian|turkish|vietnamese|thai|indonesian|malay|tagalog|filipino|dutch|polish|hebrew|swedish|norwegian|danish|finnish|greek|czech(?! republic)|romanian|ukrainian|hungarian|farsi|persian|swahili|bangla|bengali|urdu|tamil|telugu|kannada|malayalam|marathi|gujarati|punjabi|native speaker|linguist\w*)\b'}
 

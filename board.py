@@ -60,8 +60,19 @@ def scan():
     return jobs
 
 
+class _RoleRule:
+    """Matches titles of one role type; has .search() like a compiled regex."""
+    def __init__(self, role):
+        self.role = role
+
+    def search(self, title):
+        return scrape.role_type(title) == self.role
+
+
 def _rules(profile, section):
-    return [(r["label"], int(r["weight"]), re.compile(r["re"], re.I))
+    """[(label, weight, matcher)]. A rule has a title regex (`re`) or a role type (`role`,
+    e.g. security), which reuses the scraper's own test so the two can't drift apart."""
+    return [(r["label"], int(r["weight"]), _RoleRule(r["role"]) if "role" in r else re.compile(r["re"], re.I))
             for r in profile.get(section) or []]
 
 
@@ -122,7 +133,8 @@ FDE_RE = re.compile(r"forward[- ]?deployed|deployment (engineer|strategist)|\bfd
 
 def kind_of(j):
     """engineering | fde | science | security | product (board filter)."""
-    role = j.get("role") or scrape.role_type(j["title"]) or "engineering"
+    # From the title first: LinkedIn roles are saved with the label they had when found.
+    role = scrape.role_type(j["title"]) or j.get("role") or "engineering"
     return "fde" if FDE_RE.search(j["title"]) else role
 
 
