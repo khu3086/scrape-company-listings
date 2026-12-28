@@ -194,6 +194,13 @@ the same engineering + India/Remote filters.
 A good pattern: run the reliable ATS-only scrape in the cloud cron, and
 occasionally run `scrape.py --linkedin` by hand on your Mac for extra coverage.
 
+### Workday boards (read from the Mac)
+
+Workday answers every request from GitHub's servers with a Cloudflare challenge (HTTP 429), so
+the cloud run can't read those boards. The Mac's scheduled job runs `scrape.py --workday`, which
+pushes the matching roles to `workday_jobs.json`; the cloud run puts them on the board and in the
+email. If the Mac is off, the last roles read are used for up to 14 days.
+
 ## Schedule it (runs when your laptop is off)
 This repo includes a **GitHub Actions** cron (`.github/workflows/scrape.yml`)
 that runs every 3 hours in GitHub's cloud and commits `state.json` back to the
