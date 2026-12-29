@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:06+00:00",
+ "updated": "2026-12-29T07:12+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -6222,32 +6222,6 @@
    "checked": true,
    "confirmed": false
   },
-  "navi": {
-   "company": "Navi",
-   "round": "series b",
-   "amount_m": 100.0,
-   "date": "2026-12-08",
-   "headline": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus",
-   "india": false,
-   "round_guessed": false,
-   "founders": [],
-   "sources": [
-    "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
-    "https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014"
-   ],
-   "source": "",
-   "first_seen": "2026-12-08",
-   "tracked": "",
-   "board": {
-    "url": "https://jobs.ashbyhq.com/navi",
-    "jobs": 4
-   },
-   "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Navi%20founder",
-    "x": "https://x.com/search?q=Navi%20founder&f=user",
-    "web": "https://www.google.com/search?q=Navi%20startup"
-   }
-  },
   "obin": {
    "company": "Obin",
    "round": "series a",
@@ -6270,7 +6244,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Obin%20founder",
     "x": "https://x.com/search?q=Obin%20founder&f=user",
     "web": "https://www.google.com/search?q=Obin%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "oori": {
    "company": "OORI",
@@ -6292,7 +6268,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=OORI%20founder",
     "x": "https://x.com/search?q=OORI%20founder&f=user",
     "web": "https://www.google.com/search?q=OORI%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "overlandai": {
    "company": "Overland AI",
@@ -10932,7 +10910,8 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRUVvSHF5X3luMnJjX2tGbEtCQ2syLWhLNTM2UDVJb19JZmVLamJ5LUJCa1VaTHNtX0JVdXdSc0c0eGZrRFgxbWQxLU5XMDFobEkwYjZ2MlFKTm5HRGYtQkpwWEtfZFJnRzdxNGtPMVVmVXpJYVdEODlRVXdyTlEtOG1EcUN5X1hXVEZfRjBsUVZDdXBpT1RISjh6Wnk?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YbmIydFkzZmROV2dENWRlTUxrT3Y3bUgzXzBGbnFseDFCS2pxSHNIWlZIaXBCLS1UUWl1bUlVd0VYV014QlVFOEU2Ulp2UjFvTWIw?oc=5",
     "https://news.google.com/rss/articles/CBMiREFVX3lxTE54TTJrQnZHMDJvYXo3RXl3Ti02Y1VvRklaTFFpYlgzNjlNSjlaU0dYNFNQUWpwNXdPdlE1RTFweHBpUGZv?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEJIYllkYnc1cDhPdXpJMmVCTDluV01mQzBFck5Jbml5Zmp1Slh4ekhjVE9zN3FJb0h0WG1fR2tOWFBjN2lUMGhOWWc4MzJvRjRMVVlQVE9qd193bTRJSV9CY00wTmZJNHNoTVZrSWdCTnRIQWRreW94enhnLXFfbGhubHh4Mnk2ZU9ZdDhwZDd0bFJsMkgzQ2RnNmU4ekZDUEtMZ1Q1WQ?oc=5"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEJIYllkYnc1cDhPdXpJMmVCTDluV01mQzBFck5Jbml5Zmp1Slh4ekhjVE9zN3FJb0h0WG1fR2tOWFBjN2lUMGhOWWc4MzJvRjRMVVlQVE9qd193bTRJSV9CY00wTmZJNHNoTVZrSWdCTnRIQWRreW94enhnLXFfbGhubHh4Mnk2ZU9ZdDhwZDd0bFJsMkgzQ2RnNmU4ekZDUEtMZ1Q1WQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZUFlcEs2dmhIeUFRZnU4UVFYRWU1eTNNRFdnR3BKUTE0ZlgxOFhzTFdReFBkOHRkYUdWZVJPU2xPY1R2ZVE0RlgzT2l2c1FiSUdqd1IydE5ESUh4NU8wMkxYQmpfZVd2eDN1S1FMdHprWm5zX2U2SUE5Mlk3WlRhZ2tuWmJ4ZGJ5dGZr?oc=5"
    ],
    "source": "Dealroom",
    "first_seen": "2026-12-21",
@@ -12560,6 +12539,30 @@
     "web": "https://www.google.com/search?q=CMES%20Robotics%20startup"
    }
   },
+  "drafttype": {
+   "company": "DraftType",
+   "round": "series b",
+   "amount_m": 2.24,
+   "date": "2026-12-29",
+   "headline": "DraftType raises $2.24M Series B to put data behind outdoor ads",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUERwLUtNNk5xZWRGTGxWU3lwS1Y2aEZrcl8wLTlNNTdpb3lXYVZNaG5DYzFMUFNiMjlRZWp0LXBfUzVyTXBrbXRySGVRc1JnSldWMHg3eDJJU05Ka2ZoLXlPa3BzaEtOc1daQTVnemF1azFtcWtlaEhPYVhuck1TREU4YnRrNnhUMUtBVUxxN0J6eG1Kb09EdWo2X0c?oc=5"
+   ],
+   "source": "Dealroom",
+   "first_seen": "2026-12-29",
+   "confirmed": false,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=DraftType%20founder",
+    "x": "https://x.com/search?q=DraftType%20founder&f=user",
+    "web": "https://www.google.com/search?q=DraftType%20startup"
+   }
+  },
   "h2corporation": {
    "company": "H2Corporation",
    "round": "series a",
@@ -12582,32 +12585,6 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=H2Corporation%20founder",
     "x": "https://x.com/search?q=H2Corporation%20founder&f=user",
     "web": "https://www.google.com/search?q=H2Corporation%20startup"
-   }
-  },
-  "robbyant": {
-   "company": "Robbyant",
-   "round": "series a",
-   "amount_m": 840.0,
-   "date": "2026-12-29",
-   "headline": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models",
-   "india": false,
-   "round_guessed": false,
-   "founders": [],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2I2MFZfcDZKaHJ0OHdnTk15VFAtVWhmdDR2aDk0UUZZV0t5YjdZVU1qMy1GSHRaX0E3eFFqSWZMOE9CanE3Mm5wUHl5OGRWNklaUnlBaktzdUhuOHZJLUdTaHpFZnZjR0hHbzZXbTZ0R3I2ZUdUOWlTMnEtMzdFWXpTQkZfc09NVnJB?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lQa3UwT1BKOFcwNEJSSEFwSTF4azlSdFk1dlpYclpwQi1mYUtPbFdWZzd3bnNJbUEyTUlPNjVPX2kwNEVMV3pWMjJKQjN6TGt2UURWQXJrSnphUGs3QVR5elVncGwtR3lIX0s1a3RvY3poS083eUNRaTdkZHdpdEE0dE9sMHAyS3Q2Rg?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmNabE50UW8ySm1Oek16YVc1ZHZkc25peGJ1VGJPVVJGdVJpUGE3MVI3c2dCNjJGYnNLSTA5WXFhaDQ1S19pcVRFQmVudWIxLWNiTjA1REI0UHFDQVpmVHFMc0tieXNKNmRTQU15T1lpcFNkVGVzWUFya3JJOG4xMXlidGQwZGE2RWl4b1RHSS1DZnRQdUNfZTJoVFhOaFVrQjc3OW9YbEZMMU9yZVBYbXZ1bThNa2R1czYyX2tLc2VHa0U?oc=5"
-   ],
-   "source": "Unite.AI",
-   "first_seen": "2026-12-29",
-   "confirmed": true,
-   "checked": true,
-   "tracked": "",
-   "board": null,
-   "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Robbyant%20founder",
-    "x": "https://x.com/search?q=Robbyant%20founder&f=user",
-    "web": "https://www.google.com/search?q=Robbyant%20startup"
    }
   },
   "maimai": {
@@ -12634,28 +12611,36 @@
     "web": "https://www.google.com/search?q=Maimai%20startup"
    }
   },
-  "drafttype": {
-   "company": "DraftType",
-   "round": "series b",
-   "amount_m": 2.24,
-   "date": "2026-12-29",
-   "headline": "DraftType raises $2.24M Series B to put data behind outdoor ads",
+  "robbyant": {
+   "company": "Robbyant",
+   "round": "series a",
+   "amount_m": 840.0,
+   "date": "2026-12-28",
+   "headline": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models",
    "india": false,
    "round_guessed": false,
    "founders": [],
    "sources": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUERwLUtNNk5xZWRGTGxWU3lwS1Y2aEZrcl8wLTlNNTdpb3lXYVZNaG5DYzFMUFNiMjlRZWp0LXBfUzVyTXBrbXRySGVRc1JnSldWMHg3eDJJU05Ka2ZoLXlPa3BzaEtOc1daQTVnemF1azFtcWtlaEhPYVhuck1TREU4YnRrNnhUMUtBVUxxN0J6eG1Kb09EdWo2X0c?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2I2MFZfcDZKaHJ0OHdnTk15VFAtVWhmdDR2aDk0UUZZV0t5YjdZVU1qMy1GSHRaX0E3eFFqSWZMOE9CanE3Mm5wUHl5OGRWNklaUnlBaktzdUhuOHZJLUdTaHpFZnZjR0hHbzZXbTZ0R3I2ZUdUOWlTMnEtMzdFWXpTQkZfc09NVnJB?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lQa3UwT1BKOFcwNEJSSEFwSTF4azlSdFk1dlpYclpwQi1mYUtPbFdWZzd3bnNJbUEyTUlPNjVPX2kwNEVMV3pWMjJKQjN6TGt2UURWQXJrSnphUGs3QVR5elVncGwtR3lIX0s1a3RvY3poS083eUNRaTdkZHdpdEE0dE9sMHAyS3Q2Rg?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSmNabE50UW8ySm1Oek16YVc1ZHZkc25peGJ1VGJPVVJGdVJpUGE3MVI3c2dCNjJGYnNLSTA5WXFhaDQ1S19pcVRFQmVudWIxLWNiTjA1REI0UHFDQVpmVHFMc0tieXNKNmRTQU15T1lpcFNkVGVzWUFya3JJOG4xMXlidGQwZGE2RWl4b1RHSS1DZnRQdUNfZTJoVFhOaFVrQjc3OW9YbEZMMU9yZVBYbXZ1bThNa2R1czYyX2tLc2VHa0U?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcEJONGdhel9SUzYxdU5EMURHcXB4OE8wdG9uSmhmem5hbUdCTkw4cWJZdk1WM0lOd1JjYnUyenEtZjJ4NzZNNmZwTXpNR1djalhvWWU1aFZoUjhnMUhDeEFndjkwTm5UVTZTcnJOMmZITDZMWnVkSFZCNklqWnNuMnowOHdyRWk1WHowdUVwSWhZMXAyYTNrQzE5Vjc1dm5BXzRiZTcxN3BwQmVIRnlmcjlwSUc1aWU3ZjZjb1gwY1Y?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThfamlCR0ZLN3VYVF9ScVM0czc2c0RnaTFuMmQ1Qlp5LVhBWEQ0UFpnbVBNdjQ1V0RGc0lYQ2FEalJxakFKZE5zbENjWXM5OW1uN19tamlKZWFYUzNyaXlHT0t4c0c2b3hxX1lkZWt0VDRBRFBkTGZCWml6RTIxa1E2RHBNcGZINTktQ1B0RzFtN09MY0FEcThSc3EySjY0QkdIMUl5QkJUcXROLUFQRDRVVXZLby1ZSzBxT19tZTBqWUU2WU5GcNIBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEluTVRPdzI4YzdCaGoyVm1mckY1dHljWjFKaVZIaTEtckRhZlp1VE84NkkyeTVMUkhEem53RFFtblI1MEJhVkd1MmtJTmZQOHRIb090dVpLbTYySDdvRWxhQk9EY01aTFBZWHVDQ2FaSE9xN1doZE9hLThwVlhrckI2RHByeV8yYjU4QjNmTzNFblYzOGFCYmFkNWFzOFZlUUpDd0xZaW9fMkxF?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSElVTGJsOHI2M3hveXk1SmIyaGRzemhxb3VPc2lFa1ByX29CV3ZwMHZ6d1dEYnZDZzMwbmtvT1pRSTQwSnB3WUhGVVlhM1cwNXQwYkZWdVZMM2l4OU5VQjFjUFVSdEREQ1ZVUVJVTEU1TzEybC04NGtEQjZKNk5kQ3RjakZIR0w1RC1MSzgzaWZPWFktUXlFMmc1WFg3ajFKbE05WDVPdEg2M2Y3M2lzUjVPbTEtZw?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZ9IBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczlaU0pBUXNFY3pVTGcyNUx6VHJNaW9lWEM1QWxaOHBRMlZXdVBzRGlCSWNTS3RjX2NUSGtFalBaa2VWTl84QXNHcjNKeVc3aGJrVmtySHg1X1h3d2xUekFrRlE4eXhmOGNmNUlZclZSeWxvdFpDWTB4Z0lyTnhwMm9qajNKZHB4dmtvQUs5eUo1RUpkdlRMZW5tRVdpREFxUGVOMWU1djZQQQ?oc=5"
    ],
-   "source": "Dealroom",
+   "source": "Unite.AI",
    "first_seen": "2026-12-29",
-   "confirmed": false,
+   "confirmed": true,
    "checked": true,
    "tracked": "",
    "board": null,
    "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=DraftType%20founder",
-    "x": "https://x.com/search?q=DraftType%20founder&f=user",
-    "web": "https://www.google.com/search?q=DraftType%20startup"
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Robbyant%20founder",
+    "x": "https://x.com/search?q=Robbyant%20founder&f=user",
+    "web": "https://www.google.com/search?q=Robbyant%20startup"
    }
   },
   "yearofhiringreset": {
@@ -12680,6 +12665,78 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Year%20Of%20Hiring%20Reset%20founder",
     "x": "https://x.com/search?q=Year%20Of%20Hiring%20Reset%20founder&f=user",
     "web": "https://www.google.com/search?q=Year%20Of%20Hiring%20Reset%20startup"
+   }
+  },
+  "antgrouproboticsunit": {
+   "company": "Ant Group robotics unit",
+   "round": "series a",
+   "amount_m": null,
+   "date": "2026-12-29",
+   "headline": "Ant Group robotics unit raises CNY6 billion in Series A financing",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSF9FWmNfUmpfV2JWa2V3V24tbHc0YklwRlNkZTNTZ0lScjB6Y3kyejlyYXdZSmZMN0NKQjk0amdYYmtRWTcwUGxTR2pMcDFmai1GTlJnOFNLVnBLX0ROc01kNG5VUWFFdW5VeEVwNVdzYmxyaS1wTlV0QXVYYmZ3Z1NzS2lVQmxPQjJvVmQzeXk4RVJJNkt3bGVROWJSLXc?oc=5"
+   ],
+   "source": "digitimes",
+   "first_seen": "2026-12-29",
+   "confirmed": false,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ant%20Group%20robotics%20unit%20founder",
+    "x": "https://x.com/search?q=Ant%20Group%20robotics%20unit%20founder&f=user",
+    "web": "https://www.google.com/search?q=Ant%20Group%20robotics%20unit%20startup"
+   }
+  },
+  "agentwork": {
+   "company": "Agentwork",
+   "round": "unnamed",
+   "amount_m": 4.43,
+   "date": "2026-12-29",
+   "headline": "Agentwork Raises €4.1M to Scale Knowledge Platform",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BbzhMNEhhU1ZoMjZqS0pFNl9CZW96WmhTQmVkbzRuOTVHVG42WENfTTFkX1FEVE0wMXZTdF9xZEhqNUJXc2Q5Q3ZUcDBZVE9XXzg2MlF2dkNLTUZzWDdVVDBnQVJOSnAtalBSb3UwWTV3dUxsYm5oQQ?oc=5"
+   ],
+   "source": "SaasRise",
+   "first_seen": "2026-12-29",
+   "confirmed": false,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Agentwork%20founder",
+    "x": "https://x.com/search?q=Agentwork%20founder&f=user",
+    "web": "https://www.google.com/search?q=Agentwork%20startup"
+   }
+  },
+  "flyerft": {
+   "company": "FlyerFT",
+   "round": "unnamed",
+   "amount_m": 45.0,
+   "date": "2026-11-30",
+   "headline": "FlyerFT Raises $45M in Growth Capital Led by Primus Capital",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtRG9SZ1JoZDF2eFVzMl9nUkpDNGs1OERjVnNuSEdEUTVXSEZYN1RYMi1ldFp0a3pMSWJ0MlVrNjZFOFU5RmRvVWtxWFhOb2lNQjFjVDlTcXF1TjU0aXd6ajJOeHVnMDhUUDlrQUpEQnRBdV9PMy1DV1JR?oc=5"
+   ],
+   "source": "SaasRise",
+   "first_seen": "2026-12-29",
+   "confirmed": true,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=FlyerFT%20founder",
+    "x": "https://x.com/search?q=FlyerFT%20founder&f=user",
+    "web": "https://www.google.com/search?q=FlyerFT%20startup"
    }
   }
  },
@@ -12973,6 +13030,16 @@
    "on": "2026-12-29",
    "why": "not tech",
    "headline": "AGMO Raises 4 Billion Won in Series A, Sets Sights on Overseas Expansion"
+  },
+  "visit|series a": {
+   "on": "2026-12-29",
+   "why": "not tech",
+   "headline": "Visit raises Series A funds to build 3D maps from camera footage"
+  },
+  "navi|series b": {
+   "on": "2026-12-29",
+   "why": "old: first reported 2026-08-19",
+   "headline": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus"
   }
  },
  "probes": {
@@ -13328,10 +13395,6 @@
   "overlandai": null,
   "reflexivity": null,
   "synsense": null,
-  "navi": {
-   "url": "https://jobs.ashbyhq.com/navi",
-   "jobs": 4
-  },
   "apptorai": null,
   "amfi": null,
   "formal": {
@@ -13660,7 +13723,10 @@
   "robbyant": null,
   "maimai": null,
   "drafttype": null,
-  "yearofhiringreset": null
+  "yearofhiringreset": null,
+  "antgrouproboticsunit": null,
+  "agentwork": null,
+  "flyerft": null
  },
  "sec_seen": []
 }

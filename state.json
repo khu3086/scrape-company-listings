@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-29T04:06:42Z",
+"last_run": "2026-12-29T07:12:16Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -17548,6 +17548,7 @@
 "IBM:51131a2fd4f33cd831e6a283a98f01f0ee9c26ac473953c71a9b7c15a755dd4e",
 "IBM:511b795b2acbc5975240371df07a499b1b2c76b555c75fc6e6f73a20cccb30ad",
 "IBM:511e4456d82161912d722b469ba50aced0ae2d3494e9ce6ae1b09e594326f76b",
+"IBM:514d6f3c38c7b8c03f78dc3afe971104f4236ba3451c5f264c3b3c758eefb4d6",
 "IBM:51513904aeb53643ea0dd6434ba81848f43d9ccb78be38db6158117d7c250dec",
 "IBM:5158fb48009469ce8759d74b95ffb7511f238ba029d1643f4dd573439bf389a9",
 "IBM:51793b173d73f27b45a6560d68a0429812be9f8f9ab5878c0501b54e35e1026a",
@@ -17565,6 +17566,7 @@
 "IBM:52da31aa8685eddf77cc4306b34f2a18ed6db79f702dc3aad47e1f2c3a535fa2",
 "IBM:52eb2f3e8bfa943f808698c25a58745afd6216fb5dc75ebd2553a0c05ac49872",
 "IBM:52ff12cb5b2175a4ace26a96a6920fa796f0a24de9b0587b981c63029e50bf8a",
+"IBM:535699b63d9129a66433f06408498e24b9fe26411ceb5e26494558b019ad767c",
 "IBM:53709ecc6b093f17a766d2da57cf8b01a7ee3c11a7b79b8bed92253937b05454",
 "IBM:5373caa361016a5202a0f71aa45b247db198acbc547998a1efa15867557cc3bb",
 "IBM:5383e5550ff97a7e825a94d6d1123e1dc71591e3f6e048eaf4654416ca2501f8",
@@ -19543,6 +19545,7 @@
 "IBM:fa88c310ab0feff081327dfd222a913f7bd8b4c8e232acd9b06b5915a74cb920",
 "IBM:faa0af10d00ca549a065caf982efa8242f004ffaf21fbebe650f0b2f91f1f149",
 "IBM:fab0de0cc0deaa86e9f1830f6edbb5d4aa489a2d901253ac6369124c87dd8012",
+"IBM:fab25f98db8c59f4b74928888da497458c9e155c1952dd521cb53992be56e5a1",
 "IBM:fac78fa06e04f2c4b2b80941f932ce767d9d3751257f5201364cdbbcf1729b57",
 "IBM:fae71ce7b5575e413ee90e2f319213cccc3d1ee6e7535fecdad52062640c95b4",
 "IBM:faea1e1259fefcce1b913545b24daeae95744f7e2542ba37bd63eab88db62aa2",
@@ -21742,6 +21745,7 @@
 "JPMorgan Chase:210818688",
 "JPMorgan Chase:210818703",
 "JPMorgan Chase:210818718",
+"JPMorgan Chase:210818974",
 "JPMorgan Chase:210818985",
 "JPMorgan Chase:210818986",
 "JPMorgan Chase:210819007",
@@ -21749,7 +21753,9 @@
 "JPMorgan Chase:210819013",
 "JPMorgan Chase:210819015",
 "JPMorgan Chase:210819112",
+"JPMorgan Chase:210819219",
 "JPMorgan Chase:210819225",
+"JPMorgan Chase:210819281",
 "JPMorgan Chase:210819378",
 "JPMorgan Chase:210819436",
 "JPMorgan Chase:210819439",
@@ -32970,6 +32976,7 @@
 "Razorpay:4762060005",
 "Razorpay:4762435005",
 "Razorpay:4764674005",
+"Razorpay:4767141005",
 "Razorpay:4767143005",
 "ReLearn Labs:5300430",
 "Reach Security:4618040",
@@ -34061,6 +34068,7 @@
 "Rover:5137565",
 "Rover:5243241",
 "RoverHQ:4473354",
+"RoverHQ:5137565",
 "RoverHQ:5243241",
 "RoverHQ:5431922",
 "Rox:00c7e27e-20c4-4310-a9de-a05154516c20",
@@ -35524,6 +35532,9 @@
 "SigNoz:d8fd6b52-8499-4dad-9903-f231e39c996d",
 "SigNoz:f4273207-6f44-40cc-81b0-b1d8b288dc45",
 "Sigma360:5101828",
+"Silicon Data:https://www.silicondata.com/careers/backend-engineer",
+"Silicon Data:https://www.silicondata.com/careers/data-engineer",
+"Silicon Data:https://www.silicondata.com/careers/engineering-manager",
 "Silicon Data:https://www.silicondata.com/careers/product-manager-gpu-performance-benchmarking",
 "SimX:5394340",
 "Simbe Robotics:5154140",
@@ -39791,6 +39802,7 @@
 "Veeam:5042121101",
 "Veeam:5042160101",
 "Veeam:5042174101",
+"Veeam:5044167101",
 "Veeam:5044748101",
 "Veeam:5047709101",
 "Veeam:5047964101",
@@ -46223,7 +46235,7 @@
 ]
 },
 "4catalyzer": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "6sense": {
@@ -48976,8 +48988,19 @@
 ]
 },
 "amazon-web-services": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "Amazon Web Services",
+"id": "5431767",
+"title": "DCEO Chief Engineer, ADC InfraOps DCEO",
+"location": "Ohio",
+"remote": false,
+"url": "https://wellfound.com/jobs/5431767-dceo-chief-engineer-adc-infraops-dceo",
+"posted": "2026-12-09T00:00:00Z",
+"pay": "$96k \u2013 $166k",
+"no_sponsor": false
+},
 {
 "company": "Amazon Web Services",
 "id": "5431252",
@@ -49185,17 +49208,6 @@
 "url": "https://wellfound.com/jobs/5426102-senior-ai-customer-engineer-physical-ai-aws-prototyping-and-ai-customer-engineering-pace",
 "posted": "2026-12-18T00:00:00Z",
 "pay": "$153k \u2013 $207k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5425460",
-"title": "Software Development Manager, AWS Secure Foundations",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5425460-software-development-manager-aws-secure-foundations",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$184k \u2013 $250k",
 "no_sponsor": false
 }
 ]
@@ -49946,7 +49958,7 @@
 ]
 },
 "apolo-p2p-crypto-learning": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "APOLO - P2P CRYPTO LEARNING",
@@ -50979,7 +50991,7 @@
 "jobs": []
 },
 "arya-health-ai": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "ashbyhq": {
@@ -53505,7 +53517,7 @@
 ]
 },
 "btrgroup": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Better",
@@ -53620,7 +53632,7 @@
 ]
 },
 "bureau-7": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Bureau",
@@ -54837,7 +54849,7 @@
 ]
 },
 "checkr": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Checkr",
@@ -55896,7 +55908,7 @@
 ]
 },
 "citizenapp": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Citizen",
@@ -59189,7 +59201,7 @@
 ]
 },
 "cypherock-wallet": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Cypherock Wallet",
@@ -62185,7 +62197,7 @@
 "jobs": []
 },
 "embedding-vc": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Embedding VC",
@@ -62410,7 +62422,7 @@
 ]
 },
 "emplay-analytics": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Emplay",
@@ -62467,7 +62479,7 @@
 "jobs": []
 },
 "ethos": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Ethos",
@@ -62560,7 +62572,7 @@
 ]
 },
 "eveo": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "EveoAI",
@@ -65203,7 +65215,7 @@
 ]
 },
 "forward-networks": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "foxo-2": {
@@ -65215,7 +65227,7 @@
 "jobs": []
 },
 "frequency-cx-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Frequency.cx",
@@ -68267,7 +68279,7 @@
 "jobs": []
 },
 "hexmodal-technologies-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Hexmodal Technologies",
@@ -68920,7 +68932,7 @@
 "jobs": []
 },
 "ironclad": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Ironclad",
@@ -69183,11 +69195,11 @@
 ]
 },
 "ispot-tv-3": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "iterative-health": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "ivo-https-www-ivo-ai": {
@@ -69569,7 +69581,7 @@
 ]
 },
 "jerry-ai-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Jerry.ai",
@@ -70134,7 +70146,7 @@
 ]
 },
 "julius-ai": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "juniper-square": {
@@ -72847,7 +72859,7 @@
 ]
 },
 "logicmonitor": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "ltk-2": {
@@ -75837,7 +75849,7 @@
 ]
 },
 "mintlify-2": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Mintlify",
@@ -76299,8 +76311,19 @@
 "jobs": []
 },
 "mongodb": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "MongoDB",
+"id": "5430958",
+"title": "Senior Solutions Architect",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5430958-senior-solutions-architect",
+"posted": "2026-12-12T00:00:00Z",
+"pay": "$104k \u2013 $204k",
+"no_sponsor": false
+},
 {
 "company": "MongoDB",
 "id": "5411095",
@@ -76509,17 +76532,6 @@
 "posted": "2026-12-11T00:00:00Z",
 "pay": "$104k \u2013 $204k",
 "no_sponsor": false
-},
-{
-"company": "MongoDB",
-"id": "5334852",
-"title": "Solutions Architect",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5334852-solutions-architect",
-"posted": "2026-12-11T10:47:16Z",
-"pay": "$91k \u2013 $178k",
-"no_sponsor": false
 }
 ]
 },
@@ -76540,7 +76552,7 @@
 ]
 },
 "moog-4": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "MOOG",
@@ -77991,7 +78003,7 @@
 ]
 },
 "new-york-times": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "The New York Times",
@@ -79318,7 +79330,7 @@
 ]
 },
 "numeralhq-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "NumeralHQ",
@@ -79740,8 +79752,41 @@
 ]
 },
 "openai": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "OpenAI",
+"id": "5424054",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5424054-ai-support-engineer-ads-san-francisco-weekend-shift",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "$180k \u2013 $260k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5420944",
+"title": "Business Lead, Payer Partnerships",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5420944-business-lead-payer-partnerships",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$401k \u2013 $527k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5420889",
+"title": "Product Designer, People Innovation Labs",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5420889-product-designer-people-innovation-labs",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$230k \u2013 $318k",
+"no_sponsor": false
+},
 {
 "company": "OpenAI",
 "id": "5415808",
@@ -79927,39 +79972,6 @@
 "url": "https://wellfound.com/jobs/5381480-principal-software-engineer-chatsre",
 "posted": "2026-12-18T00:00:00Z",
 "pay": "$385k \u2013 $425k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5379587",
-"title": "Software Engineer, Distributed Systems Reliability",
-"location": "Seattle; San Francisco; Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5379587-software-engineer-distributed-systems-reliability",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$266k \u2013 $445k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5379072",
-"title": "Sustaining Test Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5379072-sustaining-test-engineer",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$261k \u2013 $290k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5378651",
-"title": "Principal Full Stack Software Engineer, ChatSRE",
-"location": "Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5378651-principal-full-stack-software-engineer-chatsre",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$385k \u2013 $445k",
 "no_sponsor": false
 }
 ]
@@ -82416,7 +82428,7 @@
 "jobs": []
 },
 "point72-asset-management-l-p-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Point72 Asset Management L.P.",
@@ -82641,7 +82653,7 @@
 ]
 },
 "pomelo-care": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Pomelo Care",
@@ -84368,7 +84380,7 @@
 ]
 },
 "recargapay": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "RecargaPay",
@@ -84479,22 +84491,11 @@
 "posted": "2026-11-09T23:21:44Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "RecargaPay",
-"id": "4903643",
-"title": "Sr. Cyber Security Analyst",
-"location": "Remote (Brazil)",
-"remote": true,
-"url": "https://wellfound.com/jobs/4903643-sr-cyber-security-analyst",
-"posted": "2026-10-29T22:21:06Z",
-"pay": "",
-"no_sponsor": false
 }
 ]
 },
 "recidiviz": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Recidiviz",
@@ -84516,17 +84517,6 @@
 "url": "https://wellfound.com/jobs/5376845-senior-manager-government-contracts-capture",
 "posted": "2026-12-19T11:17:04Z",
 "pay": "$131k \u2013 $131k",
-"no_sponsor": false
-},
-{
-"company": "Recidiviz",
-"id": "5269134",
-"title": "Partnerships Manager",
-"location": "Remote (United States)",
-"remote": true,
-"url": "https://wellfound.com/jobs/5269134-partnerships-manager",
-"posted": "2026-12-09T21:17:23Z",
-"pay": "$112k \u2013 $131k",
 "no_sponsor": false
 },
 {
@@ -84571,17 +84561,6 @@
 "url": "https://wellfound.com/jobs/5034817-operational-excellence-lead",
 "posted": "2026-11-10T21:20:38Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Recidiviz",
-"id": "4901603",
-"title": "Senior Product Manager",
-"location": "Remote (United States); New York City; Oakland",
-"remote": true,
-"url": "https://wellfound.com/jobs/4901603-senior-product-manager",
-"posted": "2026-10-28T20:18:20Z",
-"pay": "$155k \u2013 $155k",
 "no_sponsor": false
 }
 ]
@@ -85548,10 +85527,32 @@
 ]
 },
 "roverhq-ai": {
-"fetched": "2026-12-22",
+"fetched": "2026-12-29",
 "jobs": [
 {
-"company": "Rover",
+"company": "RoverHQ",
+"id": "5137565",
+"title": "Full-Stack Software Engineer",
+"location": "Pune; Pune University",
+"remote": false,
+"url": "https://wellfound.com/jobs/5137565-full-stack-software-engineer",
+"posted": "2026-12-28T09:48:03Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "RoverHQ",
+"id": "5431922",
+"title": "Data Scientist \u2013 Representation Learning, Search & Ranking",
+"location": "Pune; Pune University",
+"remote": false,
+"url": "https://wellfound.com/jobs/5431922-data-scientist-representation-learning-search-ranking",
+"posted": "2026-12-27T16:10:43Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "RoverHQ",
 "id": "5243241",
 "title": "Senior Full-Stack Engineer",
 "location": "Pune; Pune University",
@@ -85562,7 +85563,7 @@
 "no_sponsor": false
 },
 {
-"company": "Rover",
+"company": "RoverHQ",
 "id": "4473354",
 "title": "Rust Software Engineer",
 "location": "Pune; Pune University",
@@ -85573,7 +85574,7 @@
 "no_sponsor": false
 },
 {
-"company": "Rover",
+"company": "RoverHQ",
 "id": "4424677",
 "title": "DevOps Engineer / Cloud Infrastructure Engineer",
 "location": "Pune; Pune University",
@@ -88729,7 +88730,7 @@
 "jobs": []
 },
 "simplismart": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Simplismart",
@@ -88860,17 +88861,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5094821-marketing-ops-analyst",
 "posted": "2026-11-17T13:51:27Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Simplismart",
-"id": "4463294",
-"title": "GTM & Growth Associate",
-"location": "Bengaluru",
-"remote": false,
-"url": "https://wellfound.com/jobs/4463294-gtm-growth-associate",
-"posted": "2026-10-29T10:54:07Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -91192,7 +91182,7 @@
 ]
 },
 "stepsecurity": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "StepSecurity",
@@ -91241,7 +91231,7 @@
 ]
 },
 "stock68": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "stockx": {
@@ -92038,7 +92028,7 @@
 ]
 },
 "switchon": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "swoop-search-1": {
@@ -96188,7 +96178,7 @@
 "jobs": []
 },
 "uglycash-best-friend-finance": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "UGLYCASH - BEST FRIEND FINANCE",
@@ -99700,7 +99690,7 @@
 ]
 },
 "weknow-group": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "WeKnow Group",
@@ -100557,7 +100547,7 @@
 ]
 },
 "xds-5": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "XDS",
