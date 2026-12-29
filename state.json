@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-29T10:30:11Z",
+"last_run": "2026-12-29T13:37:28Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -7667,6 +7667,7 @@
 "CoreWeave:4737856006",
 "CoreWeave:4738150006",
 "CoreWeave:4738244006",
+"CoreWeave:4739065006",
 "Coreshield Technologies:4874965",
 "Corgi:124589",
 "Cornelis Networks:4510650",
@@ -9652,6 +9653,7 @@
 "Deel:7b3be61a-7dc8-4c55-bfec-dbfadcdb3735",
 "Deel:87639c7b-b2a3-4eb2-b1c0-8437f3aa43f3",
 "Deel:8988d2f5-9eb6-46f7-91b8-aeeca71fd28f",
+"Deel:94f2d9a0-fe9a-4a79-adc5-258204e05973",
 "Deel:9553d127-76e1-489e-b80b-6b3e3b217435",
 "Deel:aaaf0272-58d5-4f8f-a9cd-2eaa9c08f5c7",
 "Deel:b61c1f2b-660b-4710-9513-f4c7f3054eba",
@@ -13152,6 +13154,7 @@
 "Google:117867585885610694",
 "Google:117912872020779718",
 "Google:117925620289020614",
+"Google:117933536987488966",
 "Google:117946045005996742",
 "Google:117956687934956230",
 "Google:117973246376059590",
@@ -15667,6 +15670,7 @@
 "HPE:1220172",
 "HSBC:41313",
 "HSBC:54196",
+"HSBC:54734",
 "HSBC:56717",
 "HSBC:58108",
 "HSBC:59273",
@@ -17197,6 +17201,7 @@
 "IBM:302851ba624951c91a3e32ec81ce44c6df5b689c2d83b25bb2beab47d941e060",
 "IBM:30550c540735e57b1c5e5918f16d0a6f99821c7f01675c24984947f6894cb114",
 "IBM:3071ec1799299f07aacdbf34256022dfac8d8685e178a1e90b21fe2f5499be8b",
+"IBM:3078f55cc06c3359d7354ba29d1164c84a82857decf1bb9488c5c6f8ec09bb37",
 "IBM:3088bb829ce39bbfbfd0dd90e0ffe18ef30460fbb0b5fbdec8b6f4bf39edbedc",
 "IBM:30af4ddb3b575e6497c87cc1174ec3845a88b8003cc70fd8837895d5eba1db42",
 "IBM:30b4a692da8222757d60f62f5cf77bf778120901a18fed1c0ed9c1f8ee16a09c",
@@ -18724,6 +18729,7 @@
 "IBM:b0a043868e53a0f269d02b367d1ce8a35603340c8226804eb064497c3e22426a",
 "IBM:b0ab28d62de75d5abafb5076eb40d1426d5f22cd8dde533f35b0a9f2d1e22e87",
 "IBM:b0ad9cc786708f416b3a7ad91036734ee1cf699838496b6993faa50366fece51",
+"IBM:b0c15612537e395ff47eb8d010c4dab7400a4bed76542e43d55351468b6ecd95",
 "IBM:b0cfc09f00af96d2e62edad48d4b4b61a3d472890abd48a34bd9b2e808378d34",
 "IBM:b0d5b249e2b61d8f831bf67f6550f97d73aa2e91e69ce472357b0063be75c004",
 "IBM:b0da0e53682b11c139cfb6d50236adc36e13ed19ddd94624ed78690ca43a5bc6",
@@ -24141,6 +24147,7 @@
 "Millennium:REQ-32586",
 "Mimica Automation:5161463",
 "Mimica Automation:5390840",
+"Mimica Automation:5423919",
 "Mindex:5381220",
 "Mintlify:4716fd90-e038-4112-b319-aff7cf17a568",
 "Mira Health:5101336",
@@ -25393,6 +25400,7 @@
 "NVIDIA:JR2017866",
 "NVIDIA:JR2017867",
 "NVIDIA:JR2017874",
+"NVIDIA:JR2017881",
 "NVIDIA:JR2017895",
 "NVIDIA:JR2017962",
 "NVIDIA:JR2017966",
@@ -46472,7 +46480,7 @@
 ]
 },
 "aavaz": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "abbott-laboratories": {
@@ -49994,7 +50002,7 @@
 ]
 },
 "anza-4": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Anza",
@@ -51283,7 +51291,7 @@
 ]
 },
 "assemblyai-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "AssemblyAI",
@@ -51579,7 +51587,7 @@
 ]
 },
 "astoria-ai-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Astoria AI",
@@ -53287,8 +53295,19 @@
 ]
 },
 "braze": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "Braze",
+"id": "5137452",
+"title": "Financial Systems Administrator",
+"location": "S\u00e3o Paulo",
+"remote": false,
+"url": "https://wellfound.com/jobs/5137452-financial-systems-administrator",
+"posted": "2026-12-28T21:08:05Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Braze",
 "id": "5389421",
@@ -53495,17 +53514,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5386721-principal-i-strategic-ai-sales",
 "posted": "2026-12-22T21:09:04Z",
-"pay": "$101k \u2013 $143k",
-"no_sponsor": false
-},
-{
-"company": "Braze",
-"id": "5386720",
-"title": "Principal I, Strategic AI Sales",
-"location": "Indianapolis",
-"remote": false,
-"url": "https://wellfound.com/jobs/5386720-principal-i-strategic-ai-sales",
-"posted": "2026-12-22T21:09:03Z",
 "pay": "$101k \u2013 $143k",
 "no_sponsor": false
 }
@@ -55565,7 +55573,7 @@
 ]
 },
 "citibank": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Citibank",
@@ -55790,7 +55798,7 @@
 ]
 },
 "citigroup": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Citigroup",
@@ -56928,7 +56936,7 @@
 ]
 },
 "codal-5": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Codal",
@@ -57504,7 +57512,7 @@
 ]
 },
 "constructor-io": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Constructor.io",
@@ -57703,22 +57711,11 @@
 "posted": "2026-11-04T01:00:19Z",
 "pay": "",
 "no_sponsor": false
-},
-{
-"company": "Constructor.io",
-"id": "4903497",
-"title": "Sales Engineer (EMEA)",
-"location": "Remote (United Kingdom); United Kingdom",
-"remote": true,
-"url": "https://wellfound.com/jobs/4903497-sales-engineer-emea",
-"posted": "2026-10-29T12:03:03Z",
-"pay": "",
-"no_sponsor": false
 }
 ]
 },
 "convex_dev": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Convex",
@@ -57734,11 +57731,11 @@
 ]
 },
 "cookunity": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "coreweave-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "CoreWeave",
@@ -59977,7 +59974,7 @@
 ]
 },
 "datagrail": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "dataviv": {
@@ -61069,7 +61066,7 @@
 ]
 },
 "dorsia_": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "doss-com": {
@@ -61444,7 +61441,7 @@
 ]
 },
 "earnin": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "EarnIn",
@@ -64334,7 +64331,7 @@
 ]
 },
 "flagler-health": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Flagler Health",
@@ -67424,7 +67421,7 @@
 "jobs": []
 },
 "grafana-labs-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Grafana Labs",
@@ -67828,7 +67825,7 @@
 "jobs": []
 },
 "green-usd": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Green",
@@ -68702,7 +68699,7 @@
 ]
 },
 "hotelzify-9": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Hotelzify",
@@ -68756,7 +68753,7 @@
 ]
 },
 "housecall": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "hyperproof": {
@@ -74998,7 +74995,7 @@
 ]
 },
 "meter-2": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Meter",
@@ -75896,8 +75893,19 @@
 ]
 },
 "mimica-automation": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "Mimica Automation",
+"id": "5423919",
+"title": "Senior/Lead Python Engineer",
+"location": "Remote (United States); London",
+"remote": true,
+"url": "https://wellfound.com/jobs/5423919-senior-lead-python-engineer",
+"posted": "2026-12-03T18:43:02Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Mimica Automation",
 "id": "5390840",
@@ -76109,7 +76117,7 @@
 ]
 },
 "miralabsai": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Mira Labs Ai",
@@ -76414,7 +76422,7 @@
 ]
 },
 "modemobile": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "mongodb": {
@@ -77435,8 +77443,19 @@
 ]
 },
 "netbox-labs-2": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "NetBox Labs",
+"id": "5435046",
+"title": "Partner Concierge- Central",
+"location": "Remote (United States); College Station",
+"remote": true,
+"url": "https://wellfound.com/jobs/5435046-partner-concierge-central",
+"posted": "2026-12-29T00:37:53Z",
+"pay": "$65k \u2013 $75k",
+"no_sponsor": false
+},
 {
 "company": "NetBox Labs",
 "id": "5376688",
@@ -77472,28 +77491,6 @@
 },
 {
 "company": "NetBox Labs",
-"id": "5245560",
-"title": "Channel Account Manager, EMEA",
-"location": "Remote (United Kingdom); London",
-"remote": true,
-"url": "https://wellfound.com/jobs/5245560-channel-account-manager-emea",
-"posted": "2026-12-09T00:37:07Z",
-"pay": "\u00a375k \u2013 \u00a3100k",
-"no_sponsor": false
-},
-{
-"company": "NetBox Labs",
-"id": "4544893",
-"title": "Strategic Tech Alliance Manager",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4544893-strategic-tech-alliance-manager",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$160k \u2013 $175k",
-"no_sponsor": false
-},
-{
-"company": "NetBox Labs",
 "id": "5198864",
 "title": "Sales Development Representative",
 "location": "Remote (United States); Mystic",
@@ -77512,17 +77509,6 @@
 "url": "https://wellfound.com/jobs/5154583-revenue-operations-manager",
 "posted": "2026-12-02T00:40:07Z",
 "pay": "$135k \u2013 $150k",
-"no_sponsor": false
-},
-{
-"company": "NetBox Labs",
-"id": "5151083",
-"title": "Senior Account Executive, ANZ",
-"location": "Australia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5151083-senior-account-executive-anz",
-"posted": "2026-12-01T00:39:16Z",
-"pay": "$180k \u2013 $200k AUD",
 "no_sponsor": false
 },
 {
@@ -77637,22 +77623,44 @@
 },
 {
 "company": "NetBox Labs",
-"id": "4965888",
-"title": "Director, Total Rewards",
-"location": "Remote (United States); United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/4965888-director-total-rewards",
-"posted": "2026-11-20T12:35:42Z",
-"pay": "$195k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "NetBox Labs",
 "id": "5126715",
 "title": "Manager, Customer Success - Americas",
 "location": "Remote (United States); New York City",
 "remote": true,
 "url": "https://wellfound.com/jobs/5126715-manager-customer-success-americas",
+"posted": "2026-11-10T09:32:46Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "NetBox Labs",
+"id": "5126701",
+"title": "Staff Software Backend Engineer, Tech Lead - Foundations",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5126701-staff-software-backend-engineer-tech-lead-foundations",
+"posted": "2026-11-10T09:33:05Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "NetBox Labs",
+"id": "5126695",
+"title": "Senior Product Designer",
+"location": "Remote (Fort Lauderdale, Florida); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5126695-senior-product-designer",
+"posted": "2026-11-10T09:32:23Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "NetBox Labs",
+"id": "5126690",
+"title": "Customer Success Manager",
+"location": "Remote (United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5126690-customer-success-manager",
 "posted": "2026-11-10T09:32:46Z",
 "pay": "",
 "no_sponsor": false
@@ -77885,7 +77893,7 @@
 ]
 },
 "netskope": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Netskope",
@@ -79366,7 +79374,7 @@
 ]
 },
 "nova-intelligence": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Nova Intelligence",
@@ -82985,7 +82993,7 @@
 ]
 },
 "posthoghq": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "PostHog",
@@ -85890,7 +85898,7 @@
 "jobs": []
 },
 "salesforce": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Salesforce",
@@ -86142,7 +86150,7 @@
 ]
 },
 "san-francisco-compute-company": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "San Francisco Compute Company",
@@ -91752,7 +91760,7 @@
 ]
 },
 "sunset-4": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Sunset",
@@ -91850,7 +91858,7 @@
 ]
 },
 "supraway": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Supraway",
@@ -94360,7 +94368,7 @@
 ]
 },
 "thresh-consulting": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Thresh Consulting",
@@ -94446,7 +94454,7 @@
 "jobs": []
 },
 "tiktok-7": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "TikTok",
@@ -96877,7 +96885,7 @@
 "jobs": []
 },
 "usepepper": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Pepper",
@@ -99501,7 +99509,7 @@
 ]
 },
 "waymo": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Waymo",
@@ -99769,7 +99777,7 @@
 ]
 },
 "with-luminary": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Luminary",
@@ -99796,7 +99804,7 @@
 ]
 },
 "withglide": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Glide",
@@ -99827,7 +99835,7 @@
 "jobs": []
 },
 "wolters-kluwer": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Wolters Kluwer",
@@ -101202,7 +101210,7 @@
 ]
 },
 "zaniaai": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Zania",
