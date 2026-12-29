@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:56+00:00",
+ "updated": "2026-12-29T01:01+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -6218,7 +6218,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Mojie%20founder",
     "x": "https://x.com/search?q=Mojie%20founder&f=user",
     "web": "https://www.google.com/search?q=Mojie%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "navi": {
    "company": "Navi",
@@ -10736,7 +10738,8 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXE1NWgtTVd6WUdTbzkwZUx1UXgxNW9zVDdVbWpVZ0t1S2xsMzdzcmdpYXVkMUppWEpxaTRHQjFYSjZQd2F6eXRzOElEVWFLeWRHRHp1VEFJcGR1MzRWRklTckozM1piMU9yYldRSDJHUHFkQTNfaS1uM3RBVnlRSnEtNDBjaEgxRnlaSjVfVHpoTWZNajdoSWFVNA?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSEtidUY5R2x5dWxNelBWazFaWGFUamhGQUE2YTFEOVZjSDlxRnpZdGliWkUyei1ZTjVTaEszWTJSdWw5elBmdFZBdmNZQ0tXMkpSZ2JTcEprTHF6bkpsLUxyLWszaWVmTlotZ2N1cVlJOXFfTjV5NHlxbFM0MkdVY05IRVppUmlUa05fdHQtWUhiMllJZTBDRk52SU03TnNCUURsMlFRRjRrZEx5UkZTdklXMFBRWGJUQ3V3?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53TkhUU0N3Q21Yamx3dkRRSk93bEQwT3EzbnN3aHE1Q1k1dzN5V2xaT2hTcE1WajlHOEhyUTBmQ3VzMU5qbVJ1SjlLWDEtT0NUV1BkUWRydVc?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHJmX2c3QjBTX3R6dDdBTUxWWlhKNnJ0S0ZLMnpENmpnWGhVV1Z1dHVNZWh2bmtKWlVWZHpHdUJtSy1fNDA0TlVIeklMWWp3QlMtdldyM1pKQURYUm0wN0RrMktYY0NJZ2hLel9kQXFkWmhDbjNaR3RnT2duSGdYNnBBcVc3bExmOWdWTHAzbFM5UEI4ZVVIbmVMWk1KcHUtQmdLT0hR?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxObHJmX2c3QjBTX3R6dDdBTUxWWlhKNnJ0S0ZLMnpENmpnWGhVV1Z1dHVNZWh2bmtKWlVWZHpHdUJtSy1fNDA0TlVIeklMWWp3QlMtdldyM1pKQURYUm0wN0RrMktYY0NJZ2hLel9kQXFkWmhDbjNaR3RnT2duSGdYNnBBcVc3bExmOWdWTHAzbFM5UEI4ZVVIbmVMWk1KcHUtQmdLT0hR?oc=5",
+    "https://news.google.com/rss/articles/CBMiREFVX3lxTE8zbFFGbnBva2lhNFFiR3pINHJDRGdJVEtmQjIxZmlXSW10Q051R1MzT3JabFF5ckJGRmFzV0czX1RHNUpK?oc=5"
    ],
    "source": "Unite.AI",
    "first_seen": "2026-12-21",
@@ -12526,6 +12529,30 @@
     "x": "https://x.com/search?q=SomebodyMakeIt%20founder&f=user",
     "web": "https://www.google.com/search?q=SomebodyMakeIt%20startup"
    }
+  },
+  "cmesrobotics": {
+   "company": "CMES Robotics",
+   "round": "unnamed",
+   "amount_m": 22.8,
+   "date": "2026-12-24",
+   "headline": "Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YanhvclBvX1d3N3Vodmp6M19aalBKX1VhNXprNVJnQmxUMnlEdDZ6SE5VNTlqVUtkWDBBeC02aWlrMDFGdmtvSjRWTVp1YnBPR2FN?oc=5"
+   ],
+   "source": "Wowtale",
+   "first_seen": "2026-12-29",
+   "confirmed": false,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=CMES%20Robotics%20founder",
+    "x": "https://x.com/search?q=CMES%20Robotics%20founder&f=user",
+    "web": "https://www.google.com/search?q=CMES%20Robotics%20startup"
+   }
   }
  },
  "rejected": {
@@ -13494,7 +13521,8 @@
   "jiazhao": null,
   "beinsure": null,
   "netranks": null,
-  "somebodymakeit": null
+  "somebodymakeit": null,
+  "cmesrobotics": null
  },
  "sec_seen": []
 }
