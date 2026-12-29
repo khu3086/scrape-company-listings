@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-29T01:01:32Z",
+"last_run": "2026-12-29T04:06:42Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -6787,6 +6787,7 @@
 "ClaimSorted:f1d9e77e-8137-42f2-ba90-120437113507",
 "Clari:6674604",
 "Clari:8395075",
+"Clarion:5435048",
 "Claritas Rx:5103500",
 "Clark:4913880",
 "ClassDojo:5414560",
@@ -19630,6 +19631,7 @@
 "IMC Trading:5049643101",
 "IMC Trading:5087619101",
 "ION:3868920",
+"Ideactra Technologies:5434418",
 "Ideasoft.io:5127215",
 "Ideasoft.io:5376198",
 "Idler:4829876",
@@ -32745,6 +32747,9 @@
 "Qualcomm:3101466",
 "Qualcomm:3101500",
 "Qualcomm:3101547",
+"Qualcomm:3101587",
+"Qualcomm:3101588",
+"Qualcomm:3101589",
 "QualifyCode:5081971",
 "QualifyCode:5094903",
 "Qualitate:06ffa5ef-2b0e-47fa-91c2-3ae1712e4fa5",
@@ -35400,9 +35405,11 @@
 "ShopNavi:5431645",
 "ShopNavi:5431646",
 "ShopNavi:5434579",
+"ShopNavi:5434618",
 "ShopNavi:5434640",
 "ShopNavi:5434646",
 "ShopNavi:5434762",
+"ShopNavi:5434794",
 "Shortcut:5405230",
 "SiGaN:4867076",
 "SiPhox Health:100104",
@@ -35542,6 +35549,7 @@
 "Simplismart:2931",
 "Simplismart:3015",
 "Simplismart:3094",
+"SinWaves (LYT):5432700",
 "Sirona Medical:4553795005",
 "SiteTech AI:4884670",
 "SitusAMC:5275610",
@@ -46155,7 +46163,7 @@
 ],
 "wellfound_companies": {
 "360dialog": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "360Dialog",
@@ -46832,7 +46840,7 @@
 ]
 },
 "actioneer-hq": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Actioneer",
@@ -46853,28 +46861,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/4943442-founding-content-marketer",
 "posted": "2026-10-31T00:26:47Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Actioneer",
-"id": "4901438",
-"title": "Growth Marketing Manager",
-"location": "Bengaluru",
-"remote": false,
-"url": "https://wellfound.com/jobs/4901438-growth-marketing-manager",
-"posted": "2026-10-28T12:26:56Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Actioneer",
-"id": "4901437",
-"title": "Demand Generation Manager",
-"location": "Bangalore Urban",
-"remote": false,
-"url": "https://wellfound.com/jobs/4901437-demand-generation-manager",
-"posted": "2026-10-28T12:26:54Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -49215,7 +49201,7 @@
 ]
 },
 "ambient-ai-1": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Ambient.ai",
@@ -49336,17 +49322,6 @@
 "url": "https://wellfound.com/jobs/5135591-business-development-representative",
 "posted": "2026-11-24T00:38:49Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Ambient.ai",
-"id": "4903691",
-"title": "Content Marketing Manager",
-"location": "Redwood City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4903691-content-marketing-manager",
-"posted": "2026-10-29T23:40:11Z",
-"pay": "$120k \u2013 $150k",
 "no_sponsor": false
 }
 ]
@@ -50611,7 +50586,7 @@
 ]
 },
 "arize-ai": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Arize AI",
@@ -51008,8 +50983,19 @@
 "jobs": []
 },
 "ashbyhq": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "Ashby",
+"id": "3318443",
+"title": "Sales Strategy & Operations Analyst",
+"location": "Remote (United States, Canada); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/3318443-sales-strategy-operations-analyst",
+"posted": "2026-12-29T00:20:52Z",
+"pay": "$120k \u2013 $166k",
+"no_sponsor": false
+},
 {
 "company": "Ashby",
 "id": "4295592",
@@ -51217,17 +51203,6 @@
 "url": "https://wellfound.com/jobs/5067552-senior-security-platform-engineer-secure-delivery",
 "posted": "2026-11-14T00:21:11Z",
 "pay": "$178k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Ashby",
-"id": "5067551",
-"title": "Senior Security Platform Engineer - Secure Delivery",
-"location": "Remote (United Kingdom)",
-"remote": true,
-"url": "https://wellfound.com/jobs/5067551-senior-security-platform-engineer-secure-delivery",
-"posted": "2026-11-14T00:21:08Z",
-"pay": "\u20ac108k \u2013 \u20ac145k",
 "no_sponsor": false
 }
 ]
@@ -51567,7 +51542,7 @@
 ]
 },
 "astranis": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "augury": {
@@ -51896,7 +51871,7 @@
 ]
 },
 "bask-health": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Bask Health",
@@ -51989,7 +51964,7 @@
 ]
 },
 "beacon-holdings": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Beacon Holdings",
@@ -52674,7 +52649,7 @@
 ]
 },
 "blend": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "bobyard": {
@@ -54461,7 +54436,7 @@
 ]
 },
 "carbon-direct-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "casca-3": {
@@ -54577,7 +54552,7 @@
 ]
 },
 "checkhq": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Check",
@@ -56412,7 +56387,7 @@
 ]
 },
 "cloaked-inc": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Cloaked",
@@ -56719,7 +56694,7 @@
 ]
 },
 "coastpay": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Coast",
@@ -56971,7 +56946,7 @@
 ]
 },
 "code-for-america": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Code for America",
@@ -57015,17 +56990,6 @@
 "url": "https://wellfound.com/jobs/4940450-vp-business-development-and-earned-revenue",
 "posted": "2026-10-30T10:11:05Z",
 "pay": "$173k \u2013 $212k",
-"no_sponsor": false
-},
-{
-"company": "Code for America",
-"id": "4901398",
-"title": "Director, Product Marketing",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/4901398-director-product-marketing",
-"posted": "2026-10-28T10:10:34Z",
-"pay": "$144k \u2013 $176k",
 "no_sponsor": false
 }
 ]
@@ -57302,7 +57266,7 @@
 "jobs": []
 },
 "commercehub-2": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "concurrencehq": {
@@ -59444,7 +59408,7 @@
 ]
 },
 "databricks-2": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Databricks",
@@ -59898,7 +59862,7 @@
 "jobs": []
 },
 "dataviv": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Dataviv",
@@ -59908,7 +59872,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5431683-chief-technology-officer-cto-artificial-intelligence",
 "posted": "2026-12-26T11:09:13Z",
-"pay": "",
+"pay": "\u20b970,000 \u2013 \u20b91L",
 "no_sponsor": false
 },
 {
@@ -60723,7 +60687,7 @@
 ]
 },
 "domino-data-lab": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Domino Data Lab",
@@ -63758,7 +63722,7 @@
 ]
 },
 "figma-com": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Figma",
@@ -65772,8 +65736,19 @@
 ]
 },
 "garner-health": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "Garner Health",
+"id": "4855304",
+"title": "Business Development Representative, Provider",
+"location": "Remote",
+"remote": true,
+"url": "https://wellfound.com/jobs/4855304-business-development-representative-provider",
+"posted": "2026-12-28T21:13:55Z",
+"pay": "$70k \u2013 $75k",
+"no_sponsor": false
+},
 {
 "company": "Garner Health",
 "id": "5386759",
@@ -65820,17 +65795,6 @@
 },
 {
 "company": "Garner Health",
-"id": "5363565",
-"title": "Client Success Executive, Jumbo Market\u00a0 \u2013 Central/Midwest",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/5363565-client-success-executive-jumbo-market-central-midwest",
-"posted": "2026-12-16T21:16:03Z",
-"pay": "$160k \u2013 $188k",
-"no_sponsor": false
-},
-{
-"company": "Garner Health",
 "id": "5318628",
 "title": "Enterprise Business Development Representative",
 "location": "Remote",
@@ -65849,17 +65813,6 @@
 "url": "https://wellfound.com/jobs/5303659-chief-of-staff",
 "posted": "2026-12-11T11:15:33Z",
 "pay": "$220k \u2013 $275k",
-"no_sponsor": false
-},
-{
-"company": "Garner Health",
-"id": "5268011",
-"title": "Senior Associate, Workplace Experience & Facilities",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5268011-senior-associate-workplace-experience-facilities",
-"posted": "2026-12-09T11:15:22Z",
-"pay": "$113k \u2013 $150k",
 "no_sponsor": false
 },
 {
@@ -66863,7 +66816,7 @@
 ]
 },
 "globallogic": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "GlobalLogic",
@@ -67860,8 +67813,41 @@
 ]
 },
 "gustohq": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "Gusto",
+"id": "5425415",
+"title": "Embedded Payroll Partner Support Specialist - Future Opportunities",
+"location": "Atlanta; Denver",
+"remote": false,
+"url": "https://wellfound.com/jobs/5425415-embedded-payroll-partner-support-specialist-future-opportunities",
+"posted": "2026-12-23T16:42:29Z",
+"pay": "$59k \u2013 $70k",
+"no_sponsor": false
+},
+{
+"company": "Gusto",
+"id": "5423375",
+"title": "I&O Partner, GTM Central",
+"location": "Remote (San Francisco, California); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5423375-i-o-partner-gtm-central",
+"posted": "2026-12-14T00:00:00Z",
+"pay": "$204k \u2013 $240k",
+"no_sponsor": false
+},
+{
+"company": "Gusto",
+"id": "5421981",
+"title": "Senior Staff Designer, Product Experiences",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5421981-senior-staff-designer-product-experiences",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$234k \u2013 $296k",
+"no_sponsor": false
+},
 {
 "company": "Gusto",
 "id": "5412606",
@@ -67952,6 +67938,17 @@
 },
 {
 "company": "Gusto",
+"id": "4394042",
+"title": "Staff Software Engineer, Pricing and Packaging Engineering",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/4394042-staff-software-engineer-pricing-and-packaging-engineering",
+"posted": "2026-12-28T06:00:13Z",
+"pay": "$197k \u2013 $247k",
+"no_sponsor": false
+},
+{
+"company": "Gusto",
 "id": "4593003",
 "title": "Design Systems, Product Designer",
 "location": "Denver; New York City; San Francisco",
@@ -68036,50 +68033,6 @@
 "url": "https://wellfound.com/jobs/5368366-senior-software-engineer-ai-security-enterprise-security",
 "posted": "2026-12-15T18:36:37Z",
 "pay": "$175k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5365778",
-"title": "Head of Indirect GTM Operations",
-"location": "Denver; New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5365778-head-of-indirect-gtm-operations",
-"posted": "2026-12-14T12:17:16Z",
-"pay": "$177k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5355625",
-"title": "Senior Commercial Lines Account Manager",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5355625-senior-commercial-lines-account-manager",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$106k \u2013 $135k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5354820",
-"title": "Partner Manager, Gusto Pro",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5354820-partner-manager-gusto-pro",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$134k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "Gusto",
-"id": "5353167",
-"title": "Future Opportunities: Partner Sales (CPA & Accounting Firm Experience)",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5353167-future-opportunities-partner-sales-cpa-accounting-firm-experience",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -70656,7 +70609,7 @@
 "jobs": []
 },
 "kitab": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Kitab",
@@ -70689,39 +70642,6 @@
 "url": "https://wellfound.com/jobs/5086142-grants-manager-grants-impact-funding-lead",
 "posted": "2026-11-16T19:16:23Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "4903377",
-"title": "Head of Short-Form Content",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/4903377-head-of-short-form-content",
-"posted": "2026-10-29T00:12:00Z",
-"pay": "\u20b96L \u2013 \u20b912L",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "4902572",
-"title": "AI Creative Content Intern",
-"location": "Remote; Hyderabad",
-"remote": true,
-"url": "https://wellfound.com/jobs/4902572-ai-creative-content-intern",
-"posted": "2026-10-28T23:50:18Z",
-"pay": "\u20b91L \u2013 \u20b93L",
-"no_sponsor": false
-},
-{
-"company": "Kitab",
-"id": "4901939",
-"title": "Senior Finance & Investment Portfolio Manager",
-"location": "Hyderabad",
-"remote": false,
-"url": "https://wellfound.com/jobs/4901939-senior-finance-investment-portfolio-manager",
-"posted": "2026-10-28T23:42:46Z",
-"pay": "\u20b93L \u2013 \u20b915L \u2022 0.5% \u2013 1.0%",
 "no_sponsor": false
 }
 ]
@@ -72060,7 +71980,7 @@
 "jobs": []
 },
 "learntube-ai": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "LearnTube.ai (backed by Google)",
@@ -72935,7 +72855,7 @@
 "jobs": []
 },
 "luna-24": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "LUNA",
@@ -74115,7 +74035,7 @@
 ]
 },
 "maybern": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Maybern",
@@ -79760,7 +79680,7 @@
 ]
 },
 "onos-health-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Onos Health",
@@ -79815,17 +79735,6 @@
 "url": "https://wellfound.com/jobs/3677198-lead-software-engineer-ai",
 "posted": "2026-11-24T00:00:00Z",
 "pay": "$200k \u2013 $275k",
-"no_sponsor": false
-},
-{
-"company": "Onos Health",
-"id": "4901839",
-"title": "Senior Data Analyst",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4901839-senior-data-analyst",
-"posted": "2026-10-28T23:41:12Z",
-"pay": "$170k \u2013 $200k",
 "no_sponsor": false
 }
 ]
@@ -81048,7 +80957,7 @@
 ]
 },
 "pallet-8": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Pallet",
@@ -84188,7 +84097,7 @@
 ]
 },
 "rad-ai": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Rad AI",
@@ -84214,17 +84123,6 @@
 },
 {
 "company": "Rad AI",
-"id": "5212764",
-"title": "Senior Technical Support Engineer - Swing Shift (PST)",
-"location": "Remote (United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5212764-senior-technical-support-engineer-swing-shift-pst",
-"posted": "2026-10-29T22:39:37Z",
-"pay": "$86k \u2013 $115k",
-"no_sponsor": false
-},
-{
-"company": "Rad AI",
 "id": "5130712",
 "title": "Senior Compliance Manager and Security Engineer, GRC",
 "location": "San Francisco",
@@ -84232,17 +84130,6 @@
 "url": "https://wellfound.com/jobs/5130712-senior-compliance-manager-and-security-engineer-grc",
 "posted": "2026-11-20T00:00:00Z",
 "pay": "$155k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "Rad AI",
-"id": "5126895",
-"title": "Senior Technical Support Engineer - Overnight Shift (PST)",
-"location": "United States",
-"remote": false,
-"url": "https://wellfound.com/jobs/5126895-senior-technical-support-engineer-overnight-shift-pst",
-"posted": "2026-10-28T16:25:51Z",
-"pay": "$86k \u2013 $115k",
 "no_sponsor": false
 },
 {
@@ -84331,17 +84218,6 @@
 "url": "https://wellfound.com/jobs/4988541-senior-test-automation-engineer",
 "posted": "2026-11-03T00:00:00Z",
 "pay": "$150k \u2013 $185k",
-"no_sponsor": false
-},
-{
-"company": "Rad AI",
-"id": "4919380",
-"title": "Senior Technical Support Engineer - Overnight Shift",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4919380-senior-technical-support-engineer-overnight-shift",
-"posted": "2026-10-28T00:00:00Z",
-"pay": "$75k \u2013 $107k",
 "no_sponsor": false
 }
 ]
@@ -84936,7 +84812,7 @@
 ]
 },
 "reemoat": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Reemoat",
@@ -87651,7 +87527,7 @@
 ]
 },
 "servicetitan-2": {
-"fetched": "2026-12-26",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "ServiceTitan",
@@ -88243,7 +88119,7 @@
 ]
 },
 "shipthis-co": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Shipthis Inc",
@@ -89001,7 +88877,7 @@
 ]
 },
 "singlestore": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": []
 },
 "siro-ai": {
@@ -89065,7 +88941,7 @@
 ]
 },
 "skillbench-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "SkillBench",
@@ -89168,7 +89044,7 @@
 ]
 },
 "smartly-io": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Smartly.io",
@@ -92921,7 +92797,7 @@
 ]
 },
 "tasklet": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Tasklet",
@@ -93802,8 +93678,19 @@
 ]
 },
 "the-agency-fund-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
+{
+"company": "The Agency Fund",
+"id": "5435054",
+"title": "Events & Logistics Manager",
+"location": "Remote; Sublimity; Asian Games Village Complex",
+"remote": true,
+"url": "https://wellfound.com/jobs/5435054-events-logistics-manager",
+"posted": "2026-12-29T00:52:38Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "The Agency Fund",
 "id": "5269010",
@@ -95137,7 +95024,7 @@
 ]
 },
 "tonbo-imaging-pvt-ltd": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Tonbo Imaging Pvt.Ltd",
@@ -98882,7 +98769,7 @@
 ]
 },
 "vidoc-security-lab-1": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Vidoc Security Lab",
@@ -101386,7 +101273,7 @@
 ]
 },
 "zillow": {
-"fetched": "2026-12-27",
+"fetched": "2026-12-29",
 "jobs": [
 {
 "company": "Zillow",
