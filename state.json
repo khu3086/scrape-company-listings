@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-30T02:03:07Z",
+"last_run": "2026-12-30T05:08:55Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -1544,6 +1544,7 @@
 "Amazon:10636916",
 "Amazon:10637688",
 "Amazon:10638230",
+"Amazon:10639027",
 "Ambient.ai:0a43c6a3-8f88-47a3-b45b-6d5b04430fe6",
 "Ambient.ai:0e41df72-b6c6-43c5-9601-8bf48226acc1",
 "Ambient.ai:16078dde-74dc-4fd9-a16f-d6d96b87eb4f",
@@ -47708,7 +47709,7 @@
 ]
 },
 "afresh-technologies": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "agave-api": {
@@ -48000,8 +48001,19 @@
 ]
 },
 "airbnb": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
+{
+"company": "Airbnb",
+"id": "5137033",
+"title": "Senior Staff Data Scientist - Reputation (Inference)",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5137033-senior-staff-data-scientist-reputation-inference",
+"posted": "2026-12-28T06:41:01Z",
+"pay": "$232k \u2013 $290k",
+"no_sponsor": false
+},
 {
 "company": "Airbnb",
 "id": "5430563",
@@ -48208,17 +48220,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5410507-market-associate-san-francisco-contract",
 "posted": "2026-12-19T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Airbnb",
-"id": "5410289",
-"title": "Account Executive - Sacramento (contract)",
-"location": "Remote (Sacramento, California); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5410289-account-executive-sacramento-contract",
-"posted": "2026-12-18T00:00:00Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -48454,7 +48455,7 @@
 ]
 },
 "alpaca": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Alpaca",
@@ -49489,7 +49490,7 @@
 ]
 },
 "amplemarket": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Amplemarket",
@@ -51208,7 +51209,7 @@
 ]
 },
 "artian": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "arya-health-ai": {
@@ -55492,8 +55493,129 @@
 ]
 },
 "cisco": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
+{
+"company": "Cisco",
+"id": "5434106",
+"title": "Account Executive - Splunk Commercial (Remote, Dallas)",
+"location": "Remote (Richardson, Texas); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5434106-account-executive-splunk-commercial-remote-dallas",
+"posted": "2026-12-22T04:28:49Z",
+"pay": "$127k \u2013 $204k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5434077",
+"title": "Virtual Sales Account Executive - Splunk Public Sector SLED East (Remote)",
+"location": "Remote (Austin, Texas); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5434077-virtual-sales-account-executive-splunk-public-sector-sled-east-remote",
+"posted": "2026-12-21T23:32:30Z",
+"pay": "$124k \u2013 $187k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5433609",
+"title": "Senior Account Executive - Global - NY/NJ/TX",
+"location": "Woodbridge Township",
+"remote": false,
+"url": "https://wellfound.com/jobs/5433609-senior-account-executive-global-ny-nj-tx",
+"posted": "2026-12-21T17:33:21Z",
+"pay": "$292k \u2013 $440k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5433562",
+"title": "Senior Site Reliability Engineer - ThousandEyes (Remote)",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5433562-senior-site-reliability-engineer-thousandeyes-remote",
+"posted": "2026-12-21T13:37:21Z",
+"pay": "$139k \u2013 $203k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5433532",
+"title": "Senior Account Executive - Global - NY/NJ/TX",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5433532-senior-account-executive-global-ny-nj-tx",
+"posted": "2026-12-21T17:33:21Z",
+"pay": "$292k \u2013 $440k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5433146",
+"title": "Field CTO - Splunk (Remote)",
+"location": "Remote (Dallas, Texas); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5433146-field-cto-splunk-remote",
+"posted": "2026-12-23T17:35:07Z",
+"pay": "$287k \u2013 $491k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5433120",
+"title": "Staff Site Reliability Engineer (Remote)",
+"location": "Remote (Austin, Texas); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5433120-staff-site-reliability-engineer-remote",
+"posted": "2026-12-21T23:32:30Z",
+"pay": "$151k \u2013 $307k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5432975",
+"title": "Software Development Engineer Hybrid North Carolina",
+"location": "Durham",
+"remote": false,
+"url": "https://wellfound.com/jobs/5432975-software-development-engineer-hybrid-north-carolina",
+"posted": "2026-12-20T10:28:33Z",
+"pay": "$128k \u2013 $184k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5432445",
+"title": "Associate Sales Representative (Full Time) - Canada",
+"location": "Vancouver",
+"remote": false,
+"url": "https://wellfound.com/jobs/5432445-associate-sales-representative-full-time-canada",
+"posted": "2026-12-23T23:32:26Z",
+"pay": "$70k \u2013 $101k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5432349",
+"title": "Senior Account Executive - Global - NY/NJ/TX",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5432349-senior-account-executive-global-ny-nj-tx",
+"posted": "2026-12-21T17:33:21Z",
+"pay": "$292k \u2013 $440k",
+"no_sponsor": false
+},
+{
+"company": "Cisco",
+"id": "5432224",
+"title": "Accounting Manager (Remote)",
+"location": "Remote (San Jose, California); San Jose",
+"remote": true,
+"url": "https://wellfound.com/jobs/5432224-accounting-manager-remote",
+"posted": "2026-12-25T05:32:04Z",
+"pay": "$147k \u2013 $192k",
+"no_sponsor": false
+},
 {
 "company": "Cisco",
 "id": "5431251",
@@ -55591,127 +55713,6 @@
 "url": "https://wellfound.com/jobs/5426348-account-executive-architecture",
 "posted": "2026-12-17T00:00:00Z",
 "pay": "$292k \u2013 $441k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5425825",
-"title": "Software Engineer, Cisco",
-"location": "Maryland",
-"remote": false,
-"url": "https://wellfound.com/jobs/5425825-software-engineer-cisco",
-"posted": "2026-12-19T00:00:00Z",
-"pay": "$149k \u2013 $282k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5425535",
-"title": "Account Executive - Architecture",
-"location": "Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5425535-account-executive-architecture",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$292k \u2013 $441k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5424884",
-"title": "Security Solutions Engineer, U.S. Public Sector \u2013 SLED (NC, SC, GA)",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5424884-security-solutions-engineer-u-s-public-sector-sled-nc-sc-ga",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$192k \u2013 $308k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5424409",
-"title": "Principal Software Engineer - Site Reliability Engineering",
-"location": "Little Rock",
-"remote": false,
-"url": "https://wellfound.com/jobs/5424409-principal-software-engineer-site-reliability-engineering",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$250k \u2013 $416k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5424265",
-"title": "Executive Assistant, VP Portfolio Marketing and Strategy AI (Hybrid)",
-"location": "Remote (San Jose, California); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5424265-executive-assistant-vp-portfolio-marketing-and-strategy-ai-hybrid",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$117k \u2013 $178k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5424108",
-"title": "AI/ML Engineering Technical Leader - CX",
-"location": "Remote (San Jose, California); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5424108-ai-ml-engineering-technical-leader-cx",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$216k \u2013 $322k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5424016",
-"title": "Customer Experience Customer Success Specialist",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5424016-customer-experience-customer-success-specialist",
-"posted": "2026-12-22T23:31:45Z",
-"pay": "$140k \u2013 $190k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5423901",
-"title": "Technical Systems Engineer II (Full-Time) - United States",
-"location": "Remote (Durham, North Carolina); San Jose",
-"remote": true,
-"url": "https://wellfound.com/jobs/5423901-technical-systems-engineer-ii-full-time-united-states",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$91k \u2013 $152k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5423779",
-"title": "Sales Leader, Global Sales Center of Excellence (COE) \u2013 Webex Suite",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5423779-sales-leader-global-sales-center-of-excellence-coe-webex-suite",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$370k \u2013 $638k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5423519",
-"title": "Account Executive - Architecture",
-"location": "Palo Alto",
-"remote": false,
-"url": "https://wellfound.com/jobs/5423519-account-executive-architecture",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$292k \u2013 $441k",
-"no_sponsor": false
-},
-{
-"company": "Cisco",
-"id": "5423147",
-"title": "Sales Business Development Manager",
-"location": "Reston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5423147-sales-business-development-manager",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$155k \u2013 $250k",
 "no_sponsor": false
 }
 ]
@@ -58137,7 +58138,7 @@
 ]
 },
 "cornelis-networks": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Cornelis Networks",
@@ -62041,8 +62042,30 @@
 ]
 },
 "eliseai-1": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
+{
+"company": "EliseAI",
+"id": "3470735",
+"title": "GTM Strategy and Operations Manager / Senior Manager  | Housing",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/3470735-gtm-strategy-and-operations-manager-senior-manager-housing",
+"posted": "2026-12-30T00:43:51Z",
+"pay": "$150k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "EliseAI",
+"id": "5435665",
+"title": "Client Success, Property Accounting | Housing",
+"location": "Toronto; New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5435665-client-success-property-accounting-housing",
+"posted": "2026-12-30T00:43:43Z",
+"pay": "$110k \u2013 $150k",
+"no_sponsor": false
+},
 {
 "company": "EliseAI",
 "id": "5027502",
@@ -62240,33 +62263,11 @@
 "posted": "2026-12-09T00:44:57Z",
 "pay": "$130k \u2013 $210k",
 "no_sponsor": false
-},
-{
-"company": "EliseAI",
-"id": "5214815",
-"title": "Manager, Strategy & Positioning",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5214815-manager-strategy-positioning",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$150k \u2013 $250k",
-"no_sponsor": false
-},
-{
-"company": "EliseAI",
-"id": "5214812",
-"title": "Enterprise Account Executive, Owners | Housing",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5214812-enterprise-account-executive-owners-housing",
-"posted": "2026-12-05T00:48:39Z",
-"pay": "$185k \u2013 $185k",
-"no_sponsor": false
 }
 ]
 },
 "embarkcorp": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "embedding-vc": {
@@ -64404,7 +64405,7 @@
 ]
 },
 "fleetworks": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "FleetWorks",
@@ -64857,8 +64858,19 @@
 ]
 },
 "fluidstack": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
+{
+"company": "FluidStack",
+"id": "4880734",
+"title": "Security Engineer, Offensive Security",
+"location": "Remote (New York City, New York, United States, Austin, Texas, Seattle, Washington, Au\u00dfervillgraten, East Tyrol); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/4880734-security-engineer-offensive-security",
+"posted": "2026-12-30T00:42:59Z",
+"pay": "$224k \u2013 $275k",
+"no_sponsor": false
+},
 {
 "company": "FluidStack",
 "id": "5429254",
@@ -65066,17 +65078,6 @@
 "url": "https://wellfound.com/jobs/5287253-chief-engineer-mv-switchgear",
 "posted": "2026-11-28T05:33:50Z",
 "pay": "$208k \u2013 $263k",
-"no_sponsor": false
-},
-{
-"company": "FluidStack",
-"id": "5283370",
-"title": "Controls Engineer, Modular R&D",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5283370-controls-engineer-modular-r-d",
-"posted": "2026-12-01T23:46:44Z",
-"pay": "$169k \u2013 $208k",
 "no_sponsor": false
 }
 ]
@@ -66265,7 +66266,7 @@
 ]
 },
 "getaleph": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Aleph",
@@ -67112,7 +67113,7 @@
 "jobs": []
 },
 "google": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Google",
@@ -67364,7 +67365,7 @@
 ]
 },
 "gradient-ai-1": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "grafana-labs-1": {
@@ -67708,7 +67709,7 @@
 ]
 },
 "great-question": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Great Question",
@@ -67752,17 +67753,6 @@
 "url": "https://wellfound.com/jobs/4995394-business-development-representative",
 "posted": "2026-11-06T00:38:34Z",
 "pay": "$75k \u2013 $90k",
-"no_sponsor": false
-},
-{
-"company": "Great Question",
-"id": "4903690",
-"title": "Product Manager",
-"location": "Remote (Canada); Vancouver",
-"remote": true,
-"url": "https://wellfound.com/jobs/4903690-product-manager",
-"posted": "2026-10-29T23:39:55Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -68708,7 +68698,7 @@
 "jobs": []
 },
 "i-wonder-1": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "i.Wonder",
@@ -68741,17 +68731,6 @@
 "url": "https://wellfound.com/jobs/5137737-founding-senior-multiplayer-backend-infrastructure-engineer",
 "posted": "2026-11-25T16:18:59Z",
 "pay": "1.5% \u2013 1.5%",
-"no_sponsor": false
-},
-{
-"company": "i.Wonder",
-"id": "4943201",
-"title": "3D Cinematic Artist(Founding-Team Interest, Equity Only)",
-"location": "Remote (United States); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/4943201-3d-cinematic-artist-founding-team-interest-equity-only",
-"posted": "2026-10-30T17:22:21Z",
-"pay": "0.45% \u2013 0.45%",
 "no_sponsor": false
 }
 ]
@@ -68963,7 +68942,7 @@
 "jobs": []
 },
 "intuition-machines-1": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Intuition Machines",
@@ -69380,7 +69359,7 @@
 ]
 },
 "ivo-https-www-ivo-ai": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Ivo",
@@ -70744,7 +70723,7 @@
 ]
 },
 "karat-io": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "karbonhq": {
@@ -71708,7 +71687,7 @@
 ]
 },
 "lapel": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Lapel",
@@ -72789,7 +72768,7 @@
 "jobs": []
 },
 "liveramp": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "LiveRamp",
@@ -73018,7 +72997,7 @@
 "jobs": []
 },
 "ltk-2": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "luna-24": {
@@ -81984,7 +81963,7 @@
 ]
 },
 "pinion1": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "PINION",
@@ -84136,7 +84115,7 @@
 ]
 },
 "realself": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "rec-8": {
@@ -85111,7 +85090,7 @@
 "jobs": []
 },
 "robinhood": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Robinhood",
@@ -86310,7 +86289,7 @@
 ]
 },
 "scale-ai": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "scan-com-3": {
@@ -87715,7 +87694,7 @@
 ]
 },
 "shiftsmart": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Shiftsmart",
@@ -88290,7 +88269,7 @@
 ]
 },
 "sierra-studio-2": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Sierra Studio",
@@ -90607,7 +90586,7 @@
 ]
 },
 "steinnlabspvtltd": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Steinn Labs",
@@ -92367,7 +92346,7 @@
 ]
 },
 "take2ai": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "taskade": {
@@ -92528,7 +92507,7 @@
 "jobs": []
 },
 "telnyx": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Telnyx",
@@ -93513,8 +93492,30 @@
 "jobs": []
 },
 "the-home-depot": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
+{
+"company": "Home Depot",
+"id": "5434049",
+"title": "Machine Learning Engineer II (Remote)",
+"location": "Remote (Atlanta, Georgia)",
+"remote": true,
+"url": "https://wellfound.com/jobs/5434049-machine-learning-engineer-ii-remote",
+"posted": "2026-12-21T18:15:21Z",
+"pay": "$90k \u2013 $170k",
+"no_sponsor": false
+},
+{
+"company": "Home Depot",
+"id": "5432502",
+"title": "CUSTOMER EXPERIENCE MANAGER",
+"location": "Bluffton",
+"remote": false,
+"url": "https://wellfound.com/jobs/5432502-customer-experience-manager",
+"posted": "2026-12-22T18:34:56Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Home Depot",
 "id": "5430003",
@@ -93711,28 +93712,6 @@
 "url": "https://wellfound.com/jobs/5406761-lead-data-scientist-pro",
 "posted": "2026-12-15T00:00:00Z",
 "pay": "$135k \u2013 $234k",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5406591",
-"title": "Pro Customer Service/Sales",
-"location": "Warner Robins",
-"remote": false,
-"url": "https://wellfound.com/jobs/5406591-pro-customer-service-sales",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Home Depot",
-"id": "5405874",
-"title": "Kitchen Designer",
-"location": "Los Angeles",
-"remote": false,
-"url": "https://wellfound.com/jobs/5405874-kitchen-designer",
-"posted": "2026-12-19T00:00:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -94045,7 +94024,7 @@
 ]
 },
 "tia-by-tabu-health": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "tiktok-7": {
@@ -95162,8 +95141,19 @@
 ]
 },
 "tremendous": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
+{
+"company": "Tremendous",
+"id": "5435027",
+"title": "Sales Development Representative - Inbound",
+"location": "Remote (United States); New York",
+"remote": true,
+"url": "https://wellfound.com/jobs/5435027-sales-development-representative-inbound",
+"posted": "2026-12-29T00:23:37Z",
+"pay": "$60k \u2013 $60k",
+"no_sponsor": false
+},
 {
 "company": "Tremendous",
 "id": "5322932",
@@ -95206,17 +95196,6 @@
 "url": "https://wellfound.com/jobs/5086281-sdr-manager-international",
 "posted": "2026-11-17T00:24:20Z",
 "pay": "\u00a365k \u2013 \u00a380k",
-"no_sponsor": false
-},
-{
-"company": "Tremendous",
-"id": "5067557",
-"title": "SDR Manager",
-"location": "Remote (United States); New York",
-"remote": true,
-"url": "https://wellfound.com/jobs/5067557-sdr-manager",
-"posted": "2026-11-14T00:24:06Z",
-"pay": "$100k \u2013 $125k",
 "no_sponsor": false
 },
 {
@@ -95277,7 +95256,7 @@
 ]
 },
 "trialspark": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "triumph-arcade": {
@@ -96169,7 +96148,7 @@
 ]
 },
 "usaa-1": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "USAA",
@@ -96754,7 +96733,7 @@
 ]
 },
 "vannevar-labs": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "vdart-7": {
@@ -97734,8 +97713,30 @@
 ]
 },
 "verizon-5g-labs": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
+{
+"company": "Verizon 5G Labs",
+"id": "5433345",
+"title": "Senior Manager - SMB Sales",
+"location": "Portland",
+"remote": false,
+"url": "https://wellfound.com/jobs/5433345-senior-manager-smb-sales",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$96k \u2013 $168k",
+"no_sponsor": false
+},
+{
+"company": "Verizon 5G Labs",
+"id": "5433288",
+"title": "Senior Client Partner Sales",
+"location": "Remote (Dallas, Texas, Phoenix, Arizona); New Jersey",
+"remote": true,
+"url": "https://wellfound.com/jobs/5433288-senior-client-partner-sales",
+"posted": "2026-12-15T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Verizon 5G Labs",
 "id": "5431445",
@@ -97932,28 +97933,6 @@
 "url": "https://wellfound.com/jobs/5418751-5g-wireless-delivery-project-manager",
 "posted": "2026-12-16T00:00:00Z",
 "pay": "$108k \u2013 $188k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5418236",
-"title": "Principal Engineer-Data Librarian",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/5418236-principal-engineer-data-librarian",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$120k \u2013 $231k",
-"no_sponsor": false
-},
-{
-"company": "Verizon 5G Labs",
-"id": "5414892",
-"title": "AI Connect Principal Technical Project Manager",
-"location": "Irving",
-"remote": false,
-"url": "https://wellfound.com/jobs/5414892-ai-connect-principal-technical-project-manager",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$120k \u2013 $231k",
 "no_sponsor": false
 }
 ]
@@ -98951,7 +98930,7 @@
 ]
 },
 "watney-robotics": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": [
 {
 "company": "Watney Robotics",
@@ -98972,17 +98951,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5137891-staff-mechanical-engineer-robotics",
 "posted": "2026-11-26T00:48:50Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Watney Robotics",
-"id": "4904208",
-"title": "Senior Product Designer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4904208-senior-product-designer",
-"posted": "2026-10-29T23:53:40Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -99311,7 +99279,7 @@
 ]
 },
 "withspotme": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-30",
 "jobs": []
 },
 "wolters-kluwer": {
