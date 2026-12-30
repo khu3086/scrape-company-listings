@@ -269,8 +269,11 @@ against `profile.yaml` and opens a page at http://localhost:8765 with:
 - a match score (0-100) and the reasons behind it (green: skills that match;
   orange: penalties such as "Too senior" or "Hardware")
 - filters by region (India & Remote, US H-1B sponsors, US startups,
-  abroad, academic), funding stage, minimum score and search, plus a "New since
-  last build" toggle
+  abroad, academic), funding stage, minimum score and search, plus a "New or
+  just emailed" toggle ("New" = in the latest email, waiting for the next one, or
+  first found today)
+- emailed roles stay listed for 7 days, tagged "May be closed" if the latest scan
+  didn't return them (`recent` in `email_queue.json`)
 - a "Posted" filter (past 24 hours / 3 days / week) and a Newest sort. Most
   boards give a posting date (Greenhouse, Ashby, Lever, Workday, Oracle, ...);
   for the rest (Google, custom pages, YC) the date the board first scraped the

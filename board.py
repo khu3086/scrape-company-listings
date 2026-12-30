@@ -208,7 +208,17 @@ def _last_event(text):
     return max(years) if years else ""
 
 
-def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
+def emailed_jobs(path=None):
+    """(keys in the latest email or waiting for the next one, {key: job} emailed in the last
+    week or waiting), from the queue scrape.py keeps."""
+    q = scrape.load_queue(path or scrape.queue_path(scrape.STATE_JSON))
+    waiting = {**q["jobs"], **{k: {**j, "contract": True} for k, j in q["contracts"].items()}}
+    recent = q.get("recent") or {}
+    fresh = set(waiting) | {k for k, j in recent.items() if j.get("emailed") == q["last_sent"]}
+    return fresh, {**recent, **waiting}
+
+
+def build(jobs, out=OUT, seen_path=SEEN, funding_path=None, queue_path=None):
     with open(PROFILE) as f:
         profile = yaml.safe_load(f)
     rules = {s: _rules(profile, s) for s in ("skills", "general_skills", "seniority", "off_profile")
@@ -235,6 +245,16 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
     jobs = (list(jobs) + [{**j, "via": "LinkedIn"} for j in pub.get("jobs", []) if j.get("url") not in have]
             + [{**j, "contract": True} for j in pub.get("contracts", []) if j.get("url") not in have])
 
+    # Emailed roles stay on the board for a week even if this scan didn't return them: the
+    # posting may have closed, or its board may only have failed (Wellfound often blocks partway).
+    fresh, emailed = emailed_jobs(queue_path)
+    have = {j.get("url") for j in jobs}
+    ids = {scrape.contract_key(j) if j.get("contract") else scrape.job_key(j["company"], j) for j in jobs}
+    tracked = scrape.load_registry()  # a company dropped since the email stays dropped
+    jobs += [{**j, "gone": True} for k, j in emailed.items()
+             if k not in ids and j.get("url") not in have and not scrape.too_old(j)
+             and (j["company"] in tracked or j.get("contract") or j.get("yc_board") or j.get("wellfound"))]
+
     groups = {}
     for j in jobs:
         c = j["company"]
@@ -255,7 +275,13 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
         loc = (j.get("location") or "").strip() or ("Remote" if j.get("remote") else "")
         if loc and loc not in g["locations"]:
             g["locations"].append(loc)
-        g["ids"].append(scrape.contract_key(j) if j.get("contract") else scrape.job_key(c, j))
+        id_ = scrape.contract_key(j) if j.get("contract") else scrape.job_key(c, j)
+        g["ids"].append(id_)
+        if id_ in fresh:
+            g["fresh"] = True
+        if j.get("gone") and j.get("emailed"):  # found by the day it was emailed, not today
+            g["_emailed"] = min(j["emailed"][:10], g.get("_emailed") or "9")
+        g["gone"] = g.get("gone", True) and bool(j.get("gone"))
 
     today = dt.date.today().isoformat()
     seen = {}
@@ -269,7 +295,10 @@ def build(jobs, out=OUT, seen_path=SEEN, funding_path=None):
         sk = _stable_key(k)
         by_stable[sk] = min(v, by_stable.get(sk, v))
     for key, g in groups.items():
-        g["first_seen"] = min(d for d in (known.get(key), by_stable.get(_stable_key(key)), today) if d)
+        if not g["gone"]:
+            del g["gone"]
+        g["first_seen"] = min(d for d in (known.get(key), by_stable.get(_stable_key(key)),
+                                          g.pop("_emailed", None), today) if d)
         known[key] = g["first_seen"]
         g["score"], g["why"], g["warn"] = score(g["title"], g["region"], g["locations"],
                                                 profile, rules, g["company"].lower() in focus,

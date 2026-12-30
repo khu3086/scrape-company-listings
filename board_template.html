@@ -175,12 +175,16 @@ const FSTATUS={messaged:"Messaged",replied:"Replied",hidden:"Hidden"};
 const DONE=new Set(["applied","interview","offer","rejected"]);
 const SENIOR=new Set(["Senior (often 5+ yrs)","Too senior","Lead role","Architect (often senior)","Non-eng / support","Hardware","Intern","Needs another language"]);
 const DAY=864e5, TODAY=DATA.meta.today, tnum=d=>Date.parse(String(d).slice(0,10)+"T00:00:00");
+// Calendar date n days before TODAY (in UTC throughout, so it can't slip a day in India).
+const daysBack=n=>new Date(Date.parse(TODAY+"T00:00:00Z")-n*DAY).toISOString().slice(0,10);
 const J=DATA.jobs, F=DATA.funded||[], CO=DATA.companies||[], IQ=Object.assign({cats:[],questions:[],loops:[],prep:[],tips:[]},DATA.interview||{});
 const COBY={};CO.forEach(c=>COBY[c.name]=c);
 const CITY=[["Bengaluru",/bengal|bangalore|\bblr\b/i],["Hyderabad",/hyderabad/i],["Pune",/\bpune/i],["Mumbai",/mumbai|bombay/i],["Delhi NCR",/delhi|gurgaon|gurugram|noida/i],["Chennai",/chennai/i],
  ["Remote",/remote|anywhere|home based/i],["SF Bay Area",/san francisco|\bsf\b|palo alto|mountain view|sunnyvale|san jose|menlo park|redwood|bay area|santa clara|san mateo|cupertino/i],["New York",/new york|\bnyc\b|brooklyn/i],
  ["Seattle",/seattle|bellevue|redmond|kirkland/i],["London",/london/i],["Berlin / Munich",/berlin|munich|münchen/i],["Paris",/paris/i],["Amsterdam",/amsterdam/i],["Zurich",/z[uü]rich/i],["Dublin",/dublin/i]];
-J.forEach(j=>{const L=j.locations.join(" ");j.cy=CITY.filter(([,rx])=>rx.test(L)).map(([c])=>c);if(!j.cy.length)j.cy=["Other"];j.sc=(COBY[j.company]||{}).sector||"Not classified"});
+// "Global" / "Worldwide" on its own means remote; "one of our global hubs" doesn't.
+const GLOBAL=/(^|[;,|(])\s*(global|worldwide)\s*($|[;,|)])/i;
+J.forEach(j=>{const L=j.locations.join(" ");j.cy=CITY.filter(([,rx])=>rx.test(L)).map(([c])=>c);if(!j.cy.includes("Remote")&&j.locations.some(l=>GLOBAL.test(l)))j.cy.push("Remote");if(!j.cy.length)j.cy=["Other"];j.sc=(COBY[j.company]||{}).sector||"Not classified"});
 const JBY=new Map(J.map(j=>[j.key,j])), FBY=new Map(F.map(f=>[f.key,f]));
 /* ---------- tracking: browser storage, or applications.json via board.py's local server ---------- */
 let apps={}, server=false;
@@ -195,7 +199,8 @@ const stOf=k=>{const s=(apps[k]||{}).status||"";return s==="note"?"":s}, noteOf=
 const when=j=>Date.parse(j.posted||j.first_seen+"T00:00:00");
 // best match + recent: profile score minus 0.6 pts per day old (capped at 60 days)
 const blend=j=>{const d=(Date.now()-when(j))/864e5;return j.score-0.6*Math.min(Math.max(isNaN(d)?60:d,0),60)};
-const isNew=j=>j.first_seen>DATA.meta.first_build&&j.first_seen===TODAY;
+// New = in the latest email, waiting for the next one, or first found today.
+const isNew=j=>!!j.fresh||(j.first_seen>DATA.meta.first_build&&j.first_seen===TODAY);
 const scCls=s=>s>=65?"h":s>=45?"md":"lo";
 function fmtDate(d){const x=new Date(String(d).slice(0,10)+"T00:00:00");return isNaN(x)?d:x.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
 function ago(d){if(!d)return"";if(String(d).length===10){const n=Math.round((tnum(new Date().toISOString())-tnum(d))/DAY);return n<=0?"today":n===1?"yesterday":n<31?n+" days ago":"on "+fmtDate(d)}
@@ -248,12 +253,13 @@ function jobBase(j){const s=stOf(j.key);
 const VIEWS=[["Bengaluru · 65+",{city:["Bengaluru"],min:65}],["India ML / AI startups",{region:["india"],stage:["seed","series_a","series_b","series_c"],min:50}],
  ["Remote · this week",{city:["Remote"],posted:7}],["Europe · 50+",{region:["london"],min:50}],["Forward deployed",{kind:["fde"]}],["US H-1B · AI infra",{region:["us_h1b"],sector:["AI infra & compute"]}],["From LinkedIn",{linkedin:true}]];
 function applyView(v){JF.forEach(f=>JS.f[f.key]=new Set(v[f.key]||[]));Object.assign(JS,{min:v.min||0,posted:v.posted||0,linkedin:!!v.linkedin,pay:false,fresh:false,q:"",shown:50});renderJobs()}
+const GONE="Emailed in the last week, but the latest scan didn't find it. It may have closed, or its job board may not have answered.";
 function jobRow(j){const s=stOf(j.key),d=DONE.has(s);
  const w=j.warn.find(x=>SENIOR.has(x))||j.warn[0];
  return `<tr class="r${d?" done":s==="saved"?" saved":""}" data-k="${esc(j.key)}">
  <td><div class="sc ${scCls(j.score)}" title="Match score">${j.score}</div></td>
  <td><div class="tt">${esc(j.title)}</div><div class="tc"><b>${esc(j.company)}</b>${j.why[0]?`<span class="why">${esc(j.why[0])}</span>`:""}</div>
-  <div>${s?`<span class="tag ${d?"done":s==="saved"?"saved":"bad"}">${s==="saved"?"☆":d?"✓":""} ${esc(JSTATUS[s])}</span> `:""}${isNew(j)?`<span class="tag new">New</span> `:""}${j.kind!=="engineering"?`<span class="tag">${esc(KIND[j.kind])}</span> `:""}${w?`<span class="tag warn">${esc(w)}</span> `:""}${j.via?`<span class="tag">via ${esc(j.via)}</span>`:""}${noteOf(j.key)?` <span class="tag" title="${esc(noteOf(j.key))}">📝 Note</span>`:""}</div></td>
+  <div>${s?`<span class="tag ${d?"done":s==="saved"?"saved":"bad"}">${s==="saved"?"☆":d?"✓":""} ${esc(JSTATUS[s])}</span> `:""}${isNew(j)?`<span class="tag new">New</span> `:""}${j.gone?`<span class="tag warn" title="${GONE}">May be closed</span> `:""}${j.kind!=="engineering"?`<span class="tag">${esc(KIND[j.kind])}</span> `:""}${w?`<span class="tag warn">${esc(w)}</span> `:""}${j.via?`<span class="tag">via ${esc(j.via)}</span>`:""}${noteOf(j.key)?` <span class="tag" title="${esc(noteOf(j.key))}">📝 Note</span>`:""}</div></td>
  <td class="hide-s tc" style="max-width:220px">${esc(j.locations[0]||"")}${j.locations.length>1?` +${j.locations.length-1}`:""}${j.pay?`<div><b>${esc(j.pay)}</b></div>`:""}</td>
  <td class="hide-s"><span class="tag">${esc(STG[j.stage]||j.stage)}</span><div class="tc">${esc(REG[j.region])}</div></td>
  <td class="hide-s tc" style="white-space:nowrap">${dateShort(j)}</td>
@@ -265,7 +271,7 @@ function renderJobs(){
  const sub={review:"Everything except hidden roles; saved and applied ones are tagged",saved:"Roles you saved to apply to",applied:"Applied, interviewing, offers and rejections",hidden:"Roles you hid",contract:"Remote contract work on AI-training platforms"}[JS.status];
  CHIPS=[];JF.forEach(f=>JS.f[f.key].forEach(v=>CHIPS.push([f.label+": "+(f.lab?f.lab(v):v),()=>JS.f[f.key].delete(v)])));
  if(JS.min)CHIPS.push([`Match ${JS.min}+`,()=>JS.min=0]);if(JS.posted)CHIPS.push([`Last ${JS.posted} day${JS.posted>1?"s":""}`,()=>JS.posted=0]);
- if(JS.pay)CHIPS.push(["Pay listed",()=>JS.pay=false]);if(JS.fresh)CHIPS.push(["New since last build",()=>JS.fresh=false]);if(JS.linkedin)CHIPS.push(["From LinkedIn",()=>JS.linkedin=false]);
+ if(JS.pay)CHIPS.push(["Pay listed",()=>JS.pay=false]);if(JS.fresh)CHIPS.push(["New or just emailed",()=>JS.fresh=false]);if(JS.linkedin)CHIPS.push(["From LinkedIn",()=>JS.linkedin=false]);
  if(JS.q)CHIPS.push([`“${JS.q}”`,()=>JS.q=""]);
  $("main").innerHTML=`<div class="head"><div><h1>${title}</h1><p>${sub} · ${fmt(rows.length)} roles · ${fmt(rows.filter(j=>j.score>=65).length)} strong (65+)</p></div>
   <div class="tools"><div class="pill"><span class="dot"></span>${esc(meta.built)}</div></div></div>
@@ -277,7 +283,7 @@ function renderJobs(){
   <div class="fg fixed"><summary>Options</summary>
    <label class="opt" title="Hides roles flagged Senior, Too senior, Lead, Architect, support / test, hardware, intern or another language"><input type="checkbox" id="jsen"${JS.hideSenior?" checked":""}><span>Hide senior & off-profile</span></label>
    <label class="opt"><input type="checkbox" id="jpay"${JS.pay?" checked":""}><span>Pay listed</span></label>
-   <label class="opt"><input type="checkbox" id="jfresh"${JS.fresh?" checked":""}><span>New since last build</span></label>
+   <label class="opt"><input type="checkbox" id="jfresh"${JS.fresh?" checked":""}><span>New or just emailed</span></label>
    <label class="opt"><input type="checkbox" id="jli"${JS.linkedin?" checked":""}><span>From LinkedIn</span></label></div>
  </aside>
  <section class="card" style="overflow:hidden;min-width:0">
@@ -297,7 +303,7 @@ function openJob(j){const s=stOf(j.key),c=COBY[j.company]||{};
  <div class="dact"><a class="btn pri" href="${esc(j.url)}" target="_blank" rel="noopener" data-da="go">Apply ↗</a>${Object.entries(JSTATUS).map(([k,v])=>`<button class="btn sm${s===k?" on":""}" data-da="${k}">${v}</button>`).join("")}</div>
  <dl class="kv"><dt>Location</dt><dd>${esc(j.locations.join(" · "))}</dd><dt>Region</dt><dd>${esc(REG[j.region])}</dd>
  <dt>${j.posted?"Posted":"Scraped"}</dt><dd>${esc(ago(j.posted||j.first_seen))}${j.posted?"":` <span class="tc">(board gives no posting date; first found by the watcher)</span>`}</dd>
- ${j.pay?`<dt>Pay</dt><dd>${esc(j.pay)}</dd>`:""}${j.via?`<dt>Source</dt><dd>via ${esc(j.via)}</dd>`:""}
+ ${j.gone?`<dt>Status</dt><dd>May be closed <span class="tc">(${esc(GONE)})</span></dd>`:""}${j.pay?`<dt>Pay</dt><dd>${esc(j.pay)}</dd>`:""}${j.via?`<dt>Source</dt><dd>via ${esc(j.via)}</dd>`:""}
  ${c.last_round?`<dt>Last round</dt><dd>${esc(c.last_round)}${c.last_round_date?" · "+esc(c.last_round_date):""}</dd>`:""}
  ${(c.founders||[]).length?`<dt>Founders</dt><dd>${c.founders.map(f=>`<a href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(f+" "+j.company)}" target="_blank" rel="noopener">${esc(f)}</a>`).join(", ")}</dd>`:""}</dl>
  <span class="lbl">Why it fits you</span><ul class="checks">${j.why.map(w=>`<li>${esc(w)}</li>`).join("")||"<li>General engineering role</li>"}</ul>
@@ -438,11 +444,11 @@ function areaChart(series,labels,w=820,h=230){const pad={l:40,r:12,t:12,b:26},ma
 let DS={range:21};
 function renderDash(){
  const live=J.filter(j=>j.region!=="contract"&&stOf(j.key)!=="hidden"&&!(JS.hideSenior&&j.warn.some(w=>SENIOR.has(w))));
- const prev=new Date(tnum(TODAY)-DAY).toISOString().slice(0,10),nToday=live.filter(isNew).length,nPrev=live.filter(j=>j.first_seen===prev).length;
+ const prev=daysBack(1),nNew=live.filter(isNew).length,nToday=live.filter(j=>j.first_seen===TODAY&&j.first_seen>meta.first_build).length,nPrev=live.filter(j=>j.first_seen===prev).length;
  const strong=live.filter(j=>j.score>=65).length,strongToday=live.filter(j=>j.score>=65&&isNew(j)).length;
  const vals=Object.values(apps),applied=vals.filter(a=>DONE.has(a.status)).length,inter=vals.filter(a=>a.status==="interview"||a.status==="offer").length,saved=vals.filter(a=>a.status==="saved").length;
  const fundWeek=F.filter(f=>!f.watch&&(tnum(TODAY)-tnum(f.date))/DAY<=7).length;
- const days=[...Array(DS.range)].map((_,i)=>new Date(tnum(TODAY)-(DS.range-1-i)*DAY).toISOString().slice(0,10)),fb=meta.first_build;
+ const days=[...Array(DS.range)].map((_,i)=>daysBack(DS.range-1-i)),fb=meta.first_build;
  const all=days.map(d=>d<=fb?0:live.filter(j=>j.first_seen===d).length),hi=days.map(d=>d<=fb?0:live.filter(j=>j.first_seen===d&&j.score>=65).length);
  const lab=days.map(d=>new Date(tnum(d)).toLocaleDateString("en-GB",{day:"numeric",month:"short"}));
  const reg={};live.forEach(j=>reg[j.region]=(reg[j.region]||0)+1);const regMax=Math.max(1,...Object.values(reg));
@@ -453,8 +459,8 @@ function renderDash(){
  $("main").innerHTML=`<div class="head"><div><h1>Dashboard</h1><p>Your job search at a glance</p></div>
   <div class="tools"><div class="pill"><span class="dot"></span>Updated ${esc(meta.built)}</div>${searchBox("gq","Search all jobs…","")}</div></div>
  <div class="kpis">
-  <div class="card kpi" data-go="new"><div class="l">New roles today</div><div class="v">${fmt(nToday)}</div><div class="d${nToday>=nPrev?"":" m"}">${nToday>=nPrev?"+":""}${fmt(nToday-nPrev)} vs yesterday</div></div>
-  <div class="card kpi" data-go="strong"><div class="l">Strong matches (65+)</div><div class="v">${fmt(strong)}</div><div class="d">+${fmt(strongToday)} new today</div></div>
+  <div class="card kpi" data-go="new"><div class="l">New roles</div><div class="v">${fmt(nNew)}</div><div class="d m">${fmt(nToday)} found today · ${fmt(nPrev)} yesterday</div></div>
+  <div class="card kpi" data-go="strong"><div class="l">Strong matches (65+)</div><div class="v">${fmt(strong)}</div><div class="d">+${fmt(strongToday)} new</div></div>
   <div class="card kpi" data-go="applied"><div class="l">Applied</div><div class="v">${fmt(applied)}</div><div class="d m">${fmt(inter)} interviewing / offer · ${fmt(saved)} saved</div></div>
   <div class="card kpi" data-go="fund"><div class="l">Startups funded this week</div><div class="v">${fmt(fundWeek)}</div><div class="d m">${fmt(CO.filter(c=>c.roles>0).length)} tracked companies hiring</div></div></div>
  <div class="card ch"><div class="hd"><div><h3>New roles per day</h3><div class="sub">Roles first found each day · <span style="color:var(--acc2)">●</span> all · <span style="color:var(--good)">●</span> strong matches (65+)</div></div>

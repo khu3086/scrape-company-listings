@@ -986,8 +986,22 @@ def queue_path(state_path):
     return os.path.join(os.path.dirname(os.path.abspath(state_path)), "email_queue" + suffix)
 
 
+RECENT_DAYS = 7  # how long emailed jobs are remembered, so the board can always show them
+
+
+def remember_emailed(q, now):
+    """Everything emailed in the last RECENT_DAYS, including the digest just sent from `q`:
+    {key: {**job, "emailed": when}}. board.py tags the latest digest as New and keeps these
+    roles listed even if a later scan doesn't return them."""
+    cutoff = (now - dt.timedelta(days=RECENT_DAYS)).isoformat()
+    out = {k: j for k, j in (q.get("recent") or {}).items() if j.get("emailed", "") >= cutoff}
+    out.update({k: {**j, "emailed": now.isoformat()} for k, j in q["jobs"].items()})
+    out.update({k: {**j, "contract": True, "emailed": now.isoformat()} for k, j in q["contracts"].items()})
+    return out
+
+
 def load_queue(path):
-    q = {"jobs": {}, "contracts": {}, "labs": {}, "funded": {}, "last_sent": ""}
+    q = {"jobs": {}, "contracts": {}, "labs": {}, "funded": {}, "recent": {}, "last_sent": ""}
     try:
         with open(path) as f:
             q.update(json.load(f))
@@ -1333,7 +1347,8 @@ def main():
             print(f"ERROR sending email: {re.sub(r'[^ <>:{(]+@[^ <>:})]+', '<address>', str(e))}", file=sys.stderr)
             ok = False
         if ok:
-            queue = {"jobs": {}, "contracts": {}, "labs": {}, "funded": {}, "last_sent": now.isoformat()}
+            queue = {"jobs": {}, "contracts": {}, "labs": {}, "funded": {},
+                     "recent": remember_emailed(queue, now), "last_sent": now.isoformat()}
         else:
             # Keep the queue so the digest is retried on the next run.
             print("Email failed; the digest stays queued for the next run.", file=sys.stderr)
