@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30T10:59+00:00",
+ "updated": "2026-12-30T14:05+00:00",
  "rounds": {
+  "minicor": {
+   "company": "Minicor",
+   "round": "seed",
+   "amount_m": 3.8,
+   "date": "2026-10-15",
+   "headline": "Minicor Raises $3.8M Seed for AI Desktop Agents [2026]",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3VTS01sMDVwcldHUlRfLThyd0NHMmUxUHJkaWt2ZDVyY2xtRXRGaEhoc3NHWlpDZGJuMkFVNzB5TS1lVGZQZkU3ZHFpUmM0cHJURUVHQmNEWFVKcUYxN3Jib1FmQjNkSHB4VE9MS3oyV19BamZWcGVMWWZTdnJBMlhNekxJWTZnRFBV?oc=5"
+   ],
+   "source": "shattered.io",
+   "first_seen": "2026-11-25",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Minicor%20founder",
+    "x": "https://x.com/search?q=Minicor%20founder&f=user",
+    "web": "https://www.google.com/search?q=Minicor%20startup"
+   },
+   "checked": true,
+   "confirmed": true
+  },
   "dulo": {
    "company": "Dulo",
    "round": "seed",
@@ -73,7 +97,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Boltz%20founder",
     "x": "https://x.com/search?q=Boltz%20founder&f=user",
     "web": "https://www.google.com/search?q=Boltz%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "brazilianfintechnomad": {
    "company": "Nomad",
@@ -95,7 +121,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nomad%20founder",
     "x": "https://x.com/search?q=Nomad%20founder&f=user",
     "web": "https://www.google.com/search?q=Nomad%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "clace": {
    "company": "Clace",
@@ -117,33 +145,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Clace%20founder",
     "x": "https://x.com/search?q=Clace%20founder&f=user",
     "web": "https://www.google.com/search?q=Clace%20startup"
-   }
-  },
-  "genesisai": {
-   "company": "Genesis AI",
-   "round": "series a",
-   "amount_m": 500.0,
-   "date": "2026-11-18",
-   "headline": "Nvidia-backed Genesis AI raises $500M Series A at $3.5B valuation to build general-purpose robots",
-   "india": false,
-   "round_guessed": false,
-   "founders": [],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVEJtTWdJTlJaclZSZktGejlaOEhRa1RLckZITF9PclVYcTRrX1hTR29tSXphX1JnbDRqNDlUeG16ejFWTXJQNE9aMDhqYW9WelhXOWpCbDhqV2pQdHNXUmRwLXdjQ1NIaXBfdWwxTloxeEVLMVhtS2JlU1p3T29odHpWeGpScWE4VHQ1ZTJ4SXMtMGVFaTlUMnd3SVBiUl80Yi1UdjB4bWF4U00tSDF1TGJlUXgwVnpibXZaRURUdjNmZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xekhFR2ZBRmtTc1ZMTm5haWxRVmRQaXpPUFk0T1JOYTh6UEZtenZmSVAxS0Y0SmR2VTBUOXBhLVQyUUlBTXluMzVQNUFiRzJoRG5r?oc=5"
-   ],
-   "source": "Tech Funding News",
-   "first_seen": "2026-11-25",
-   "tracked": "",
-   "board": {
-    "url": "https://jobs.ashbyhq.com/genesis",
-    "jobs": 67
    },
-   "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Genesis%20AI%20founder",
-    "x": "https://x.com/search?q=Genesis%20AI%20founder&f=user",
-    "web": "https://www.google.com/search?q=Genesis%20AI%20startup"
-   }
+   "checked": true,
+   "confirmed": false
   },
   "humynlabs": {
    "company": "Humyn Labs",
@@ -175,7 +179,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Humyn%20Labs%20founder",
     "x": "https://x.com/search?q=Humyn%20Labs%20founder&f=user",
     "web": "https://www.google.com/search?q=Humyn%20Labs%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "isomorphic": {
    "company": "Isomorphic",
@@ -197,7 +203,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Isomorphic%20founder",
     "x": "https://x.com/search?q=Isomorphic%20founder&f=user",
     "web": "https://www.google.com/search?q=Isomorphic%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "kara": {
    "company": "Kara",
@@ -1055,7 +1063,7 @@
    "company": "MediaLabs",
    "round": "series a",
    "amount_m": null,
-   "date": "2026-11-19",
+   "date": "2026-11-01",
    "headline": "MediaLabs Raises Eight-Figure Series A to Expand TikTok Shop and Social Commerce Platform",
    "india": false,
    "round_guessed": false,
@@ -1071,7 +1079,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=MediaLabs%20founder",
     "x": "https://x.com/search?q=MediaLabs%20founder&f=user",
     "web": "https://www.google.com/search?q=MediaLabs%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "metano": {
    "company": "Metano",
@@ -1094,7 +1104,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Metano%20founder",
     "x": "https://x.com/search?q=Metano%20founder&f=user",
     "web": "https://www.google.com/search?q=Metano%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "modernindustrials": {
    "company": "Modern Industrials",
@@ -1117,7 +1129,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Modern%20Industrials%20founder",
     "x": "https://x.com/search?q=Modern%20Industrials%20founder&f=user",
     "web": "https://www.google.com/search?q=Modern%20Industrials%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "null": {
    "company": "Null",
@@ -1139,7 +1153,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Null%20founder",
     "x": "https://x.com/search?q=Null%20founder&f=user",
     "web": "https://www.google.com/search?q=Null%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "semanta": {
    "company": "Semanta",
@@ -1161,7 +1177,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Semanta%20founder",
     "x": "https://x.com/search?q=Semanta%20founder&f=user",
     "web": "https://www.google.com/search?q=Semanta%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "sona": {
    "company": "Sona",
@@ -1186,7 +1204,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sona%20founder",
     "x": "https://x.com/search?q=Sona%20founder&f=user",
     "web": "https://www.google.com/search?q=Sona%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "wilgot": {
    "company": "Wilgot",
@@ -1211,7 +1231,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Wilgot%20founder",
     "x": "https://x.com/search?q=Wilgot%20founder&f=user",
     "web": "https://www.google.com/search?q=Wilgot%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "corma": {
    "company": "Corma",
@@ -1284,30 +1306,6 @@
    },
    "checked": true,
    "confirmed": false
-  },
-  "minicor": {
-   "company": "Minicor",
-   "round": "seed",
-   "amount_m": 3.8,
-   "date": "2026-10-15",
-   "headline": "Minicor Raises $3.8M Seed for AI Desktop Agents [2026]",
-   "india": false,
-   "round_guessed": false,
-   "founders": [],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3VTS01sMDVwcldHUlRfLThyd0NHMmUxUHJkaWt2ZDVyY2xtRXRGaEhoc3NHWlpDZGJuMkFVNzB5TS1lVGZQZkU3ZHFpUmM0cHJURUVHQmNEWFVKcUYxN3Jib1FmQjNkSHB4VE9MS3oyV19BamZWcGVMWWZTdnJBMlhNekxJWTZnRFBV?oc=5"
-   ],
-   "source": "shattered.io",
-   "first_seen": "2026-11-25",
-   "tracked": "",
-   "board": null,
-   "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Minicor%20founder",
-    "x": "https://x.com/search?q=Minicor%20founder&f=user",
-    "web": "https://www.google.com/search?q=Minicor%20startup"
-   },
-   "checked": true,
-   "confirmed": true
   },
   "nodalnetworks": {
    "company": "Nodal Networks",
@@ -13202,30 +13200,6 @@
     "web": "https://www.google.com/search?q=Papaya%20startup"
    }
   },
-  "pebblous": {
-   "company": "Pebblous",
-   "round": "unnamed",
-   "amount_m": 2.2,
-   "date": "2026-12-30",
-   "headline": "AI Data Quality Startup Pebblous Raises USD 2.2M Bridge Round Led by Bluepoint Partners",
-   "india": false,
-   "round_guessed": false,
-   "founders": [],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14dFhscTZ6R1FCTlVLWWF2Yi1uSWd6NGJGTUV1bG5QVlJiblRYOS1FdG1lQTNxa25qRU93T1kyVi04LVF5TWJTRlJITk5ycHFtV0dF?oc=5"
-   ],
-   "source": "Wowtale",
-   "first_seen": "2026-12-30",
-   "confirmed": true,
-   "checked": true,
-   "tracked": "",
-   "board": null,
-   "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pebblous%20founder",
-    "x": "https://x.com/search?q=Pebblous%20founder&f=user",
-    "web": "https://www.google.com/search?q=Pebblous%20startup"
-   }
-  },
   "godutch": {
    "company": "GoDutch",
    "round": "series a",
@@ -13250,6 +13224,30 @@
     "web": "https://www.google.com/search?q=GoDutch%20startup"
    }
   },
+  "pebblous": {
+   "company": "Pebblous",
+   "round": "unnamed",
+   "amount_m": 2.2,
+   "date": "2026-12-30",
+   "headline": "AI Data Quality Startup Pebblous Raises USD 2.2M Bridge Round Led by Bluepoint Partners",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14dFhscTZ6R1FCTlVLWWF2Yi1uSWd6NGJGTUV1bG5QVlJiblRYOS1FdG1lQTNxa25qRU93T1kyVi04LVF5TWJTRlJITk5ycHFtV0dF?oc=5"
+   ],
+   "source": "Wowtale",
+   "first_seen": "2026-12-30",
+   "confirmed": true,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pebblous%20founder",
+    "x": "https://x.com/search?q=Pebblous%20founder&f=user",
+    "web": "https://www.google.com/search?q=Pebblous%20startup"
+   }
+  },
   "stormintelligence": {
    "company": "Storm Intelligence",
    "round": "unnamed",
@@ -13272,6 +13270,82 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Storm%20Intelligence%20founder",
     "x": "https://x.com/search?q=Storm%20Intelligence%20founder&f=user",
     "web": "https://www.google.com/search?q=Storm%20Intelligence%20startup"
+   }
+  },
+  "dvarai": {
+   "company": "Dvar AI",
+   "round": "pre-seed",
+   "amount_m": 6.0,
+   "date": "2026-12-30",
+   "headline": "Dvar AI Raises $6 Million Pre-Seed Led By General Catalyst, Picus Capital",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWltRmstVUpWSHF0anBNSUx2dkZ6SEtHODh4dnRwbkptUVFwNUtvbXZjWEZqSFBiTWVMS081SE54VEVndFdrQjFlLS1RdzZ2NjNoelF6X1VlWWxBaE84MEF1RlR2NzZDTmpnY21yV3lvaVV3TllOWUwwZGsyTE5pTWU5YndIOGVBa3hvaklzXzl0dw?oc=5"
+   ],
+   "source": "Bharat Fast",
+   "first_seen": "2026-12-30",
+   "confirmed": true,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Dvar%20AI%20founder",
+    "x": "https://x.com/search?q=Dvar%20AI%20founder&f=user",
+    "web": "https://www.google.com/search?q=Dvar%20AI%20startup"
+   }
+  },
+  "rerun": {
+   "company": "Rerun",
+   "round": "series a",
+   "amount_m": 36.0,
+   "date": "2026-12-30",
+   "headline": "Rerun raises $36M Series A for robotics data, valued at $185M",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYVoxUmdKSlZIT1hqeW1xX3dtWmNrM2tfeGxkM2pEMkNsR3FpNm96S2VMMGRwVlBCV0NnQjFISy1CRkFCVU9XQThxOW5rbTFxNDM1TnNWbExTZXhUS2lQUmNja255VkRSMjZRRm1wMkVsR0pKNzJqNC1UdWxFQk8tOGpLUEhjVzM2anZoNjRhOTBDSDBtQjNJ?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM09meXpEWUVrTHhaWHdkdnI0NWtJTmpSNlpLNXV5SkpNNlFaY3hXeXBqOHFWelFHWWYyN1VXaWlleDZ0UWJUR3pLZ0x5TTJTdXg4cmlKclpoWVJlSENaWWdlZXliUThiZ0ZkeGR5cllhNVFTY2xESWJFbjRiRjBXYWNSZTDSAYQBQVVfeXFMTzNPZnl6RFlFa0x4Wlh3ZHZyNDVrSU5qUjZaSzV1eUpKTTZRWmN4V3lwajhxVnpRR1lmMjdVV2lpZXg2dFFiVEd6S2dMeU0yU3V4OHJpSnJaaFlSZUhDWllnZWV5YlE4YmdGZHhkeXJZYTVRU2NsREliRW40YkYwV2FjUmUw?oc=5"
+   ],
+   "source": "Dealroom",
+   "first_seen": "2026-12-30",
+   "confirmed": true,
+   "checked": true,
+   "tracked": "",
+   "board": {
+    "url": "https://jobs.ashbyhq.com/rerun",
+    "jobs": 4
+   },
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rerun%20founder",
+    "x": "https://x.com/search?q=Rerun%20founder&f=user",
+    "web": "https://www.google.com/search?q=Rerun%20startup"
+   }
+  },
+  "qianjue": {
+   "company": "Qianjue",
+   "round": "series b",
+   "amount_m": null,
+   "date": "2026-12-30",
+   "headline": "Qianjue raises hundreds of millions of yuan in Series B for robot brain",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHFqUy1FcF8tT2lhc3AzWnNpZVJ2enNMMm03WEd1SEJNU0hJaThWN1hrOFAyenBHdEJrOHZfZWlrQnkyNzZ6eVFCS3ZIbDJHVU9oLWJFMEFqMFdRZTREQ01MRkZtb2RxblFPa3dQYWszM29taWpxM2ZOUUc5ZmFndjhDNEdIODZrSEVuZGVsRjdyOHlGZnpMX0N2eGF4ckRoUllZdTk3YVY?oc=5"
+   ],
+   "source": "Dealroom",
+   "first_seen": "2026-12-30",
+   "confirmed": false,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Qianjue%20founder",
+    "x": "https://x.com/search?q=Qianjue%20founder&f=user",
+    "web": "https://www.google.com/search?q=Qianjue%20startup"
    }
   }
  },
@@ -13680,6 +13754,21 @@
    "on": "2026-12-30",
    "why": "old: first reported 2023-12-12",
    "headline": "Essential AI Raises $56.5M Series A to Build the Enterprise Brain"
+  },
+  "simberobotics|series a": {
+   "on": "2026-12-30",
+   "why": "old: first reported 2019-09-11",
+   "headline": "Simbe Robotics Raises $26M in Series A Funding"
+  },
+  "astanahubparticipantjetgroup|unnamed": {
+   "on": "2026-12-30",
+   "why": "not tech",
+   "headline": "Astana Hub Participant JET Group Raises $10 Million to Expand Internationally"
+  },
+  "genesisai|series a": {
+   "on": "2026-12-30",
+   "why": "old: first reported 2026-07-23",
+   "headline": "Nvidia-backed Genesis AI raises $500M Series A at $3.5B valuation to build general-purpose robots"
   }
  },
  "probes": {
@@ -13806,10 +13895,6 @@
   "outcome1ai": null,
   "sequent": null,
   "lakshyaaerotech": null,
-  "genesisai": {
-   "url": "https://jobs.ashbyhq.com/genesis",
-   "jobs": 67
-  },
   "eightbyzero80": null,
   "protectingwheresoftware": null,
   "lute": null,
@@ -14375,7 +14460,13 @@
   "papaya": null,
   "pebblous": null,
   "godutch": null,
-  "stormintelligence": null
+  "stormintelligence": null,
+  "dvarai": null,
+  "rerun": {
+   "url": "https://jobs.ashbyhq.com/rerun",
+   "jobs": 4
+  },
+  "qianjue": null
  },
  "sec_seen": []
 }
