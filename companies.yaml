@@ -108,6 +108,10 @@ companies:
   Ajaib:
     ats: yc
     slug: ajaib
+  Akamai:
+    ats: oracle
+    host: fa-extu-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
   Akuna Capital:
     ats: greenhouse
     slug: akunacapital
@@ -302,6 +306,9 @@ companies:
   Athina AI:
     ats: yc
     slug: gooseworks
+  Atira:
+    ats: ashby
+    slug: atira
   Atlan:
     ats: ashby
     slug: atlan
@@ -429,6 +436,9 @@ companies:
     dc: wd5
     site: BlueOrigin
     search: Remote
+  BlueDot Impact:
+    ats: ashby
+    slug: bluedot
   Boat:
     ats: yc
     slug: boat
@@ -450,6 +460,9 @@ companies:
   Bot MD:
     ats: yc
     slug: bot-md
+  Brain Co:
+    ats: ashby
+    slug: brainco
   Braintrust:
     ats: ashby
     slug: braintrust
@@ -563,6 +576,9 @@ companies:
   Cekura:
     ats: yc
     slug: vocera
+  Celonis:
+    ats: greenhouse
+    slug: celonis
   Centaur Labs:
     ats: yc
     slug: centaur-labs
@@ -672,6 +688,9 @@ companies:
   Codingal:
     ats: yc
     slug: codingal
+  Coframe:
+    ats: ashby
+    slug: Coframe
   Cogent Security:
     ats: ashby
     slug: cogent-security
@@ -690,6 +709,9 @@ companies:
   Collabora:
     ats: lever
     slug: collabora
+  Collective:
+    ats: ashby
+    slug: collective
   CoLoop:
     ats: yc
     slug: coloop
@@ -707,6 +729,9 @@ companies:
   Commonwealth Fusion Systems:
     ats: lever
     slug: cfsenergy
+  Commvault:
+    ats: greenhouse
+    slug: commvault
   Composio:
     ats: ashby
     slug: composio
@@ -890,6 +915,9 @@ companies:
   DevRev:
     ats: greenhouse
     slug: devrev
+  Different AI:
+    ats: rippling
+    slug: differentai
   DigitalOcean:
     ats: greenhouse
     slug: digitalocean98
@@ -923,6 +951,12 @@ companies:
   Doppler:
     ats: ashby
     slug: doppler
+  Drafted:
+    ats: page
+    url: https://www.drafted.ai/learn/careers
+    render: false
+    link: /learn/careers/[a-z0-9-]+$
+    default_location: San Francisco, CA
   DrDroid:
     ats: yc
     slug: drdroid
@@ -1194,6 +1228,9 @@ companies:
   Genspark:
     ats: ashby
     slug: genspark
+  GetYourGuide:
+    ats: ashby
+    slug: getyourguide
   Ghost:
     ats: feed
     url: https://feed.homerun.co/ghost
@@ -1268,6 +1305,9 @@ companies:
   Graviton Research Capital:
     ats: greenhouse
     slug: gravitonresearchcapital
+  Gravity:
+    ats: ashby
+    slug: gravity
   Gray Swan:
     ats: ashby
     slug: 'Gray Swan AI'
@@ -1335,6 +1375,9 @@ companies:
   Harmonic Security:
     ats: ashby
     slug: harmonic-security-inc   # not Harmonic the AI math lab (ashby harmonic)
+  Harmony:
+    ats: ashby
+    slug: harmony
   Harvey AI:
     ats: ashby
     slug: harvey
@@ -1362,6 +1405,9 @@ companies:
   Helsing:
     ats: greenhouse
     slug: helsing
+  Hercules:
+    ats: ashby
+    slug: hercules
   Hetzner:
     ats: page
     url: https://career.hetzner.com/en/jobs/
@@ -1689,6 +1735,9 @@ companies:
   LangChain:
     ats: ashby
     slug: langchain
+  Langdock:
+    ats: ashby
+    slug: langdock
   Langfuse:
     ats: ashby
     slug: langfuse
@@ -1726,6 +1775,9 @@ companies:
   Letta:
     ats: ashby
     slug: letta
+  Lightfield:
+    ats: ashby
+    slug: lightfield
   Lila Sciences:
     ats: greenhouse
     slug: lilasciences
@@ -1797,6 +1849,9 @@ companies:
   Main Func:
     ats: ashby
     slug: genspark
+  Mandl:
+    ats: ashby
+    slug: mandl
   Manus:
     ats: json
     url: https://careers.manus.im/api/trpc/applications.publicJobs?batch=1&input=%7B%220%22%3A%7B%22json%22%3A%7B%22locale%22%3A%22en%22%7D%7D%7D
@@ -1821,6 +1876,9 @@ companies:
     tenant: marvell
     dc: wd1
     site: MarvellCareers
+  Matroid:
+    ats: breezy
+    slug: matroid
   MATS:
     ats: rippling
     slug: mats-research
@@ -2007,6 +2065,9 @@ companies:
   NanoNets:
     ats: ashby
     slug: nanonets
+  Nectar Social:
+    ats: ashby
+    slug: nectar
   Neko Health:
     ats: ashby
     slug: neko-health
@@ -2014,6 +2075,9 @@ companies:
     ats: eightfold
     host: explore.jobs.netflix.net
     domain: netflix.com
+  Netic:
+    ats: ashby
+    slug: netic
   Netlify:
     ats: greenhouse
     slug: netlify
@@ -2055,6 +2119,9 @@ companies:
   Nominal:
     ats: gem
     slug: nominal
+  Nooks:
+    ats: ashby
+    slug: nooks
   Normal Computing:
     ats: ashby
     slug: NormalComputing
@@ -2100,6 +2167,9 @@ companies:
     tenant: nvidia
     dc: wd5
     site: NVIDIAExternalCareerSite
+  Oak:
+    ats: ashby
+    slug: oak
   Obin:
     ats: gem
     slug: obin-ai
@@ -2232,6 +2302,9 @@ companies:
   Paradigm:
     ats: ashby
     slug: paradigm
+  Paraform:
+    ats: ashby
+    slug: paraform
   Paragon:
     ats: yc
     slug: paragon
@@ -2383,6 +2456,9 @@ companies:
   Prime Intellect:
     ats: ashby
     slug: primeintellect
+  Prior Labs:
+    ats: ashby
+    slug: prior-labs
   Prodigal:
     ats: greenhouse
     slug: prodigal
@@ -2439,6 +2515,14 @@ companies:
   Qualitate:
     ats: ashby
     slug: qualitate
+  Qualys:
+    ats: workday
+    tenant: qualys
+    dc: wd5
+    site: Careers
+  Quanta:
+    ats: ashby
+    slug: quanta
   QuestDB:
     ats: yc
     slug: questdb
@@ -2659,6 +2743,11 @@ companies:
   Sail Research:
     ats: ashby
     slug: sail
+  SailPoint:
+    ats: workday
+    tenant: sailpoint
+    dc: wd1
+    site: SailPoint
   Sakana AI:
     ats: workable
     slug: sakana-ai
@@ -2972,6 +3061,9 @@ companies:
   Tacit:
     ats: ashby
     slug: tacit
+  Tacit Labs:
+    ats: ashby
+    slug: tacit-labs
   Talkiatry:
     ats: ashby
     slug: talkiatry
@@ -3175,6 +3267,9 @@ companies:
   Unsiloed AI:
     ats: gem
     slug: unsiloed-ai
+  Unsloth:
+    ats: yc
+    slug: unsloth-ai
   Upscale AI:
     ats: lever
     slug: upscale-ai
@@ -3226,6 +3321,9 @@ companies:
   Vast Space:
     ats: greenhouse
     slug: vast
+  vCluster:
+    ats: ashby
+    slug: vclusterlabs
   VectorShift:
     ats: ashby
     slug: vector
@@ -3249,6 +3347,9 @@ companies:
   Vercel:
     ats: greenhouse
     slug: vercel
+  Verda:
+    ats: ashby
+    slug: verda
   Verkada:
     ats: greenhouse
     slug: verkada
@@ -3279,6 +3380,9 @@ companies:
   Vivodyne:
     ats: greenhouse
     slug: vivodyne
+  Vizcom:
+    ats: ashby
+    slug: vizcom
   VMax:
     ats: greenhouse
     slug: vmax
@@ -3388,6 +3492,9 @@ companies:
   Wonderful:
     ats: ashby
     slug: wonderful
+  Wordware:
+    ats: ashby
+    slug: sauna.ai
   Workday:
     ats: workday
     tenant: workday
@@ -3402,6 +3509,9 @@ companies:
   World Labs:
     ats: ashby
     slug: worldlabs
+  World Mechanics:
+    ats: ashby
+    slug: worldmechanics
   WorldQuant:
     ats: greenhouse
     slug: worldquant
@@ -3793,6 +3903,9 @@ unresolved:
 - Launchpoint
 - GoAI
 - Rune Energy
+- Instabase
+- Rapid7
+- tinygrad
 
 # LinkedIn numeric company ids (the f_C facet) for entity-scoped job search.
 # Keyword search by name is unreliable: it gets buried under "(Freelancer)" gig
@@ -4185,6 +4298,7 @@ stages:
   - MIT CSAIL
   - Mirendil
   - Allen Institute for AI
+  - Prior Labs
   public:
   - MongoDB
   - DigitalOcean
@@ -4357,6 +4471,11 @@ stages:
   - Z.ai
   - Kodiak
   - Opendoor
+  - SailPoint
+  - Akamai
+  - Qualys
+  - Rapid7
+  - Commvault
   late:
   - Anyscale
   - Epic Games
@@ -4491,6 +4610,9 @@ stages:
   - Tanium
   - Benchling
   - True Anomaly
+  - Instabase
+  - Celonis
+  - GetYourGuide
   series_c:
   - Meter
   - n8n
@@ -4705,6 +4827,14 @@ stages:
   - Payhawk
   - Numeral
   - Daytona
+  - Brain Co
+  - Collective
+  - Nooks
+  - Vizcom
+  - Netic
+  - Paraform
+  - Verda
+  - Matroid
   series_a:
   - Diode Computers
   - Kindo
@@ -4852,6 +4982,14 @@ stages:
   - Enable Medicine
   - Prolific
   - Metadome.ai
+  - Coframe
+  - Gravity
+  - Nectar Social
+  - Lightfield
+  - Hercules
+  - vCluster
+  - Tacit Labs
+  - Quanta
   seed:
   - Arcfront
   - Dream
@@ -5085,8 +5223,17 @@ stages:
   - Freestyle
   - Archil
   - Beam
+  - Oak
+  - Harmony
+  - Atira
+  - Different AI
+  - Unsloth
+  - Wordware
+  - Langdock
+  - Drafted
   pre_seed:
   - ancep
+  - World Mechanics
   other:
   - Obvious
   - Atoms
@@ -5172,3 +5319,6 @@ stages:
   - microsandbox
   - Isorun
   - Arker
+  - Mandl
+  - BlueDot Impact
+  - tinygrad
