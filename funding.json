@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:08+00:00",
+ "updated": "2026-12-30T07:54+00:00",
  "rounds": {
   "lemonpeel": {
    "company": "Lemonpeel",
@@ -1381,7 +1381,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aevius%20founder",
     "x": "https://x.com/search?q=Aevius%20founder&f=user",
     "web": "https://www.google.com/search?q=Aevius%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "agon": {
    "company": "Agon",
@@ -1414,7 +1416,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Agon%20founder",
     "x": "https://x.com/search?q=Agon%20founder&f=user",
     "web": "https://www.google.com/search?q=Agon%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "aidenai": {
    "company": "AidenAI",
@@ -1440,7 +1444,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=AidenAI%20founder",
     "x": "https://x.com/search?q=AidenAI%20founder&f=user",
     "web": "https://www.google.com/search?q=AidenAI%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "apricity": {
    "company": "Apricity Robotics",
@@ -1487,7 +1493,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Chengfeng%20founder",
     "x": "https://x.com/search?q=Chengfeng%20founder&f=user",
     "web": "https://www.google.com/search?q=Chengfeng%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "coprod": {
    "company": "Coprod",
@@ -1512,7 +1520,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Coprod%20founder",
     "x": "https://x.com/search?q=Coprod%20founder&f=user",
     "web": "https://www.google.com/search?q=Coprod%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "embo": {
    "company": "Embo",
@@ -1542,7 +1552,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Embo%20founder",
     "x": "https://x.com/search?q=Embo%20founder&f=user",
     "web": "https://www.google.com/search?q=Embo%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "enhancedrobotics": {
    "company": "Enhanced Robotics",
@@ -1564,7 +1576,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Enhanced%20Robotics%20founder",
     "x": "https://x.com/search?q=Enhanced%20Robotics%20founder&f=user",
     "web": "https://www.google.com/search?q=Enhanced%20Robotics%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "jordanianfintechinvoiceq": {
    "company": "invoiceQ",
@@ -1587,7 +1601,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=invoiceQ%20founder",
     "x": "https://x.com/search?q=invoiceQ%20founder&f=user",
     "web": "https://www.google.com/search?q=invoiceQ%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "laronix": {
    "company": "Laronix",
@@ -1636,7 +1652,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Lupa%20Robotics%20founder",
     "x": "https://x.com/search?q=Lupa%20Robotics%20founder&f=user",
     "web": "https://www.google.com/search?q=Lupa%20Robotics%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "marlowe": {
    "company": "Marlowe",
@@ -1660,7 +1678,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Marlowe%20founder",
     "x": "https://x.com/search?q=Marlowe%20founder&f=user",
     "web": "https://www.google.com/search?q=Marlowe%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "mattersai": {
    "company": "Matters.AI",
@@ -1695,7 +1715,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Matters.AI%20founder",
     "x": "https://x.com/search?q=Matters.AI%20founder&f=user",
     "web": "https://www.google.com/search?q=Matters.AI%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "omenx": {
    "company": "OmenX",
@@ -1791,7 +1813,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Avicena%20founder",
     "x": "https://x.com/search?q=Avicena%20founder&f=user",
     "web": "https://www.google.com/search?q=Avicena%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "chinaelectronicscloud": {
    "company": "China Electronics Cloud",
@@ -1813,13 +1837,15 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=China%20Electronics%20Cloud%20founder",
     "x": "https://x.com/search?q=China%20Electronics%20Cloud%20founder&f=user",
     "web": "https://www.google.com/search?q=China%20Electronics%20Cloud%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "dulo": {
    "company": "Dulo",
    "round": "seed",
    "amount_m": 130.0,
-   "date": "2026-11-24",
+   "date": "2026-10-29",
    "headline": "Sebastian Thrun’s Dulo Raises $130M Seed for Hardware Design AI",
    "india": false,
    "round_guessed": false,
@@ -1835,7 +1861,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Dulo%20founder",
     "x": "https://x.com/search?q=Dulo%20founder&f=user",
     "web": "https://www.google.com/search?q=Dulo%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "ils": {
    "company": "ILS",
@@ -1858,7 +1886,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=ILS%20founder",
     "x": "https://x.com/search?q=ILS%20founder&f=user",
     "web": "https://www.google.com/search?q=ILS%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "lawvek": {
    "company": "Lawvek",
@@ -1880,7 +1910,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Lawvek%20founder",
     "x": "https://x.com/search?q=Lawvek%20founder&f=user",
     "web": "https://www.google.com/search?q=Lawvek%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "nilocas": {
    "company": "Nilocas",
@@ -1902,7 +1934,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Nilocas%20founder",
     "x": "https://x.com/search?q=Nilocas%20founder&f=user",
     "web": "https://www.google.com/search?q=Nilocas%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "rcoast": {
    "company": "RCOAST",
@@ -1924,7 +1958,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=RCOAST%20founder",
     "x": "https://x.com/search?q=RCOAST%20founder&f=user",
     "web": "https://www.google.com/search?q=RCOAST%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "reversa": {
    "company": "Reversa",
@@ -1946,7 +1982,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Reversa%20founder",
     "x": "https://x.com/search?q=Reversa%20founder&f=user",
     "web": "https://www.google.com/search?q=Reversa%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "rialto": {
    "company": "Rialto",
@@ -1969,7 +2007,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Rialto%20founder",
     "x": "https://x.com/search?q=Rialto%20founder&f=user",
     "web": "https://www.google.com/search?q=Rialto%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "supertake": {
    "company": "Supertake",
@@ -1992,7 +2032,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Supertake%20founder",
     "x": "https://x.com/search?q=Supertake%20founder&f=user",
     "web": "https://www.google.com/search?q=Supertake%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "verra": {
    "company": "Verra",
@@ -2014,7 +2056,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Verra%20founder",
     "x": "https://x.com/search?q=Verra%20founder&f=user",
     "web": "https://www.google.com/search?q=Verra%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "zippy": {
    "company": "Zippy",
@@ -2036,7 +2080,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Zippy%20founder",
     "x": "https://x.com/search?q=Zippy%20founder&f=user",
     "web": "https://www.google.com/search?q=Zippy%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "collamo": {
    "company": "Collamo",
@@ -2361,6 +2407,30 @@
    "checked": true,
    "confirmed": false
   },
+  "lotech": {
+   "company": "LO:TECH",
+   "round": "series a",
+   "amount_m": 12.0,
+   "date": "2026-11-02",
+   "headline": "LO:TECH Raises $12m Series A to Bridge Digital and Tokenised Markets",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXYzUE1vcVF4ajA0b050dmwwNExhV3g0ZWtnTzNqNnhrUFdCQlJ3czNyc3VhR3NPN0t4ekdON0dhRzNpOFI3eU95ZHR0LVJRUkg5SU9qa1NDNHp1OG1SSllBSDF2ZnZsQTF2VDV1M2JqalBCU0lyeDJTSDQyMmVIVFFFNzBWNWFQVXZ2QldFVHgzbEZzOW9oU0lkTQ?oc=5"
+   ],
+   "source": "The Fintech Times",
+   "first_seen": "2026-11-26",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=LO%3ATECH%20founder",
+    "x": "https://x.com/search?q=LO%3ATECH%20founder&f=user",
+    "web": "https://www.google.com/search?q=LO%3ATECH%20startup"
+   },
+   "checked": true,
+   "confirmed": true
+  },
   "essentialai": {
    "company": "Essential AI",
    "round": "series a",
@@ -2406,7 +2476,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Capable%20founder",
     "x": "https://x.com/search?q=Capable%20founder&f=user",
     "web": "https://www.google.com/search?q=Capable%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "every": {
    "company": "Every",
@@ -2429,7 +2501,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Every%20founder",
     "x": "https://x.com/search?q=Every%20founder&f=user",
     "web": "https://www.google.com/search?q=Every%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "jiutianchuangzhi": {
    "company": "Jiutian Chuangzhi",
@@ -2451,7 +2525,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jiutian%20Chuangzhi%20founder",
     "x": "https://x.com/search?q=Jiutian%20Chuangzhi%20founder&f=user",
     "web": "https://www.google.com/search?q=Jiutian%20Chuangzhi%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": false
   },
   "airedge": {
    "company": "AirEdge",
@@ -2571,30 +2647,6 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Green%20Aero%20founder",
     "x": "https://x.com/search?q=Green%20Aero%20founder&f=user",
     "web": "https://www.google.com/search?q=Green%20Aero%20startup"
-   },
-   "checked": true,
-   "confirmed": true
-  },
-  "lotech": {
-   "company": "LO:TECH",
-   "round": "series a",
-   "amount_m": 12.0,
-   "date": "2026-11-02",
-   "headline": "LO:TECH Raises $12m Series A to Bridge Digital and Tokenised Markets",
-   "india": false,
-   "round_guessed": false,
-   "founders": [],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXYzUE1vcVF4ajA0b050dmwwNExhV3g0ZWtnTzNqNnhrUFdCQlJ3czNyc3VhR3NPN0t4ekdON0dhRzNpOFI3eU95ZHR0LVJRUkg5SU9qa1NDNHp1OG1SSllBSDF2ZnZsQTF2VDV1M2JqalBCU0lyeDJTSDQyMmVIVFFFNzBWNWFQVXZ2QldFVHgzbEZzOW9oU0lkTQ?oc=5"
-   ],
-   "source": "The Fintech Times",
-   "first_seen": "2026-11-26",
-   "tracked": "",
-   "board": null,
-   "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=LO%3ATECH%20founder",
-    "x": "https://x.com/search?q=LO%3ATECH%20founder&f=user",
-    "web": "https://www.google.com/search?q=LO%3ATECH%20startup"
    },
    "checked": true,
    "confirmed": true
@@ -2762,13 +2814,15 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kunstig%20Aero%20founder",
     "x": "https://x.com/search?q=Kunstig%20Aero%20founder&f=user",
     "web": "https://www.google.com/search?q=Kunstig%20Aero%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "inve": {
    "company": "INVE",
    "round": "pre-seed",
    "amount_m": 0.3,
-   "date": "2026-11-25",
+   "date": "2026-10-22",
    "headline": "INVE Raises $300K Pre-Seed for Saudi Event Tech [2026]",
    "india": false,
    "round_guessed": false,
@@ -2784,7 +2838,9 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=INVE%20founder",
     "x": "https://x.com/search?q=INVE%20founder&f=user",
     "web": "https://www.google.com/search?q=INVE%20startup"
-   }
+   },
+   "checked": true,
+   "confirmed": true
   },
   "firstpersonlabs": {
    "company": "First Person Labs",
@@ -2949,31 +3005,6 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Ulys%20founder",
     "x": "https://x.com/search?q=Ulys%20founder&f=user",
     "web": "https://www.google.com/search?q=Ulys%20startup"
-   }
-  },
-  "avra": {
-   "company": "Avra",
-   "round": "seed",
-   "amount_m": 6.0,
-   "date": "2026-11-26",
-   "headline": "Avra raises $6M seed to scale its relational AI model in Brazil",
-   "india": false,
-   "round_guessed": false,
-   "founders": [],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3hvWEdZWUdMRFhnREQyaXJwam8tcTlrNWtMODJqLUVGOHliYW9scWZjaUt3MTlqVlBabDRISGdoX25XdTFGNWdKc2tTNDVuMmJXa3lCRHhkSUZ4Vm5LdkxFRUZjUXY0cVBsSXVMZi16cHZhUkxwWnNCcUR3RnFSeDZvR19pRlI2aF9NQnY3X2R0RDhLVHc5cW5FU3U?oc=5"
-   ],
-   "source": "Dealroom",
-   "first_seen": "2026-11-29",
-   "tracked": "",
-   "board": {
-    "url": "https://jobs.ashbyhq.com/avra",
-    "jobs": 11
-   },
-   "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Avra%20founder",
-    "x": "https://x.com/search?q=Avra%20founder&f=user",
-    "web": "https://www.google.com/search?q=Avra%20startup"
    },
    "checked": true,
    "confirmed": true
@@ -2998,6 +3029,33 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Blackletter%20founder",
     "x": "https://x.com/search?q=Blackletter%20founder&f=user",
     "web": "https://www.google.com/search?q=Blackletter%20startup"
+   },
+   "checked": true,
+   "confirmed": true
+  },
+  "avra": {
+   "company": "Avra",
+   "round": "seed",
+   "amount_m": 6.0,
+   "date": "2026-11-26",
+   "headline": "Avra raises $6M seed to scale its relational AI model in Brazil",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc3hvWEdZWUdMRFhnREQyaXJwam8tcTlrNWtMODJqLUVGOHliYW9scWZjaUt3MTlqVlBabDRISGdoX25XdTFGNWdKc2tTNDVuMmJXa3lCRHhkSUZ4Vm5LdkxFRUZjUXY0cVBsSXVMZi16cHZhUkxwWnNCcUR3RnFSeDZvR19pRlI2aF9NQnY3X2R0RDhLVHc5cW5FU3U?oc=5"
+   ],
+   "source": "Dealroom",
+   "first_seen": "2026-11-29",
+   "tracked": "",
+   "board": {
+    "url": "https://jobs.ashbyhq.com/avra",
+    "jobs": 11
+   },
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Avra%20founder",
+    "x": "https://x.com/search?q=Avra%20founder&f=user",
+    "web": "https://www.google.com/search?q=Avra%20startup"
    },
    "checked": true,
    "confirmed": true
@@ -3381,6 +3439,30 @@
    "checked": true,
    "confirmed": true
   },
+  "journify": {
+   "company": "Journify",
+   "round": "series a",
+   "amount_m": 12.0,
+   "date": "2026-11-03",
+   "headline": "Morocco’s Journify Secures $12M Series A to Drive AI Innovation and International Growth",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxObE1kZnBHMm1sRDNjYzkzX3Z2NEprQVEwVzBSaWFDT1NZT0JxaE1LeWNtdFlNMGpBR2dsYjBMYkNIdnc5WUFFcmIyeXBPN3dVVVhzWHlNMG5BZFYzbjVqM1AwTlRLZTV0TC1TaUVRdzRNM1hmVTRyM1RpNTV3cnM0NTE0VDJvZ3kteDAwX0tXTFFrWmFqSmVXa3RPOE9HNVk1VGVoa3ZnckpWcmVBMktlcENuSjNSU0E?oc=5"
+   ],
+   "source": "Tech In Africa",
+   "first_seen": "2026-12-01",
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Journify%20founder",
+    "x": "https://x.com/search?q=Journify%20founder&f=user",
+    "web": "https://www.google.com/search?q=Journify%20startup"
+   },
+   "checked": true,
+   "confirmed": true
+  },
   "zipher": {
    "company": "Zipher",
    "round": "seed",
@@ -3402,28 +3484,6 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Zipher%20founder",
     "x": "https://x.com/search?q=Zipher%20founder&f=user",
     "web": "https://www.google.com/search?q=Zipher%20startup"
-   }
-  },
-  "journify": {
-   "company": "Journify",
-   "round": "series a",
-   "amount_m": 12.0,
-   "date": "2026-11-03",
-   "headline": "Morocco’s Journify Secures $12M Series A to Drive AI Innovation and International Growth",
-   "india": false,
-   "round_guessed": false,
-   "founders": [],
-   "sources": [
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxObE1kZnBHMm1sRDNjYzkzX3Z2NEprQVEwVzBSaWFDT1NZT0JxaE1LeWNtdFlNMGpBR2dsYjBMYkNIdnc5WUFFcmIyeXBPN3dVVVhzWHlNMG5BZFYzbjVqM1AwTlRLZTV0TC1TaUVRdzRNM1hmVTRyM1RpNTV3cnM0NTE0VDJvZ3kteDAwX0tXTFFrWmFqSmVXa3RPOE9HNVk1VGVoa3ZnckpWcmVBMktlcENuSjNSU0E?oc=5"
-   ],
-   "source": "Tech In Africa",
-   "first_seen": "2026-12-01",
-   "tracked": "",
-   "board": null,
-   "links": {
-    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Journify%20founder",
-    "x": "https://x.com/search?q=Journify%20founder&f=user",
-    "web": "https://www.google.com/search?q=Journify%20startup"
    },
    "checked": true,
    "confirmed": true
@@ -9663,7 +9723,8 @@
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLTlCdVk3Yy1BRVVXSkIzcGthWlNVM2NtUTRwT2NaOVZWT2lVSTlqZ3dlRmJNY2VvemFHMTBvdjZoNkpBTUpVTkQ4c1BfR2NweHlVaVczdDlGSU04RGZfSFNfM3dBQVlldjVPbktpazR0Rl9RMXhNWF91cWRNOUhURVQ3VmI2c0ViS3VNdktpTmNHU1pGWkl4ejVHandyLXBZLWZ0WGZ2YXhHTnJKOUhaS2NOUFBWeS1x?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzBuOXp0OUowSF93bU1BcXFHeFYzYVd3Mm9GOWx1TDMyY1hJcnhORTRoaVp2eHI5Y1lfT2Z5bXdoMjZ6YmpxcFB0RFNrUXNhX0QySTM3OEtadFlYR0FVd25qUXJLR0tqdlg5Z0hfd3RDRU1jUWtzTGp6dHk3U0VnU2lnZWZ6Rksyc1JOQllTdW10LVcwdUVabm5QRjVEaHdCcUhvVUROQjdBUTNp0gG6AUFVX3lxTFBIcVptVVVwTWpiMjF5Sm11ellxSDczd2pLdnFibmtIM3I0N2hCTGlYUFBFVEFMd20xV0VDUmNjZzVRZ1NjWVNtWlNZd0RYcWtiOF9LR0ZlS0JnT2NKSXpLeHc1RjBHdVBVNl9Rb0hFbTE5YmQyNnU1c1N2Y1RhTzR1YzVjaWZyVXo1THB5Z25GaXdTSml5WTNmNEV3T2NwTnhPRGFiVThhaHAwU1RBX01SZzRfUmc0X1RMUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MWXp5eG9JYnJ5Zl95N1JDQm96VUlYNXZfRnVhV2xxbkhVUkdmSUhEVmdhMGF5dFp2TXZPVnZwWFJnZGZJdzRSekdsbkxUaGx5TzNjNl9vMA?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWM3UWdqX2RXU3ZXMUdOcTlKajVXY0N0TmVDalFCYXlWbERNVDZJYVpiVDNwdTgzd01ZSF9zQ2Z1WXFEekQ1WWlwVFRtbVhRcklxNWk2YkhNcjdxdWx6My1QN2pPNVNOS0xMZTFpQTE2YTB5S2s1U2VfcHRGYlNEWFVnN3ZISUJXQ1ZjbmV4RnMxR25rTEVFb2k1QUV0YTdnbFFDY3puazBRQzNRUDQ4T0p4dG14djc3TXpn0gG7AUFVX3lxTE5xYzdRZ2pfZFdTdlcxR05xOUpqNVdjQ3ROZUNqUUJheVZsRE1UNklhWmJUM3B1ODN3TVlIX3NDZnVZcUR6RDVZaXBUVG1tWFFySXE1aTZiSE1yN3F1bHozLVA3ak81U05LTExlMWlBMTZhMHlLazVTZV9wdEZiU0RYVWc3dkhJQldDVmNuZXhGczFHbmtMRUVvaTVBRXRhN2dsUUNjem5rMFFDM1FQNDhPSnh0bXh2NzdNemc?oc=5"
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWM3UWdqX2RXU3ZXMUdOcTlKajVXY0N0TmVDalFCYXlWbERNVDZJYVpiVDNwdTgzd01ZSF9zQ2Z1WXFEekQ1WWlwVFRtbVhRcklxNWk2YkhNcjdxdWx6My1QN2pPNVNOS0xMZTFpQTE2YTB5S2s1U2VfcHRGYlNEWFVnN3ZISUJXQ1ZjbmV4RnMxR25rTEVFb2k1QUV0YTdnbFFDY3puazBRQzNRUDQ4T0p4dG14djc3TXpn0gG7AUFVX3lxTE5xYzdRZ2pfZFdTdlcxR05xOUpqNVdjQ3ROZUNqUUJheVZsRE1UNklhWmJUM3B1ODN3TVlIX3NDZnVZcUR6RDVZaXBUVG1tWFFySXE1aTZiSE1yN3F1bHozLVA3ak81U05LTExlMWlBMTZhMHlLazVTZV9wdEZiU0RYVWc3dkhJQldDVmNuZXhGczFHbmtMRUVvaTVBRXRhN2dsUUNjem5rMFFDM1FQNDhPSnh0bXh2NzdNemc?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc3dneUdJOEdnZGZNSmpRd0p6VHM4dk1hR1ktNHBSVHdlU0c2djdFVC1iWko5alEyUndJc0FZRF9UaXBrSlhwcjlZeGgyOXFzMVAyc014bkh1eHR6VTF2ZjFRN096cThqVTQ4T0FUWFREV0Q1a3Q5a3NtWU9YeTlobWVRRHgxOEEyRlFUVlVnMks3Y0JsaUhIZmxlR3d3N1FLOGIxeWdaYUstSHhrWnlZcEpzeExGcnRpTkgtNExB0gHDAUFVX3lxTE5GeF9FVEs0eG1ERzgxT2lCVkVtVzJEWWpJeGpRX29SNktHYkdmeDZ0bDRkOTBURmFzNmdhQnZYVHVYaGJLajhtSHJBZ0ZGWVRUbGttTmhEN0NXMU0xT3Z2ZVNwUDNqMnVyVnF4U3N2eGEwelpyTTZXZVFQSnd3MzR0VlBNS1ZiZHJzdm9JTTlSY09iQllkVEZ2M09YU2t2SkwxR1ZEb3kxYVRDYTBJbDFGX2RwVUJSdmd0N2xMNHdyX2QtNA?oc=5"
    ],
    "source": "SiliconIndia",
    "first_seen": "2026-12-16",
@@ -11614,7 +11675,8 @@
    "founders": [],
    "sources": [
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pVkpGSXl2SDNDeEFlcnhrcVdBV1BEMHExMUdnMHV5cHMzcHBhZnd0aXFNVkZmbGUzTm5Pa1lYWVFGZWlJUGVWVXNLMHZ4dVJKMTIydE1GLThCWG9uSE16cXlGZFlmeEdISF9jTVVqbkRrQTNHaHpmYw?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xTWRTeHBKdWhfZ0p4TTdUS0lkRzNKM1d6WXhUSkpEcU1Mdng0aW9ieWVBY2Q1cmFBVnlySXZnWHZpWlVPSFRLd2U3R1MxazRaTTJBZ2FSdk9rZ3VZX3FCS1JlNG1rRGxIMTBhdEotT1V3SGlO?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xTWRTeHBKdWhfZ0p4TTdUS0lkRzNKM1d6WXhUSkpEcU1Mdng0aW9ieWVBY2Q1cmFBVnlySXZnWHZpWlVPSFRLd2U3R1MxazRaTTJBZ2FSdk9rZ3VZX3FCS1JlNG1rRGxIMTBhdEotT1V3SGlO?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbWxhcll4SmIwd3pGQ21IeGxIb1NhWU50djlOaHNnalRiZ0dvaE9tQms1bzEtTFVhX3o0VzljRGRFNDVwMmpucWNVZXhHeFJJZkxYQWZmZUlNdXM3SjdMQThadDAzNlQ3S1lRTVNoZWxKekFROXdCc3ZZWUVYQmxBZUR1bjVDQ1NvWk15V2ZxUURJRlpCUHVETjhXMmFkOTFuRFQwb2UyT0pLWVp4OWQ0X09lT01uLTNZazZFUzVETUlIbDRoUVJSZTlYSUxmeTlBNGFqdUd1S09PdWlhREhJd3R3?oc=5"
    ],
    "source": "Betting Startups",
    "first_seen": "2026-12-24",
@@ -12180,7 +12242,8 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyZ1VBX0hMODZfektaTWZJelhncFFoN2dxRzRzc3BSYnFzekx4U0xieUcwN3NyS2JNUklad3UxYUlVejdocHpfYzVfX3VJSWtlbjNqRnNDZnNQSDYwZWN1WFp2c3JXTmtvVTRSdER4OA?oc=5",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcWFYUjFDT0xvcTBtMW9zRGZzUmswal9KMVZ3b2loYTdLVFFsZ0MzS0l3ZDBWSWNKampPYkNPMFFySE1CcEVmSU4tZGtVamhPTzNiMUJSRi1CMEZFM3Q0WkE0Rms3aEVDVjhGSldKTUVlS0xtQ3RMOVpHM2dSMUpiWjJETEFodEt6Vndia2gxWno3eHp4M3RYREprZzRuYXF6RWRPSGRQdWpSR21QUUV1OEwzNGlmXzRIZDVVc2ZnQ0RCSGc2Z0E5T05zb1dOODMzc2VRQ2M5NFk?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2tqa0VHVWRSTk43R0NfSzRhZS1DT1F0cTM2Nm5XbnZib0x0UXFSTlBQY212UnhZZnJKRGlNUnNHdU5WSDQ5dEtlU3QxeU1tQTY2RUNyR1JLeWdYdERQQ0VSTzhTbm5LU2tMcmRxYkRTTndBQ3pXSV9rQTM5N3RtVm41bThxcHh3dnlCWnVTR0lXeHZ2RERyUg?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDFjVTl0NHRYYlltY0c0VGxobm00UERTWHhXek9WWEs5OGJzeUhBUFhaMnVWS0JOTE9fTmozbkZRZTRweTNESUNtWXkxQ3kzazQ2SGFOT196TkVuS2N3cWxnZGlvXzNnMEg2NE4zZHAzci02b3ZOQTlPdXBCemlYZURuRWp2S1NSWEI2cnNqU2NNLUd4Mkg3TGpQQmlxelJobG1pSnVHSlFaWU8xdjk4OQ?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDFjVTl0NHRYYlltY0c0VGxobm00UERTWHhXek9WWEs5OGJzeUhBUFhaMnVWS0JOTE9fTmozbkZRZTRweTNESUNtWXkxQ3kzazQ2SGFOT196TkVuS2N3cWxnZGlvXzNnMEg2NE4zZHAzci02b3ZOQTlPdXBCemlYZURuRWp2S1NSWEI2cnNqU2NNLUd4Mkg3TGpQQmlxelJobG1pSnVHSlFaWU8xdjk4OQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObEYtT1o2NFk5SDJlbzFmR25SLTE1NTVjU0I0SVdTZzZuQjFjQkR5ZmdRMUZWRFhvdHd4aHBKVVl6Z2E1Nkt5R25kcFlTTjM5QjBuWTcyWHRoREZYeGV3eVhsWF9kZlFoQlRWMDQyel9FbDRfSTdaa2hTUHgxcTFCaEpCR0pMVUtOckFrU3g4N3FsR0pxcWZTLXQ1OElaN3NDNzV2aW9UTmszemxTTmtONFFoM3MzekJXVlBHRUIzU1lWOXJtLWNYZ0pLY1RGck00NlF5M0pLdmRmYUU5d2p4QV93?oc=5"
    ],
    "source": "Medical Buyer",
    "first_seen": "2026-12-28",
@@ -12770,7 +12833,8 @@
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUXI3QkY1ZXpBUjhWU3kyZ19Ga2NiTWNObnIzS2QyWGo3ZU52WnQ4T05NajhIbGtyYTE0NmZ0N0puaGlIbmowYWVHYnZsNG0zSUtrNkU4ZnhWSVdfWkRnSWhmdlRIRWVfX1JKdzhValVjZmZTbjZMQkZNdnVWYUZIcGxzQkNtZTBOQTFzbVZXSTE1S0xpN3p6dFByN1RFdmRhblZvYkFUY1M3SW1Ka1dHeDFuM1hpYXYxaW1fYl9BQjAzUU55TEpSZ2R5QjBsTlowQXVOOVln?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPODhzcmM1VGZQcGxRdUx1X190ZkhvT3hqMEtmdEVOWXViQWk3RGNvaS1TUTZHdGZEN3Uya2w4eDN0T1RsRTlKRURlcTZ0a1pST2R1ZkxvcjBwbjlkTmxJSE0tOUFuTVNXWUZlSFM5V1hDWFdpdklFcWVUMk04amJ0Y1N6UEdtRUtRemc4MFFSMEhPcWYtbTBEbzQ3UVB6SGtE?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVBINm5GLVg3Zk5ONmQ5czMxaU1ib1BmVGxsWHNob25xZDliRnhGckNHRlY3bTYtVWVLdzk5cDVlOU5YTERuem5MSlJKTXl0MDFJa3NvcDZNMW5jb0VQb2JDdTB1Y183cE4tbV9feGpTd0FCN21CWE5nWE9Pdy1aNkdEdFFlMHlCQVZqSjlYckxrX1JzcDhPUlBhTDNEY1hDV0ZLNGZVVWFKSDA?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdm5GYVBDZ1JxanR5SzEzaEh6VWNVeG52ZG9TbVZFVFM3d3lfdUQ3QkFLR2lJSWktdi1uenN3T2Q2NVFsNHl5eERpVUo3M3JwQUluOGVSekZ3ZGt2RlBSZWlleGl6NmFRZFUwc3RsaFRWaXgxdXBJeVVKc1VpbVllMkhLSmF6ZDliLWsyUUE4cldqZWE2ZEVqUEFjVVVFV2Z3?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdm5GYVBDZ1JxanR5SzEzaEh6VWNVeG52ZG9TbVZFVFM3d3lfdUQ3QkFLR2lJSWktdi1uenN3T2Q2NVFsNHl5eERpVUo3M3JwQUluOGVSekZ3ZGt2RlBSZWlleGl6NmFRZFUwc3RsaFRWaXgxdXBJeVVKc1VpbVllMkhLSmF6ZDliLWsyUUE4cldqZWE2ZEVqUEFjVVVFV2Z3?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTU9HbDVqQXB2bmZZVkZSTzh3OEg5Sm42UkU5VjlucVZDekw3b005QXhoanNEYy1fMXprUXhnbFM2OVl2dmJPRHpTVmxadXBMWmF0NlBBVW8yT1FKRUpIN3I1M3M5Ni16aTZzcHQzS3lKSWh4TGVqdG4xYWtxYVVrWjhfRnpYa05Zb1otS003ODdQbi1LRmhYWk94ZlozNjdqY0V6d01ObjHSAbgBQVVfeXFMTTJWcXYyRDNYSElXd0tzWVFvWW1ybGNvRTRsZ2c2NkpmZmVUSV9Ed21CNno4WDhlMlFvQS1XUEdNd1hRbEF3Skt6eC1KOVZMaUM1TjM3bks1QnZkVVg2SWRGbzNVYWxNTmQxM2QzRVZNWk1WMGpDQkZ4Y1c4U19hOXVtWEU1V056UEFkTHNiZXYwTEhjRnpfeFpIVG9nZ1FqcTB0eUlEa1cxVnQwNTIxc1lOSmNDN1g0ZQ?oc=5"
    ],
    "source": "Unite.AI",
    "first_seen": "2026-12-29",
