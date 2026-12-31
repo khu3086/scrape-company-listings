@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-31T18:04:28Z",
+"last_run": "2026-12-31T21:11:16Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -833,6 +833,7 @@
 "Aegis Sports:4901315",
 "Aegis Sports:5015952",
 "Aeologic Technologies:5101875",
+"Aeyesafe:2075184",
 "Affirm:4191350",
 "Affirm:4457080",
 "Affirm:4859375",
@@ -22351,10 +22352,12 @@
 "Jerry:73a77834-3613-47c0-b9fd-915da114a969",
 "Jerry:73fb6f6d-8e64-4507-9759-dc35e3a57e29",
 "Jerry:743c7d73-7d7d-456b-b967-9c331e7a39aa",
+"Jerry:791eb4db-8cbb-4dc7-8f89-ccf47afa6768",
 "Jerry:7a08d6a8-7b28-4ddf-a790-b2bbad3c82c7",
 "Jerry:83975ca6-4fcb-480f-95e8-7b4b5a9c6e63",
 "Jerry:8b1437f6-bb33-4458-a8ac-6441df02fbdb",
 "Jerry:96f0201b-6403-4318-a47c-81e59a7f0c6c",
+"Jerry:97fa671e-c817-4317-b953-d56fde9d6a54",
 "Jerry:9928dc31-8287-4438-9af1-fa6e40149de3",
 "Jerry:9a2efccf-3dd9-4488-8422-0f0c4f86bdd5",
 "Jerry:a192c0e7-aa27-4c76-ba9d-7a0a197ae312",
@@ -22362,6 +22365,7 @@
 "Jerry:a68af892-0237-4b46-b4a6-e24e91c695a4",
 "Jerry:a8b9ff6d-5b8f-4f47-aef2-3e918ac3eef6",
 "Jerry:b6cc5744-e9c4-491b-aee7-f71df8270d8f",
+"Jerry:bea5d5e5-bfac-4331-a1f8-d50bb7fea980",
 "Jerry:c6d08f7f-331b-4e1a-987c-a5e7f34f0144",
 "Jerry:d4f0c966-9af6-43eb-8b9c-96f4a6665ad3",
 "Jerry:d767354e-34dd-4ad7-b15a-a3afc56a8d70",
@@ -22896,6 +22900,7 @@
 "Lambda:5379000",
 "Lambda:5411039",
 "Lambda:5411046",
+"Lambda:5464170",
 "LanceDB:0ecdfb7f-a6cb-4ee2-b4c0-a3163539a265",
 "LanceDB:7fe25cf2-3bb8-4d05-8715-b22d72c22bd7",
 "LanceDB:915fc2e1-a124-410e-b98b-8f56a06ca1ce",
@@ -35758,6 +35763,7 @@
 "Seekr:5177694",
 "Seekr:5192072",
 "Seekr:5386808",
+"Seekr:5463608",
 "Sei AI:3162567",
 "Seismic:4907700",
 "Sent:4855384",
@@ -40628,6 +40634,7 @@
 "Veeam:5081372101",
 "Veeam:5081381101",
 "Veeam:5083266101",
+"Veeam:5084583101",
 "Veeam:5085159101",
 "Veeam:5085588101",
 "Veeam:5085663101",
@@ -48663,7 +48670,7 @@
 "jobs": []
 },
 "aios-tech": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "AIOS",
@@ -51499,7 +51506,7 @@
 ]
 },
 "aquent": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Aquent",
@@ -52717,7 +52724,7 @@
 ]
 },
 "assured-claims": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Assured",
@@ -54193,225 +54200,225 @@
 ]
 },
 "booz-allen-hamilton": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Booz Allen Hamilton",
-"id": "5431311",
-"title": "Data Scientist and AI/ML Engineer",
-"location": "Lorton",
-"remote": false,
-"url": "https://wellfound.com/jobs/5431311-data-scientist-and-ai-ml-engineer",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$99k \u2013 $225k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5431213",
-"title": "Cyber Warfare Engineer",
-"location": "El Segundo",
-"remote": false,
-"url": "https://wellfound.com/jobs/5431213-cyber-warfare-engineer",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$86k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5430429",
-"title": "AWS Cloud Engineer, Senior",
-"location": "Florida",
-"remote": false,
-"url": "https://wellfound.com/jobs/5430429-aws-cloud-engineer-senior",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$99k \u2013 $225k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5428648",
-"title": "Software Reverse Engineer",
-"location": "Charlottesville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5428648-software-reverse-engineer",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$86k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5427815",
-"title": "HRIS Project Manager",
-"location": "Chantilly",
-"remote": false,
-"url": "https://wellfound.com/jobs/5427815-hris-project-manager",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$99k \u2013 $225k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5427230",
-"title": "Enterprise Account Executive",
-"location": "Remote (Boston, Massachusetts); McLean",
-"remote": true,
-"url": "https://wellfound.com/jobs/5427230-enterprise-account-executive",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$86k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5426776",
-"title": "Identity Engineer",
-"location": "Remote (Honolulu, Hawaii); McLean",
-"remote": true,
-"url": "https://wellfound.com/jobs/5426776-identity-engineer",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$61k \u2013 $141k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5426471",
-"title": "Project Control Analyst",
-"location": "San Diego",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426471-project-control-analyst",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$69k \u2013 $158k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5426220",
-"title": "Project Management Specialist",
-"location": "Remote (Edwards Air Force Base, Kern County); McLean",
-"remote": true,
-"url": "https://wellfound.com/jobs/5426220-project-management-specialist",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$77k \u2013 $176k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5425986",
-"title": "Data Science Software Engineer",
+"id": "5464034",
+"title": "Commercial Solutions for Classified Solutions Architect",
 "location": "Remote (Maryland, United States); McLean",
 "remote": true,
-"url": "https://wellfound.com/jobs/5425986-data-science-software-engineer",
-"posted": "2026-12-15T00:00:00Z",
+"url": "https://wellfound.com/jobs/5464034-commercial-solutions-for-classified-solutions-architect",
+"posted": "2026-12-19T00:00:00Z",
 "pay": "$99k \u2013 $225k",
 "no_sponsor": false
 },
 {
 "company": "Booz Allen Hamilton",
-"id": "5425826",
-"title": "Data Engineer",
-"location": "Fayetteville",
+"id": "5463645",
+"title": "DevOps Engineer",
+"location": "Chantilly",
 "remote": false,
-"url": "https://wellfound.com/jobs/5425826-data-engineer",
-"posted": "2026-12-15T00:00:00Z",
+"url": "https://wellfound.com/jobs/5463645-devops-engineer",
+"posted": "2026-12-23T00:00:00Z",
 "pay": "$77k \u2013 $176k",
 "no_sponsor": false
 },
 {
 "company": "Booz Allen Hamilton",
-"id": "5425145",
-"title": "Quantum Software Developer, Junior",
-"location": "Washington DC",
-"remote": false,
-"url": "https://wellfound.com/jobs/5425145-quantum-software-developer-junior",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$69k \u2013 $158k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5423562",
-"title": "DevOps Engineer, Mid",
-"location": "Remote (Huntsville, Alabama); McLean",
+"id": "5462086",
+"title": "Systems Engineer & Architect, Senior",
+"location": "Remote (California, United States); McLean",
 "remote": true,
-"url": "https://wellfound.com/jobs/5423562-devops-engineer-mid",
-"posted": "2026-12-19T00:00:00Z",
-"pay": "$61k \u2013 $141k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5422144",
-"title": "Full Stack Developer, Mid",
-"location": "Remote (Edmonds, Washington); McLean",
-"remote": true,
-"url": "https://wellfound.com/jobs/5422144-full-stack-developer-mid",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$69k \u2013 $158k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5422120",
-"title": "Intelligence Analyst, Mid",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5422120-intelligence-analyst-mid",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$62k \u2013 $141k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5420422",
-"title": "Aviation DevOps Engineer",
-"location": "Washington DC",
-"remote": false,
-"url": "https://wellfound.com/jobs/5420422-aviation-devops-engineer",
+"url": "https://wellfound.com/jobs/5462086-systems-engineer-architect-senior",
 "posted": "2026-12-16T00:00:00Z",
-"pay": "$62k \u2013 $141k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5419695",
-"title": "Palantir Software Engineer",
-"location": "Norfolk",
-"remote": false,
-"url": "https://wellfound.com/jobs/5419695-palantir-software-engineer",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$69k \u2013 $158k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5419553",
-"title": "Mobility Engineer, Senior",
-"location": "Maryland",
-"remote": false,
-"url": "https://wellfound.com/jobs/5419553-mobility-engineer-senior",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$86k \u2013 $198k",
-"no_sponsor": false
-},
-{
-"company": "Booz Allen Hamilton",
-"id": "5419445",
-"title": "Space Payload RF Engineer, Lead",
-"location": "El Segundo",
-"remote": false,
-"url": "https://wellfound.com/jobs/5419445-space-payload-rf-engineer-lead",
-"posted": "2026-12-15T00:00:00Z",
 "pay": "$99k \u2013 $225k",
 "no_sponsor": false
 },
 {
 "company": "Booz Allen Hamilton",
-"id": "5419055",
-"title": "Offensive Cybersecurity Engineer",
-"location": "Remote (Tampa, Florida); McLean",
+"id": "5461892",
+"title": "AI/ML Engineer, Senior",
+"location": "Remote (Dayton, Ohio); McLean",
 "remote": true,
-"url": "https://wellfound.com/jobs/5419055-offensive-cybersecurity-engineer",
-"posted": "2026-12-14T00:00:00Z",
+"url": "https://wellfound.com/jobs/5461892-ai-ml-engineer-senior",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "$99k \u2013 $225k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5461821",
+"title": "Financial Data Scientist",
+"location": "McLean",
+"remote": false,
+"url": "https://wellfound.com/jobs/5461821-financial-data-scientist",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$77k \u2013 $176k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5460397",
+"title": "Technical Targeting Analyst",
+"location": "McLean",
+"remote": false,
+"url": "https://wellfound.com/jobs/5460397-technical-targeting-analyst",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$77k \u2013 $176k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5460107",
+"title": "Logistics Data Analyst",
+"location": "Remote (Jacksonville, North Carolina); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5460107-logistics-data-analyst",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$77k \u2013 $176k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5460083",
+"title": "Cyber Automation Engineer",
+"location": "Remote (Norfolk, Virginia); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5460083-cyber-automation-engineer",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "$86k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5459935",
+"title": "Commercial GEOINT Business Analyst",
+"location": "Remote (Springfield, Virginia); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5459935-commercial-geoint-business-analyst",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$77k \u2013 $176k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5459591",
+"title": "Data Engineer, Mid",
+"location": "McLean",
+"remote": false,
+"url": "https://wellfound.com/jobs/5459591-data-engineer-mid",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$62k \u2013 $141k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5459282",
+"title": "Cloud Engineer",
+"location": "Lorton",
+"remote": false,
+"url": "https://wellfound.com/jobs/5459282-cloud-engineer",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$86k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5459088",
+"title": "Platform and Data Engineer, Senior",
+"location": "Honolulu",
+"remote": false,
+"url": "https://wellfound.com/jobs/5459088-platform-and-data-engineer-senior",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$77k \u2013 $176k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5458604",
+"title": "Software Engineer, Senior",
+"location": "Remote (Laurel, Maryland); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5458604-software-engineer-senior",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "$86k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5458203",
+"title": "UI Full Stack Software Developer",
+"location": "Remote (Laurel, Maryland); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5458203-ui-full-stack-software-developer",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$69k \u2013 $158k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5458184",
+"title": "Digital Engineer",
+"location": "Remote (El Segundo, Los Angeles County); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5458184-digital-engineer",
+"posted": "2026-12-19T00:00:00Z",
+"pay": "$62k \u2013 $141k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5457993",
+"title": "Chief Cloud Application Architect, Senior",
+"location": "Remote (Chantilly, Virginia); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5457993-chief-cloud-application-architect-senior",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$112k \u2013 $257k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5457903",
+"title": "Penetration Tester",
+"location": "Remote (Fort Meade, Anne Arundel County); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5457903-penetration-tester",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$86k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5457716",
+"title": "Elastic Engineer",
+"location": "Remote (Hawaii, United States); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5457716-elastic-engineer",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$86k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5457363",
+"title": "Cybersecurity DevSecOps Engineer",
+"location": "Remote (McLean, Virginia); McLean",
+"remote": true,
+"url": "https://wellfound.com/jobs/5457363-cybersecurity-devsecops-engineer",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$62k \u2013 $141k",
+"no_sponsor": false
+},
+{
+"company": "Booz Allen Hamilton",
+"id": "5456989",
+"title": "Cloud Architect, Senior",
+"location": "Quantico",
+"remote": false,
+"url": "https://wellfound.com/jobs/5456989-cloud-architect-senior",
+"posted": "2026-12-23T00:00:00Z",
 "pay": "$86k \u2013 $198k",
 "no_sponsor": false
 }
@@ -55061,7 +55068,7 @@
 ]
 },
 "butterfly-network": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "caci-international": {
@@ -56569,7 +56576,7 @@
 ]
 },
 "cisco": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Cisco",
@@ -59814,7 +59821,7 @@
 ]
 },
 "crosby-3": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Crosby",
@@ -61970,7 +61977,7 @@
 ]
 },
 "digital-factory-inc": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Digital Factory Inc.",
@@ -63228,8 +63235,19 @@
 ]
 },
 "elasticsearch": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
+{
+"company": "Elastic",
+"id": "5000178",
+"title": "Senior Sales Operations Associate - Enterprise",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5000178-senior-sales-operations-associate-enterprise",
+"posted": "2026-12-31T01:20:52Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Elastic",
 "id": "5410098",
@@ -63437,17 +63455,6 @@
 "url": "https://wellfound.com/jobs/5360721-emerging-enterprise-account-executive-west",
 "posted": "2026-12-07T00:00:00Z",
 "pay": "$94k \u2013 $149k",
-"no_sponsor": false
-},
-{
-"company": "Elastic",
-"id": "5356775",
-"title": "Enterprise Account Executive - West",
-"location": "Remote (California, United States); San Francisco",
-"remote": true,
-"url": "https://wellfound.com/jobs/5356775-enterprise-account-executive-west",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$113k \u2013 $179k",
 "no_sponsor": false
 }
 ]
@@ -64975,7 +64982,7 @@
 ]
 },
 "feathr": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "fictiv": {
@@ -66532,7 +66539,7 @@
 ]
 },
 "footprint-14": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Footprint",
@@ -66587,17 +66594,6 @@
 "url": "https://wellfound.com/jobs/5035383-member-of-technical-staff-frontend",
 "posted": "2026-11-12T01:05:03Z",
 "pay": "$180k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "Footprint",
-"id": "4943417",
-"title": "Founding Account Manager",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4943417-founding-account-manager",
-"posted": "2026-10-31T00:03:13Z",
-"pay": "$145k \u2013 $155k",
 "no_sponsor": false
 }
 ]
@@ -68952,7 +68948,7 @@
 ]
 },
 "gradient-ai-1": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "grafana-labs-1": {
@@ -69296,7 +69292,7 @@
 ]
 },
 "great-question": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Great Question",
@@ -69678,8 +69674,30 @@
 ]
 },
 "harvey-ai": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
+{
+"company": "Harvey",
+"id": "5449539",
+"title": "Customer Success Manager, Enterprise Public Sector",
+"location": "Washington DC",
+"remote": false,
+"url": "https://wellfound.com/jobs/5449539-customer-success-manager-enterprise-public-sector",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$165k \u2013 $185k",
+"no_sponsor": false
+},
+{
+"company": "Harvey",
+"id": "5441281",
+"title": "Director, Legal Engineer, Product Specialist, AMER",
+"location": "Remote (New York City, New York); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5441281-director-legal-engineer-product-specialist-amer",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$450k \u2013 $500k",
+"no_sponsor": false
+},
 {
 "company": "Harvey",
 "id": "5423871",
@@ -69876,28 +69894,6 @@
 "url": "https://wellfound.com/jobs/5296504-sales-manager-smb",
 "posted": "2026-12-01T00:00:00Z",
 "pay": "$280k \u2013 $320k",
-"no_sponsor": false
-},
-{
-"company": "Harvey",
-"id": "5281069",
-"title": "Staff Software Engineer, Full Stack",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5281069-staff-software-engineer-full-stack",
-"posted": "2026-11-30T00:00:00Z",
-"pay": "$231k \u2013 $314k",
-"no_sponsor": false
-},
-{
-"company": "Harvey",
-"id": "5267332",
-"title": "Customer Success Manager, Enterprise",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5267332-customer-success-manager-enterprise",
-"posted": "2026-12-07T00:00:00Z",
-"pay": "$165k \u2013 $185k",
 "no_sponsor": false
 }
 ]
@@ -72868,7 +72864,7 @@
 ]
 },
 "kpmg": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "KPMG",
@@ -73093,7 +73089,7 @@
 ]
 },
 "kyra-creator": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Kyra",
@@ -73930,7 +73926,7 @@
 ]
 },
 "leaflink": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "leantaas": {
@@ -74167,7 +74163,7 @@
 "jobs": []
 },
 "lestolabs-com": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "lestolabs.com",
@@ -75458,7 +75454,7 @@
 ]
 },
 "manual-2-ai": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Manual 2 AI",
@@ -75998,15 +75994,15 @@
 ]
 },
 "mecka-ai-1": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Mecka.ai",
 "id": "5436499",
-"title": "Robotics Electronics Engineer",
+"title": "Robotics Electrical Engineer",
 "location": "Toronto",
 "remote": false,
-"url": "https://wellfound.com/jobs/5436499-robotics-electronics-engineer",
+"url": "https://wellfound.com/jobs/5436499-robotics-electrical-engineer",
 "posted": "2026-12-30T01:05:17Z",
 "pay": "$146k \u2013 $170k CAD",
 "no_sponsor": false
@@ -76014,10 +76010,10 @@
 {
 "company": "Mecka.ai",
 "id": "5389160",
-"title": "Senior Design Lead",
+"title": "Senior Designer",
 "location": "San Francisco",
 "remote": false,
-"url": "https://wellfound.com/jobs/5389160-senior-design-lead",
+"url": "https://wellfound.com/jobs/5389160-senior-designer",
 "posted": "2026-12-23T13:06:43Z",
 "pay": "$190k \u2013 $240k CAD",
 "no_sponsor": false
@@ -76178,22 +76174,11 @@
 },
 {
 "company": "Mecka.ai",
-"id": "5246042",
-"title": "Senior Data Privacy Counsel",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5246042-senior-data-privacy-counsel",
-"posted": "2026-12-09T01:09:46Z",
-"pay": "$240k \u2013 $320k",
-"no_sponsor": false
-},
-{
-"company": "Mecka.ai",
 "id": "4849948",
-"title": "Forward-Deployed Engineer",
+"title": "Forward-Deployed Capture Engineer",
 "location": "New York; Richmond Hill",
 "remote": false,
-"url": "https://wellfound.com/jobs/4849948-forward-deployed-engineer",
+"url": "https://wellfound.com/jobs/4849948-forward-deployed-capture-engineer",
 "posted": "2026-12-09T01:09:36Z",
 "pay": "$120k \u2013 $140k CAD",
 "no_sponsor": false
@@ -76218,6 +76203,17 @@
 "url": "https://wellfound.com/jobs/4817991-member-of-technical-staff-rl-env",
 "posted": "2026-12-08T00:00:00Z",
 "pay": "$180k \u2013 $350k CAD",
+"no_sponsor": false
+},
+{
+"company": "Mecka.ai",
+"id": "5241318",
+"title": "Commercial and International Counsel",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5241318-commercial-and-international-counsel",
+"posted": "2026-12-07T01:02:35Z",
+"pay": "$180k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -76771,7 +76767,7 @@
 ]
 },
 "meter-2": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Meter",
@@ -77285,7 +77281,7 @@
 "jobs": []
 },
 "microcom-technologies-1": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Microcom",
@@ -77904,7 +77900,7 @@
 ]
 },
 "miralabsai": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Mira Labs Ai",
@@ -85366,7 +85362,7 @@
 ]
 },
 "programmable-1": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Programmable",
@@ -86445,7 +86441,7 @@
 ]
 },
 "reddit": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Reddit",
@@ -88976,16 +88972,27 @@
 ]
 },
 "scope-labs": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Scope Labs",
-"id": "5387670",
-"title": "Staff Engineer (Savvy Wealth)",
+"id": "5463754",
+"title": "Technical PM (Savvy Labs)",
 "location": "New York City",
 "remote": false,
-"url": "https://wellfound.com/jobs/5387670-staff-engineer-savvy-wealth",
-"posted": "2026-12-23T01:05:14Z",
+"url": "https://wellfound.com/jobs/5463754-technical-pm-savvy-labs",
+"posted": "2026-12-31T01:03:50Z",
+"pay": "$125k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Scope Labs",
+"id": "5387670",
+"title": "Staff Engineer (Savvy Labs)",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5387670-staff-engineer-savvy-labs",
+"posted": "2026-12-30T00:00:00Z",
 "pay": "$150k \u2013 $300k",
 "no_sponsor": false
 },
@@ -89237,8 +89244,19 @@
 ]
 },
 "seekr-4": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
+{
+"company": "Seekr",
+"id": "5463608",
+"title": "AI Engineer (Senior/Staff)",
+"location": "Austin; Reston; Menlo Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5463608-ai-engineer-senior-staff",
+"posted": "2026-12-30T21:23:05Z",
+"pay": "$180k \u2013 $230k",
+"no_sponsor": false
+},
 {
 "company": "Seekr",
 "id": "5389747",
@@ -89358,17 +89376,6 @@
 "url": "https://wellfound.com/jobs/5153993-ai-engineer",
 "posted": "2026-12-01T21:26:44Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Seekr",
-"id": "5044910",
-"title": "Senior Presales Solutions Architect",
-"location": "Austin; Reston; Menlo Park",
-"remote": false,
-"url": "https://wellfound.com/jobs/5044910-senior-presales-solutions-architect",
-"posted": "2026-11-12T21:25:26Z",
-"pay": "$180k \u2013 $250k",
 "no_sponsor": false
 }
 ]
@@ -90826,7 +90833,7 @@
 ]
 },
 "sigma-computing-2": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "signifyd": {
@@ -91042,7 +91049,7 @@
 ]
 },
 "singlestore": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "siro-ai": {
@@ -93165,8 +93172,30 @@
 ]
 },
 "steinnlabspvtltd": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
+{
+"company": "Steinn Labs",
+"id": "5453600",
+"title": "Microsoft Foundry AI Engineer",
+"location": "Remote (India); Pune",
+"remote": true,
+"url": "https://wellfound.com/jobs/5453600-microsoft-foundry-ai-engineer",
+"posted": "2026-12-30T09:17:07Z",
+"pay": "\u20b915L \u2013 \u20b916L",
+"no_sponsor": false
+},
+{
+"company": "Steinn Labs",
+"id": "5453397",
+"title": "Marketing Data Engineer",
+"location": "Riyadh Province",
+"remote": false,
+"url": "https://wellfound.com/jobs/5453397-marketing-data-engineer",
+"posted": "2026-12-30T09:11:10Z",
+"pay": "\u0631.\u0633100k \u2013 \u0631.\u0633200k",
+"no_sponsor": false
+},
 {
 "company": "Steinn Labs",
 "id": "5373856",
@@ -93302,7 +93331,7 @@
 ]
 },
 "stepful-3": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Stepful",
@@ -94267,8 +94296,19 @@
 "jobs": []
 },
 "swoop-search-1": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
+{
+"company": "Swoop Technologies",
+"id": "5435318",
+"title": "Office Manager",
+"location": "Minneapolis",
+"remote": false,
+"url": "https://wellfound.com/jobs/5435318-office-manager",
+"posted": "2026-12-30T00:23:30Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Swoop Technologies",
 "id": "5376673",
@@ -94476,17 +94516,6 @@
 "url": "https://wellfound.com/jobs/4986321-software-engineer-frontend",
 "posted": "2026-11-02T22:23:53Z",
 "pay": "$125k \u2013 $225k",
-"no_sponsor": false
-},
-{
-"company": "Swoop Technologies",
-"id": "4986319",
-"title": "Software Engineer - Embedded Systems (Cleared)",
-"location": "Washington DC",
-"remote": false,
-"url": "https://wellfound.com/jobs/4986319-software-engineer-embedded-systems-cleared",
-"posted": "2026-11-02T22:23:54Z",
-"pay": "$130k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -95104,7 +95133,7 @@
 ]
 },
 "tatari": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "telnyx": {
@@ -97068,7 +97097,7 @@
 ]
 },
 "toggleglobal": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Toggle",
@@ -97824,7 +97853,7 @@
 ]
 },
 "trialspark": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "triumph-arcade": {
@@ -101514,7 +101543,7 @@
 ]
 },
 "waymo": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Waymo",
@@ -102623,7 +102652,7 @@
 ]
 },
 "xds-5": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "XDS",
@@ -102864,7 +102893,7 @@
 ]
 },
 "yipitdata": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "YipitData",
@@ -103074,17 +103103,6 @@
 "posted": "2026-11-14T11:07:16Z",
 "pay": "$100k \u2013 $150k",
 "no_sponsor": false
-},
-{
-"company": "YipitData",
-"id": "4953778",
-"title": "Senior Sales Executive, Strategic Banking",
-"location": "Remote",
-"remote": true,
-"url": "https://wellfound.com/jobs/4953778-senior-sales-executive-strategic-banking",
-"posted": "2026-10-31T10:07:39Z",
-"pay": "$130k \u2013 $160k",
-"no_sponsor": false
 }
 ]
 },
@@ -103215,7 +103233,7 @@
 ]
 },
 "zaniaai": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Zania",
@@ -103657,7 +103675,7 @@
 ]
 },
 "zoocad": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Zoo",
