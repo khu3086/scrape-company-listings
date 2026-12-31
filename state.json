@@ -1,5 +1,5 @@
 {
-"last_run": "2026-12-31T14:59:41Z",
+"last_run": "2026-12-31T18:04:28Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -3386,6 +3386,7 @@
 "Array:3091964",
 "Array:3212567",
 "Array:3670460",
+"Array:4041212",
 "Arrowhead:5143764007",
 "Arrowhead:5181432007",
 "Arrowhead:5188281007",
@@ -7046,6 +7047,7 @@
 "Clear Demand:4701959",
 "Clear Street:4886120",
 "Clear Street:5427470",
+"ClearGov:5439760",
 "Cleo:5313870",
 "Clerk:ed66dfef-9fd9-4f8d-9f28-1eb89788d033",
 "CleverX:5094929",
@@ -8890,6 +8892,7 @@
 "DRW:8488507",
 "DRW:8488527",
 "DRW:8488767",
+"DRW:8523294",
 "DV Trading:4856660",
 "Daloopa:4901352",
 "Daloopa:4901355",
@@ -10964,6 +10967,7 @@
 "Engine:8230056003",
 "Engine:8230264003",
 "Engine:8238135003",
+"Engine:8246915003",
 "Engram:330fc7f7-9dcd-4529-8910-ced004107545",
 "Engram:3f41d270-fb50-41f0-a676-b8ebdc6faaa0",
 "Engram:7862c3bb-3447-4e48-bdb1-2d3e97964c14",
@@ -13161,6 +13165,7 @@
 "Google:110399922758394566",
 "Google:110460255506178758",
 "Google:110496342526042822",
+"Google:110562505524159174",
 "Google:110606696442667718",
 "Google:110629862690955974",
 "Google:110632825144648390",
@@ -22322,6 +22327,7 @@
 "Jerry.ai:5390490",
 "Jerry.ai:5463657",
 "Jerry:0081a0a9-e34a-4932-bf55-f6737a17b46a",
+"Jerry:01a88ccd-dd96-4015-9441-47b96125ee5e",
 "Jerry:0b5be0d0-640f-4ab4-bd71-8ecf4e20eff5",
 "Jerry:116371de-dea9-4aca-9dc5-3cef99ab6ea8",
 "Jerry:13fc1324-2a61-4f8b-9a23-a5a766075618",
@@ -22331,6 +22337,7 @@
 "Jerry:263b19da-29af-4d85-a1b5-e2b5d08a32ac",
 "Jerry:2b8e9349-ad10-46a8-8ecc-5a7b2e5d0cd3",
 "Jerry:312844bc-5e59-4ad7-8b4a-99281bafef3e",
+"Jerry:3578d06e-edb9-4817-8aa2-6ad9f26958d0",
 "Jerry:3612e175-40d9-4b48-b024-07317a68f169",
 "Jerry:3668c008-f6a8-4633-92a5-a02b007ae677",
 "Jerry:3967a27e-69bf-4450-aee8-32165a9f9ccd",
@@ -22669,6 +22676,7 @@
 "Klaviyo:8215589003",
 "Klaviyo:8215592003",
 "Klaviyo:8215593003",
+"Klaviyo:8215639003",
 "Klaviyo:8218343003",
 "Klaviyo:8222267003",
 "Klaviyo:8222320003",
@@ -24838,6 +24846,7 @@
 "Modern Treasury:3852615",
 "Modern Treasury:4409262",
 "Modern Treasury:5374877",
+"Modern Treasury:5463622",
 "Modis Bulgaria:5122150",
 "Moment:5173690",
 "Monad:e5c34899-cea1-4d25-beae-56e21acef3dd",
@@ -38150,6 +38159,7 @@
 "TRG Screen:4938730",
 "TRG Screen:5138122",
 "TRM Labs:0b8546c0-39ba-44db-aba5-3425bcb2e68d",
+"TRM Labs:0f3d3e30-5264-4732-bcdb-11e69946f216",
 "TRM Labs:0f8feeff-b2fd-492b-9f43-a24fcd6c72eb",
 "TRM Labs:0ffc845c-4194-4c86-a175-1d49e20aa29d",
 "TRM Labs:1167ee73-5d20-40c0-9f0d-cdf6f1e8988f",
@@ -38162,6 +38172,7 @@
 "TRM Labs:3472d260-da0b-498c-903a-e231ba57f50b",
 "TRM Labs:36bc605d-12d6-4cb7-a4a9-afd23644a701",
 "TRM Labs:4bc7db79-7e58-4ece-86d8-062d2a790521",
+"TRM Labs:547014c6-86c0-4e3c-b817-2eb8f3621eae",
 "TRM Labs:5b1c4862-550f-48fe-89bf-33a9181f9bdc",
 "TRM Labs:6056becb-e8be-4b47-ad5c-bc7e2ee743d9",
 "TRM Labs:6bb9ae67-797d-4ac7-9572-3c2d437adc61",
@@ -38183,6 +38194,7 @@
 "TRM Labs:db8831de-af2d-4c74-a6d7-2652984e176f",
 "TRM Labs:dc7f3f21-1057-4f61-adb7-3cb34367c912",
 "TRM Labs:f5e7509e-ac58-43c9-a65d-54be4d9e44ad",
+"TRM Labs:feb81b53-d916-4cb2-b707-7accc85e5e90",
 "TRM:4932603",
 "TRM:5068276",
 "TRM:5116112",
@@ -48609,7 +48621,7 @@
 ]
 },
 "agencyenterprise": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "AE Studio",
@@ -51153,7 +51165,7 @@
 ]
 },
 "anza-4": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Anza",
@@ -51712,7 +51724,7 @@
 ]
 },
 "arcade-dev-1": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "ariveguru-technology-solutions": {
@@ -53050,7 +53062,7 @@
 ]
 },
 "basis-36": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Basis AI",
@@ -53176,7 +53188,7 @@
 ]
 },
 "bask-health": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Bask Health",
@@ -53935,6 +53947,10 @@
 "fetched": "2026-12-31",
 "jobs": []
 },
+"blue-owl": {
+"fetched": "2026-12-31",
+"jobs": []
+},
 "bobyard": {
 "fetched": "2026-12-31",
 "jobs": [
@@ -54402,7 +54418,7 @@
 ]
 },
 "botsync": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Botsync",
@@ -54729,7 +54745,7 @@
 "jobs": []
 },
 "brex": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "briidgeone": {
@@ -57228,7 +57244,7 @@
 ]
 },
 "citizenapp": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Citizen",
@@ -57315,7 +57331,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5008696-account-executive",
 "posted": "2026-11-06T21:55:55Z",
-"pay": "$170k \u2013 $170k",
+"pay": "$150k \u2013 $170k",
 "no_sponsor": false
 },
 {
@@ -58070,8 +58086,19 @@
 ]
 },
 "coastpay": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
+{
+"company": "Coast",
+"id": "5435288",
+"title": "Senior Recruiter (Technical)",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5435288-senior-recruiter-technical",
+"posted": "2026-12-29T21:14:07Z",
+"pay": "$160k \u2013 $205k",
+"no_sponsor": false
+},
 {
 "company": "Coast",
 "id": "5308175",
@@ -59145,7 +59172,7 @@
 ]
 },
 "cookunity": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "coreweave-1": {
@@ -59460,7 +59487,7 @@
 "jobs": []
 },
 "counsel-health": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Counsel Health",
@@ -59470,7 +59497,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5389492-clinical-ai-lead",
 "posted": "2026-12-24T00:39:00Z",
-"pay": "$250k \u2013 $250k",
+"pay": "$240k \u2013 $275k",
 "no_sponsor": false
 },
 {
@@ -59481,7 +59508,7 @@
 "remote": true,
 "url": "https://wellfound.com/jobs/5389120-medical-director-women-s-health",
 "posted": "2026-12-23T12:38:35Z",
-"pay": "$260k \u2013 $260k",
+"pay": "$255k \u2013 $285k",
 "no_sponsor": false
 }
 ]
@@ -62566,7 +62593,7 @@
 ]
 },
 "drivewealth-1": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "dropbox": {
@@ -64068,7 +64095,7 @@
 ]
 },
 "evonaireinc": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Evonaire",
@@ -66182,7 +66209,7 @@
 ]
 },
 "flox-dev": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Flox",
@@ -66576,7 +66603,7 @@
 ]
 },
 "forma-ai": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "forushq": {
@@ -67842,7 +67869,7 @@
 ]
 },
 "getaleph": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Aleph",
@@ -70738,7 +70765,7 @@
 "jobs": []
 },
 "intuition-machines-1": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Intuition Machines",
@@ -72505,7 +72532,7 @@
 "jobs": []
 },
 "kargo-9": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Kargo",
@@ -75900,7 +75927,7 @@
 ]
 },
 "maybern": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Maybern",
@@ -77762,8 +77789,19 @@
 ]
 },
 "mirage-app": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
+{
+"company": "Mirage",
+"id": "5463629",
+"title": "Senior Recruiter",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5463629-senior-recruiter",
+"posted": "2026-12-31T00:25:43Z",
+"pay": "$150k \u2013 $220k",
+"no_sponsor": false
+},
 {
 "company": "Mirage",
 "id": "5378794",
@@ -77828,17 +77866,6 @@
 "url": "https://wellfound.com/jobs/5316154-seo-aeo-marketing-lead",
 "posted": "2026-12-15T00:25:45Z",
 "pay": "$150k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "Mirage",
-"id": "5316153",
-"title": "Senior Recruiter",
-"location": "New York",
-"remote": false,
-"url": "https://wellfound.com/jobs/5316153-senior-recruiter",
-"posted": "2026-12-15T00:25:44Z",
-"pay": "$150k \u2013 $220k",
 "no_sponsor": false
 },
 {
@@ -78712,7 +78739,7 @@
 ]
 },
 "mozee": {
-"fetched": "2026-12-28",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "naijaluxemart": {
@@ -79050,7 +79077,7 @@
 ]
 },
 "national-grid": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "National Grid",
@@ -80339,7 +80366,7 @@
 ]
 },
 "nextdoor": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Nextdoor",
@@ -84140,7 +84167,7 @@
 "jobs": []
 },
 "podium": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "point72-asset-management-l-p-1": {
@@ -84758,7 +84785,7 @@
 ]
 },
 "prachub": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Prachub",
@@ -85279,7 +85306,7 @@
 ]
 },
 "procurify": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Procurify",
@@ -86172,7 +86199,7 @@
 "jobs": []
 },
 "rec-8": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Rec",
@@ -88299,7 +88326,7 @@
 ]
 },
 "samara-aerospace": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Samara Aerospace",
@@ -88326,7 +88353,7 @@
 ]
 },
 "san-francisco-compute-company": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "San Francisco Compute Company",
@@ -88770,7 +88797,7 @@
 ]
 },
 "scale-ai": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "scan-com-3": {
@@ -89020,7 +89047,7 @@
 ]
 },
 "scratchly-4": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "scrini-ai-1": {
@@ -89901,7 +89928,7 @@
 ]
 },
 "sftwbtq": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Health-Tech Software Boutique",
@@ -90186,7 +90213,7 @@
 ]
 },
 "shiftsmart": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Shiftsmart",
@@ -94920,7 +94947,7 @@
 ]
 },
 "take2ai": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "taskade": {
@@ -95017,7 +95044,7 @@
 ]
 },
 "tasklet": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Tasklet",
@@ -101460,7 +101487,7 @@
 ]
 },
 "watney-robotics": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Watney Robotics",
@@ -102367,11 +102394,11 @@
 ]
 },
 "workhelix": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": []
 },
 "writer-ai": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Writer",
@@ -103312,7 +103339,7 @@
 ]
 },
 "zillow": {
-"fetched": "2026-12-30",
+"fetched": "2026-12-31",
 "jobs": [
 {
 "company": "Zillow",
