@@ -1,5 +1,5 @@
 {
-"last_run": "2027-01-01T12:36:41Z",
+"last_run": "2027-01-01T15:41:27Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -7927,6 +7927,8 @@
 "CoreWeave:4739065006",
 "CoreWeave:4739151006",
 "CoreWeave:4739270006",
+"CoreWeave:4739516006",
+"CoreWeave:4739530006",
 "Coreshield Technologies:4874965",
 "Corgi:103195",
 "Corgi:124589",
@@ -22117,6 +22119,7 @@
 "JPMorgan Chase:210814313",
 "JPMorgan Chase:210814354",
 "JPMorgan Chase:210814359",
+"JPMorgan Chase:210814467",
 "JPMorgan Chase:210814477",
 "JPMorgan Chase:210814704",
 "JPMorgan Chase:210814709",
@@ -22358,6 +22361,7 @@
 "Jerry.ai:5390486",
 "Jerry.ai:5390490",
 "Jerry.ai:5463657",
+"Jerry.ai:5464704",
 "Jerry.ai:5464714",
 "Jerry.ai:5464715",
 "Jerry.ai:5464716",
@@ -39922,6 +39926,8 @@
 "Turing:6301865004",
 "Turing:6301875004",
 "Turing:6304770004",
+"Turing:6306839004",
+"Turing:6306840004",
 "Turmitech:2764841",
 "Turnitin:744000137701129",
 "Turnitin:744000137701319",
@@ -49398,7 +49404,7 @@
 ]
 },
 "alpaca": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Alpaca",
@@ -49623,7 +49629,7 @@
 ]
 },
 "alpaca-health-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Alpaca Health",
@@ -51905,7 +51911,7 @@
 ]
 },
 "arize-ai": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Arize AI",
@@ -52376,7 +52382,7 @@
 ]
 },
 "artian": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "arya-health-ai": {
@@ -53115,7 +53121,7 @@
 ]
 },
 "awear-ai": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "azx-2": {
@@ -53672,7 +53678,7 @@
 ]
 },
 "big-leap-health": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Big Leap Health",
@@ -54882,7 +54888,7 @@
 ]
 },
 "btrgroup": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Better",
@@ -58307,7 +58313,7 @@
 ]
 },
 "codal-5": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Codal",
@@ -58339,6 +58345,17 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5435172-full-stack-software-engineer-intern-summer-2027-internship",
 "posted": "2026-12-29T11:20:59Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Codal",
+"id": "4756822",
+"title": "Senior/SDET Engineer",
+"location": "Ahmedabad",
+"remote": false,
+"url": "https://wellfound.com/jobs/4756822-senior-sdet-engineer",
+"posted": "2026-12-24T17:30:52Z",
 "pay": "",
 "no_sponsor": false
 },
@@ -58466,7 +58483,7 @@
 ]
 },
 "code-for-america": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Code for America",
@@ -59251,7 +59268,7 @@
 ]
 },
 "convex_dev": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Convex",
@@ -59271,8 +59288,151 @@
 "jobs": []
 },
 "coreweave-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "CoreWeave",
+"id": "5464439",
+"title": "Sr. Construction Manager - Self Development",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464439-sr-construction-manager-self-development",
+"posted": "2026-12-29T19:10:48Z",
+"pay": "$143k \u2013 $191k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5464290",
+"title": "Superintendent - Self Development",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464290-superintendent-self-development",
+"posted": "2026-12-29T11:37:53Z",
+"pay": "$161k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5464172",
+"title": "Senior Business Systems Engineer, Finance Systems",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464172-senior-business-systems-engineer-finance-systems",
+"posted": "2026-12-29T11:13:08Z",
+"pay": "$139k \u2013 $185k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5463408",
+"title": "Senior Security Engineer, PKI & Secrets",
+"location": "Remote (New Jersey, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5463408-senior-security-engineer-pki-secrets",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$182k \u2013 $242k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5461544",
+"title": "Technical Support Engineer II -  CoreWeave Forge",
+"location": "Remote (New York City, New York); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5461544-technical-support-engineer-ii-coreweave-forge",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$99k \u2013 $145k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5460886",
+"title": "Senior Software Engineer, PKI",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5460886-senior-software-engineer-pki",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$153k \u2013 $204k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5457877",
+"title": "Senior Network Automation & Observability Engineer II",
+"location": "Remote (Dallas, Texas); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5457877-senior-network-automation-observability-engineer-ii",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$165k \u2013 $220k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5450666",
+"title": "Senior Network Engineer, Data Center",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5450666-senior-network-engineer-data-center",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$182k \u2013 $242k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5448545",
+"title": "Senior Business Development Manager",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5448545-senior-business-development-manager",
+"posted": "2026-12-28T08:48:00Z",
+"pay": "$149k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5445215",
+"title": "Staff Engineer \u2013 Data Center Operational Excellence, Risk Management",
+"location": "New Jersey",
+"remote": false,
+"url": "https://wellfound.com/jobs/5445215-staff-engineer-data-center-operational-excellence-risk-management",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$161k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5437654",
+"title": "Senior Network Engineer, Data Center",
+"location": "Remote (Bellevue, Washington); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5437654-senior-network-engineer-data-center",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$182k \u2013 $242k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5436656",
+"title": "Facilities Command Center Engineer I, Nights",
+"location": "Remote (Kenilworth, Union County); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5436656-facilities-command-center-engineer-i-nights",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$91k \u2013 $121k",
+"no_sponsor": false
+},
+{
+"company": "CoreWeave",
+"id": "5436155",
+"title": "Senior Network Engineer, Data Center",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5436155-senior-network-engineer-data-center",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$153k \u2013 $204k",
+"no_sponsor": false
+},
 {
 "company": "CoreWeave",
 "id": "5430257",
@@ -59348,149 +59508,6 @@
 "url": "https://wellfound.com/jobs/5417204-program-manager-preconstruction-dc-provider",
 "posted": "2026-12-16T00:00:00Z",
 "pay": "$157k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5416303",
-"title": "Business Systems Engineer, PLM",
-"location": "Sunnyvale",
-"remote": false,
-"url": "https://wellfound.com/jobs/5416303-business-systems-engineer-plm",
-"posted": "2026-12-21T15:06:31Z",
-"pay": "$182k \u2013 $242k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5412474",
-"title": "Senior Security Engineer, Production Engineering",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/5412474-senior-security-engineer-production-engineering",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$182k \u2013 $242k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5408541",
-"title": "Senior Business Systems Engineer - Logistics, Trade & Warehouse Systems",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5408541-senior-business-systems-engineer-logistics-trade-warehouse-systems",
-"posted": "2026-12-22T12:57:44Z",
-"pay": "$164k \u2013 $220k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5407102",
-"title": "Technical Support Engineer II -  CoreWeave Forge",
-"location": "New Jersey",
-"remote": false,
-"url": "https://wellfound.com/jobs/5407102-technical-support-engineer-ii-coreweave-forge",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$99k \u2013 $145k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5405792",
-"title": "Senior Technical Program Manager, Security Detection and Response",
-"location": "Remote (New Jersey, United States); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5405792-senior-technical-program-manager-security-detection-and-response",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$157k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5405573",
-"title": "Senior Hardware Technical Program Manager - Mechanical/Thermal",
-"location": "Sunnyvale",
-"remote": false,
-"url": "https://wellfound.com/jobs/5405573-senior-hardware-technical-program-manager-mechanical-thermal",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$157k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5403815",
-"title": "Senior Security Engineer, Production Engineering",
-"location": "Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/5403815-senior-security-engineer-production-engineering",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$182k \u2013 $242k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5396910",
-"title": "Senior Hardware Technical Program Manager - Mechanical/Thermal",
-"location": "Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/5396910-senior-hardware-technical-program-manager-mechanical-thermal",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$157k \u2013 $210k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5396878",
-"title": "Senior Software Engineer, Developer Experience",
-"location": "Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5396878-senior-software-engineer-developer-experience",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$165k \u2013 $242k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5393255",
-"title": "Senior Software Engineer, Developer Experience",
-"location": "Palo Alto",
-"remote": false,
-"url": "https://wellfound.com/jobs/5393255-senior-software-engineer-developer-experience",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$165k \u2013 $242k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5391233",
-"title": "Senior Software Engineer, Developer Experience",
-"location": "San Jose",
-"remote": false,
-"url": "https://wellfound.com/jobs/5391233-senior-software-engineer-developer-experience",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$165k \u2013 $242k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "4394376",
-"title": "Technical Program Manager - IaaS",
-"location": "New York City; Sunnyvale; New Jersey; Bellevue",
-"remote": false,
-"url": "https://wellfound.com/jobs/4394376-technical-program-manager-iaas",
-"posted": "2026-12-25T09:39:39Z",
-"pay": "$177k \u2013 $237k",
-"no_sponsor": false
-},
-{
-"company": "CoreWeave",
-"id": "5388895",
-"title": "Account Executive - Greenfield - Chicago",
-"location": "Chicago",
-"remote": false,
-"url": "https://wellfound.com/jobs/5388895-account-executive-greenfield-chicago",
-"posted": "2026-12-17T15:07:07Z",
-"pay": "$187k \u2013 $200k",
 "no_sponsor": false
 }
 ]
@@ -59613,7 +59630,7 @@
 "jobs": []
 },
 "courier-health": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Courier Health",
@@ -61565,7 +61582,7 @@
 ]
 },
 "datagrail": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "dataviv": {
@@ -61662,7 +61679,7 @@
 ]
 },
 "dealpath": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "dearhiringmanager-io": {
@@ -64152,7 +64169,7 @@
 ]
 },
 "eveo": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "EveoAI",
@@ -65517,7 +65534,7 @@
 ]
 },
 "firecrawl": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Firecrawl",
@@ -65610,7 +65627,7 @@
 ]
 },
 "first-gen-financial": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "First Gen Financial",
@@ -65785,7 +65802,7 @@
 ]
 },
 "flagler-health": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Flagler Health",
@@ -66342,8 +66359,30 @@
 ]
 },
 "fluidstack": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "FluidStack",
+"id": "5461021",
+"title": "Controls and Test Engineer, Thermofluids",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5461021-controls-and-test-engineer-thermofluids",
+"posted": "2026-12-28T00:00:00Z",
+"pay": "$208k \u2013 $335k",
+"no_sponsor": false
+},
+{
+"company": "FluidStack",
+"id": "5449094",
+"title": "Electrical Engineer, Thermofluids",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5449094-electrical-engineer-thermofluids",
+"posted": "2026-12-28T00:00:00Z",
+"pay": "$208k \u2013 $335k",
+"no_sponsor": false
+},
 {
 "company": "FluidStack",
 "id": "4880734",
@@ -66540,28 +66579,6 @@
 "url": "https://wellfound.com/jobs/5292156-bim-engineer",
 "posted": "2026-11-25T05:45:10Z",
 "pay": "$164k \u2013 $206k",
-"no_sponsor": false
-},
-{
-"company": "FluidStack",
-"id": "5289991",
-"title": "Senior Power Electronics Engineer, Thermofluids",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5289991-senior-power-electronics-engineer-thermofluids",
-"posted": "2026-11-28T05:33:50Z",
-"pay": "$210k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "FluidStack",
-"id": "5287253",
-"title": "Chief Engineer, MV Switchgear",
-"location": "Phoenix",
-"remote": false,
-"url": "https://wellfound.com/jobs/5287253-chief-engineer-mv-switchgear",
-"posted": "2026-11-28T05:33:50Z",
-"pay": "$208k \u2013 $263k",
 "no_sponsor": false
 }
 ]
@@ -69718,7 +69735,7 @@
 ]
 },
 "harvey-ai": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Harvey",
@@ -70328,7 +70345,7 @@
 ]
 },
 "housecall": {
-"fetched": "2026-12-29",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "hyperproof": {
@@ -70692,7 +70709,7 @@
 ]
 },
 "idfy-baldor-technologies": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "IDfy - Baldor Technologies",
@@ -72372,8 +72389,30 @@
 ]
 },
 "kaizen-labs-2": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "Kaizen Labs",
+"id": "4689959",
+"title": "Software Engineer, Applied AI",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/4689959-2-software-engineer-applied-ai",
+"posted": "2026-12-31T00:31:28Z",
+"pay": "$160k \u2013 $230k",
+"no_sponsor": false
+},
+{
+"company": "Kaizen Labs",
+"id": "5463632",
+"title": "Brand Designer",
+"location": "New York",
+"remote": false,
+"url": "https://wellfound.com/jobs/5463632-brand-designer",
+"posted": "2026-12-31T00:31:21Z",
+"pay": "$150k \u2013 $200k",
+"no_sponsor": false
+},
 {
 "company": "Kaizen Labs",
 "id": "5376678",
@@ -72645,8 +72684,41 @@
 ]
 },
 "klaviyo": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "Klaviyo",
+"id": "5464577",
+"title": "Industry Advisor, Retail",
+"location": "Boston; Denver; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464577-industry-advisor-retail",
+"posted": "2026-12-31T21:12:10Z",
+"pay": "$148k \u2013 $222k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5464523",
+"title": "Value Engineer",
+"location": "Boston; Denver; San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464523-value-engineer",
+"posted": "2026-12-31T11:11:40Z",
+"pay": "$172k \u2013 $259k",
+"no_sponsor": false
+},
+{
+"company": "Klaviyo",
+"id": "5463606",
+"title": "Senior Value Consultant - EMEA",
+"location": "London",
+"remote": false,
+"url": "https://wellfound.com/jobs/5463606-senior-value-consultant-emea",
+"posted": "2026-12-30T21:12:51Z",
+"pay": "\u00a3102k \u2013 \u00a3153k",
+"no_sponsor": false
+},
 {
 "company": "Klaviyo",
 "id": "5434994",
@@ -72721,7 +72793,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5386747-large-enterprise-ae-manager-hospitality-west",
 "posted": "2026-12-22T21:12:42Z",
-"pay": "$168k \u2013 $252k",
+"pay": "$176k \u2013 $264k",
 "no_sponsor": false
 },
 {
@@ -72765,7 +72837,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5375987-customer-success-manager-at-scale",
 "posted": "2026-12-18T11:12:20Z",
-"pay": "$72k \u2013 $108k",
+"pay": "$73k \u2013 $110k",
 "no_sponsor": false
 },
 {
@@ -72776,18 +72848,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5374283-commercial-ae-sales-manager",
 "posted": "2026-12-17T21:13:17Z",
-"pay": "$135k \u2013 $135k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "4859245",
-"title": "Large Enterprise Account Executive",
-"location": "London",
-"remote": false,
-"url": "https://wellfound.com/jobs/4859245-large-enterprise-account-executive",
-"posted": "2026-12-17T21:13:05Z",
-"pay": "\u00a398k \u2013 \u00a3147k",
+"pay": "$108k \u2013 $162k",
 "no_sponsor": false
 },
 {
@@ -72798,7 +72859,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5363512-deliverability-strategist",
 "posted": "2026-12-16T21:13:35Z",
-"pay": "$88k \u2013 $132k",
+"pay": "$89k \u2013 $134k",
 "no_sponsor": false
 },
 {
@@ -72809,7 +72870,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5363511-deliverability-strategist",
 "posted": "2026-12-16T21:13:33Z",
-"pay": "$88k \u2013 $132k",
+"pay": "$89k \u2013 $134k",
 "no_sponsor": false
 },
 {
@@ -72820,7 +72881,7 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5363508-deliverability-strategist",
 "posted": "2026-12-16T21:13:31Z",
-"pay": "$88k \u2013 $132k",
+"pay": "$89k \u2013 $134k",
 "no_sponsor": false
 },
 {
@@ -72843,28 +72904,6 @@
 "url": "https://wellfound.com/jobs/5318624-senior-hr-business-partner-apac",
 "posted": "2026-12-15T11:12:52Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5315003",
-"title": "Principal Engineer, Enterprise Scalability - Remote",
-"location": "Remote (United States); Chicago; Denver; New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5315003-principal-engineer-enterprise-scalability-remote",
-"posted": "2026-12-14T21:12:55Z",
-"pay": "$244k \u2013 $366k",
-"no_sponsor": false
-},
-{
-"company": "Klaviyo",
-"id": "5315002",
-"title": "Principal Engineer, Enterprise Scalability",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5315002-principal-engineer-enterprise-scalability",
-"posted": "2026-12-14T21:12:53Z",
-"pay": "$244k \u2013 $366k",
 "no_sponsor": false
 }
 ]
@@ -73839,8 +73878,19 @@
 "jobs": []
 },
 "lead-bank-1": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "Lead Bank",
+"id": "5464604",
+"title": "Senior Program Manager",
+"location": "San Francisco; Sunnyvale; New York; Kansas City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464604-senior-program-manager",
+"posted": "2027-01-01T00:51:26Z",
+"pay": "$108k \u2013 $168k",
+"no_sponsor": false
+},
 {
 "company": "Lead Bank",
 "id": "5389499",
@@ -73894,17 +73944,6 @@
 "url": "https://wellfound.com/jobs/5306268-strategic-partnership-manager",
 "posted": "2026-12-12T00:50:50Z",
 "pay": "$150k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Lead Bank",
-"id": "5302061",
-"title": "Senior Payroll Administrator",
-"location": "San Francisco; Sunnyvale; New York; Kansas City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5302061-senior-payroll-administrator",
-"posted": "2026-12-11T00:49:48Z",
-"pay": "$120k \u2013 $163k",
 "no_sponsor": false
 },
 {
@@ -74294,8 +74333,19 @@
 ]
 },
 "lilt": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "LILT",
+"id": "5464597",
+"title": "Subject Matter Expert \u2013 Professional, Scientific & Technical Services - English/Spanish \u2013 Remote",
+"location": "Remote (Spain); Madrid",
+"remote": true,
+"url": "https://wellfound.com/jobs/5464597-subject-matter-expert-professional-scientific-technical-services-english-spanish-remote",
+"posted": "2027-01-01T00:27:54Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "LILT",
 "id": "5389645",
@@ -80406,7 +80456,7 @@
 ]
 },
 "nextdoor": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Nextdoor",
@@ -83550,8 +83600,74 @@
 "jobs": []
 },
 "payhawk": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "Payhawk",
+"id": "5464530",
+"title": "Partnerships Manager - Advisory",
+"location": "Sofia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464530-partnerships-manager-advisory",
+"posted": "2026-12-31T11:13:21Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Payhawk",
+"id": "5464529",
+"title": "Partnerships Manager - Advisory",
+"location": "Berlin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464529-partnerships-manager-advisory",
+"posted": "2026-12-31T11:13:20Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Payhawk",
+"id": "5464528",
+"title": "Partnerships Manager - Advisory",
+"location": "London",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464528-partnerships-manager-advisory",
+"posted": "2026-12-31T11:13:19Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Payhawk",
+"id": "5464527",
+"title": "Partnerships Manager - Advisory",
+"location": "Barcelona",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464527-partnerships-manager-advisory",
+"posted": "2026-12-31T11:13:18Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Payhawk",
+"id": "5464526",
+"title": "Partnerships Manager - Advisory",
+"location": "Paris",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464526-partnerships-manager-advisory",
+"posted": "2026-12-31T11:13:17Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Payhawk",
+"id": "5464525",
+"title": "Partnerships Manager - Advisory",
+"location": "New York City; London; Paris; Barcelona; Sofia; Vilnius; Berlin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464525-partnerships-manager-advisory",
+"posted": "2026-12-31T11:13:16Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Payhawk",
 "id": "5435289",
@@ -83703,72 +83819,6 @@
 "remote": false,
 "url": "https://wellfound.com/jobs/5383377-partner-marketing-manager",
 "posted": "2026-12-22T11:15:05Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Payhawk",
-"id": "5383376",
-"title": "Partner Marketing Manager",
-"location": "London",
-"remote": false,
-"url": "https://wellfound.com/jobs/5383376-partner-marketing-manager",
-"posted": "2026-12-22T11:15:03Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Payhawk",
-"id": "5383375",
-"title": "Partner Marketing Manager",
-"location": "Barcelona",
-"remote": false,
-"url": "https://wellfound.com/jobs/5383375-partner-marketing-manager",
-"posted": "2026-12-22T11:15:01Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Payhawk",
-"id": "5374288",
-"title": "Talent Acquisition Partner",
-"location": "Paris",
-"remote": false,
-"url": "https://wellfound.com/jobs/5374288-talent-acquisition-partner",
-"posted": "2026-12-17T21:14:56Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Payhawk",
-"id": "5319874",
-"title": "Partnerships Manager - ISV",
-"location": "Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5319874-partnerships-manager-isv",
-"posted": "2026-12-15T21:14:52Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Payhawk",
-"id": "5319873",
-"title": "Partnerships Manager - ISV",
-"location": "New York City; London; Paris; Barcelona; Sofia; Vilnius; Berlin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5319873-partnerships-manager-isv",
-"posted": "2026-12-15T21:14:51Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Payhawk",
-"id": "5319872",
-"title": "Partnerships Manager - ISV",
-"location": "Paris",
-"remote": false,
-"url": "https://wellfound.com/jobs/5319872-partnerships-manager-isv",
-"posted": "2026-12-15T21:14:50Z",
 "pay": "",
 "no_sponsor": false
 }
@@ -86280,7 +86330,7 @@
 ]
 },
 "ravenna-software": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "realself": {
@@ -86534,7 +86584,7 @@
 ]
 },
 "reddit": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Reddit",
@@ -89825,8 +89875,30 @@
 ]
 },
 "servicetitan-2": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "ServiceTitan",
+"id": "5447722",
+"title": "Event Sales Representative",
+"location": "California",
+"remote": false,
+"url": "https://wellfound.com/jobs/5447722-event-sales-representative",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "ServiceTitan",
+"id": "5439040",
+"title": "Event Sales Representative",
+"location": "Remote (Florida, United States); Glendale",
+"remote": true,
+"url": "https://wellfound.com/jobs/5439040-event-sales-representative",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "ServiceTitan",
 "id": "5427678",
@@ -90024,28 +90096,6 @@
 "posted": "2026-12-02T00:00:00Z",
 "pay": "$223k \u2013 $358k",
 "no_sponsor": false
-},
-{
-"company": "ServiceTitan",
-"id": "5217591",
-"title": "Technical Support Engineer",
-"location": "Remote (United States); Glendale",
-"remote": true,
-"url": "https://wellfound.com/jobs/5217591-technical-support-engineer",
-"posted": "2026-11-20T00:00:00Z",
-"pay": "$65k \u2013 $105k",
-"no_sponsor": false
-},
-{
-"company": "ServiceTitan",
-"id": "5216614",
-"title": "Associate Solutions Architect",
-"location": "Remote (United States); Glendale",
-"remote": true,
-"url": "https://wellfound.com/jobs/5216614-associate-solutions-architect",
-"posted": "2026-11-21T00:00:00Z",
-"pay": "$104k \u2013 $167k",
-"no_sponsor": false
 }
 ]
 },
@@ -90110,8 +90160,184 @@
 ]
 },
 "shield-ai": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "Shield AI",
+"id": "5463306",
+"title": "Staff Mechanical Engineer, Systems Integration - Ranger",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5463306-staff-mechanical-engineer-systems-integration-ranger",
+"posted": "2026-12-26T00:00:00Z",
+"pay": "$171k \u2013 $257k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5459895",
+"title": "Senior Manager, Technical Services (ERP)",
+"location": "Remote (Dallas, Texas); San Diego",
+"remote": true,
+"url": "https://wellfound.com/jobs/5459895-senior-manager-technical-services-erp",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$154k \u2013 $232k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5459771",
+"title": "Lead FP&A Analyst",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5459771-lead-fp-a-analyst",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$135k \u2013 $200k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5453640",
+"title": "Customer Sustainment Engineer -open level (R5502)",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5453640-customer-sustainment-engineer-open-level-r5502",
+"posted": "2026-12-25T00:00:00Z",
+"pay": "$133k \u2013 $290k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5452502",
+"title": "Staff Systems Engineer",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5452502-staff-systems-engineer",
+"posted": "2026-12-26T00:00:00Z",
+"pay": "$123k \u2013 $185k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5451917",
+"title": "Engineer I, Flight Test - New Grad - 6219",
+"location": "San Diego",
+"remote": false,
+"url": "https://wellfound.com/jobs/5451917-engineer-i-flight-test-new-grad-6219",
+"posted": "2026-12-25T00:00:00Z",
+"pay": "$77k \u2013 $115k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5450763",
+"title": "Staff Systems Security Engineer",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5450763-staff-systems-security-engineer",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$144k \u2013 $259k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5449824",
+"title": "Senior Generative AI Application Engineer, Learning & Development (R5856)",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5449824-senior-generative-ai-application-engineer-learning-development-r5856",
+"posted": "2026-12-25T00:00:00Z",
+"pay": "$167k \u2013 $251k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5448188",
+"title": "Staff Linux Platform Engineer",
+"location": "Overland Park",
+"remote": false,
+"url": "https://wellfound.com/jobs/5448188-staff-linux-platform-engineer",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$176k \u2013 $215k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5444570",
+"title": "Senior Staff COMSEC Systems Engineer",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5444570-senior-staff-comsec-systems-engineer",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$175k \u2013 $315k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5443357",
+"title": "Staff Systems Security Engineer",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5443357-staff-systems-security-engineer",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$144k \u2013 $259k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5441424",
+"title": "Staff Engineer, Mechanical (R6583)",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5441424-staff-engineer-mechanical-r6583",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$142k \u2013 $214k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5440875",
+"title": "Staff Systems Engineer",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5440875-staff-systems-engineer",
+"posted": "2026-12-26T00:00:00Z",
+"pay": "$123k \u2013 $185k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5438976",
+"title": "Staff Systems Security Engineer",
+"location": "Remote (Seattle, Washington); San Diego",
+"remote": true,
+"url": "https://wellfound.com/jobs/5438976-staff-systems-security-engineer",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$144k \u2013 $259k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5437777",
+"title": "Senior Engineer, Production Test",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5437777-senior-engineer-production-test",
+"posted": "2026-12-25T00:00:00Z",
+"pay": "$142k \u2013 $213k",
+"no_sponsor": false
+},
+{
+"company": "Shield AI",
+"id": "5436281",
+"title": "Business Manager, V-BAT Program Management Organization",
+"location": "Dallas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5436281-business-manager-v-bat-program-management-organization",
+"posted": "2026-12-25T00:00:00Z",
+"pay": "$91k \u2013 $136k",
+"no_sponsor": false
+},
 {
 "company": "Shield AI",
 "id": "5430412",
@@ -90154,182 +90380,6 @@
 "url": "https://wellfound.com/jobs/5428873-senior-software-engineer-autonomy-capabilities",
 "posted": "2026-12-18T00:00:00Z",
 "pay": "$167k \u2013 $251k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5428166",
-"title": "Senior Software Engineer, Perception (R5420)",
-"location": "Remote (Dallas, Texas); San Diego",
-"remote": true,
-"url": "https://wellfound.com/jobs/5428166-senior-software-engineer-perception-r5420",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$167k \u2013 $251k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5427763",
-"title": "Staff Engineer, C++ Software Integration (R5418)",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5427763-staff-engineer-c-software-integration-r5418",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$157k \u2013 $235k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5427427",
-"title": "Staff Software Engineer, Perception - San Mateo / Seattle (R5421)",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5427427-staff-software-engineer-perception-san-mateo-seattle-r5421",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$240k \u2013 $360k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426899",
-"title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426899-june-2027-co-op-software-engineer-hardware-test-6381",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426851",
-"title": "Senior Staff Software Engineer, Perception - San Mateo / Seattle (R4985)",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426851-senior-staff-software-engineer-perception-san-mateo-seattle-r4985",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$281k \u2013 $422k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426775",
-"title": "Strategic Sourcing Manager, Mechanical",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426775-strategic-sourcing-manager-mechanical",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$142k \u2013 $214k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426673",
-"title": "Staff Software Engineer, Perception - San Mateo / Seattle (R5421)",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426673-staff-software-engineer-perception-san-mateo-seattle-r5421",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$240k \u2013 $360k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426528",
-"title": "Staff Software Engineer, Autonomy Behaviors",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426528-staff-software-engineer-autonomy-behaviors",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$200k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426486",
-"title": "Senior Staff Software Engineer, Autonomous Pilot Integration \u2013 Expeditionary",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426486-senior-staff-software-engineer-autonomous-pilot-integration-expeditionary",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$234k \u2013 $352k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426176",
-"title": "RTK - Senior Software Engineer",
-"location": "Dallas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426176-rtk-senior-software-engineer",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$128k \u2013 $192k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426098",
-"title": "Senior Engineer, Structural Analysis - Launch & Recovery (6753)",
-"location": "San Diego",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426098-senior-engineer-structural-analysis-launch-recovery-6753",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$117k \u2013 $211k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5426034",
-"title": "Senior Engineer, Structural Analysis - Launch & Recovery (6753)",
-"location": "Remote (Seattle, Washington); San Diego",
-"remote": true,
-"url": "https://wellfound.com/jobs/5426034-senior-engineer-structural-analysis-launch-recovery-6753",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$117k \u2013 $211k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5423814",
-"title": "Senior Software Engineer, Perception - San Mateo / Seattle (R5420)",
-"location": "Remote (San Francisco, California); San Diego",
-"remote": true,
-"url": "https://wellfound.com/jobs/5423814-senior-software-engineer-perception-san-mateo-seattle-r5420",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$201k \u2013 $301k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5423109",
-"title": "Security Administrator",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5423109-security-administrator",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$67k \u2013 $101k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5422574",
-"title": "Sr Manager, Network Engineering",
-"location": "San Diego",
-"remote": false,
-"url": "https://wellfound.com/jobs/5422574-sr-manager-network-engineering",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$162k \u2013 $243k",
-"no_sponsor": false
-},
-{
-"company": "Shield AI",
-"id": "5421053",
-"title": "Senior Staff Engineer, Autonomy Capabilities \u2013 Space",
-"location": "Remote (Virginia, United States); San Diego",
-"remote": true,
-"url": "https://wellfound.com/jobs/5421053-senior-staff-engineer-autonomy-capabilities-space",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$234k \u2013 $352k",
 "no_sponsor": false
 }
 ]
@@ -91164,11 +91214,11 @@
 ]
 },
 "singlestore": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "siro-ai": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Siro",
@@ -93178,7 +93228,7 @@
 ]
 },
 "starbridge-ai": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Starbridge.AI",
@@ -95188,7 +95238,7 @@
 ]
 },
 "tasklet": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Tasklet",
@@ -95784,7 +95834,7 @@
 ]
 },
 "tenvyro-tech": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Tenvyro Tech",
@@ -97382,7 +97432,7 @@
 ]
 },
 "tonbo-imaging-pvt-ltd": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Tonbo Imaging Pvt.Ltd",
@@ -98235,7 +98285,7 @@
 ]
 },
 "tulip-1": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Tulip Interfaces",
@@ -98668,7 +98718,7 @@
 ]
 },
 "upstart": {
-"fetched": "2026-12-29",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Upstart",
@@ -98844,28 +98894,6 @@
 "url": "https://wellfound.com/jobs/5017226-senior-product-manager",
 "posted": "2026-11-06T10:01:08Z",
 "pay": "$162k \u2013 $224k",
-"no_sponsor": false
-},
-{
-"company": "Upstart",
-"id": "4971201",
-"title": "Senior Manager, Asset Quality & Model Oversight",
-"location": "Remote (United States); California",
-"remote": true,
-"url": "https://wellfound.com/jobs/4971201-senior-manager-asset-quality-model-oversight",
-"posted": "2026-10-30T00:00:00Z",
-"pay": "$172k \u2013 $238k",
-"no_sponsor": false
-},
-{
-"company": "Upstart",
-"id": "4956148",
-"title": "Account Executive - Lending Partnerships",
-"location": "Remote (United States); California",
-"remote": true,
-"url": "https://wellfound.com/jobs/4956148-account-executive-lending-partnerships",
-"posted": "2026-10-30T12:32:19Z",
-"pay": "$122k \u2013 $169k",
 "no_sponsor": false
 }
 ]
