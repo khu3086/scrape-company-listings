@@ -1,5 +1,5 @@
 {
-"last_run": "2027-01-01T15:41:27Z",
+"last_run": "2027-01-01T18:46:08Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -16927,6 +16927,7 @@
 "Humanoid:42ece2fe-54fa-4786-8ecb-95e066be7c32",
 "Humanoid:42fcbc57-1cd1-4140-b15a-441b199a4d84",
 "Humanoid:4691579b-ff95-4f87-a72d-2fbc37d287fc",
+"Humanoid:47f9007b-acc3-4f6d-9fb0-3de2069436b4",
 "Humanoid:4b498bba-e364-428e-8849-8a3db341a42b",
 "Humanoid:4d31f6af-23d8-4de8-88c2-e6f83fe79dd6",
 "Humanoid:4db7f230-5a95-4a3f-96d5-e848ef741f53",
@@ -20062,8 +20063,10 @@
 "IMC Trading:5049643101",
 "IMC Trading:5087619101",
 "ION:3868920",
+"ISFY:5143345",
 "IXOPAY:5446390",
 "Ideactra Technologies:5434418",
+"Ideactra Technologies:5465388",
 "Ideasoft.io:5127215",
 "Ideasoft.io:5376198",
 "Idler:4829876",
@@ -30741,6 +30744,7 @@
 "Oracle:355093",
 "Oracle:355183",
 "Oracle:355307",
+"Oracle:355311",
 "Oracle:355319",
 "Oracle:355343",
 "Oracle:355402",
@@ -47324,7 +47328,7 @@
 ]
 },
 "4catalyzer": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "6sense": {
@@ -47716,7 +47720,7 @@
 ]
 },
 "accenture-13": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "(Accenture)",
@@ -48742,7 +48746,7 @@
 "jobs": []
 },
 "aios-tech": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "AIOS",
@@ -52796,7 +52800,7 @@
 ]
 },
 "assured-claims": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Assured",
@@ -52973,7 +52977,7 @@
 ]
 },
 "avalon-healthcare-solutions-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Avalon Healthcare Solutions",
@@ -53875,7 +53879,7 @@
 ]
 },
 "bitwarden": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Bitwarden",
@@ -53996,17 +54000,6 @@
 "url": "https://wellfound.com/jobs/5086210-public-sector-account-executive",
 "posted": "2026-11-16T21:14:29Z",
 "pay": "$125k \u2013 $125k",
-"no_sponsor": false
-},
-{
-"company": "Bitwarden",
-"id": "5034799",
-"title": "Senior Customer Marketing Manager",
-"location": "Remote (United States)",
-"remote": true,
-"url": "https://wellfound.com/jobs/5034799-senior-customer-marketing-manager",
-"posted": "2026-11-10T21:14:39Z",
-"pay": "$185k \u2013 $185k",
 "no_sponsor": false
 },
 {
@@ -56884,7 +56877,7 @@
 ]
 },
 "citibank": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Citibank",
@@ -58521,7 +58514,7 @@
 ]
 },
 "codepath-org": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "coder-3": {
@@ -59284,7 +59277,7 @@
 ]
 },
 "cookunity": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "coreweave-1": {
@@ -60672,7 +60665,7 @@
 ]
 },
 "current": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Current",
@@ -61132,8 +61125,41 @@
 ]
 },
 "databricks-2": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "Databricks",
+"id": "5463977",
+"title": "Geo Core Account Executive- Sports Vertical",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5463977-geo-core-account-executive-sports-vertical",
+"posted": "2026-12-29T17:41:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Databricks",
+"id": "5463720",
+"title": "Sr. Strategic Core Account Executive - Telco",
+"location": "Remote (Atlanta, Georgia, Dallas, Texas, New Jersey, United States); Dallas; New York City; New Jersey",
+"remote": true,
+"url": "https://wellfound.com/jobs/5463720-sr-strategic-core-account-executive-telco",
+"posted": "2026-12-29T18:18:39Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Databricks",
+"id": "5449438",
+"title": "Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)",
+"location": "Remote (United States); San Francisco",
+"remote": true,
+"url": "https://wellfound.com/jobs/5449438-specialist-solutions-architect-data-engineering-warehousing-financial-services",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$180k \u2013 $247k",
+"no_sponsor": false
+},
 {
 "company": "Databricks",
 "id": "5432014",
@@ -61319,39 +61345,6 @@
 "url": "https://wellfound.com/jobs/5379544-forward-deployed-product-manager",
 "posted": "2026-12-18T00:00:00Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5375602",
-"title": "Technical Insider Risk Investigator",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5375602-technical-insider-risk-investigator",
-"posted": "2026-12-16T15:02:06Z",
-"pay": "$126k \u2013 $204k",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5375171",
-"title": "Staff Business System Analyst, FP&A",
-"location": "San Francisco; Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5375171-staff-business-system-analyst-fp-a",
-"posted": "2026-12-16T18:44:34Z",
-"pay": "$181k \u2013 $249k",
-"no_sponsor": false
-},
-{
-"company": "Databricks",
-"id": "5375025",
-"title": "Sr. Forward Deployed Engineer (Financial Services)",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5375025-sr-forward-deployed-engineer-financial-services",
-"posted": "2026-12-16T19:07:20Z",
-"pay": "$182k \u2013 $250k",
 "no_sponsor": false
 }
 ]
@@ -62164,7 +62157,7 @@
 ]
 },
 "docusign": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "DocuSign",
@@ -62923,7 +62916,7 @@
 ]
 },
 "earnin": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "EarnIn",
@@ -64196,7 +64189,7 @@
 ]
 },
 "evonaireinc": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Evonaire",
@@ -65084,7 +65077,7 @@
 "jobs": []
 },
 "fieldguide": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Fieldguide",
@@ -66584,7 +66577,7 @@
 ]
 },
 "fluxauto": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Flux Auto",
@@ -67959,7 +67952,7 @@
 ]
 },
 "getaleph": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Aleph",
@@ -70822,7 +70815,7 @@
 "jobs": []
 },
 "intuition-machines-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Intuition Machines",
@@ -71535,7 +71528,7 @@
 ]
 },
 "jatgs": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "JATGS",
@@ -72611,7 +72604,7 @@
 "jobs": []
 },
 "kargo-9": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Kargo",
@@ -74246,7 +74239,7 @@
 "jobs": []
 },
 "lestolabs-com": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "lestolabs.com",
@@ -75767,7 +75760,7 @@
 ]
 },
 "marketeq-digital": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Marketeq Digital",
@@ -77841,7 +77834,7 @@
 ]
 },
 "mintlify-2": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Mintlify",
@@ -79392,7 +79385,7 @@
 ]
 },
 "neoware-technology-solutions": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Neoware Technology Solutions",
@@ -81827,7 +81820,7 @@
 ]
 },
 "onos-health-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Onos Health",
@@ -82572,8 +82565,74 @@
 ]
 },
 "oscar-insurance": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
+{
+"company": "Oscar Health",
+"id": "5464052",
+"title": "Benefits Project Manager",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5464052-benefits-project-manager",
+"posted": "2026-12-29T16:28:10Z",
+"pay": "$113k \u2013 $149k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5463843",
+"title": "Associate, Rewards ands Incentives",
+"location": "Remote (California, United States, Connecticut, United States, New Jersey, United States, New York City, New York, Washington, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5463843-associate-rewards-ands-incentives",
+"posted": "2026-12-29T13:27:40Z",
+"pay": "$84k \u2013 $136k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5463769",
+"title": "Associate Director, Sales",
+"location": "Remote (North Carolina, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5463769-associate-director-sales",
+"posted": "2026-12-29T09:59:46Z",
+"pay": "$113k \u2013 $148k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5455021",
+"title": "Bilingual Physician - Virtual Health Assessment",
+"location": "Remote (Arizona, United States, Arkansas, United States, California, United States, Colorado, United States, District of Columbia, United States, Florida, United States, Georgia, United States, Illinois, United States, Massachusetts, United States, Michigan, United States, Nevada, United States, New Hampshire, United States, New Jersey, United States, New York City, New York, North Carolina, United States, Ohio, United States, Pennsylvania, United States, Tennessee, United States, Texas, United States, Virginia, United States); New York City",
+"remote": true,
+"url": "https://wellfound.com/jobs/5455021-bilingual-physician-virtual-health-assessment",
+"posted": "2026-12-28T13:30:49Z",
+"pay": "$240k \u2013 $250k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5453738",
+"title": "Manager, Member and Provider Services",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5453738-manager-member-and-provider-services",
+"posted": "2026-12-28T09:11:32Z",
+"pay": "$93k \u2013 $123k",
+"no_sponsor": false
+},
+{
+"company": "Oscar Health",
+"id": "5452661",
+"title": "Care Expert",
+"location": "Remote (Alabama, United States, Arizona, United States, Arkansas, United States, California, United States, Colorado, United States, Connecticut, United States, Washington DC, District of Columbia, Florida, United States, Georgia, United States, Idaho, United States, Illinois, United States, Indiana, United States, Iowa, United States, Kansas, United States, Kentucky, United States, Maine, United States, Maryland, United States, Massachusetts, United States, Michigan, United States, Minnesota, United States, Mississippi, United States, Missouri, United States, Nebraska, United States, Nevada, United States, New Hampshire, United States, New Jersey, United States, New Mexico, United States, New York City, New York, North Carolina, United States, Ohio, United States, Oregon, United States, Pennsylvania, United States, Rhode Island, United States, South Carolina, United States, South Dakota, United States, Tennessee, United States, Texas, United States, Utah, United States, Vermont, United States, Virginia, United States, Washington, United States, Wisconsin, United States); Tempe",
+"remote": true,
+"url": "https://wellfound.com/jobs/5452661-care-expert",
+"posted": "2026-12-28T13:42:32Z",
+"pay": "",
+"no_sponsor": false
+},
 {
 "company": "Oscar Health",
 "id": "5416715",
@@ -82726,72 +82785,6 @@
 "url": "https://wellfound.com/jobs/5322348-customer-service-representative",
 "posted": "2026-12-13T23:19:29Z",
 "pay": "",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5311674",
-"title": "Senior Manager, Portfolio Strategy & Business Cycle Execution",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5311674-senior-manager-portfolio-strategy-business-cycle-execution",
-"posted": "2026-12-10T11:45:18Z",
-"pay": "$145k \u2013 $199k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5275120",
-"title": "Director, FP&A / Strategic Finance - Lucie & Trove",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5275120-director-fp-a-strategic-finance-lucie-trove",
-"posted": "2026-12-08T17:01:57Z",
-"pay": "$180k \u2013 $236k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5239323",
-"title": "Senior Product Manager, Member Coverage & Support",
-"location": "Remote (San Francisco, California); New York City",
-"remote": true,
-"url": "https://wellfound.com/jobs/5239323-senior-product-manager-member-coverage-support",
-"posted": "2026-12-04T17:43:13Z",
-"pay": "$163k \u2013 $215k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5239249",
-"title": "Senior Product Manager, Member Coverage & Support",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5239249-senior-product-manager-member-coverage-support",
-"posted": "2026-12-04T17:43:16Z",
-"pay": "$163k \u2013 $215k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5239001",
-"title": "Senior Product Manager, Member Coverage & Support",
-"location": "Los Angeles",
-"remote": false,
-"url": "https://wellfound.com/jobs/5239001-senior-product-manager-member-coverage-support",
-"posted": "2026-12-04T17:43:11Z",
-"pay": "$163k \u2013 $215k",
-"no_sponsor": false
-},
-{
-"company": "Oscar Health",
-"id": "5238470",
-"title": "Senior Product Manager, Member Coverage & Support",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5238470-senior-product-manager-member-coverage-support",
-"posted": "2026-12-04T17:43:08Z",
-"pay": "$163k \u2013 $215k",
 "no_sponsor": false
 }
 ]
@@ -83980,19 +83973,8 @@
 ]
 },
 "pinion1": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-01",
 "jobs": [
-{
-"company": "PINION",
-"id": "2550031",
-"title": "Customer Outreach Manager - Government and NGO Relations - PINION - The Civic Engagement Platform",
-"location": "Remote (United States); North America; United States",
-"remote": true,
-"url": "https://wellfound.com/jobs/2550031-customer-outreach-manager-government-and-ngo-relations-pinion-the-civic-engagement-platform",
-"posted": "2026-12-17T23:47:57Z",
-"pay": "1.0% \u2013 10.0%",
-"no_sponsor": false
-},
 {
 "company": "PINION",
 "id": "3135739",
@@ -84000,7 +83982,7 @@
 "location": "Remote (Canada, North America, United States); North America; United States",
 "remote": true,
 "url": "https://wellfound.com/jobs/3135739-social-media-manager-content-creator-pinion-the-civic-engagement-platform",
-"posted": "2026-12-17T23:47:31Z",
+"posted": "2026-12-31T20:51:54Z",
 "pay": "1.0% \u2013 10.0%",
 "no_sponsor": false
 },
@@ -84011,7 +83993,18 @@
 "location": "Remote (North America, United States); North America; United States",
 "remote": true,
 "url": "https://wellfound.com/jobs/3005635-senior-marketing-manager-2ic-to-cmo-pinion-the-civic-engagement-platform",
-"posted": "2026-12-17T23:47:10Z",
+"posted": "2026-12-31T20:51:44Z",
+"pay": "1.0% \u2013 10.0%",
+"no_sponsor": false
+},
+{
+"company": "PINION",
+"id": "2550031",
+"title": "Customer Outreach Manager - Government and NGO Relations - PINION - The Civic Engagement Platform",
+"location": "Remote (United States); North America; United States",
+"remote": true,
+"url": "https://wellfound.com/jobs/2550031-customer-outreach-manager-government-and-ngo-relations-pinion-the-civic-engagement-platform",
+"posted": "2026-12-31T20:51:32Z",
 "pay": "1.0% \u2013 10.0%",
 "no_sponsor": false
 },
@@ -84022,7 +84015,7 @@
 "location": "Remote (North America, South America, Central America); North America; South America; United States; Central America",
 "remote": true,
 "url": "https://wellfound.com/jobs/2212689-analytics-product-manager-pinion-the-civic-engagement-platform",
-"posted": "2026-12-17T23:46:46Z",
+"posted": "2026-12-31T20:51:23Z",
 "pay": "1.0% \u2013 10.0%",
 "no_sponsor": false
 },
@@ -85445,7 +85438,7 @@
 ]
 },
 "procurify": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Procurify",
@@ -85505,7 +85498,7 @@
 ]
 },
 "programmable-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Programmable",
@@ -85658,7 +85651,7 @@
 ]
 },
 "pylon-17": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Pylon",
@@ -87121,7 +87114,7 @@
 ]
 },
 "rentableapts": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "revolut-12": {
@@ -88240,7 +88233,7 @@
 "jobs": []
 },
 "salesforce": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Salesforce",
@@ -88465,7 +88458,7 @@
 ]
 },
 "samara-aerospace": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Samara Aerospace",
@@ -90385,7 +90378,7 @@
 ]
 },
 "shiftsmart": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Shiftsmart",
@@ -93611,7 +93604,7 @@
 ]
 },
 "stepsecurity": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "StepSecurity",
@@ -94461,7 +94454,7 @@
 "jobs": []
 },
 "swoop-search-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Swoop Technologies",
@@ -99243,7 +99236,7 @@
 ]
 },
 "valthos": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Valthos",
@@ -100711,7 +100704,7 @@
 ]
 },
 "vestwell": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Vestwell",
@@ -102023,7 +102016,7 @@
 "jobs": []
 },
 "wolters-kluwer": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": [
 {
 "company": "Wolters Kluwer",
@@ -102577,7 +102570,7 @@
 ]
 },
 "workhelix": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-01",
 "jobs": []
 },
 "writer-ai": {
