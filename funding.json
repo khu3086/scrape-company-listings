@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:21+00:00",
+ "updated": "2027-01-02T10:27+00:00",
  "rounds": {
   "minicor": {
    "company": "Minicor",
@@ -13775,6 +13775,30 @@
     "web": "https://www.google.com/search?q=VC%20funding%3A%20Metaplanet%20backs%20Nudge%20startup"
    }
   },
+  "sirius": {
+   "company": "Sirius",
+   "round": "unnamed",
+   "amount_m": 0.53,
+   "date": "2026-12-27",
+   "headline": "Moldova's Sirius Raises About $534,000 to Bring AI Accounting to Romania",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR19EYXphU2s1VUZPUVJuU2xDdkIzT3BaUy1iVndFQ1Y5NUcxM1JDREl1UUZ0Rk9jcUs2RGJnY0V0d0w1dnZ6SVBiQ0g3bHFxdk9IdWs1QVppX1EzaV9LTXRfV3J6QjZVY3gzUnRMalRtQlhMNzVtLU1FNHo1blJkUlJBMHd0SmVablVGTnBPR1AzNU9ubmpQQmxWQjZDMWZnVWRnTndnbVJSbTFSdmdSdVdZaV8yV1diZm9TcWJ4ajdWTHd5Y29hdEZNdzRsRE01?oc=5"
+   ],
+   "source": "NewsBreak: Local News & Alerts",
+   "first_seen": "2027-01-02",
+   "confirmed": true,
+   "checked": true,
+   "tracked": "",
+   "board": null,
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Sirius%20founder",
+    "x": "https://x.com/search?q=Sirius%20founder&f=user",
+    "web": "https://www.google.com/search?q=Sirius%20startup"
+   }
+  },
   "atomberginnovation": {
    "company": "Atomberg Innovation",
    "round": "series a",
@@ -13797,6 +13821,33 @@
     "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Atomberg%20Innovation%20founder",
     "x": "https://x.com/search?q=Atomberg%20Innovation%20founder&f=user",
     "web": "https://www.google.com/search?q=Atomberg%20Innovation%20startup"
+   }
+  },
+  "censys": {
+   "company": "Censys",
+   "round": "unnamed",
+   "amount_m": 2.6,
+   "date": "2026-12-29",
+   "headline": "Cybersecurity startup Censys raises $2.6 million",
+   "india": false,
+   "round_guessed": false,
+   "founders": [],
+   "sources": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxVFU5UjQ3RGhJOExNOC1TcTNyTmdmZE5wNEg4SC14dVlEbDhUU3ZQTXJnZXRhMF9SaWNRck9KT0dfSzNUUzlaNnVsU1FKNWtwMUFYcnBuYnZ6N3psV180MHhzRGlnNXUwbFIzZFoxeUJ2WkZ0Sl9z0gF8QVVfeXFMT0prUlQ0Mm5uc0pqZlJETFd2REQ4ejE2dVJzeXBUWVhWOU56czFpOWVpcUpXakE1elVtdjFYVlcxUkZQV1ljNkRJUFpsOWdZTHdOMUdIbmhGQmxabERGWnY1T3VtVnVOa0VVTEw3WnNtT21zVTBMUTNhWTZDVQ?oc=5"
+   ],
+   "source": "CISO Mag",
+   "first_seen": "2027-01-02",
+   "confirmed": false,
+   "checked": true,
+   "tracked": "",
+   "board": {
+    "url": "https://job-boards.greenhouse.io/censys",
+    "jobs": 27
+   },
+   "links": {
+    "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Censys%20founder",
+    "x": "https://x.com/search?q=Censys%20founder&f=user",
+    "web": "https://www.google.com/search?q=Censys%20startup"
    }
   }
  },
@@ -14345,6 +14396,11 @@
    "on": "2027-01-02",
    "why": "not tech",
    "headline": "Cymbiotika raises $50M Series A as supplement sales near $200M"
+  },
+  "moneyboxxfinance|unnamed": {
+   "on": "2027-01-02",
+   "why": "not tech",
+   "headline": "Moneyboxx Finance Raises ₹168.6 Crore, Adds ICICI Bank, SIDBI and Muthoot Microfin as Lenders"
   }
  },
  "probes": {
@@ -15065,7 +15121,12 @@
   "braincrew": null,
   "spacefactory": null,
   "cosinerobots": null,
-  "vcfundingmetaplanetbacksnudge": null
+  "vcfundingmetaplanetbacksnudge": null,
+  "sirius": null,
+  "censys": {
+   "url": "https://job-boards.greenhouse.io/censys",
+   "jobs": 27
+  }
  },
  "sec_seen": []
 }
