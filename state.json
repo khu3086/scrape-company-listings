@@ -1,5 +1,5 @@
 {
-"last_run": "2027-01-01T21:50:58Z",
+"last_run": "2027-01-02T00:56:38Z",
 "seen": [
 "(Accenture):5187930",
 "(Accenture):5199372",
@@ -7603,6 +7603,7 @@
 "Conception:3b2d661c-82c4-4f86-b27b-4524f1243e73",
 "Concurrence:3474622",
 "Concurrence:3627571",
+"Concurrence:3964703",
 "Concurrence:4523598",
 "Concurrence:4523599",
 "Concurrence:4612849",
@@ -47271,7 +47272,7 @@
 ],
 "wellfound_companies": {
 "360dialog": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "360Dialog",
@@ -49186,7 +49187,7 @@
 "jobs": []
 },
 "alloy-2": {
-"fetched": "2026-12-30",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Alloy",
@@ -50075,7 +50076,7 @@
 ]
 },
 "altana-trade": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "alteryx": {
@@ -50308,226 +50309,226 @@
 "jobs": []
 },
 "amazon-web-services": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Amazon Web Services",
-"id": "5452685",
-"title": "Edge Services GTM Specialist, Edge Services GTMS",
-"location": "Portland",
+"id": "5464350",
+"title": "GTM Programs Revenue Acceleration Lead",
+"location": "Dallas",
 "remote": false,
-"url": "https://wellfound.com/jobs/5452685-edge-services-gtm-specialist-edge-services-gtms",
-"posted": "2026-12-21T00:00:00Z",
-"pay": "$92k \u2013 $160k",
+"url": "https://wellfound.com/jobs/5464350-gtm-programs-revenue-acceleration-lead",
+"posted": "2026-12-24T01:27:24Z",
+"pay": "$147k \u2013 $200k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5452575",
-"title": "Senior Account Executive, Healthcare Providers West, Worldwide Public Sector, AWS",
-"location": "Las Vegas",
-"remote": false,
-"url": "https://wellfound.com/jobs/5452575-senior-account-executive-healthcare-providers-west-worldwide-public-sector-aws",
-"posted": "2026-12-22T00:00:00Z",
-"pay": "$142k \u2013 $193k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5452523",
-"title": "Contract Security Lead, US ADC Security",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5452523-contract-security-lead-us-adc-security",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$102k \u2013 $178k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5452522",
-"title": "Sr Manager Pre-Construction, AMER Data Center Delivery, Data Center Planning and Delivery",
-"location": "Remote (Herndon, Virginia); Seattle",
+"id": "5463278",
+"title": "Sr Manufacturing NPI Product Engineer, AWS Hardware Engineering Services, AI Ultraservers",
+"location": "Remote (Austin, Texas); Seattle",
 "remote": true,
-"url": "https://wellfound.com/jobs/5452522-sr-manager-pre-construction-amer-data-center-delivery-data-center-planning-and-delivery",
-"posted": "2026-12-23T00:00:00Z",
-"pay": "$182k \u2013 $272k",
+"url": "https://wellfound.com/jobs/5463278-sr-manufacturing-npi-product-engineer-aws-hardware-engineering-services-ai-ultraservers",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$159k \u2013 $247k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5451597",
-"title": "Regional Safety Manager, Data Center Health and Safety (DCHS)",
-"location": "Remote (Florence, Kentucky); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5451597-regional-safety-manager-data-center-health-and-safety-dchs",
-"posted": "2026-12-23T00:00:00Z",
-"pay": "$133k \u2013 $180k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5451350",
-"title": "Corporate Counsel, AWS Sales, Marketing & Global Services",
-"location": "Virginia",
+"id": "5462921",
+"title": "Forward Deployed Engineer, AWS Forward Deployed Engineering, National Government",
+"location": "New York City",
 "remote": false,
-"url": "https://wellfound.com/jobs/5451350-corporate-counsel-aws-sales-marketing-global-services",
-"posted": "2026-12-24T00:00:00Z",
-"pay": "$153k \u2013 $208k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5451053",
-"title": "Software Development Engineer, Data Analytics Integration AI and Platform Excellence",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5451053-software-development-engineer-data-analytics-integration-ai-and-platform-excellence",
-"posted": "2026-12-22T00:00:00Z",
-"pay": "$143k \u2013 $194k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5450827",
-"title": "Senior PMT-ES, AWS AppConfig",
-"location": "Remote (Virginia, United States); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5450827-senior-pmt-es-aws-appconfig",
+"url": "https://wellfound.com/jobs/5462921-forward-deployed-engineer-aws-forward-deployed-engineering-national-government",
 "posted": "2026-12-19T00:00:00Z",
-"pay": "$152k \u2013 $205k",
+"pay": "$158k \u2013 $213k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5450660",
-"title": "Fed ISV Partner Account Manager, FedTech",
-"location": "Remote (Chicago, Illinois); Seattle",
+"id": "5462919",
+"title": "Sr. Technical Account Manager, TAM, ES - Strategic Industries",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5462919-sr-technical-account-manager-tam-es-strategic-industries",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$153k \u2013 $228k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5462807",
+"title": "Sr. DC Project Engineer",
+"location": "Hamlet",
+"remote": false,
+"url": "https://wellfound.com/jobs/5462807-sr-dc-project-engineer",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$96k \u2013 $166k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5462318",
+"title": "Data Center Security Manager II",
+"location": "Ashburn",
+"remote": false,
+"url": "https://wellfound.com/jobs/5462318-data-center-security-manager-ii",
+"posted": "2026-12-17T00:00:00Z",
+"pay": "$80k \u2013 $140k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5462061",
+"title": "Amazon Dedicated Cloud Engineer, ADC2S",
+"location": "Remote (Seattle, Washington); Seattle",
 "remote": true,
-"url": "https://wellfound.com/jobs/5450660-fed-isv-partner-account-manager-fedtech",
+"url": "https://wellfound.com/jobs/5462061-amazon-dedicated-cloud-engineer-adc2s",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$116k \u2013 $167k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5461683",
+"title": "GenAI Specialist Solutions Architect - Agentic AI",
+"location": "Remote (Seattle, Washington); Seattle",
+"remote": true,
+"url": "https://wellfound.com/jobs/5461683-genai-specialist-solutions-architect-agentic-ai",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$131k \u2013 $177k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5461133",
+"title": "Principal Global AI Alliance Manager, Partner Growth & Strategy, Partner Management, AWS WWCO ISV Ptnr Mgmt",
+"location": "Remote (Seattle, Washington); Seattle",
+"remote": true,
+"url": "https://wellfound.com/jobs/5461133-principal-global-ai-alliance-manager-partner-growth-strategy-partner-management-aws-wwco-isv-ptnr-mgmt",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$176k \u2013 $262k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5461000",
+"title": "Senior Solutions Architect, AWS WWPS DoD, Joint DoD",
+"location": "Remote (Charleston, South Carolina); Seattle",
+"remote": true,
+"url": "https://wellfound.com/jobs/5461000-senior-solutions-architect-aws-wwps-dod-joint-dod",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$153k \u2013 $207k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5460869",
+"title": "Mgr, PCBA Manufacturing Process Quality and Engineering, Hardware Engineering Services - Manufacturing",
+"location": "Austin",
+"remote": false,
+"url": "https://wellfound.com/jobs/5460869-mgr-pcba-manufacturing-process-quality-and-engineering-hardware-engineering-services-manufacturing",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$175k \u2013 $236k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5460637",
+"title": "Pr ProServe Account Executive - Financial Services, NAMER FINANCIAL SERVICES",
+"location": "Chicago",
+"remote": false,
+"url": "https://wellfound.com/jobs/5460637-pr-proserve-account-executive-financial-services-namer-financial-services",
+"posted": "2026-12-16T00:00:00Z",
+"pay": "$170k \u2013 $230k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5460599",
+"title": "Fed ISV Partner Account Manager, FedTech",
+"location": "Columbus",
+"remote": false,
+"url": "https://wellfound.com/jobs/5460599-fed-isv-partner-account-manager-fedtech",
 "posted": "2026-12-22T00:00:00Z",
 "pay": "$142k \u2013 $193k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5449637",
-"title": "Global Account Manager, Healthcare and Life Sciences",
-"location": "Jersey City",
+"id": "5460421",
+"title": "ISV Sr. Partner BD, Agentic Workspaces, AWS, Applied AI Solutions Partner GTM",
+"location": "Austin",
 "remote": false,
-"url": "https://wellfound.com/jobs/5449637-global-account-manager-healthcare-and-life-sciences",
-"posted": "2026-12-24T13:22:14Z",
-"pay": "$187k \u2013 $252k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5449462",
-"title": "Principal Technical Product Manager, External Services, Amazon OpenSearch Service, Amazon OpenSearch Service",
-"location": "Virginia",
-"remote": false,
-"url": "https://wellfound.com/jobs/5449462-principal-technical-product-manager-external-services-amazon-opensearch-service-amazon-opensearch-service",
-"posted": "2026-12-21T00:00:00Z",
-"pay": "$181k \u2013 $245k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5449377",
-"title": "Kernel Development Engineer, Amazon Linux Kernel",
-"location": "Remote (Seattle, Washington); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5449377-kernel-development-engineer-amazon-linux-kernel",
-"posted": "2026-12-24T00:00:00Z",
-"pay": "$143k \u2013 $194k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5449336",
-"title": "Data Center Controls Engineer, Deployment",
-"location": "Remote (Herndon, Virginia); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5449336-data-center-controls-engineer-deployment",
-"posted": "2026-12-24T00:00:00Z",
-"pay": "$111k \u2013 $186k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5449027",
-"title": "Senior Software Development Engineer, S3 Auth Data Plane",
-"location": "Remote (Seattle, Washington); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5449027-senior-software-development-engineer-s3-auth-data-plane",
+"url": "https://wellfound.com/jobs/5460421-isv-sr-partner-bd-agentic-workspaces-aws-applied-ai-solutions-partner-gtm",
 "posted": "2026-12-22T00:00:00Z",
-"pay": "$168k \u2013 $227k",
+"pay": "$147k \u2013 $220k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5448434",
-"title": "Senior Product Manager - Technical, AWS Investments",
+"id": "5459687",
+"title": "Software Development Engineer, AFX RAI",
 "location": "Remote (Boston, Massachusetts); Seattle",
 "remote": true,
-"url": "https://wellfound.com/jobs/5448434-senior-product-manager-technical-aws-investments",
-"posted": "2026-12-22T00:00:00Z",
-"pay": "$151k \u2013 $204k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5448176",
-"title": "Corporate Counsel, AWS Sales, Marketing & Global Services",
-"location": "Remote (New York City, New York); Seattle",
-"remote": true,
-"url": "https://wellfound.com/jobs/5448176-corporate-counsel-aws-sales-marketing-global-services",
-"posted": "2026-12-24T00:00:00Z",
-"pay": "$169k \u2013 $229k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5448047",
-"title": "Corporate Counsel, AWS Legal",
-"location": "Cupertino",
-"remote": false,
-"url": "https://wellfound.com/jobs/5448047-corporate-counsel-aws-legal",
+"url": "https://wellfound.com/jobs/5459687-software-development-engineer-afx-rai",
 "posted": "2026-12-23T00:00:00Z",
-"pay": "$153k \u2013 $229k",
+"pay": "$143k \u2013 $194k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5447945",
-"title": "Principal WW Specialist SA, WWSO Generative AI Specialist Solutions Architect",
-"location": "California",
+"id": "5459578",
+"title": "Fed ISV Partner Account Manager, FedTech",
+"location": "Menlo Park",
 "remote": false,
-"url": "https://wellfound.com/jobs/5447945-principal-ww-specialist-sa-wwso-generative-ai-specialist-solutions-architect",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$210k \u2013 $284k",
-"no_sponsor": false
-},
-{
-"company": "Amazon Web Services",
-"id": "5447830",
-"title": "Sr. Sales Rep, Healthcare Providers Northeast",
-"location": "Jersey City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5447830-sr-sales-rep-healthcare-providers-northeast",
+"url": "https://wellfound.com/jobs/5459578-fed-isv-partner-account-manager-fedtech",
 "posted": "2026-12-22T00:00:00Z",
 "pay": "$157k \u2013 $212k",
 "no_sponsor": false
 },
 {
 "company": "Amazon Web Services",
-"id": "5447635",
-"title": "Solutions Architect, Hi-Tech, Hi-Tech Electronics and Semiconductor",
-"location": "Remote (Jersey City, New Jersey); Seattle",
+"id": "5459503",
+"title": "Manager, Data Center Sourcing and Procurement, Data Center Sourcing and Procurement",
+"location": "Herndon",
+"remote": false,
+"url": "https://wellfound.com/jobs/5459503-manager-data-center-sourcing-and-procurement-data-center-sourcing-and-procurement",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$162k \u2013 $220k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5459196",
+"title": "Senior Linux Kernel Developer, Amazon Linux",
+"location": "Remote (Seattle, Washington); Seattle",
 "remote": true,
-"url": "https://wellfound.com/jobs/5447635-solutions-architect-hi-tech-hi-tech-electronics-and-semiconductor",
-"posted": "2026-12-22T00:00:00Z",
-"pay": "$108k \u2013 $185k",
+"url": "https://wellfound.com/jobs/5459196-senior-linux-kernel-developer-amazon-linux",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$168k \u2013 $227k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5458479",
+"title": "Solutions Architect - NPO, Financial Investments Account Team",
+"location": "Remote (Dallas, Texas); Seattle",
+"remote": true,
+"url": "https://wellfound.com/jobs/5458479-solutions-architect-npo-financial-investments-account-team",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$131k \u2013 $177k",
+"no_sponsor": false
+},
+{
+"company": "Amazon Web Services",
+"id": "5457737",
+"title": "Applied Scientist III, AWS Account Management and Governance",
+"location": "California",
+"remote": false,
+"url": "https://wellfound.com/jobs/5457737-applied-scientist-iii-aws-account-management-and-governance",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$192k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -51251,7 +51252,7 @@
 ]
 },
 "anza-4": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Anza",
@@ -54019,7 +54020,7 @@
 ]
 },
 "blend": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "blue-owl": {
@@ -54268,7 +54269,7 @@
 ]
 },
 "booz-allen-hamilton": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Booz Allen Hamilton",
@@ -57843,7 +57844,7 @@
 ]
 },
 "cloaked-inc": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Cloaked",
@@ -58913,8 +58914,19 @@
 "jobs": []
 },
 "concurrencehq": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
+{
+"company": "Concurrence",
+"id": "3964703",
+"title": "Sales Engineer [NYC]",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/3964703-sales-engineer-nyc",
+"posted": "2026-12-24T17:30:49Z",
+"pay": "$170k \u2013 $200k",
+"no_sponsor": false
+},
 {
 "company": "Concurrence",
 "id": "4523599",
@@ -58990,39 +59002,6 @@
 "url": "https://wellfound.com/jobs/4970057-staff-applied-ai-engineer-forward-deployed-nyc-or-sf",
 "posted": "2026-11-03T12:47:21Z",
 "pay": "$240k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Concurrence",
-"id": "4965724",
-"title": "Senior Applied AI Engineer (Forward Deployed) [NYC or SF]",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4965724-senior-applied-ai-engineer-forward-deployed-nyc-or-sf",
-"posted": "2026-11-02T12:46:50Z",
-"pay": "$200k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "Concurrence",
-"id": "4523598",
-"title": "Staff Software Engineer - Full Stack [NYC or SF]",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/4523598-staff-software-engineer-full-stack-nyc-or-sf",
-"posted": "2026-11-02T00:00:00Z",
-"pay": "$260k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "Concurrence",
-"id": "3627571",
-"title": "Senior Software Engineer - Full Stack [NYC or SF]",
-"location": "New York City; San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/3627571-senior-software-engineer-full-stack-nyc-or-sf",
-"posted": "2026-11-02T00:00:00Z",
-"pay": "$220k \u2013 $260k",
 "no_sponsor": false
 }
 ]
@@ -62626,7 +62605,7 @@
 ]
 },
 "dorsia_": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "doss-com": {
@@ -64271,7 +64250,7 @@
 "jobs": []
 },
 "fairwai-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "FairwAI",
@@ -65061,7 +65040,7 @@
 ]
 },
 "feathr": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "fictiv": {
@@ -66158,7 +66137,7 @@
 "jobs": []
 },
 "flowgen-labs": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "FlowGen Labs",
@@ -66618,7 +66597,7 @@
 ]
 },
 "footprint-14": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Footprint",
@@ -72030,7 +72009,7 @@
 ]
 },
 "jotpsych": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "JotPsych",
@@ -73146,7 +73125,7 @@
 ]
 },
 "kyra-creator": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Kyra",
@@ -73967,7 +73946,7 @@
 ]
 },
 "leading-bird-company": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Leading Bird Company",
@@ -76347,8 +76326,162 @@
 ]
 },
 "medtronic": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
+{
+"company": "Medtronic",
+"id": "5457733",
+"title": "CRM Sales Rep 4",
+"location": "Huntsville",
+"remote": false,
+"url": "https://wellfound.com/jobs/5457733-crm-sales-rep-4",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$45k \u2013 $45k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5451678",
+"title": "Sr. Principal Sales Representative, Vascular (Louisville. KY)",
+"location": "Louisville",
+"remote": false,
+"url": "https://wellfound.com/jobs/5451678-sr-principal-sales-representative-vascular-louisville-ky",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5450994",
+"title": "Sales Representative I, Spine - Binghamton, NY",
+"location": "Binghamton",
+"remote": false,
+"url": "https://wellfound.com/jobs/5450994-sales-representative-i-spine-binghamton-ny",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$60k \u2013 $60k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5450610",
+"title": "Sr. Product Security Engineer - Cloud Digital Solutions",
+"location": "Fridley",
+"remote": false,
+"url": "https://wellfound.com/jobs/5450610-sr-product-security-engineer-cloud-digital-solutions",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$132k \u2013 $198k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5449970",
+"title": "Surgical Account Manager - Salt Lake City/Logan, UT",
+"location": "Salt Lake City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5449970-surgical-account-manager-salt-lake-city-logan-ut",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$75k \u2013 $75k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5449173",
+"title": "Senior Quality Engineer - North Haven, CT",
+"location": "North Haven",
+"remote": false,
+"url": "https://wellfound.com/jobs/5449173-senior-quality-engineer-north-haven-ct",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$98k \u2013 $147k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5445684",
+"title": "Quality Engineer II - North Haven, CT",
+"location": "North Haven",
+"remote": false,
+"url": "https://wellfound.com/jobs/5445684-quality-engineer-ii-north-haven-ct",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$79k \u2013 $118k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5445551",
+"title": "Quality Engineer II",
+"location": "North Haven",
+"remote": false,
+"url": "https://wellfound.com/jobs/5445551-quality-engineer-ii",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$79k \u2013 $118k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5441687",
+"title": "Enterprise Account Sr. Director HCA",
+"location": "Texas",
+"remote": false,
+"url": "https://wellfound.com/jobs/5441687-enterprise-account-sr-director-hca",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$230k \u2013 $240k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5439887",
+"title": "Quality Engineer II",
+"location": "Boulder",
+"remote": false,
+"url": "https://wellfound.com/jobs/5439887-quality-engineer-ii",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$79k \u2013 $118k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5437833",
+"title": "Senior Strategic Accounts & Capital Manager",
+"location": "San Juan",
+"remote": false,
+"url": "https://wellfound.com/jobs/5437833-senior-strategic-accounts-capital-manager",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5436176",
+"title": "IT Manager, Attack Surface Reduction (ASR)",
+"location": "Mounds View",
+"remote": false,
+"url": "https://wellfound.com/jobs/5436176-it-manager-attack-surface-reduction-asr",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$134k \u2013 $201k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5435533",
+"title": "Therapy Support Specialist, CDS- Philly",
+"location": "Philadelphia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5435533-therapy-support-specialist-cds-philly",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$70k \u2013 $80k",
+"no_sponsor": false
+},
+{
+"company": "Medtronic",
+"id": "5435369",
+"title": "Quality Engineer I",
+"location": "Jacksonville",
+"remote": false,
+"url": "https://wellfound.com/jobs/5435369-quality-engineer-i",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$66k \u2013 $99k",
+"no_sponsor": false
+},
 {
 "company": "Medtronic",
 "id": "5431546",
@@ -76413,160 +76546,6 @@
 "url": "https://wellfound.com/jobs/5428305-sr-program-director-it-cyber-resiliency",
 "posted": "2026-12-17T00:00:00Z",
 "pay": "$209k \u2013 $314k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5427638",
-"title": "Surgical Account Manager (Lansing MI)",
-"location": "Remote (Ann Arbor, Michigan); Minneapolis",
-"remote": true,
-"url": "https://wellfound.com/jobs/5427638-surgical-account-manager-lansing-mi",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$75k \u2013 $75k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5424897",
-"title": "Vice President, Global Strategic Marketing, Neuromodulation",
-"location": "Minneapolis",
-"remote": false,
-"url": "https://wellfound.com/jobs/5424897-vice-president-global-strategic-marketing-neuromodulation",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$300k \u2013 $375k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5421531",
-"title": "Senior Monitoring Sales Representative - Acute Care and Monitoring (Knoxville, TN)",
-"location": "Knoxville",
-"remote": false,
-"url": "https://wellfound.com/jobs/5421531-senior-monitoring-sales-representative-acute-care-and-monitoring-knoxville-tn",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5421308",
-"title": "Sales Representative II, Pain Interventions- Pittsburgh/Washington, PA",
-"location": "Remote (Pittsburgh, Pennsylvania); Minneapolis",
-"remote": true,
-"url": "https://wellfound.com/jobs/5421308-sales-representative-ii-pain-interventions-pittsburgh-washington-pa",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$45k \u2013 $45k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5420427",
-"title": "Senior EP Sales Representative (Sacramento)",
-"location": "Sacramento",
-"remote": false,
-"url": "https://wellfound.com/jobs/5420427-senior-ep-sales-representative-sacramento",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$63k \u2013 $65k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5419915",
-"title": "Senior Test Engineer - CST - Lafayette, CO (Onsite)",
-"location": "Lafayette",
-"remote": false,
-"url": "https://wellfound.com/jobs/5419915-senior-test-engineer-cst-lafayette-co-onsite",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$103k \u2013 $154k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5419332",
-"title": "Director Strategic Accounts - Robotic Surgical Technologies (Southern California)",
-"location": "Remote (Los Angeles, Los Angeles County); Minneapolis",
-"remote": true,
-"url": "https://wellfound.com/jobs/5419332-director-strategic-accounts-robotic-surgical-technologies-southern-california",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$200k \u2013 $200k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5419225",
-"title": "Sr. Principal Vascular Sales Rep",
-"location": "Illinois",
-"remote": false,
-"url": "https://wellfound.com/jobs/5419225-sr-principal-vascular-sales-rep",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$90k \u2013 $90k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5416971",
-"title": "Sr. Principal Mechanical Design Engineer - Electrophysiology Therapies",
-"location": "Mounds View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5416971-sr-principal-mechanical-design-engineer-electrophysiology-therapies",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$160k \u2013 $241k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5413901",
-"title": "Surgical Account Manager - Loma Linda, CA",
-"location": "Loma Linda",
-"remote": false,
-"url": "https://wellfound.com/jobs/5413901-surgical-account-manager-loma-linda-ca",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$75k \u2013 $75k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5413434",
-"title": "Quality Engineer I",
-"location": "Ponce",
-"remote": false,
-"url": "https://wellfound.com/jobs/5413434-quality-engineer-i",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5412638",
-"title": "Sales Representative I - Deep Brain Stimulation (DBS) - Mountain West United States",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5412638-sales-representative-i-deep-brain-stimulation-dbs-mountain-west-united-states",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$55k \u2013 $55k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5411756",
-"title": "Global Sales Excellence Sr Program Mgr",
-"location": "Remote (Lafayette, Colorado); Minneapolis",
-"remote": true,
-"url": "https://wellfound.com/jobs/5411756-global-sales-excellence-sr-program-mgr",
-"posted": "2026-12-14T00:00:00Z",
-"pay": "$140k \u2013 $211k",
-"no_sponsor": false
-},
-{
-"company": "Medtronic",
-"id": "5411346",
-"title": "Sales Representative II, Spine - Inland Empire, CA",
-"location": "California",
-"remote": false,
-"url": "https://wellfound.com/jobs/5411346-sales-representative-ii-spine-inland-empire-ca",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "",
 "no_sponsor": false
 }
 ]
@@ -76797,7 +76776,7 @@
 ]
 },
 "metabase": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Metabase",
@@ -77349,7 +77328,7 @@
 "jobs": []
 },
 "microcom-technologies-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Microcom",
@@ -78262,7 +78241,7 @@
 ]
 },
 "modemobile": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "mongodb": {
@@ -80090,7 +80069,7 @@
 ]
 },
 "new-york-times": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "The New York Times",
@@ -80189,17 +80168,6 @@
 "url": "https://wellfound.com/jobs/4984375-senior-product-designer-games",
 "posted": "2026-11-03T11:07:54Z",
 "pay": "$120k \u2013 $145k",
-"no_sponsor": false
-},
-{
-"company": "The New York Times",
-"id": "4973935",
-"title": "Senior Analytics Engineer, People Data and Insights",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/4973935-senior-analytics-engineer-people-data-and-insights",
-"posted": "2026-11-02T16:31:54Z",
-"pay": "$160k \u2013 $185k",
 "no_sponsor": false
 }
 ]
@@ -81872,8 +81840,63 @@
 ]
 },
 "openai": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
+{
+"company": "OpenAI",
+"id": "5457943",
+"title": "Technical Intelligence Analyst, Data",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5457943-technical-intelligence-analyst-data",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$153k \u2013 $170k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5450060",
+"title": "Sales Manager, Mid-Market",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5450060-sales-manager-mid-market",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$400k \u2013 $400k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5444773",
+"title": "Data Scientist, Identity",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5444773-data-scientist-identity",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$293k \u2013 $515k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5444004",
+"title": "Technical Intelligence Analyst, Data",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5444004-technical-intelligence-analyst-data",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$153k \u2013 $170k",
+"no_sponsor": false
+},
+{
+"company": "OpenAI",
+"id": "5443279",
+"title": "Global Head of AI Transformation Academy",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5443279-global-head-of-ai-transformation-academy",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$347k \u2013 $405k",
+"no_sponsor": false
+},
 {
 "company": "OpenAI",
 "id": "5424054",
@@ -82037,61 +82060,6 @@
 "url": "https://wellfound.com/jobs/5385277-solutions-engineer-ads-solutions-portuguese-speaking-nyc",
 "posted": "2026-12-17T00:00:00Z",
 "pay": "$234k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5383550",
-"title": "AI Support Engineer, Ads - San Francisco",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5383550-ai-support-engineer-ads-san-francisco",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$180k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5383083",
-"title": "Analog Design Engineer, AI for Chip Design",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5383083-analog-design-engineer-ai-for-chip-design",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$287k \u2013 $485k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5382124",
-"title": "Workday Integrations Engineer",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5382124-workday-integrations-engineer",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$270k \u2013 $300k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5381725",
-"title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5381725-solutions-engineer-ads-solutions-portuguese-speaking-san-francisco",
-"posted": "2026-12-17T00:00:00Z",
-"pay": "$234k \u2013 $260k",
-"no_sponsor": false
-},
-{
-"company": "OpenAI",
-"id": "5381480",
-"title": "Principal Software Engineer, ChatSRE",
-"location": "Mountain View",
-"remote": false,
-"url": "https://wellfound.com/jobs/5381480-principal-software-engineer-chatsre",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$385k \u2013 $425k",
 "no_sponsor": false
 }
 ]
@@ -83841,7 +83809,7 @@
 ]
 },
 "perfect-venue": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Perfect Venue",
@@ -83857,7 +83825,7 @@
 ]
 },
 "perfectserve-3": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "permitflow": {
@@ -85205,8 +85173,63 @@
 ]
 },
 "procore-technologies": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
+{
+"company": "Procore Technologies",
+"id": "5462584",
+"title": "Technical Customer Support Representative",
+"location": "Remote (Austin, Texas); Carpinteria",
+"remote": true,
+"url": "https://wellfound.com/jobs/5462584-technical-customer-support-representative",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Procore Technologies",
+"id": "5459473",
+"title": "Director, Marketing Data Science",
+"location": "Remote (Austin, Texas); Carpinteria",
+"remote": true,
+"url": "https://wellfound.com/jobs/5459473-director-marketing-data-science",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$233k \u2013 $320k",
+"no_sponsor": false
+},
+{
+"company": "Procore Technologies",
+"id": "5446441",
+"title": "Solutions Engineer, General Contractors (Remote)",
+"location": "Remote (Austin, Texas); Carpinteria",
+"remote": true,
+"url": "https://wellfound.com/jobs/5446441-solutions-engineer-general-contractors-remote",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$189k \u2013 $259k",
+"no_sponsor": false
+},
+{
+"company": "Procore Technologies",
+"id": "5442933",
+"title": "Director, Product Operations",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5442933-director-product-operations",
+"posted": "2026-12-26T00:00:00Z",
+"pay": "$197k \u2013 $271k",
+"no_sponsor": false
+},
+{
+"company": "Procore Technologies",
+"id": "5442390",
+"title": "Account Manager, Upmarket Construction",
+"location": "Remote (Austin, Texas); Carpinteria",
+"remote": true,
+"url": "https://wellfound.com/jobs/5442390-account-manager-upmarket-construction",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$131k \u2013 $180k",
+"no_sponsor": false
+},
 {
 "company": "Procore Technologies",
 "id": "5430817",
@@ -85370,61 +85393,6 @@
 "url": "https://wellfound.com/jobs/5359822-group-product-marketing-manager-reality-capture-robotics",
 "posted": "2026-12-10T00:00:00Z",
 "pay": "$184k \u2013 $253k",
-"no_sponsor": false
-},
-{
-"company": "Procore Technologies",
-"id": "5350095",
-"title": "Commercial Account Executive, Specialty Contractors",
-"location": "California",
-"remote": false,
-"url": "https://wellfound.com/jobs/5350095-commercial-account-executive-specialty-contractors",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "$154k \u2013 $211k",
-"no_sponsor": false
-},
-{
-"company": "Procore Technologies",
-"id": "5347545",
-"title": "Strategic Sales Development Representative (Hybrid)",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5347545-strategic-sales-development-representative-hybrid",
-"posted": "2026-12-09T00:00:00Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Procore Technologies",
-"id": "5345590",
-"title": "Commercial Account Manager (Remote)",
-"location": "Remote (Austin, Texas); Carpinteria",
-"remote": true,
-"url": "https://wellfound.com/jobs/5345590-commercial-account-manager-remote",
-"posted": "2026-12-10T00:00:00Z",
-"pay": "$164k \u2013 $225k",
-"no_sponsor": false
-},
-{
-"company": "Procore Technologies",
-"id": "5342900",
-"title": "Forward Deployed Engineer",
-"location": "Remote (San Francisco, California); Carpinteria",
-"remote": true,
-"url": "https://wellfound.com/jobs/5342900-forward-deployed-engineer",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$136k \u2013 $188k",
-"no_sponsor": false
-},
-{
-"company": "Procore Technologies",
-"id": "5340820",
-"title": "Senior Principal Software Engineer, Mobile Architecture",
-"location": "Austin",
-"remote": false,
-"url": "https://wellfound.com/jobs/5340820-senior-principal-software-engineer-mobile-architecture",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$233k \u2013 $320k",
 "no_sponsor": false
 }
 ]
@@ -87147,99 +87115,6 @@
 }
 ]
 },
-"rezifi": {
-"fetched": "2026-12-25",
-"jobs": [
-{
-"company": "Rezifi",
-"id": "5269001",
-"title": "Full Stack Web Developer",
-"location": "Remote (India); Haryana",
-"remote": true,
-"url": "https://wellfound.com/jobs/5269001-full-stack-web-developer",
-"posted": "2026-12-19T12:36:24Z",
-"pay": "\u20b920L \u2013 \u20b930L",
-"no_sponsor": false
-},
-{
-"company": "Rezifi",
-"id": "5269002",
-"title": "Frontend Software Engineer",
-"location": "Remote (India); Haryana",
-"remote": true,
-"url": "https://wellfound.com/jobs/5269002-frontend-software-engineer",
-"posted": "2026-12-19T12:36:12Z",
-"pay": "\u20b920L \u2013 \u20b930L",
-"no_sponsor": false
-},
-{
-"company": "Rezifi",
-"id": "5269003",
-"title": "AI/ML Engineer",
-"location": "Remote (India); Haryana",
-"remote": true,
-"url": "https://wellfound.com/jobs/5269003-ai-ml-engineer",
-"posted": "2026-12-19T12:35:57Z",
-"pay": "\u20b920L \u2013 \u20b930L",
-"no_sponsor": false
-},
-{
-"company": "Rezifi",
-"id": "5269004",
-"title": "Backend Software Engineer",
-"location": "Remote (India); Haryana",
-"remote": true,
-"url": "https://wellfound.com/jobs/5269004-backend-software-engineer",
-"posted": "2026-12-19T12:35:46Z",
-"pay": "\u20b920L \u2013 \u20b930L",
-"no_sponsor": false
-},
-{
-"company": "Rezifi",
-"id": "5269014",
-"title": "Fresher Backend SDE",
-"location": "Remote (India); Haryana",
-"remote": true,
-"url": "https://wellfound.com/jobs/5269014-fresher-backend-sde",
-"posted": "2026-12-19T12:32:52Z",
-"pay": "\u20b98L \u2013 \u20b910L",
-"no_sponsor": false
-},
-{
-"company": "Rezifi",
-"id": "5269013",
-"title": "Fresher Gen AI Engineer",
-"location": "Remote (India); Haryana",
-"remote": true,
-"url": "https://wellfound.com/jobs/5269013-fresher-gen-ai-engineer",
-"posted": "2026-12-19T12:32:40Z",
-"pay": "\u20b98L \u2013 \u20b910L",
-"no_sponsor": false
-},
-{
-"company": "Rezifi",
-"id": "5269012",
-"title": "Fresher Frontend SDE",
-"location": "Remote (India); Haryana",
-"remote": true,
-"url": "https://wellfound.com/jobs/5269012-fresher-frontend-sde",
-"posted": "2026-12-19T12:32:24Z",
-"pay": "\u20b98L \u2013 \u20b910L",
-"no_sponsor": false
-},
-{
-"company": "Rezifi",
-"id": "5268994",
-"title": "Fresher Software Engineer",
-"location": "Remote (India); Haryana",
-"remote": true,
-"url": "https://wellfound.com/jobs/5268994-fresher-software-engineer",
-"posted": "2026-12-19T12:32:05Z",
-"pay": "\u20b98L \u2013 \u20b910L",
-"no_sponsor": false
-}
-]
-},
 "rima-6": {
 "fetched": "2027-01-01",
 "jobs": [
@@ -87305,8 +87180,30 @@
 "jobs": []
 },
 "rivian-automotive": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
+{
+"company": "Rivian",
+"id": "5461860",
+"title": "Site Reliability Engineer, Platform SRE",
+"location": "Remote (Atlanta, Georgia); Irvine",
+"remote": true,
+"url": "https://wellfound.com/jobs/5461860-site-reliability-engineer-platform-sre",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$88k \u2013 $110k",
+"no_sponsor": false
+},
+{
+"company": "Rivian",
+"id": "5453324",
+"title": "Site Reliability Engineer, Platform SRE",
+"location": "Normal",
+"remote": false,
+"url": "https://wellfound.com/jobs/5453324-site-reliability-engineer-platform-sre",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$88k \u2013 $110k",
+"no_sponsor": false
+},
 {
 "company": "Rivian",
 "id": "5430687",
@@ -87503,28 +87400,6 @@
 "url": "https://wellfound.com/jobs/5366840-staff-software-engineer-remote-assistance-autonomy",
 "posted": "2026-12-05T00:00:00Z",
 "pay": "$228k \u2013 $285k",
-"no_sponsor": false
-},
-{
-"company": "Rivian",
-"id": "5363264",
-"title": "Sr. Computational Methods Development Engineer, Data Science",
-"location": "Remote (Plymouth, Minnesota); Irvine",
-"remote": true,
-"url": "https://wellfound.com/jobs/5363264-sr-computational-methods-development-engineer-data-science",
-"posted": "2026-12-08T00:00:00Z",
-"pay": "$123k \u2013 $154k",
-"no_sponsor": false
-},
-{
-"company": "Rivian",
-"id": "5362264",
-"title": "Staff Manufacturing Engineer (Body & Closures)",
-"location": "Normal",
-"remote": false,
-"url": "https://wellfound.com/jobs/5362264-staff-manufacturing-engineer-body-closures",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$125k \u2013 $157k",
 "no_sponsor": false
 }
 ]
@@ -90085,64 +89960,8 @@
 ]
 },
 "sftwbtq": {
-"fetched": "2026-12-31",
-"jobs": [
-{
-"company": "Health-Tech Software Boutique",
-"id": "4118802",
-"title": "Software Engineer",
-"location": "Remote (United States); Texas",
-"remote": true,
-"url": "https://wellfound.com/jobs/4118802-software-engineer",
-"posted": "2026-11-02T05:48:41Z",
-"pay": "$60k \u2013 $90k",
-"no_sponsor": true
-},
-{
-"company": "Health-Tech Software Boutique",
-"id": "4126128",
-"title": "Junior Data Engineer",
-"location": "Remote; Texas",
-"remote": true,
-"url": "https://wellfound.com/jobs/4126128-junior-data-engineer",
-"posted": "2026-11-02T05:48:23Z",
-"pay": "$50k \u2013 $90k",
-"no_sponsor": true
-},
-{
-"company": "Health-Tech Software Boutique",
-"id": "4342803",
-"title": "Fabric Engineer",
-"location": "Remote; Texas",
-"remote": true,
-"url": "https://wellfound.com/jobs/4342803-fabric-engineer",
-"posted": "2026-11-02T05:46:03Z",
-"pay": "$50k \u2013 $90k",
-"no_sponsor": true
-},
-{
-"company": "Health-Tech Software Boutique",
-"id": "4824089",
-"title": "Gen AI Forward-Deployed Engineer (Mid-Level / Senior)",
-"location": "Remote (United States); Texas",
-"remote": true,
-"url": "https://wellfound.com/jobs/4824089-gen-ai-forward-deployed-engineer-mid-level-senior",
-"posted": "2026-11-02T05:45:50Z",
-"pay": "",
-"no_sponsor": false
-},
-{
-"company": "Health-Tech Software Boutique",
-"id": "4855272",
-"title": "Senior / Staff Data Engineer",
-"location": "Remote (United States); Dallas",
-"remote": true,
-"url": "https://wellfound.com/jobs/4855272-senior-staff-data-engineer",
-"posted": "2026-11-02T05:45:31Z",
-"pay": "$60k \u2013 $100k",
-"no_sponsor": false
-}
-]
+"fetched": "2027-01-02",
+"jobs": []
 },
 "shield-ai": {
 "fetched": "2027-01-01",
@@ -91646,7 +91465,7 @@
 ]
 },
 "smithrx": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "SmithRx",
@@ -95126,7 +94945,7 @@
 ]
 },
 "take2ai": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "taskade": {
@@ -96093,7 +95912,7 @@
 ]
 },
 "the-agency-fund-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "The Agency Fund",
@@ -97033,8 +96852,63 @@
 ]
 },
 "toast-inc": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
+{
+"company": "Toast",
+"id": "5463774",
+"title": "Account Manager, SMB",
+"location": "Virginia",
+"remote": false,
+"url": "https://wellfound.com/jobs/5463774-account-manager-smb",
+"posted": "2026-12-29T12:24:31Z",
+"pay": "$128k \u2013 $205k",
+"no_sponsor": false
+},
+{
+"company": "Toast",
+"id": "5442283",
+"title": "Senior Customer Success Manager I, Mid Market",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5442283-senior-customer-success-manager-i-mid-market",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$75k \u2013 $152k",
+"no_sponsor": false
+},
+{
+"company": "Toast",
+"id": "5438596",
+"title": "Senior Customer Success Manager I, Regional Mid-Market",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5438596-senior-customer-success-manager-i-regional-mid-market",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$75k \u2013 $152k",
+"no_sponsor": false
+},
+{
+"company": "Toast",
+"id": "5437994",
+"title": "Senior Pricing Analyst",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5437994-senior-pricing-analyst",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "$79k \u2013 $162k",
+"no_sponsor": false
+},
+{
+"company": "Toast",
+"id": "5435835",
+"title": "Senior Customer Success Manager I, Emerging Markets - Regional Mid-Market (Spanish)",
+"location": "United States",
+"remote": false,
+"url": "https://wellfound.com/jobs/5435835-senior-customer-success-manager-i-emerging-markets-regional-mid-market-spanish",
+"posted": "2026-12-24T00:00:00Z",
+"pay": "$75k \u2013 $152k",
+"no_sponsor": false
+},
 {
 "company": "Toast",
 "id": "5434203",
@@ -97198,61 +97072,6 @@
 "url": "https://wellfound.com/jobs/4468995-staff-analytics-engineer",
 "posted": "2026-12-25T01:04:57Z",
 "pay": "$125k \u2013 $254k",
-"no_sponsor": false
-},
-{
-"company": "Toast",
-"id": "4786641",
-"title": "Senior Software Engineer",
-"location": "Remote (United States); Boston",
-"remote": true,
-"url": "https://wellfound.com/jobs/4786641-senior-software-engineer",
-"posted": "2026-12-25T17:18:07Z",
-"pay": "$125k \u2013 $254k",
-"no_sponsor": false
-},
-{
-"company": "Toast",
-"id": "4649221",
-"title": "Principal Product Manager, Enterprise Data Solutions",
-"location": "Remote (United States); Boston",
-"remote": true,
-"url": "https://wellfound.com/jobs/4649221-principal-product-manager-enterprise-data-solutions",
-"posted": "2026-12-25T04:08:58Z",
-"pay": "$149k \u2013 $304k",
-"no_sponsor": false
-},
-{
-"company": "Toast",
-"id": "5387577",
-"title": "Senior Manager, Application Security",
-"location": "Remote (United States); Boston",
-"remote": true,
-"url": "https://wellfound.com/jobs/5387577-senior-manager-application-security",
-"posted": "2026-12-18T08:57:02Z",
-"pay": "$135k \u2013 $275k",
-"no_sponsor": false
-},
-{
-"company": "Toast",
-"id": "5387399",
-"title": "Territory Account Executive , SMB - Wilmington / Rehoboth, DE",
-"location": "Wilmington; Rehoboth Beach",
-"remote": false,
-"url": "https://wellfound.com/jobs/5387399-territory-account-executive-smb-wilmington-rehoboth-de",
-"posted": "2026-12-20T19:15:13Z",
-"pay": "$128k \u2013 $205k",
-"no_sponsor": false
-},
-{
-"company": "Toast",
-"id": "5386380",
-"title": "Downtown Seattle, WA Strategic Markets Account Executive",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5386380-downtown-seattle-wa-strategic-markets-account-executive",
-"posted": "2026-12-18T19:41:34Z",
-"pay": "$115k \u2013 $237k",
 "no_sponsor": false
 }
 ]
@@ -98014,11 +97833,11 @@
 ]
 },
 "trialspark": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "triumph-arcade": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Triumph Arcade",
@@ -98495,7 +98314,7 @@
 ]
 },
 "twin-health": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": []
 },
 "uglycash-best-friend-finance": {
@@ -101655,7 +101474,7 @@
 ]
 },
 "watney-robotics": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Watney Robotics",
@@ -101950,7 +101769,7 @@
 ]
 },
 "with-luminary": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Luminary",
@@ -102337,8 +102156,107 @@
 ]
 },
 "workday-1": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
+{
+"company": "Workday",
+"id": "5463221",
+"title": "P4 Senior Software Development Engineer",
+"location": "Pleasanton",
+"remote": false,
+"url": "https://wellfound.com/jobs/5463221-p4-senior-software-development-engineer",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$176k \u2013 $264k",
+"no_sponsor": false
+},
+{
+"company": "Workday",
+"id": "5462741",
+"title": "Applied AI Partner Architect",
+"location": "New York City",
+"remote": false,
+"url": "https://wellfound.com/jobs/5462741-applied-ai-partner-architect",
+"posted": "2026-12-25T00:00:00Z",
+"pay": "$138k \u2013 $208k",
+"no_sponsor": false
+},
+{
+"company": "Workday",
+"id": "5458304",
+"title": "Legal AI Engineer",
+"location": "Pleasanton",
+"remote": false,
+"url": "https://wellfound.com/jobs/5458304-legal-ai-engineer",
+"posted": "2026-12-22T00:00:00Z",
+"pay": "$168k \u2013 $253k",
+"no_sponsor": false
+},
+{
+"company": "Workday",
+"id": "5457658",
+"title": "Principal Partner Manager, Workday Wellness",
+"location": "Seattle",
+"remote": false,
+"url": "https://wellfound.com/jobs/5457658-principal-partner-manager-workday-wellness",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$159k \u2013 $238k",
+"no_sponsor": false
+},
+{
+"company": "Workday",
+"id": "5456322",
+"title": "Brand Graphic Designer",
+"location": "Remote (United States); Pleasanton",
+"remote": true,
+"url": "https://wellfound.com/jobs/5456322-brand-graphic-designer",
+"posted": "2026-12-23T00:00:00Z",
+"pay": "",
+"no_sponsor": false
+},
+{
+"company": "Workday",
+"id": "5456266",
+"title": "Principal Partner Manager, Workday Wellness",
+"location": "Frisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5456266-principal-partner-manager-workday-wellness",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$159k \u2013 $238k",
+"no_sponsor": false
+},
+{
+"company": "Workday",
+"id": "5454658",
+"title": "Principal Partner Manager, Workday Wellness",
+"location": "Boston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5454658-principal-partner-manager-workday-wellness",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$143k \u2013 $255k",
+"no_sponsor": false
+},
+{
+"company": "Workday",
+"id": "5453598",
+"title": "Senior Software Development Engineer",
+"location": "San Francisco",
+"remote": false,
+"url": "https://wellfound.com/jobs/5453598-senior-software-development-engineer",
+"posted": "2026-12-21T00:00:00Z",
+"pay": "$176k \u2013 $264k",
+"no_sponsor": false
+},
+{
+"company": "Workday",
+"id": "5452600",
+"title": "Principal Partner Manager, Workday Wellness",
+"location": "Reston",
+"remote": false,
+"url": "https://wellfound.com/jobs/5452600-principal-partner-manager-workday-wellness",
+"posted": "2026-12-18T00:00:00Z",
+"pay": "$143k \u2013 $255k",
+"no_sponsor": false
+},
 {
 "company": "Workday",
 "id": "5445979",
@@ -102458,105 +102376,6 @@
 "url": "https://wellfound.com/jobs/5428556-medium-enterprise-customer-base-account-executive-local-government",
 "posted": "2026-12-15T00:00:00Z",
 "pay": "$137k \u2013 $167k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5428529",
-"title": "Regional Sales Director, oCFO | FSI",
-"location": "Atlanta",
-"remote": false,
-"url": "https://wellfound.com/jobs/5428529-regional-sales-director-ocfo-fsi",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$174k \u2013 $261k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5428409",
-"title": "Medium Enterprise Account Executive, oCFO",
-"location": "McLean",
-"remote": false,
-"url": "https://wellfound.com/jobs/5428409-medium-enterprise-account-executive-ocfo",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$144k \u2013 $176k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5427806",
-"title": "Large Enterprise | Customer Base | Account Executive | TM & PS",
-"location": "Pleasanton",
-"remote": false,
-"url": "https://wellfound.com/jobs/5427806-large-enterprise-customer-base-account-executive-tm-ps",
-"posted": "2026-12-11T00:00:00Z",
-"pay": "$134k \u2013 $201k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5427523",
-"title": "Senior/Principal Product Manager - C1.ai",
-"location": "San Francisco",
-"remote": false,
-"url": "https://wellfound.com/jobs/5427523-senior-principal-product-manager-c1-ai",
-"posted": "2026-12-18T00:00:00Z",
-"pay": "$168k \u2013 $252k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5427259",
-"title": "Regional Sales Director, oCFO | Healthcare",
-"location": "Boston",
-"remote": false,
-"url": "https://wellfound.com/jobs/5427259-regional-sales-director-ocfo-healthcare",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$174k \u2013 $261k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5427135",
-"title": "Medium Enterprise Customer Base Account Executive - Manufacturing",
-"location": "Remote (Seattle, Washington); Pleasanton",
-"remote": true,
-"url": "https://wellfound.com/jobs/5427135-medium-enterprise-customer-base-account-executive-manufacturing",
-"posted": "2026-12-16T00:00:00Z",
-"pay": "$137k \u2013 $167k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5426088",
-"title": "Sr Manager, Software Development Engineering (DevOps) - Evisort",
-"location": "Boulder",
-"remote": false,
-"url": "https://wellfound.com/jobs/5426088-sr-manager-software-development-engineering-devops-evisort",
-"posted": "2026-12-12T00:00:00Z",
-"pay": "$184k \u2013 $276k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5425479",
-"title": "Medium Enterprise | Customer Base | Account Executive | Local Government",
-"location": "New York City",
-"remote": false,
-"url": "https://wellfound.com/jobs/5425479-medium-enterprise-customer-base-account-executive-local-government",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$137k \u2013 $167k",
-"no_sponsor": false
-},
-{
-"company": "Workday",
-"id": "5425284",
-"title": "Regional Sales Director, Medium Enterprise oCFO",
-"location": "Seattle",
-"remote": false,
-"url": "https://wellfound.com/jobs/5425284-regional-sales-director-medium-enterprise-ocfo",
-"posted": "2026-12-15T00:00:00Z",
-"pay": "$174k \u2013 $261k",
 "no_sponsor": false
 }
 ]
@@ -103372,7 +103191,7 @@
 ]
 },
 "zaniaai": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Zania",
@@ -104039,7 +103858,7 @@
 ]
 },
 "zoocad": {
-"fetched": "2026-12-31",
+"fetched": "2027-01-02",
 "jobs": [
 {
 "company": "Zoo",
